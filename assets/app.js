@@ -114,12 +114,126 @@ let SHEET_ROWS = [];
 let CATALOGO_ROWS = [];
 let catalogoEstado = 'ausente';   // 'ausente' | 'carregando' | 'ok' | 'erro'
 
-// Linhas visíveis no modo atual. A régua padrão mostra exatamente o que sempre
-// mostrou — só os marcos —, então ligar o modo ampliado nunca "some" com nada.
+// Linhas visíveis no modo atual. A régua padrão mostra os marcos e as
+// ferramentas (mesmo as secundárias, em pílula compacta); a ampliada mostra
+// tudo. Ligar o modo ampliado nunca "some" com nada. O filtro de tipos vale
+// nos dois modos.
+const tipoDe = r => r.tipo || 'linguagem';   // cache antigo não tem `tipo`
+
 function rowsDoModo() {
-  return MODO === 'ampliada'
+  const base = MODO === 'ampliada'
     ? SHEET_ROWS.concat(CATALOGO_ROWS)
-    : SHEET_ROWS.filter(r => r.nivel === 1);
+    : SHEET_ROWS.filter(r => r.nivel === 1 || tipoDe(r) === 'ferramenta');
+  return TIPOS_OCULTOS.size ? base.filter(r => !TIPOS_OCULTOS.has(tipoDe(r))) : base;
+}
+
+/* ─── FILTRO DE TIPOS ───
+   Guarda os tipos DESLIGADOS (não os ligados): um tipo novo que apareça na
+   planilha entra ligado. Fica na sessão, como o modo: quem volta outro dia
+   encontra a régua no padrão. */
+const TIPOS_KEY = 'panorama-llms-tipos-v1';
+let TIPOS_OCULTOS = new Set();
+try {
+  const salvo = JSON.parse(sessionStorage.getItem(TIPOS_KEY) || '[]');
+  if (Array.isArray(salvo)) TIPOS_OCULTOS = new Set(salvo.filter(id => TIPOS.some(t => t.id === id)));
+} catch (e) { /* sessionStorage indisponível */ }
+
+function setTipoVisivel(id, visivel) {
+  if (visivel) TIPOS_OCULTOS.delete(id); else TIPOS_OCULTOS.add(id);
+  try { sessionStorage.setItem(TIPOS_KEY, JSON.stringify([...TIPOS_OCULTOS])); } catch (e) { /* ignora */ }
+  processRows(rowsDoModo());
+  preencherTiposPopover();
+  atualizarBotaoTipos();
+  if (window.gtag) gtag('event', 'filtro_tipos', { ocultos: [...TIPOS_OCULTOS].join(',') || 'nenhum' });
+}
+
+function mostrarTodosTipos() {
+  TIPOS_OCULTOS.clear();
+  try { sessionStorage.removeItem(TIPOS_KEY); } catch (e) { /* ignora */ }
+  processRows(rowsDoModo());
+  preencherTiposPopover();
+  atualizarBotaoTipos();
+}
+
+function atualizarBotaoTipos() {
+  const btn = document.getElementById('tipos-btn');
+  if (!btn) return;
+  const filtrando = TIPOS_OCULTOS.size > 0;
+  btn.classList.toggle('is-filtering', filtrando);
+  const cont = document.getElementById('tipos-count');
+  if (cont) {
+    cont.textContent = filtrando ? `${TIPOS.length - TIPOS_OCULTOS.size}/${TIPOS.length}` : '';
+    cont.hidden = !filtrando;
+  }
+}
+
+// Cada caixa mostra quantos lançamentos daquele tipo existem NO MODO ATUAL,
+// antes do filtro — para o leitor saber o que vai aparecer ao ligar.
+function preencherTiposPopover() {
+  const lista = document.getElementById('tipos-list');
+  if (!lista) return;
+  const base = MODO === 'ampliada'
+    ? SHEET_ROWS.concat(CATALOGO_ROWS)
+    : SHEET_ROWS.filter(r => r.nivel === 1 || tipoDe(r) === 'ferramenta');
+  const conta = {};
+  base.forEach(r => { const t = tipoDe(r); conta[t] = (conta[t] || 0) + 1; });
+  lista.innerHTML = '';
+  TIPOS.forEach(t => {
+    const li = document.createElement('li');
+    const label = document.createElement('label');
+    label.className = 'tipo-item';
+    const cb = document.createElement('input');
+    cb.type = 'checkbox';
+    cb.checked = !TIPOS_OCULTOS.has(t.id);
+    cb.addEventListener('change', () => setTipoVisivel(t.id, cb.checked));
+    const nome = document.createElement('span');
+    nome.className = 'tipo-nome';
+    nome.textContent = PANORAMA_EN ? t.en : t.pt;
+    const n = document.createElement('span');
+    n.className = 'tipo-n';
+    n.textContent = String(conta[t.id] || 0);
+    label.append(cb, nome, n);
+    li.appendChild(label);
+    lista.appendChild(li);
+  });
+  const todos = document.getElementById('tipos-todos');
+  if (todos) todos.disabled = TIPOS_OCULTOS.size === 0;
+}
+
+function initTiposMenu() {
+  const btn = document.getElementById('tipos-btn');
+  const popover = document.getElementById('tipos-popover');
+  const close = document.getElementById('tipos-close');
+  const todos = document.getElementById('tipos-todos');
+  if (!btn || !popover) return;
+
+  function toggle(show) {
+    popover.hidden = !show;
+    btn.setAttribute('aria-expanded', String(show));
+    if (show) {
+      // Abre embaixo do próprio botão (no celular o CSS vira folha inferior
+      // e ignora esta variável).
+      const r = btn.getBoundingClientRect();
+      popover.style.setProperty('--tipos-left', Math.max(8, Math.min(r.left, window.innerWidth - 296)) + 'px');
+      preencherTiposPopover();
+    }
+  }
+
+  btn.addEventListener('click', e => {
+    e.stopPropagation();
+    toggle(popover.hidden);
+  });
+  if (close) close.addEventListener('click', () => { toggle(false); btn.focus(); });
+  if (todos) todos.addEventListener('click', mostrarTodosTipos);
+
+  document.addEventListener('click', e => {
+    if (!popover.hidden && !popover.contains(e.target) && !btn.contains(e.target)) toggle(false);
+  });
+  document.addEventListener('keydown', e => {
+    if (!popover.hidden && e.key === 'Escape') { toggle(false); btn.focus(); }
+  });
+
+  atualizarBotaoTipos();
 }
 
 // ─── PIPELINE DE PROCESSAMENTO DAS LINHAS ───
@@ -532,10 +646,15 @@ async function fetchFresh(silent) {
     const data = await gvizFetch(tab);
     if (!data || !data.table || !data.table.rows) continue;
 
-    // A 1ª linha vem como dado (é o cabeçalho da planilha): usa p/ localizar
-    // colunas novas por nome, com fallback nas posições históricas.
+    // Localiza colunas por nome, com fallback nas posições históricas. O gviz
+    // às vezes põe o cabeçalho nos rótulos (`cols`) e às vezes devolve como 1ª
+    // linha de dados; lê os dois.
     const headerCells = (data.table.rows[0] && data.table.rows[0].c) || [];
     const colIdx = {};
+    (data.table.cols || []).forEach((col, i) => {
+      const n = normHeader(col && col.label);
+      if (n && colIdx[n] === undefined) colIdx[n] = i;
+    });
     headerCells.forEach((cell, i) => {
       const n = normHeader(cell && cell.v);
       if (n && colIdx[n] === undefined) colIdx[n] = i;
@@ -543,6 +662,7 @@ async function fetchFresh(silent) {
     const iGrupo = colIdx.grupo !== undefined ? colIdx.grupo : -1;
     const iTimestamp = colIdx.timestamp !== undefined ? colIdx.timestamp : 9;
     const iUpdated = colIdx.dataatualizacao !== undefined ? colIdx.dataatualizacao : 10;
+    const iCategoria = colIdx.categoria !== undefined ? colIdx.categoria : -1;
 
     const rows = data.table.rows.slice(1); // pula header
 
@@ -573,7 +693,9 @@ async function fetchFresh(silent) {
       const addedAt = c[iTimestamp] && c[iTimestamp].v ? parseSheetTimestamp(c[iTimestamp].v) : 0;
       const updatedAt = c[iUpdated] && c[iUpdated].v ? parseSheetTimestamp(c[iUpdated].v) : 0;
 
-      allRows.push({ date, emp, mod, impact, ref, grupo, addedAt, updatedAt, nivel });
+      const tipo = tipoDaCategoria(iCategoria >= 0 && c[iCategoria] ? c[iCategoria].v : '');
+
+      allRows.push({ date, emp, mod, impact, ref, grupo, addedAt, updatedAt, nivel, tipo });
     }
   }
 
@@ -756,6 +878,7 @@ async function carregarCatalogo() {
         addedAt: 0,
         updatedAt: 0,
         nivel: 3,
+        tipo: 'linguagem',
         score: typeof m.score === 'number' ? m.score : null
       }));
     CATALOGO_ROWS = deduplicarCatalogo(CATALOGO_BRUTO);
@@ -1549,8 +1672,8 @@ function downloadCSV() {
     // `nivel`/`fonte` viajam com o CSV: quem baixar os dados para uma análise
     // consegue separar marco curado de censo automático sem voltar ao site.
     const headers = PANORAMA_EN
-      ? ['Date', 'Company', 'Model', 'Impact', 'Reference', 'Group', 'Days since starting point', 'Level', 'Source']
-      : ['Data', 'Empresa', 'Modelo', 'Impacto', 'Referência', 'Grupo', 'Dias desde o marco zero', 'Nível', 'Fonte'];
+      ? ['Date', 'Company', 'Model', 'Impact', 'Reference', 'Group', 'Days since starting point', 'Level', 'Source', 'Type']
+      : ['Data', 'Empresa', 'Modelo', 'Impacto', 'Referência', 'Grupo', 'Dias desde o marco zero', 'Nível', 'Fonte', 'Tipo'];
     const rotuloNivel = PANORAMA_EN
       ? { 1: 'milestone', 2: 'secondary', 3: 'catalog' }
       : { 1: 'marco', 2: 'secundário', 3: 'catálogo' };
@@ -1566,7 +1689,8 @@ function downloadCSV() {
       r.grupo || '',
       r.dias,
       rotuloNivel[r.nivel || 1],
-      rotuloFonte[r.nivel || 1]
+      rotuloFonte[r.nivel || 1],
+      (t => t ? (PANORAMA_EN ? t.en : t.pt) : '')(TIPOS.find(t => t.id === tipoDe(r)))
     ].map(csvEscape).join(','));
 
     const csv = [headers.map(csvEscape).join(','), ...linhas].join('\r\n');
@@ -1594,6 +1718,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initScrollAffordance();
   initLayoutSync();
   initModoControls();
+  initTiposMenu();
   // A régua padrão é desenhada primeiro em qualquer caso; só depois o modo
   // salvo (ou o #modo=ampliada do link) baixa o catálogo e redesenha. Assim o
   // primeiro paint nunca espera por um arquivo que 90% das visitas não usa.

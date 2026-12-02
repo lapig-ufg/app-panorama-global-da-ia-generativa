@@ -295,7 +295,7 @@ const LAYOUT_GROUPS = [
       { name: 'IBM', filter: r => r.emp && r.emp.trim().toUpperCase() === 'IBM' },
       { name: 'xAI', filter: r => r.emp && r.emp.trim().toUpperCase() === 'XAI' },
       { name: 'NVIDIA', filter: r => r.emp && r.emp.trim().toUpperCase() === 'NVIDIA' },
-      { name: PANORAMA_EN ? 'Other' : 'Outros', filter: r => ['META', 'CURSOR', 'OPENCLAW'].includes(empDe(r)) || (desconhecida(r) && grupoDe(r) === 'ECOSSISTEMA NORTE-AMERICANO') }
+      { name: PANORAMA_EN ? 'Other' : 'Outros', filter: r => ['META', 'CURSOR', 'OPENCLAW'].includes(empDe(r)) || (desconhecida(r) && grupoDaLinha(r) === 'ECOSSISTEMA NORTE-AMERICANO') }
     ]
   },
   {
@@ -311,7 +311,7 @@ const LAYOUT_GROUPS = [
       { name: 'Zhipu AI', filter: r => r.emp && r.emp.trim().toUpperCase() === 'ZHIPU AI' },
       { name: 'Moonshot AI', filter: r => r.emp && r.emp.trim().toUpperCase() === 'MOONSHOT AI' },
       { name: 'MiniMax', filter: r => r.emp && r.emp.trim().toUpperCase() === 'MINIMAX' },
-      { name: PANORAMA_EN ? 'Other' : 'Outros', filter: r => ['BAIDU', 'XIAOMI'].includes(empDe(r)) || (desconhecida(r) && grupoDe(r) === 'ECOSSISTEMA CHINÊS') }
+      { name: PANORAMA_EN ? 'Other' : 'Outros', filter: r => ['BAIDU', 'XIAOMI'].includes(empDe(r)) || (desconhecida(r) && grupoDaLinha(r) === 'ECOSSISTEMA CHINÊS') }
     ]
   },
   {
@@ -361,7 +361,7 @@ const CONFIG = {
   PAD_R: 200,
   // PT (/) e EN (/en/) dividem a MESMA origem e, portanto, o mesmo sessionStorage:
   // as chaves precisam ser distintas ou um idioma serviria o texto do outro.
-  CACHE_KEY: PANORAMA_EN ? 'panorama-llms-cache-v5-en' : 'panorama-llms-cache-v5-pt',
+  CACHE_KEY: PANORAMA_EN ? 'panorama-llms-cache-v6-en' : 'panorama-llms-cache-v6-pt',
   CACHE_TTL_MS: 6 * 60 * 60 * 1000,                               // 6 horas
   // Catálogo da régua ampliada (nível 3). Só é baixado quando o usuário liga o
   // modo — a régua padrão continua carregando exatamente o que carregava antes.
@@ -651,6 +651,32 @@ function buildExpandedGroups(rows) {
 // código de desenho. app.js troca as duas variáveis juntas.
 let MODO = 'padrao';                  // 'padrao' | 'ampliada'
 let ACTIVE_GROUPS = LAYOUT_GROUPS;
+
+/* ─── TIPOS DE LANÇAMENTO (coluna `categoria` da planilha) ───
+   A régua padrão mostra os marcos de todos os tipos e, além deles, as
+   ferramentas (agentes, IDEs, apps), que raramente são "marco" mas são o que
+   as pessoas usam. O filtro "Tipos" esconde ou mostra cada tipo nos dois modos.
+   Valores antigos da coluna (modelo, open-weight, reasoning, vazio) são
+   modelos de linguagem. O catálogo da Artificial Analysis também é linguagem. */
+const TIPOS = [
+  { id: 'linguagem',  pt: 'Linguagem',         en: 'Language' },
+  { id: 'imagem',     pt: 'Imagem',            en: 'Image' },
+  { id: 'video',      pt: 'Vídeo',             en: 'Video' },
+  { id: 'audio',      pt: 'Áudio',             en: 'Audio' },
+  { id: 'ferramenta', pt: 'Ferramentas',       en: 'Tools' },
+  { id: 'outros',     pt: 'Ciência e outros',  en: 'Science & other' }
+];
+
+function tipoDaCategoria(cat) {
+  const c = String(cat == null ? '' : cat).trim().toLowerCase()
+    .normalize('NFD').replace(/[̀-ͯ]/g, '');
+  if (c === 'ferramenta' || c === 'ferramentas' || c === 'tool') return 'ferramenta';
+  if (c === 'imagem' || c === 'image') return 'imagem';
+  if (c === 'video') return 'video';
+  if (c === 'audio' || c === 'voz' || c === 'musica' || c === 'voice') return 'audio';
+  if (c === 'outros' || c === 'ciencia' || c === 'robotica' || c === 'other') return 'outros';
+  return 'linguagem';
+}
 
 // <radar-empresas> gerado por automation/radar — não editar à mão
 if (typeof BENCH_ONLY_COLORS !== 'undefined') Object.assign(BENCH_ONLY_COLORS, { "Aleph Alpha": "#2f6f9f", "Cloudflare": "#F38020", "Edge0": "#3c8a5c", "Fireworks AI": "#5019C5", "fx": "#b0523b", "Krea": "#3c8a5c", "Liquid AI": "#a5762b", "LM Studio": "#4f5fbf", "MBZUAI Institute of Foundation Models": "#7a4fb3", "PrismML": "#2f6f9f", "Reflection AI": "#1E3207", "Ricursive": "#9c3f6e", "Thinking Machines": "#a5762b" });

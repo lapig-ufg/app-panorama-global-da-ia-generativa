@@ -89,6 +89,7 @@ function doPost(e) {
     if (a === 'aprovar' || a === 'rejeitar') return _comTrava_(function () { return _handleAdmin_(body, a); });
     if (a === 'rodar') return _rodarWorkflow_(body);
     if (a === 'radar') return _comTrava_(function () { return _handleRadar_(body); });
+    if (a === 'editar') return _comTrava_(function () { return _editarLancamento_(body); });
     if (a === 'migrar_base') return _comTrava_(function () { return _migrarBase_(body); });
     // Sem action: ingestão legada (automation/publish.mjs do agente manual).
     if (a === undefined || a === null || a === '') return _comTrava_(function () { return _handleIngestao_(body); });
@@ -284,7 +285,11 @@ function _handleAdmin_(body, action) {
   // mas ainda na fila), só remove de Pendentes — não duplica em Lancamentos.
   // Só Lancamentos aqui: a linha sendo aprovada está em Pendentes por definição,
   // então incluir Pendentes faria jaNoLanc ser sempre true (linha sumia sem publicar).
-  var jaNoLanc = !!_existingKeys(ss, [TAB_LANC])[alvo];
+  // campos: correções feitas na hora de aprovar (nome, empresa, categoria, impacto...).
+  var campos = _camposPermitidos_(body.campos, false);
+  if (campos.erro) return _json({ ok: false, error: campos.erro });
+  var noLanc = _existingKeys(ss, [TAB_LANC]);
+  var jaNoLanc = !!noLanc[alvo];
 
   var last = pend.getLastRow();
   if (last >= 2) {
@@ -305,8 +310,11 @@ function _handleAdmin_(body, action) {
       // a linha vai para Lancamentos como qualquer outra, mas o site só a desenha
       // no modo "regua ampliada". Sem nivel, continua sendo aprovacao normal.
       var statusAlvo = (body.nivel === 'secundario' || body.nivel === 2) ? 'secundario' : 'publicado';
-      if (action === 'aprovar' && !jaNoLanc) _promoverLinha_(ss, pend, headers, sheetRow, statusAlvo);
-      pend.deleteRow(sheetRow);
+      var chaveNova = _chave_(campos.v.data || dataV, campos.v.empresa || empV, campos.v.modelo || modV);
+      if (noLanc[chaveNova]) jaNoLanc = true;
+      if (action === 'aprovar' && !jaNoLanc) _promoverLinha_(ss, pend, headers, sheetRow, statusAlvo, campos.v);
+      // manter: a linha fica na fila (um anúncio com dois modelos vira duas aprovações).
+      if (!(action === 'aprovar' && body.manter === true)) _apagarLinha_(pend, sheetRow);
       SpreadsheetApp.flush(); // propaga imediatamente p/ abas abertas e PWA
       _invalidarListar_(); // a PWA reconcilia re-ler listar — tem que vir sem a linha removida
       console.log('[admin] ' + action + ' ' + alvo + (action === 'aprovar' ? ' status=' + statusAlvo : '') +
@@ -398,7 +406,7 @@ function onEdit(e) {
 // status: 'publicado' (marco, aparece sempre) | 'secundario' (nivel 2, so na
 // regua ampliada). O gate humano vale igual para os dois: nada chega em
 // Lancamentos sem alguem aprovar.
-function _promoverLinha_(ss, pend, pendHeaders, rowIndex, status) {
+function _promoverLinha_(ss, pend, pendHeaders, rowIndex, status, campos) {
   var lanc = ss.getSheetByName(TAB_LANC);
   if (!lanc) throw new Error('aba "' + TAB_LANC + '" nao existe');
   var lancHeaders = _headers(lanc);
@@ -409,6 +417,7 @@ function _promoverLinha_(ss, pend, pendHeaders, rowIndex, status) {
   // Linhas gravadas antes da correção da ingestão traziam tipo/timestamp: vira categoria/data_criacao.
   if (!obj.categoria) obj.categoria = obj.tipo || 'modelo';
   if (!obj.data_criacao) obj.data_criacao = obj.timestamp || new Date();
+  for (var k in (campos || {})) obj[k] = campos[k];
   obj.data_atualizacao = new Date();
   lanc.appendRow(_rowFromObj(lancHeaders, obj));
 }
@@ -468,7 +477,7 @@ function _handleRadar_(body) {
       if (porId[l.radar_id] || existentes[chave]) { rc.resultado = 'duplicado'; return; }
       var obj = {
         data: l.data, empresa: _lit_(l.empresa), modelo: _lit_(l.modelo), impacto: _lit_(l.impacto || ''),
-        referencia: _lit_(l.referencia || ''), categoria: l.categoria === 'ferramenta' ? 'ferramenta' : 'modelo',
+        referencia: _lit_(l.referencia || ''), categoria: CATEGORIAS.indexOf(l.categoria) >= 0 ? l.categoria : 'linguagem',
         dias: '', origem: 'radar', data_criacao: new Date(), data_atualizacao: new Date(),
         grupo: _lit_(l.grupo || ''), pais: _lit_(l.pais || ''), radar_id: l.radar_id, radar: _lit_(l.radar || '')
       };
@@ -551,6 +560,64 @@ function _emailRadar_(linhas) {
     subject: '[Panorama IA] radar: ' + linhas.length + ' lançamento(s) em Pendentes',
     htmlBody: '<p>O radar pôs na fila:</p><ul>' + itens + '</ul><p>Decida na PWA de curadoria (Marco, Ampliada ou Rejeitar).</p>'
   });
+}
+
+// A planilha não deixa apagar a última linha não congelada: nesse caso, limpa o conteúdo.
+function _apagarLinha_(sh, linha) {
+  if (sh.getMaxRows() - sh.getFrozenRows() <= 1) sh.getRange(linha, 1, 1, sh.getLastColumn()).clearContent();
+  else sh.deleteRow(linha);
+}
+
+// ── campos que a curadoria pode corrigir (aprovar com campos, editar) ──
+// Categoria = tipo do lançamento, usado no filtro da régua: linguagem, imagem, video,
+// audio, ferramenta, outros (ciência, robótica...).
+var CATEGORIAS = ['linguagem', 'imagem', 'video', 'audio', 'ferramenta', 'outros'];
+function _camposPermitidos_(campos, comStatus) {
+  var v = {};
+  if (!campos) return { v: v };
+  if (typeof campos !== 'object') return { erro: 'campos invalidos' };
+  for (var k in campos) {
+    var x = campos[k];
+    if (k === 'categoria') { if (CATEGORIAS.indexOf(x) < 0) return { erro: 'categoria invalida: ' + x }; v.categoria = x; }
+    else if (k === 'data_atualizacao' && comStatus) { var t = Date.parse(String(x)); if (isNaN(t)) return { erro: 'data_atualizacao invalida' }; v.data_atualizacao = new Date(t); }
+    else if (k === 'status' && comStatus) { if (x !== 'publicado' && x !== 'secundario') return { erro: 'status invalido' }; v.status = x; }
+    else if (k === 'data') { if (!/^\d{4}-\d{2}-\d{2}$/.test(String(x))) return { erro: 'data invalida' }; v.data = x; }
+    else if (k === 'referencia') { if (!/^https?:\/\/[^\s]{4,500}$/.test(String(x))) return { erro: 'referencia invalida' }; v.referencia = x; }
+    else if (k === 'empresa' || k === 'modelo') { if (typeof x !== 'string' || !x.trim() || x.length > 120) return { erro: k + ' invalido' }; v[k] = _lit_(x.trim()); }
+    else if (k === 'impacto') { if (typeof x !== 'string' || x.length > 1200) return { erro: 'impacto invalido' }; v.impacto = _lit_(x); }
+    else return { erro: 'campo nao permitido: ' + k };
+  }
+  return { v: v };
+}
+
+// ── editar: corrige uma linha de Lancamentos (categoria, status, textos) ──
+// Corpo: { action:'editar', token, data, empresa, modelo, campos:{...} }. A linha é achada
+// pela chave data|empresa|modelo e precisa ser única.
+function _editarLancamento_(body) {
+  if (body.token !== getSecret_()) return _json({ ok: false, error: 'token invalido' });
+  var campos = _camposPermitidos_(body.campos, true);
+  if (campos.erro) return _json({ ok: false, error: campos.erro });
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var lanc = ss.getSheetByName(TAB_LANC);
+  var h = _headers(lanc);
+  var iD = _col(h, 'data'), iE = _col(h, 'empresa'), iM = _col(h, 'modelo'), iAt = _col(h, 'data_atualizacao');
+  var alvo = _chave_(body.data, body.empresa, body.modelo);
+  var vals = lanc.getRange(2, 1, lanc.getLastRow() - 1, lanc.getLastColumn()).getValues();
+  var achadas = [];
+  vals.forEach(function (v, r) { if (_chave_(v[iD], v[iE], v[iM]) === alvo) achadas.push(r); });
+  if (achadas.length !== 1) return _json({ ok: false, error: achadas.length + ' linha(s) com a chave ' + alvo });
+  var r = achadas[0];
+  for (var k in campos.v) {
+    var c = _col(h, k);
+    if (c < 0) return _json({ ok: false, error: 'coluna ' + k + ' nao existe' });
+    var novo = campos.v[k];
+    if (k === 'data' && vals[r][c] instanceof Date) { var p = novo.split('-'); novo = new Date(+p[0], +p[1] - 1, +p[2]); }
+    lanc.getRange(r + 2, c + 1).setValue(novo);
+  }
+  // Não mexe em data_atualizacao: os sites usam essa data para as "Novidades", e corrigir
+  // categoria ou link não é novidade. Quem quiser, passa data_atualizacao nos campos.
+  SpreadsheetApp.flush();
+  return _json({ ok: true, linha: r + 2, campos: Object.keys(campos.v) });
 }
 
 // ───────────────── migrar_base: ajustes únicos da base (dez/2026) ─────────────────
