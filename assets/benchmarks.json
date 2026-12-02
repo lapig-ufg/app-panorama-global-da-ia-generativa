@@ -4,8 +4,8 @@
   "attribution": "Dados: Artificial Analysis — artificialanalysis.ai",
   "api_tier": "free",
   "intelligence_index_version": 5,
-  "models_total": 773,
-  "fetched_at": "2026-11-30T21:51:11.046Z",
+  "models_total": 772,
+  "fetched_at": "2026-12-02T12:20:00.379Z",
   "has_open_weights": false,
   "benchmarks": [
     {
@@ -15,139 +15,139 @@
       "description": "Índice composto da AA — média de quatro blocos de 25%: trabalho de conhecimento, código, ciência e geral (v5)",
       "unit": "índice (0–100)",
       "is_fraction": false,
-      "models_evaluated": 160,
-      "families_evaluated": 88,
+      "models_evaluated": 161,
+      "families_evaluated": 89,
       "top": [
         {
           "model": "Claude Fable 5.2",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 64.8,
+          "score": 65,
           "release_date": "2026-11-09",
           "price_1m_blended": 16,
-          "cost_per_task": 26.5386,
-          "tok_per_sec": 92.53,
-          "open_weights": null
-        },
-        {
-          "model": "GPT-6.2 Astra",
-          "variant": "Max",
-          "creator": "OpenAI",
-          "score": 62.2,
-          "release_date": "2026-11-17",
-          "price_1m_blended": 16,
-          "cost_per_task": 3.9979,
-          "tok_per_sec": 51.72,
+          "cost_per_task": 26.54,
+          "tok_per_sec": 94,
           "open_weights": null
         },
         {
           "model": "Gemini 4 Neon",
           "variant": "Xhigh",
           "creator": "Google",
-          "score": 61.5,
+          "score": 62,
           "release_date": "2026-11-18",
           "price_1m_blended": 6,
-          "cost_per_task": 6.4448,
-          "tok_per_sec": 125.95,
+          "cost_per_task": 6.44,
+          "tok_per_sec": 109,
+          "open_weights": null
+        },
+        {
+          "model": "GPT-6.2 Astra",
+          "variant": "Xhigh",
+          "creator": "OpenAI",
+          "score": 62,
+          "release_date": "2026-11-17",
+          "price_1m_blended": 16,
+          "cost_per_task": 2.52,
+          "tok_per_sec": 33,
           "open_weights": null
         },
         {
           "model": "Gemini 4 Carbon",
           "variant": "High",
           "creator": "Google",
-          "score": 60.1,
+          "score": 60,
           "release_date": "2026-10-28",
           "price_1m_blended": 8,
-          "cost_per_task": 7.7555,
-          "tok_per_sec": 76.27,
+          "cost_per_task": 7.76,
+          "tok_per_sec": 70,
           "open_weights": null
         },
         {
           "model": "Claude Opus 5.5",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 59.1,
+          "score": 59,
           "release_date": "2026-09-22",
           "price_1m_blended": 8,
-          "cost_per_task": 10.0364,
-          "tok_per_sec": 96.21,
-          "open_weights": null
-        },
-        {
-          "model": "GPT-6.2 Sol",
-          "variant": "Max",
-          "creator": "OpenAI",
-          "score": 57.3,
-          "release_date": "2026-11-17",
-          "price_1m_blended": 4,
-          "cost_per_task": 1.0144,
-          "tok_per_sec": 85.86,
+          "cost_per_task": 10.04,
+          "tok_per_sec": 96,
           "open_weights": null
         },
         {
           "model": "GPT-6 Astra",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 56.9,
+          "score": 57,
           "release_date": "2026-09-03",
           "price_1m_blended": 20,
-          "cost_per_task": 6.2447,
-          "tok_per_sec": 73.52,
+          "cost_per_task": 6.24,
+          "tok_per_sec": 54,
+          "open_weights": null
+        },
+        {
+          "model": "GPT-6.2 Sol",
+          "variant": "Max",
+          "creator": "OpenAI",
+          "score": 57,
+          "release_date": "2026-11-17",
+          "price_1m_blended": 4,
+          "cost_per_task": 1.01,
+          "tok_per_sec": 67,
           "open_weights": null
         },
         {
           "model": "Claude Sonnet 5.5",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 54.7,
+          "score": 55,
           "release_date": "2026-09-28",
           "price_1m_blended": 4,
-          "cost_per_task": 10.0206,
-          "tok_per_sec": 133.91,
+          "cost_per_task": 10.02,
+          "tok_per_sec": 131,
           "open_weights": null
         },
         {
           "model": "GPT-6.1 Sol",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 54.7,
+          "score": 55,
           "release_date": "2026-09-29",
           "price_1m_blended": 4,
-          "cost_per_task": 1.2721,
-          "tok_per_sec": 66.92,
+          "cost_per_task": 1.27,
+          "tok_per_sec": 58,
           "open_weights": null
         },
         {
           "model": "Gemini 4 Hydrogen",
           "variant": "Xhigh",
           "creator": "Google",
-          "score": 54.1,
+          "score": 54,
           "release_date": "2026-11-12",
           "price_1m_blended": 3,
-          "cost_per_task": 3.1602,
-          "tok_per_sec": 230.93,
+          "cost_per_task": 3.16,
+          "tok_per_sec": 207,
           "open_weights": null
         },
         {
           "model": "GPT-6.1 Terra",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 51.4,
+          "score": 51,
           "release_date": "2026-10-26",
           "price_1m_blended": 2,
-          "cost_per_task": 0.9611,
-          "tok_per_sec": 103.07,
+          "cost_per_task": 0.96,
+          "tok_per_sec": 84,
           "open_weights": null
         },
         {
           "model": "Gemini 4 Argon",
           "variant": "High",
           "creator": "Google",
-          "score": 50.5,
+          "score": 51,
           "release_date": "2026-09-30",
           "price_1m_blended": 8,
-          "cost_per_task": 7.0616,
-          "tok_per_sec": 99.99,
+          "cost_per_task": 7.06,
+          "tok_per_sec": 100,
           "open_weights": null
         },
         {
@@ -157,15 +157,15 @@
           "score": 50,
           "release_date": "2026-09-01",
           "price_1m_blended": 20,
-          "cost_per_task": 10.8475,
-          "tok_per_sec": 60.01,
+          "cost_per_task": 10.85,
+          "tok_per_sec": 57,
           "open_weights": null
         },
         {
           "model": "Muse Wonder Full",
           "variant": "Max",
           "creator": "Meta",
-          "score": 49.9,
+          "score": 50,
           "release_date": "2026-10-12",
           "price_1m_blended": null,
           "cost_per_task": null,
@@ -176,66 +176,66 @@
           "model": "Kimi K3.1 Pro",
           "variant": null,
           "creator": "Moonshot AI",
-          "score": 46.6,
+          "score": 47,
           "release_date": "2026-10-23",
           "price_1m_blended": 4,
-          "cost_per_task": 3.6812,
-          "tok_per_sec": 30.89,
-          "open_weights": null
-        },
-        {
-          "model": "Claude Opus 5",
-          "variant": "Max",
-          "creator": "Anthropic",
-          "score": 44.2,
-          "release_date": "2026-07-24",
-          "price_1m_blended": 10,
-          "cost_per_task": 11.8215,
-          "tok_per_sec": 51.06,
-          "open_weights": null
-        },
-        {
-          "model": "GPT-6 Sol",
-          "variant": "Max",
-          "creator": "OpenAI",
-          "score": 44.1,
-          "release_date": "2026-09-22",
-          "price_1m_blended": 4,
-          "cost_per_task": 2.4658,
-          "tok_per_sec": 161.36,
+          "cost_per_task": 3.68,
+          "tok_per_sec": 29,
           "open_weights": null
         },
         {
           "model": "Muse Wonder",
           "variant": "Max",
           "creator": "Meta",
-          "score": 43.7,
+          "score": 44,
           "release_date": "2026-10-12",
           "price_1m_blended": 8,
-          "cost_per_task": 6.952,
-          "tok_per_sec": 83.35,
+          "cost_per_task": 6.95,
+          "tok_per_sec": 89,
+          "open_weights": null
+        },
+        {
+          "model": "Claude Opus 5",
+          "variant": "Max",
+          "creator": "Anthropic",
+          "score": 44,
+          "release_date": "2026-07-24",
+          "price_1m_blended": 10,
+          "cost_per_task": 11.82,
+          "tok_per_sec": 50,
+          "open_weights": null
+        },
+        {
+          "model": "GPT-6 Sol",
+          "variant": "Max",
+          "creator": "OpenAI",
+          "score": 44,
+          "release_date": "2026-09-22",
+          "price_1m_blended": 4,
+          "cost_per_task": 2.47,
+          "tok_per_sec": 146,
           "open_weights": null
         },
         {
           "model": "Qwen4 Max",
           "variant": null,
           "creator": "Alibaba",
-          "score": 42.8,
+          "score": 43,
           "release_date": "2026-11-16",
           "price_1m_blended": 2.25,
-          "cost_per_task": 3.2681,
-          "tok_per_sec": 91.23,
+          "cost_per_task": 3.27,
+          "tok_per_sec": 83,
           "open_weights": null
         },
         {
           "model": "Step 5",
           "variant": null,
           "creator": "StepFun",
-          "score": 40.4,
+          "score": 40,
           "release_date": "2026-11-30",
           "price_1m_blended": 1.425,
-          "cost_per_task": 2.5331,
-          "tok_per_sec": 110.15,
+          "cost_per_task": 2.53,
+          "tok_per_sec": 130,
           "open_weights": null
         }
       ],
@@ -243,62 +243,62 @@
         {
           "model": "Claude Fable 5.2",
           "creator": "Anthropic",
-          "score": 64.8
-        },
-        {
-          "model": "GPT-6.2 Astra",
-          "creator": "OpenAI",
-          "score": 62.2
+          "score": 65
         },
         {
           "model": "Gemini 4 Neon",
           "creator": "Google",
-          "score": 61.5
+          "score": 62
+        },
+        {
+          "model": "GPT-6.2 Astra",
+          "creator": "OpenAI",
+          "score": 62
         },
         {
           "model": "Gemini 4 Carbon",
           "creator": "Google",
-          "score": 60.1
+          "score": 60
         },
         {
           "model": "Claude Opus 5.5",
           "creator": "Anthropic",
-          "score": 59.1
-        },
-        {
-          "model": "GPT-6.2 Sol",
-          "creator": "OpenAI",
-          "score": 57.3
+          "score": 59
         },
         {
           "model": "GPT-6 Astra",
           "creator": "OpenAI",
-          "score": 56.9
+          "score": 57
+        },
+        {
+          "model": "GPT-6.2 Sol",
+          "creator": "OpenAI",
+          "score": 57
         },
         {
           "model": "Claude Sonnet 5.5",
           "creator": "Anthropic",
-          "score": 54.7
+          "score": 55
         },
         {
           "model": "GPT-6.1 Sol",
           "creator": "OpenAI",
-          "score": 54.7
+          "score": 55
         },
         {
           "model": "Gemini 4 Hydrogen",
           "creator": "Google",
-          "score": 54.1
+          "score": 54
         },
         {
           "model": "GPT-6.1 Terra",
           "creator": "OpenAI",
-          "score": 51.4
+          "score": 51
         },
         {
           "model": "Gemini 4 Argon",
           "creator": "Google",
-          "score": 50.5
+          "score": 51
         },
         {
           "model": "Claude Fable 5.1",
@@ -308,87 +308,97 @@
         {
           "model": "Muse Wonder Full",
           "creator": "Meta",
-          "score": 49.9
+          "score": 50
         },
         {
           "model": "Kimi K3.1 Pro",
           "creator": "Moonshot AI",
-          "score": 46.6
-        },
-        {
-          "model": "Claude Opus 5",
-          "creator": "Anthropic",
-          "score": 44.2
-        },
-        {
-          "model": "GPT-6 Sol",
-          "creator": "OpenAI",
-          "score": 44.1
+          "score": 47
         },
         {
           "model": "Muse Wonder",
           "creator": "Meta",
-          "score": 43.7
+          "score": 44
+        },
+        {
+          "model": "Claude Opus 5",
+          "creator": "Anthropic",
+          "score": 44
+        },
+        {
+          "model": "GPT-6 Sol",
+          "creator": "OpenAI",
+          "score": 44
         },
         {
           "model": "Qwen4 Max",
           "creator": "Alibaba",
-          "score": 42.8
+          "score": 43
         },
         {
           "model": "Step 5",
           "creator": "StepFun",
-          "score": 40.4
+          "score": 40
         },
         {
-          "model": "Muse Spark 1.3",
-          "creator": "Meta",
-          "score": 36.6
+          "model": "Amazon Ergo",
+          "creator": "Amazon",
+          "score": 38
         },
         {
           "model": "Claude Haiku 5.5",
           "creator": "Anthropic",
-          "score": 36.5
+          "score": 37
+        },
+        {
+          "model": "Muse Spark 1.3",
+          "creator": "Meta",
+          "score": 37
         },
         {
           "model": "Muse Ember",
           "creator": "Meta",
-          "score": 36.1
+          "score": 36
         },
         {
           "model": "Grok 4.7",
           "creator": "xAI",
-          "score": 35.4
+          "score": 35
         },
         {
           "model": "Tencent Hy4",
           "creator": "Tencent",
-          "score": 34.6
+          "score": 35
         },
         {
           "model": "Qwen3.8 Max",
           "creator": "Alibaba",
-          "score": 33.7
+          "score": 34
         },
         {
           "model": "DeepSeek V4.1 Flash 1017",
           "creator": "DeepSeek",
-          "score": 32.4
+          "score": 32
         },
         {
           "model": "GPT-5.6 Terra",
           "creator": "OpenAI",
-          "score": 32.2
+          "score": 32
         },
         {
           "model": "GLM-5.3",
           "creator": "Zhipu AI",
-          "score": 31.6
+          "score": 32
         },
         {
           "model": "ERNIE 5.5 Flash Preview",
           "creator": "Baidu",
-          "score": 31.3
+          "score": 31
+        },
+        {
+          "model": "Gemini 3.8 Flash",
+          "creator": "Google",
+          "score": 31
         },
         {
           "model": "Grok 4.6",
@@ -396,114 +406,109 @@
           "score": 31
         },
         {
-          "model": "Gemini 3.8 Flash",
-          "creator": "Google",
-          "score": 30.7
-        },
-        {
           "model": "Inkling 2 Small",
           "creator": "Thinking Machines",
-          "score": 30.7
+          "score": 31
         },
         {
           "model": "MiMo-V2.6-Pro",
           "creator": "Xiaomi",
-          "score": 29.9
+          "score": 30
         },
         {
           "model": "Ling 3.1 Flash 1019",
           "creator": "InclusionAI",
-          "score": 29.7
-        },
-        {
-          "model": "MiniMax-M3.1-Flash",
-          "creator": "MiniMax",
-          "score": 29.1
+          "score": 30
         },
         {
           "model": "Step 5 Preview",
           "creator": "StepFun",
-          "score": 28.5
+          "score": 29
         },
         {
-          "model": "Qwen3.8-Flash-Next",
-          "creator": "Alibaba",
-          "score": 28.5
-        },
-        {
-          "model": "GPT-6 Luna",
-          "creator": "OpenAI",
-          "score": 27.9
-        },
-        {
-          "model": "JoyAI-VL-Preview",
-          "creator": "Joy Future Academy",
-          "score": 27.9
+          "model": "MiniMax-M3.1-Flash",
+          "creator": "MiniMax",
+          "score": 29
         },
         {
           "model": "GLM-5.3-Flash",
           "creator": "Zhipu AI",
-          "score": 27.7
+          "score": 28
+        },
+        {
+          "model": "GPT-6 Luna",
+          "creator": "OpenAI",
+          "score": 28
+        },
+        {
+          "model": "JoyAI-VL-Preview",
+          "creator": "Joy Future Academy",
+          "score": 28
+        },
+        {
+          "model": "Qwen3.8-Flash-Next",
+          "creator": "Alibaba",
+          "score": 28
         },
         {
           "model": "MiMo-V2.6-Flash",
           "creator": "Xiaomi",
-          "score": 26.8
+          "score": 27
         },
         {
           "model": "Mistral Large 4",
           "creator": "Mistral",
-          "score": 26.1
+          "score": 26
         },
         {
           "model": "Mistral Large 4 Preview",
           "creator": "Mistral",
-          "score": 25.2
+          "score": 25
         },
         {
           "model": "Muse Spark Open",
           "creator": "Meta",
-          "score": 24.9
-        },
-        {
-          "model": "Agnes 2.5 Pro Theta",
-          "creator": "Sapiens AI",
-          "score": 24.1
+          "score": 25
         },
         {
           "model": "GPT-5.6 Luna",
           "creator": "OpenAI",
-          "score": 23.8
+          "score": 24
         },
         {
-          "model": "Ling-3.2-air",
-          "creator": "InclusionAI",
-          "score": 23.4
+          "model": "Agnes 2.5 Pro Theta",
+          "creator": "Sapiens AI",
+          "score": 24
         },
         {
           "model": "Quasar 1.2 358B",
           "creator": "Multiverse Computing",
-          "score": 23.1
+          "score": 23
         },
         {
           "model": "DeepSeek V4 Pro 0813",
           "creator": "DeepSeek",
-          "score": 23.1
+          "score": 23
         },
         {
-          "model": "Nanbeige4.3-33B",
-          "creator": "Nanbeige",
-          "score": 20.4
+          "model": "Ling-3.2-air",
+          "creator": "InclusionAI",
+          "score": 23
         },
         {
           "model": "Qwen3.8 27B",
           "creator": "Alibaba",
-          "score": 20.1
+          "score": 20
+        },
+        {
+          "model": "Nanbeige4.3-33B",
+          "creator": "Nanbeige",
+          "score": 20
         },
         {
           "model": "Inkling 2 Mini",
           "creator": "Thinking Machines",
-          "score": 20.1
+          "score": 20
         },
         {
           "model": "MiniMax-M3",
@@ -516,74 +521,74 @@
           "score": 19
         },
         {
-          "model": "K2 Horizon 375B A23B",
-          "creator": "Institute of Foundation Models",
-          "score": 17.8
-        },
-        {
           "model": "Beam 1.0",
           "creator": "Reflection",
-          "score": 17.7
+          "score": 18
+        },
+        {
+          "model": "K2 Horizon 375B A23B",
+          "creator": "Institute of Foundation Models",
+          "score": 18
         },
         {
           "model": "Kimi K3",
           "creator": "Moonshot AI",
-          "score": 17.4
-        },
-        {
-          "model": "Solar Pro 4",
-          "creator": "Upstage",
-          "score": 14.2
-        },
-        {
-          "model": "K2 Horizon 32B",
-          "creator": "Institute of Foundation Models",
-          "score": 13.9
-        },
-        {
-          "model": "K2 Horizon MoVA 36B A4B",
-          "creator": "Institute of Foundation Models",
-          "score": 13.8
+          "score": 17
         },
         {
           "model": "Apodex 1.1",
           "creator": "Apodex",
-          "score": 13.7
+          "score": 14
+        },
+        {
+          "model": "Solar Pro 4",
+          "creator": "Upstage",
+          "score": 14
+        },
+        {
+          "model": "K2 Horizon MoVA 36B A4B",
+          "creator": "Institute of Foundation Models",
+          "score": 14
+        },
+        {
+          "model": "K2 Horizon 32B",
+          "creator": "Institute of Foundation Models",
+          "score": 14
         },
         {
           "model": "Nemotron 3.5 Super VL",
           "creator": "NVIDIA",
-          "score": 13.6
-        },
-        {
-          "model": "Inkling Small",
-          "creator": "Thinking Machines",
-          "score": 12.9
+          "score": 14
         },
         {
           "model": "Inkling",
           "creator": "Thinking Machines",
-          "score": 12.5
+          "score": 13
         },
         {
-          "model": "Nemotron 3 Ultra 550B A55B",
-          "creator": "NVIDIA",
-          "score": 11.8
+          "model": "Inkling Small",
+          "creator": "Thinking Machines",
+          "score": 13
         },
         {
           "model": "Gemini 3.5 Flash-Lite",
           "creator": "Google",
-          "score": 11.7
+          "score": 12
+        },
+        {
+          "model": "Nemotron 3 Ultra 550B A55B",
+          "creator": "NVIDIA",
+          "score": 12
         },
         {
           "model": "K2 Horizon 7B",
           "creator": "Institute of Foundation Models",
-          "score": 10.6
+          "score": 11
         },
         {
           "model": "Mi:dm K 3.0 Pro",
           "creator": "Korea Telecom",
-          "score": 10.6
+          "score": 11
         },
         {
           "model": "A.X-K2",
@@ -591,34 +596,39 @@
           "score": 9
         },
         {
+          "model": "K-EXAONE 2.0",
+          "creator": "LG AI Research",
+          "score": 8
+        },
+        {
           "model": "K2 Horizon 3.7B",
           "creator": "Institute of Foundation Models",
           "score": 8
         },
         {
-          "model": "K-EXAONE 2.0",
-          "creator": "LG AI Research",
-          "score": 7.6
-        },
-        {
           "model": "Claude 4.5 Haiku",
           "creator": "Anthropic",
-          "score": 7.4
+          "score": 7
         },
         {
-          "model": "Muse Glimmer",
-          "creator": "Meta",
-          "score": 6.3
+          "model": "Nemotron 3.5 Lightning",
+          "creator": "NVIDIA",
+          "score": 6
         },
         {
           "model": "Command A+",
           "creator": "Cohere",
-          "score": 6.2
+          "score": 6
+        },
+        {
+          "model": "Muse Glimmer",
+          "creator": "Meta",
+          "score": 6
         },
         {
           "model": "Gemini 3.1 Flash-Lite",
           "creator": "Google",
-          "score": 6.2
+          "score": 6
         },
         {
           "model": "LFM3-1.7B",
@@ -626,29 +636,19 @@
           "score": 6
         },
         {
-          "model": "Nemotron 3.5 Lightning",
-          "creator": "NVIDIA",
-          "score": 5.5
-        },
-        {
           "model": "Gemma 4 E4B",
           "creator": "Google",
-          "score": 4.8
+          "score": 5
         },
         {
           "model": "Mistral Medium 3.5",
           "creator": "Mistral",
-          "score": 4.6
-        },
-        {
-          "model": "Gemma 4 31B",
-          "creator": "Google",
-          "score": 4.4
+          "score": 5
         },
         {
           "model": "Mistral Small 4",
           "creator": "Mistral",
-          "score": 4.3
+          "score": 4
         },
         {
           "model": "Gemma 4 26B A4B",
@@ -656,29 +656,34 @@
           "score": 4
         },
         {
+          "model": "Gemma 4 31B",
+          "creator": "Google",
+          "score": 4
+        },
+        {
           "model": "gpt-oss-120b",
           "creator": "OpenAI",
-          "score": 3.8
+          "score": 4
         },
         {
           "model": "North Mini Code",
           "creator": "Cohere",
-          "score": 3.4
+          "score": 3
         },
         {
           "model": "K2 Horizon 0.9B",
           "creator": "Institute of Foundation Models",
-          "score": 2.7
-        },
-        {
-          "model": "NVIDIA Nemotron 3 Nano 4B",
-          "creator": "NVIDIA",
-          "score": 1.8
+          "score": 3
         },
         {
           "model": "LFM3-VL-2B",
           "creator": "Liquid AI",
-          "score": 1.7
+          "score": 2
+        },
+        {
+          "model": "NVIDIA Nemotron 3 Nano 4B",
+          "creator": "NVIDIA",
+          "score": 2
         }
       ]
     },
@@ -689,135 +694,135 @@
       "description": "Índice de domínio da AA para finanças e contabilidade",
       "unit": "índice (0–100)",
       "is_fraction": false,
-      "models_evaluated": 171,
-      "families_evaluated": 93,
+      "models_evaluated": 172,
+      "families_evaluated": 94,
       "top": [
         {
           "model": "Gemini 4 Neon",
           "variant": "Xhigh",
           "creator": "Google",
-          "score": 65.1,
+          "score": 65,
           "release_date": "2026-11-18",
           "price_1m_blended": 6,
-          "cost_per_task": 6.4448,
-          "tok_per_sec": 125.95,
+          "cost_per_task": 6.44,
+          "tok_per_sec": 109,
           "open_weights": null
         },
         {
           "model": "Claude Fable 5.2",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 64.7,
+          "score": 65,
           "release_date": "2026-11-09",
           "price_1m_blended": 16,
-          "cost_per_task": 26.5386,
-          "tok_per_sec": 92.53,
+          "cost_per_task": 26.54,
+          "tok_per_sec": 94,
           "open_weights": null
         },
         {
           "model": "Gemini 4 Carbon",
           "variant": "High",
           "creator": "Google",
-          "score": 62.6,
+          "score": 63,
           "release_date": "2026-10-28",
           "price_1m_blended": 8,
-          "cost_per_task": 7.7555,
-          "tok_per_sec": 76.27,
+          "cost_per_task": 7.76,
+          "tok_per_sec": 70,
           "open_weights": null
         },
         {
           "model": "GPT-6.2 Astra",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 60.9,
+          "score": 61,
           "release_date": "2026-11-17",
           "price_1m_blended": 16,
-          "cost_per_task": 3.9979,
-          "tok_per_sec": 51.72,
+          "cost_per_task": 4,
+          "tok_per_sec": 44,
           "open_weights": null
         },
         {
           "model": "Claude Opus 5.5",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 59.4,
+          "score": 59,
           "release_date": "2026-09-22",
           "price_1m_blended": 8,
-          "cost_per_task": 10.0364,
-          "tok_per_sec": 96.21,
+          "cost_per_task": 10.04,
+          "tok_per_sec": 96,
           "open_weights": null
         },
         {
           "model": "Gemini 4 Hydrogen",
           "variant": "Xhigh",
           "creator": "Google",
-          "score": 58.1,
+          "score": 58,
           "release_date": "2026-11-12",
           "price_1m_blended": 3,
-          "cost_per_task": 3.1602,
-          "tok_per_sec": 230.93,
+          "cost_per_task": 3.16,
+          "tok_per_sec": 207,
           "open_weights": null
         },
         {
           "model": "GPT-6 Astra",
-          "variant": "Max",
+          "variant": "Xhigh",
           "creator": "OpenAI",
-          "score": 57.4,
+          "score": 57,
           "release_date": "2026-09-03",
           "price_1m_blended": 20,
-          "cost_per_task": 6.2447,
-          "tok_per_sec": 73.52,
+          "cost_per_task": 3.66,
+          "tok_per_sec": 49,
           "open_weights": null
         },
         {
           "model": "GPT-6.2 Sol",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 57.2,
+          "score": 57,
           "release_date": "2026-11-17",
           "price_1m_blended": 4,
-          "cost_per_task": 1.0144,
-          "tok_per_sec": 85.86,
-          "open_weights": null
-        },
-        {
-          "model": "GPT-6.1 Sol",
-          "variant": "Max",
-          "creator": "OpenAI",
-          "score": 56.2,
-          "release_date": "2026-09-29",
-          "price_1m_blended": 4,
-          "cost_per_task": 1.2721,
-          "tok_per_sec": 66.92,
-          "open_weights": null
-        },
-        {
-          "model": "Gemini 4 Argon",
-          "variant": "High",
-          "creator": "Google",
-          "score": 55.9,
-          "release_date": "2026-09-30",
-          "price_1m_blended": 8,
-          "cost_per_task": 7.0616,
-          "tok_per_sec": 99.99,
+          "cost_per_task": 1.01,
+          "tok_per_sec": 67,
           "open_weights": null
         },
         {
           "model": "Claude Sonnet 5.5",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 55.8,
+          "score": 56,
           "release_date": "2026-09-28",
           "price_1m_blended": 4,
-          "cost_per_task": 10.0206,
-          "tok_per_sec": 133.91,
+          "cost_per_task": 10.02,
+          "tok_per_sec": 131,
+          "open_weights": null
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "variant": "Max",
+          "creator": "OpenAI",
+          "score": 56,
+          "release_date": "2026-09-29",
+          "price_1m_blended": 4,
+          "cost_per_task": 1.27,
+          "tok_per_sec": 58,
+          "open_weights": null
+        },
+        {
+          "model": "Gemini 4 Argon",
+          "variant": "High",
+          "creator": "Google",
+          "score": 56,
+          "release_date": "2026-09-30",
+          "price_1m_blended": 8,
+          "cost_per_task": 7.06,
+          "tok_per_sec": 100,
           "open_weights": null
         },
         {
           "model": "Muse Wonder Full",
           "variant": "Max",
           "creator": "Meta",
-          "score": 55.2,
+          "score": 55,
           "release_date": "2026-10-12",
           "price_1m_blended": null,
           "cost_per_task": null,
@@ -825,80 +830,80 @@
           "open_weights": null
         },
         {
-          "model": "Qwen4 Max",
-          "variant": null,
-          "creator": "Alibaba",
-          "score": 54.1,
-          "release_date": "2026-11-16",
-          "price_1m_blended": 2.25,
-          "cost_per_task": 3.2681,
-          "tok_per_sec": 91.23,
-          "open_weights": null
-        },
-        {
           "model": "Claude Fable 5.1",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 53.8,
+          "score": 54,
           "release_date": "2026-09-01",
           "price_1m_blended": 20,
-          "cost_per_task": 12.994,
-          "tok_per_sec": 62.37,
+          "cost_per_task": 12.99,
+          "tok_per_sec": 68,
+          "open_weights": null
+        },
+        {
+          "model": "Qwen4 Max",
+          "variant": null,
+          "creator": "Alibaba",
+          "score": 54,
+          "release_date": "2026-11-16",
+          "price_1m_blended": 2.25,
+          "cost_per_task": 3.27,
+          "tok_per_sec": 83,
           "open_weights": null
         },
         {
           "model": "Kimi K3.1 Pro",
           "variant": null,
           "creator": "Moonshot AI",
-          "score": 53.3,
+          "score": 53,
           "release_date": "2026-10-23",
           "price_1m_blended": 4,
-          "cost_per_task": 3.6812,
-          "tok_per_sec": 30.89,
+          "cost_per_task": 3.68,
+          "tok_per_sec": 29,
           "open_weights": null
         },
         {
           "model": "Step 5",
           "variant": null,
           "creator": "StepFun",
-          "score": 51.8,
+          "score": 52,
           "release_date": "2026-11-30",
           "price_1m_blended": 1.425,
-          "cost_per_task": 2.5331,
-          "tok_per_sec": 110.15,
+          "cost_per_task": 2.53,
+          "tok_per_sec": 130,
           "open_weights": null
         },
         {
           "model": "Grok 4.7",
           "variant": "Xhigh",
           "creator": "xAI",
-          "score": 51.7,
+          "score": 52,
           "release_date": "2026-09-21",
           "price_1m_blended": 3,
-          "cost_per_task": 7.7715,
-          "tok_per_sec": 84.92,
+          "cost_per_task": 7.77,
+          "tok_per_sec": 78,
           "open_weights": null
         },
         {
           "model": "Muse Wonder",
           "variant": "Max",
           "creator": "Meta",
-          "score": 51.1,
+          "score": 51,
           "release_date": "2026-10-12",
           "price_1m_blended": 8,
-          "cost_per_task": 6.952,
-          "tok_per_sec": 83.35,
+          "cost_per_task": 6.95,
+          "tok_per_sec": 89,
           "open_weights": null
         },
         {
           "model": "Claude Opus 5",
           "variant": "Max",
           "creator": "Anthropic",
-          "score": 49.7,
+          "score": 50,
           "release_date": "2026-07-24",
           "price_1m_blended": 10,
-          "cost_per_task": 11.8215,
-          "tok_per_sec": 51.06,
+          "cost_per_task": 11.82,
+          "tok_per_sec": 50,
           "open_weights": null
         },
         {
@@ -908,8 +913,8 @@
           "score": 49,
           "release_date": "2026-10-26",
           "price_1m_blended": 2,
-          "cost_per_task": 0.9611,
-          "tok_per_sec": 103.07,
+          "cost_per_task": 0.96,
+          "tok_per_sec": 84,
           "open_weights": null
         }
       ],
@@ -917,97 +922,97 @@
         {
           "model": "Gemini 4 Neon",
           "creator": "Google",
-          "score": 65.1
+          "score": 65
         },
         {
           "model": "Claude Fable 5.2",
           "creator": "Anthropic",
-          "score": 64.7
+          "score": 65
         },
         {
           "model": "Gemini 4 Carbon",
           "creator": "Google",
-          "score": 62.6
+          "score": 63
         },
         {
           "model": "GPT-6.2 Astra",
           "creator": "OpenAI",
-          "score": 60.9
+          "score": 61
         },
         {
           "model": "Claude Opus 5.5",
           "creator": "Anthropic",
-          "score": 59.4
+          "score": 59
         },
         {
           "model": "Gemini 4 Hydrogen",
           "creator": "Google",
-          "score": 58.1
+          "score": 58
         },
         {
           "model": "GPT-6 Astra",
           "creator": "OpenAI",
-          "score": 57.4
+          "score": 57
         },
         {
           "model": "GPT-6.2 Sol",
           "creator": "OpenAI",
-          "score": 57.2
-        },
-        {
-          "model": "GPT-6.1 Sol",
-          "creator": "OpenAI",
-          "score": 56.2
-        },
-        {
-          "model": "Gemini 4 Argon",
-          "creator": "Google",
-          "score": 55.9
+          "score": 57
         },
         {
           "model": "Claude Sonnet 5.5",
           "creator": "Anthropic",
-          "score": 55.8
+          "score": 56
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "creator": "OpenAI",
+          "score": 56
+        },
+        {
+          "model": "Gemini 4 Argon",
+          "creator": "Google",
+          "score": 56
         },
         {
           "model": "Muse Wonder Full",
           "creator": "Meta",
-          "score": 55.2
-        },
-        {
-          "model": "Qwen4 Max",
-          "creator": "Alibaba",
-          "score": 54.1
+          "score": 55
         },
         {
           "model": "Claude Fable 5.1",
           "creator": "Anthropic",
-          "score": 53.8
+          "score": 54
+        },
+        {
+          "model": "Qwen4 Max",
+          "creator": "Alibaba",
+          "score": 54
         },
         {
           "model": "Kimi K3.1 Pro",
           "creator": "Moonshot AI",
-          "score": 53.3
+          "score": 53
         },
         {
           "model": "Step 5",
           "creator": "StepFun",
-          "score": 51.8
+          "score": 52
         },
         {
           "model": "Grok 4.7",
           "creator": "xAI",
-          "score": 51.7
+          "score": 52
         },
         {
           "model": "Muse Wonder",
           "creator": "Meta",
-          "score": 51.1
+          "score": 51
         },
         {
           "model": "Claude Opus 5",
           "creator": "Anthropic",
-          "score": 49.7
+          "score": 50
         },
         {
           "model": "GPT-6.1 Terra",
@@ -1017,17 +1022,27 @@
         {
           "model": "Muse Spark 1.3",
           "creator": "Meta",
-          "score": 48.8
+          "score": 49
+        },
+        {
+          "model": "Amazon Ergo",
+          "creator": "Amazon",
+          "score": 48
         },
         {
           "model": "Grok 4.6",
           "creator": "xAI",
-          "score": 47.6
+          "score": 48
         },
         {
           "model": "GPT-6 Sol",
           "creator": "OpenAI",
-          "score": 47.5
+          "score": 47
+        },
+        {
+          "model": "Muse Ember",
+          "creator": "Meta",
+          "score": 45
         },
         {
           "model": "Qwen3.8 Max",
@@ -1035,44 +1050,24 @@
           "score": 45
         },
         {
-          "model": "Muse Ember",
-          "creator": "Meta",
-          "score": 44.6
+          "model": "Claude Haiku 5.5",
+          "creator": "Anthropic",
+          "score": 44
         },
         {
           "model": "Inkling 2 Small",
           "creator": "Thinking Machines",
-          "score": 44.3
-        },
-        {
-          "model": "Claude Haiku 5.5",
-          "creator": "Anthropic",
-          "score": 43.6
+          "score": 44
         },
         {
           "model": "ERNIE 5.5 Flash Preview",
           "creator": "Baidu",
-          "score": 43.3
+          "score": 43
         },
         {
           "model": "Ling 3.1 Flash 1019",
           "creator": "InclusionAI",
-          "score": 42.6
-        },
-        {
-          "model": "Gemini 3.8 Flash",
-          "creator": "Google",
-          "score": 42.4
-        },
-        {
-          "model": "DeepSeek V4.1 Flash 1017",
-          "creator": "DeepSeek",
-          "score": 42.2
-        },
-        {
-          "model": "GLM-5.3",
-          "creator": "Zhipu AI",
-          "score": 42.1
+          "score": 43
         },
         {
           "model": "Muse Spark Open",
@@ -1080,24 +1075,49 @@
           "score": 42
         },
         {
-          "model": "Qwen3.8 2.4T A95B",
-          "creator": "Alibaba",
-          "score": 41.3
+          "model": "DeepSeek V4.1 Flash 1017",
+          "creator": "DeepSeek",
+          "score": 42
+        },
+        {
+          "model": "Gemini 3.8 Flash",
+          "creator": "Google",
+          "score": 42
+        },
+        {
+          "model": "GLM-5.3",
+          "creator": "Zhipu AI",
+          "score": 42
         },
         {
           "model": "Step 5 Preview",
           "creator": "StepFun",
-          "score": 40.5
+          "score": 41
+        },
+        {
+          "model": "Qwen3.8 2.4T A95B",
+          "creator": "Alibaba",
+          "score": 41
+        },
+        {
+          "model": "GLM-5.3-Flash",
+          "creator": "Zhipu AI",
+          "score": 39
+        },
+        {
+          "model": "MiMo-V2.6-Pro",
+          "creator": "Xiaomi",
+          "score": 39
         },
         {
           "model": "Mistral Large 4",
           "creator": "Mistral",
-          "score": 39.1
+          "score": 39
         },
         {
-          "model": "MiniMax-M3.1-Flash",
-          "creator": "MiniMax",
-          "score": 39.1
+          "model": "JoyAI-VL-Preview",
+          "creator": "Joy Future Academy",
+          "score": 39
         },
         {
           "model": "Qwen3.8-Flash-Next",
@@ -1105,24 +1125,14 @@
           "score": 39
         },
         {
-          "model": "MiMo-V2.6-Pro",
-          "creator": "Xiaomi",
-          "score": 38.9
-        },
-        {
-          "model": "GLM-5.3-Flash",
-          "creator": "Zhipu AI",
-          "score": 38.8
-        },
-        {
-          "model": "JoyAI-VL-Preview",
-          "creator": "Joy Future Academy",
-          "score": 38.5
+          "model": "MiniMax-M3.1-Flash",
+          "creator": "MiniMax",
+          "score": 39
         },
         {
           "model": "Mistral Large 4 Preview",
           "creator": "Mistral",
-          "score": 38.1
+          "score": 38
         },
         {
           "model": "Tencent Hy4",
@@ -1132,162 +1142,162 @@
         {
           "model": "MiMo-V2.6-Flash",
           "creator": "Xiaomi",
-          "score": 36.9
+          "score": 37
         },
         {
           "model": "Ling-3.2-air",
           "creator": "InclusionAI",
-          "score": 36.8
-        },
-        {
-          "model": "Agnes 2.5 Pro Theta",
-          "creator": "Sapiens AI",
-          "score": 36.4
+          "score": 37
         },
         {
           "model": "Qwen3.8 27B",
           "creator": "Alibaba",
-          "score": 35.5
+          "score": 36
         },
         {
-          "model": "Inkling 2 Mini",
-          "creator": "Thinking Machines",
-          "score": 35.3
+          "model": "Agnes 2.5 Pro Theta",
+          "creator": "Sapiens AI",
+          "score": 36
         },
         {
           "model": "GPT-5.6 Terra",
           "creator": "OpenAI",
-          "score": 34.6
+          "score": 35
         },
         {
           "model": "JT-4.1 Flash 236B A21B",
           "creator": "China Mobile",
-          "score": 34.6
+          "score": 35
+        },
+        {
+          "model": "Inkling 2 Mini",
+          "creator": "Thinking Machines",
+          "score": 35
         },
         {
           "model": "GPT-6 Luna",
           "creator": "OpenAI",
-          "score": 33.9
+          "score": 34
         },
         {
           "model": "Nanbeige4.3-33B",
           "creator": "Nanbeige",
-          "score": 32.7
-        },
-        {
-          "model": "K2 Horizon 375B A23B",
-          "creator": "Institute of Foundation Models",
-          "score": 32.2
-        },
-        {
-          "model": "GLM-5.2",
-          "creator": "Zhipu AI",
-          "score": 32.1
+          "score": 33
         },
         {
           "model": "GPT-5.6 Luna",
           "creator": "OpenAI",
-          "score": 31.8
+          "score": 32
+        },
+        {
+          "model": "K2 Horizon 375B A23B",
+          "creator": "Institute of Foundation Models",
+          "score": 32
+        },
+        {
+          "model": "GLM-5.2",
+          "creator": "Zhipu AI",
+          "score": 32
         },
         {
           "model": "Quasar 1.2 358B",
           "creator": "Multiverse Computing",
-          "score": 30.6
-        },
-        {
-          "model": "DeepSeek V4 Pro 0813",
-          "creator": "DeepSeek",
-          "score": 30.4
+          "score": 31
         },
         {
           "model": "Beam 1.0",
           "creator": "Reflection",
-          "score": 30.2
+          "score": 30
         },
         {
-          "model": "K2 Horizon 32B",
-          "creator": "Institute of Foundation Models",
-          "score": 29.1
+          "model": "DeepSeek V4 Pro 0813",
+          "creator": "DeepSeek",
+          "score": 30
         },
         {
           "model": "K2 Horizon MoVA 36B A4B",
           "creator": "Institute of Foundation Models",
-          "score": 28.6
+          "score": 29
+        },
+        {
+          "model": "K2 Horizon 32B",
+          "creator": "Institute of Foundation Models",
+          "score": 29
         },
         {
           "model": "Solar Pro 4",
           "creator": "Upstage",
-          "score": 28.4
+          "score": 28
         },
         {
           "model": "Kimi K3",
           "creator": "Moonshot AI",
-          "score": 28.3
+          "score": 28
         },
         {
           "model": "Nemotron 3.5 Super VL",
           "creator": "NVIDIA",
-          "score": 26.7
-        },
-        {
-          "model": "MiniMax-M3",
-          "creator": "MiniMax",
-          "score": 25.1
+          "score": 27
         },
         {
           "model": "K2 Horizon 7B",
           "creator": "Institute of Foundation Models",
-          "score": 24.5
+          "score": 25
+        },
+        {
+          "model": "MiniMax-M3",
+          "creator": "MiniMax",
+          "score": 25
         },
         {
           "model": "Nemotron 3 Ultra 550B A55B",
           "creator": "NVIDIA",
-          "score": 24.2
+          "score": 24
         },
         {
           "model": "Inkling Small",
           "creator": "Thinking Machines",
-          "score": 23.7
+          "score": 24
         },
         {
           "model": "Gemini 3.5 Flash-Lite",
           "creator": "Google",
-          "score": 23.3
+          "score": 23
         },
         {
           "model": "Inkling",
           "creator": "Thinking Machines",
-          "score": 23.2
+          "score": 23
         },
         {
           "model": "Mi:dm K 3.0 Pro",
           "creator": "Korea Telecom",
-          "score": 22.8
+          "score": 23
         },
         {
           "model": "Apodex 1.1",
           "creator": "Apodex",
-          "score": 21.4
-        },
-        {
-          "model": "A.X-K2",
-          "creator": "SK Telecom",
-          "score": 21.2
+          "score": 21
         },
         {
           "model": "K2 Horizon 3.7B",
           "creator": "Institute of Foundation Models",
-          "score": 20.5
+          "score": 21
         },
         {
-          "model": "Claude 4.5 Haiku",
-          "creator": "Anthropic",
-          "score": 19.4
+          "model": "A.X-K2",
+          "creator": "SK Telecom",
+          "score": 21
         },
         {
           "model": "K-EXAONE 2.0",
           "creator": "LG AI Research",
-          "score": 18.5
+          "score": 19
+        },
+        {
+          "model": "Claude 4.5 Haiku",
+          "creator": "Anthropic",
+          "score": 19
         },
         {
           "model": "Command A+",
@@ -1297,47 +1307,47 @@
         {
           "model": "LFM3-1.7B",
           "creator": "Liquid AI",
-          "score": 16.8
+          "score": 17
         },
         {
           "model": "Granite 4.2 30B",
           "creator": "IBM",
-          "score": 15.8
+          "score": 16
         },
         {
           "model": "Granite 4.2 3B",
           "creator": "IBM",
-          "score": 14.9
+          "score": 15
         },
         {
           "model": "Nemotron 3.5 Lightning",
           "creator": "NVIDIA",
-          "score": 14.9
+          "score": 15
         },
         {
           "model": "Granite 4.2 8B",
           "creator": "IBM",
-          "score": 14.8
+          "score": 15
         },
         {
           "model": "Gemma 4 E4B",
           "creator": "Google",
-          "score": 14.3
-        },
-        {
-          "model": "Gemini 3.1 Flash-Lite",
-          "creator": "Google",
-          "score": 12.1
+          "score": 14
         },
         {
           "model": "Mistral Small 4",
           "creator": "Mistral",
-          "score": 11.6
+          "score": 12
+        },
+        {
+          "model": "Gemini 3.1 Flash-Lite",
+          "creator": "Google",
+          "score": 12
         },
         {
           "model": "Mistral Medium 3.5",
           "creator": "Mistral",
-          "score": 11.1
+          "score": 11
         },
         {
           "model": "Muse Glimmer",
@@ -1347,36 +1357,36 @@
         {
           "model": "North Mini Code",
           "creator": "Cohere",
-          "score": 9.3
+          "score": 9
         },
         {
           "model": "K2 Horizon 0.9B",
           "creator": "Institute of Foundation Models",
-          "score": 8.7
+          "score": 9
         },
         {
           "model": "Gemma 4 31B",
           "creator": "Google",
-          "score": 8.2
+          "score": 8
         },
         {
           "model": "gpt-oss-120b",
           "creator": "OpenAI",
-          "score": 7.8
+          "score": 8
         },
         {
           "model": "Gemma 4 26B A4B",
           "creator": "Google",
-          "score": 7.1
-        },
-        {
-          "model": "NVIDIA Nemotron 3 Nano 4B",
-          "creator": "NVIDIA",
-          "score": 4.4
+          "score": 7
         },
         {
           "model": "LFM3-VL-2B",
           "creator": "Liquid AI",
+          "score": 4
+        },
+        {
+          "model": "NVIDIA Nemotron 3 Nano 4B",
+          "creator": "NVIDIA",
           "score": 4
         }
       ]
@@ -1388,84 +1398,84 @@
       "description": "Índice de domínio da AA para estratégia e operações",
       "unit": "índice (0–100)",
       "is_fraction": false,
-      "models_evaluated": 176,
-      "families_evaluated": 98,
+      "models_evaluated": 177,
+      "families_evaluated": 99,
       "top": [
         {
           "model": "Claude Fable 5.2",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 67.4,
+          "score": 67,
           "release_date": "2026-11-09",
           "price_1m_blended": 16,
-          "cost_per_task": 26.5386,
-          "tok_per_sec": 92.53,
+          "cost_per_task": 26.54,
+          "tok_per_sec": 94,
           "open_weights": null
         },
         {
           "model": "Gemini 4 Neon",
           "variant": "Xhigh",
           "creator": "Google",
-          "score": 63.8,
+          "score": 64,
           "release_date": "2026-11-18",
           "price_1m_blended": 6,
-          "cost_per_task": 6.4448,
-          "tok_per_sec": 125.95,
+          "cost_per_task": 6.44,
+          "tok_per_sec": 109,
           "open_weights": null
         },
         {
           "model": "GPT-6.2 Astra",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 63.3,
+          "score": 63,
           "release_date": "2026-11-17",
           "price_1m_blended": 16,
-          "cost_per_task": 3.9979,
-          "tok_per_sec": 51.72,
-          "open_weights": null
-        },
-        {
-          "model": "Claude Opus 5.5",
-          "variant": "Max, Default Fallback",
-          "creator": "Anthropic",
-          "score": 61.4,
-          "release_date": "2026-09-22",
-          "price_1m_blended": 8,
-          "cost_per_task": 10.0364,
-          "tok_per_sec": 96.21,
+          "cost_per_task": 4,
+          "tok_per_sec": 44,
           "open_weights": null
         },
         {
           "model": "Gemini 4 Carbon",
           "variant": "High",
           "creator": "Google",
-          "score": 60.9,
+          "score": 61,
           "release_date": "2026-10-28",
           "price_1m_blended": 8,
-          "cost_per_task": 7.7555,
-          "tok_per_sec": 76.27,
+          "cost_per_task": 7.76,
+          "tok_per_sec": 70,
+          "open_weights": null
+        },
+        {
+          "model": "Claude Opus 5.5",
+          "variant": "Max, Default Fallback",
+          "creator": "Anthropic",
+          "score": 61,
+          "release_date": "2026-09-22",
+          "price_1m_blended": 8,
+          "cost_per_task": 10.04,
+          "tok_per_sec": 96,
           "open_weights": null
         },
         {
           "model": "GPT-6.2 Sol",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 59.4,
+          "score": 59,
           "release_date": "2026-11-17",
           "price_1m_blended": 4,
-          "cost_per_task": 1.0144,
-          "tok_per_sec": 85.86,
+          "cost_per_task": 1.01,
+          "tok_per_sec": 67,
           "open_weights": null
         },
         {
           "model": "Claude Sonnet 5.5",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 58.1,
+          "score": 58,
           "release_date": "2026-09-28",
           "price_1m_blended": 4,
-          "cost_per_task": 10.0206,
-          "tok_per_sec": 133.91,
+          "cost_per_task": 10.02,
+          "tok_per_sec": 131,
           "open_weights": null
         },
         {
@@ -1475,26 +1485,59 @@
           "score": 58,
           "release_date": "2026-09-01",
           "price_1m_blended": 20,
-          "cost_per_task": 12.994,
-          "tok_per_sec": 62.37,
+          "cost_per_task": 12.99,
+          "tok_per_sec": 68,
+          "open_weights": null
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "variant": "Max",
+          "creator": "OpenAI",
+          "score": 58,
+          "release_date": "2026-09-29",
+          "price_1m_blended": 4,
+          "cost_per_task": 1.27,
+          "tok_per_sec": 58,
           "open_weights": null
         },
         {
           "model": "GPT-6 Astra",
-          "variant": "Max",
+          "variant": "Xhigh",
           "creator": "OpenAI",
           "score": 58,
           "release_date": "2026-09-03",
           "price_1m_blended": 20,
-          "cost_per_task": 6.2447,
-          "tok_per_sec": 73.52,
+          "cost_per_task": 3.66,
+          "tok_per_sec": 49,
+          "open_weights": null
+        },
+        {
+          "model": "Kimi K3.1 Pro",
+          "variant": null,
+          "creator": "Moonshot AI",
+          "score": 58,
+          "release_date": "2026-10-23",
+          "price_1m_blended": 4,
+          "cost_per_task": 3.68,
+          "tok_per_sec": 29,
+          "open_weights": null
+        },
+        {
+          "model": "Gemini 4 Hydrogen",
+          "variant": "Xhigh",
+          "creator": "Google",
+          "score": 58,
+          "release_date": "2026-11-12",
+          "price_1m_blended": 3,
+          "cost_per_task": 3.16,
+          "tok_per_sec": 207,
           "open_weights": null
         },
         {
           "model": "Muse Wonder Full",
           "variant": "Max",
           "creator": "Meta",
-          "score": 57.9,
+          "score": 58,
           "release_date": "2026-10-12",
           "price_1m_blended": null,
           "cost_per_task": null,
@@ -1502,113 +1545,80 @@
           "open_weights": null
         },
         {
-          "model": "Gemini 4 Hydrogen",
-          "variant": "Xhigh",
-          "creator": "Google",
-          "score": 57.7,
-          "release_date": "2026-11-12",
-          "price_1m_blended": 3,
-          "cost_per_task": 3.1602,
-          "tok_per_sec": 230.93,
-          "open_weights": null
-        },
-        {
-          "model": "GPT-6.1 Sol",
-          "variant": "Max",
-          "creator": "OpenAI",
-          "score": 57.6,
-          "release_date": "2026-09-29",
-          "price_1m_blended": 4,
-          "cost_per_task": 1.2721,
-          "tok_per_sec": 66.92,
-          "open_weights": null
-        },
-        {
-          "model": "Kimi K3.1 Pro",
-          "variant": null,
-          "creator": "Moonshot AI",
-          "score": 57.6,
-          "release_date": "2026-10-23",
-          "price_1m_blended": 4,
-          "cost_per_task": 3.6812,
-          "tok_per_sec": 30.89,
-          "open_weights": null
-        },
-        {
           "model": "Gemini 4 Argon",
           "variant": "High",
           "creator": "Google",
-          "score": 57.2,
+          "score": 57,
           "release_date": "2026-09-30",
           "price_1m_blended": 8,
-          "cost_per_task": 7.0616,
-          "tok_per_sec": 99.99,
+          "cost_per_task": 7.06,
+          "tok_per_sec": 100,
           "open_weights": null
         },
         {
           "model": "Qwen4 Max",
           "variant": null,
           "creator": "Alibaba",
-          "score": 56.9,
+          "score": 57,
           "release_date": "2026-11-16",
           "price_1m_blended": 2.25,
-          "cost_per_task": 3.2681,
-          "tok_per_sec": 91.23,
+          "cost_per_task": 3.27,
+          "tok_per_sec": 83,
           "open_weights": null
         },
         {
           "model": "Grok 4.7",
           "variant": "Xhigh",
           "creator": "xAI",
-          "score": 54.8,
+          "score": 55,
           "release_date": "2026-09-21",
           "price_1m_blended": 3,
-          "cost_per_task": 7.7715,
-          "tok_per_sec": 84.92,
+          "cost_per_task": 7.77,
+          "tok_per_sec": 78,
           "open_weights": null
         },
         {
           "model": "Muse Wonder",
-          "variant": "Max",
+          "variant": "High",
           "creator": "Meta",
-          "score": 54.5,
+          "score": 54,
           "release_date": "2026-10-12",
           "price_1m_blended": 8,
-          "cost_per_task": 6.952,
-          "tok_per_sec": 83.35,
+          "cost_per_task": 4.56,
+          "tok_per_sec": 90,
           "open_weights": null
         },
         {
           "model": "Claude Opus 5",
           "variant": "Max",
           "creator": "Anthropic",
-          "score": 53.7,
+          "score": 54,
           "release_date": "2026-07-24",
           "price_1m_blended": 10,
-          "cost_per_task": 11.8215,
-          "tok_per_sec": 51.06,
+          "cost_per_task": 11.82,
+          "tok_per_sec": 50,
           "open_weights": null
         },
         {
           "model": "Step 5",
           "variant": null,
           "creator": "StepFun",
-          "score": 53.2,
+          "score": 53,
           "release_date": "2026-11-30",
           "price_1m_blended": 1.425,
-          "cost_per_task": 2.5331,
-          "tok_per_sec": 110.15,
+          "cost_per_task": 2.53,
+          "tok_per_sec": 130,
           "open_weights": null
         },
         {
           "model": "Grok 4.6",
           "variant": "Xhigh",
           "creator": "xAI",
-          "score": 52.8,
+          "score": 53,
           "release_date": "2026-08-12",
           "price_1m_blended": 3,
           "cost_per_task": 4.68,
-          "tok_per_sec": 81.85,
+          "tok_per_sec": 66,
           "open_weights": null
         }
       ],
@@ -1616,41 +1626,46 @@
         {
           "model": "Claude Fable 5.2",
           "creator": "Anthropic",
-          "score": 67.4
+          "score": 67
         },
         {
           "model": "Gemini 4 Neon",
           "creator": "Google",
-          "score": 63.8
+          "score": 64
         },
         {
           "model": "GPT-6.2 Astra",
           "creator": "OpenAI",
-          "score": 63.3
-        },
-        {
-          "model": "Claude Opus 5.5",
-          "creator": "Anthropic",
-          "score": 61.4
+          "score": 63
         },
         {
           "model": "Gemini 4 Carbon",
           "creator": "Google",
-          "score": 60.9
+          "score": 61
+        },
+        {
+          "model": "Claude Opus 5.5",
+          "creator": "Anthropic",
+          "score": 61
         },
         {
           "model": "GPT-6.2 Sol",
           "creator": "OpenAI",
-          "score": 59.4
+          "score": 59
         },
         {
           "model": "Claude Sonnet 5.5",
           "creator": "Anthropic",
-          "score": 58.1
+          "score": 58
         },
         {
           "model": "Claude Fable 5.1",
           "creator": "Anthropic",
+          "score": 58
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "creator": "OpenAI",
           "score": 58
         },
         {
@@ -1659,74 +1674,69 @@
           "score": 58
         },
         {
-          "model": "Muse Wonder Full",
-          "creator": "Meta",
-          "score": 57.9
+          "model": "Kimi K3.1 Pro",
+          "creator": "Moonshot AI",
+          "score": 58
         },
         {
           "model": "Gemini 4 Hydrogen",
           "creator": "Google",
-          "score": 57.7
+          "score": 58
         },
         {
-          "model": "GPT-6.1 Sol",
-          "creator": "OpenAI",
-          "score": 57.6
-        },
-        {
-          "model": "Kimi K3.1 Pro",
-          "creator": "Moonshot AI",
-          "score": 57.6
+          "model": "Muse Wonder Full",
+          "creator": "Meta",
+          "score": 58
         },
         {
           "model": "Gemini 4 Argon",
           "creator": "Google",
-          "score": 57.2
+          "score": 57
         },
         {
           "model": "Qwen4 Max",
           "creator": "Alibaba",
-          "score": 56.9
+          "score": 57
         },
         {
           "model": "Grok 4.7",
           "creator": "xAI",
-          "score": 54.8
+          "score": 55
         },
         {
           "model": "Muse Wonder",
           "creator": "Meta",
-          "score": 54.5
+          "score": 54
         },
         {
           "model": "Claude Opus 5",
           "creator": "Anthropic",
-          "score": 53.7
+          "score": 54
         },
         {
           "model": "Step 5",
           "creator": "StepFun",
-          "score": 53.2
+          "score": 53
         },
         {
           "model": "Grok 4.6",
           "creator": "xAI",
-          "score": 52.8
+          "score": 53
         },
         {
           "model": "GPT-6 Sol",
           "creator": "OpenAI",
-          "score": 52.1
+          "score": 52
+        },
+        {
+          "model": "Amazon Ergo",
+          "creator": "Amazon",
+          "score": 52
         },
         {
           "model": "MiniMax-M3.1-Flash",
           "creator": "MiniMax",
-          "score": 50.8
-        },
-        {
-          "model": "Muse Spark 1.3",
-          "creator": "Meta",
-          "score": 50.3
+          "score": 51
         },
         {
           "model": "GPT-6.1 Terra",
@@ -1734,144 +1744,149 @@
           "score": 50
         },
         {
+          "model": "Muse Spark 1.3",
+          "creator": "Meta",
+          "score": 50
+        },
+        {
           "model": "ERNIE 5.5 Flash Preview",
           "creator": "Baidu",
-          "score": 49.5
+          "score": 49
         },
         {
           "model": "DeepSeek V4.1 Flash 1017",
           "creator": "DeepSeek",
-          "score": 49.2
+          "score": 49
         },
         {
           "model": "Muse Ember",
           "creator": "Meta",
-          "score": 48.7
+          "score": 49
         },
         {
           "model": "Tencent Hy4",
           "creator": "Tencent",
-          "score": 48.7
+          "score": 49
         },
         {
           "model": "Ling 3.1 Flash 1019",
           "creator": "InclusionAI",
-          "score": 47.6
-        },
-        {
-          "model": "GLM-5.3",
-          "creator": "Zhipu AI",
-          "score": 47.4
-        },
-        {
-          "model": "Qwen3.8 Max",
-          "creator": "Alibaba",
-          "score": 47.3
-        },
-        {
-          "model": "Gemini 3.8 Flash",
-          "creator": "Google",
-          "score": 47.2
+          "score": 48
         },
         {
           "model": "MiMo-V2.6-Pro",
           "creator": "Xiaomi",
-          "score": 46.9
+          "score": 47
+        },
+        {
+          "model": "Gemini 3.8 Flash",
+          "creator": "Google",
+          "score": 47
+        },
+        {
+          "model": "Qwen3.8 Max",
+          "creator": "Alibaba",
+          "score": 47
+        },
+        {
+          "model": "GLM-5.3",
+          "creator": "Zhipu AI",
+          "score": 47
         },
         {
           "model": "MiMo-V2.6-Flash",
           "creator": "Xiaomi",
-          "score": 45.7
-        },
-        {
-          "model": "GPT-5.6 Terra",
-          "creator": "OpenAI",
-          "score": 45.1
-        },
-        {
-          "model": "JoyAI-VL-Preview",
-          "creator": "Joy Future Academy",
-          "score": 44.8
+          "score": 46
         },
         {
           "model": "GLM-5.3-Flash",
           "creator": "Zhipu AI",
-          "score": 44.5
+          "score": 45
         },
         {
-          "model": "Qwen3.8-Flash-Next",
-          "creator": "Alibaba",
-          "score": 44.5
+          "model": "GPT-5.6 Terra",
+          "creator": "OpenAI",
+          "score": 45
         },
         {
-          "model": "Qwen3.8 2.4T A95B",
-          "creator": "Alibaba",
-          "score": 44.4
+          "model": "JoyAI-VL-Preview",
+          "creator": "Joy Future Academy",
+          "score": 45
         },
         {
           "model": "Step 5 Preview",
           "creator": "StepFun",
-          "score": 44.2
+          "score": 44
         },
         {
-          "model": "Inkling 2 Small",
-          "creator": "Thinking Machines",
-          "score": 43.5
+          "model": "Qwen3.8 2.4T A95B",
+          "creator": "Alibaba",
+          "score": 44
         },
         {
-          "model": "Mistral Large 4 Preview",
-          "creator": "Mistral",
-          "score": 43.4
-        },
-        {
-          "model": "Muse Spark Open",
-          "creator": "Meta",
-          "score": 43.4
-        },
-        {
-          "model": "Mistral Large 4",
-          "creator": "Mistral",
-          "score": 43.3
+          "model": "Qwen3.8-Flash-Next",
+          "creator": "Alibaba",
+          "score": 44
         },
         {
           "model": "GPT-6 Luna",
           "creator": "OpenAI",
-          "score": 43.2
+          "score": 43
+        },
+        {
+          "model": "Mistral Large 4",
+          "creator": "Mistral",
+          "score": 43
+        },
+        {
+          "model": "Mistral Large 4 Preview",
+          "creator": "Mistral",
+          "score": 43
+        },
+        {
+          "model": "Muse Spark Open",
+          "creator": "Meta",
+          "score": 43
+        },
+        {
+          "model": "Inkling 2 Small",
+          "creator": "Thinking Machines",
+          "score": 43
         },
         {
           "model": "Ling-3.2-air",
           "creator": "InclusionAI",
-          "score": 42.1
-        },
-        {
-          "model": "DeepSeek V4 Pro 0813",
-          "creator": "DeepSeek",
-          "score": 41.1
+          "score": 42
         },
         {
           "model": "GPT-5.6 Luna",
           "creator": "OpenAI",
-          "score": 40.7
+          "score": 41
+        },
+        {
+          "model": "DeepSeek V4 Pro 0813",
+          "creator": "DeepSeek",
+          "score": 41
         },
         {
           "model": "Agnes 2.5 Pro Theta",
           "creator": "Sapiens AI",
-          "score": 40.2
+          "score": 40
+        },
+        {
+          "model": "Quasar 1.2 358B",
+          "creator": "Multiverse Computing",
+          "score": 39
         },
         {
           "model": "Claude Haiku 5.5",
           "creator": "Anthropic",
-          "score": 39.1
+          "score": 39
         },
         {
           "model": "Qwen3.8 27B",
           "creator": "Alibaba",
           "score": 39
-        },
-        {
-          "model": "Quasar 1.2 358B",
-          "creator": "Multiverse Computing",
-          "score": 38.8
         },
         {
           "model": "Kimi K3",
@@ -1886,17 +1901,17 @@
         {
           "model": "Inkling 2 Mini",
           "creator": "Thinking Machines",
-          "score": 35.2
+          "score": 35
         },
         {
           "model": "Beam 1.0",
           "creator": "Reflection",
-          "score": 34.5
+          "score": 34
         },
         {
           "model": "K2 Horizon 375B A23B",
           "creator": "Institute of Foundation Models",
-          "score": 32.9
+          "score": 33
         },
         {
           "model": "JT-4.1 Flash 236B A21B",
@@ -1909,59 +1924,59 @@
           "score": 30
         },
         {
-          "model": "K2 Horizon 32B",
-          "creator": "Institute of Foundation Models",
-          "score": 28.4
-        },
-        {
           "model": "MiniMax-M3",
           "creator": "MiniMax",
-          "score": 27.9
+          "score": 28
+        },
+        {
+          "model": "K2 Horizon 32B",
+          "creator": "Institute of Foundation Models",
+          "score": 28
         },
         {
           "model": "K2 Horizon MoVA 36B A4B",
           "creator": "Institute of Foundation Models",
-          "score": 26.9
+          "score": 27
         },
         {
           "model": "Apodex 1.1",
           "creator": "Apodex",
-          "score": 24.7
-        },
-        {
-          "model": "Solar Pro 4",
-          "creator": "Upstage",
-          "score": 22.4
+          "score": 25
         },
         {
           "model": "K2 Horizon 7B",
           "creator": "Institute of Foundation Models",
-          "score": 22.2
+          "score": 22
+        },
+        {
+          "model": "Solar Pro 4",
+          "creator": "Upstage",
+          "score": 22
         },
         {
           "model": "Nemotron 3.5 Super VL",
           "creator": "NVIDIA",
-          "score": 21.8
-        },
-        {
-          "model": "Solar Mini 4",
-          "creator": "Upstage",
-          "score": 21.1
+          "score": 22
         },
         {
           "model": "Gemini 3.5 Flash-Lite",
           "creator": "Google",
-          "score": 20.7
+          "score": 21
         },
         {
-          "model": "Mi:dm K 3.0 Pro",
-          "creator": "Korea Telecom",
-          "score": 19.2
+          "model": "Solar Mini 4",
+          "creator": "Upstage",
+          "score": 21
         },
         {
           "model": "Inkling",
           "creator": "Thinking Machines",
-          "score": 18.9
+          "score": 19
+        },
+        {
+          "model": "Mi:dm K 3.0 Pro",
+          "creator": "Korea Telecom",
+          "score": 19
         },
         {
           "model": "Inkling Small",
@@ -1971,47 +1986,52 @@
         {
           "model": "K2 Horizon 3.7B",
           "creator": "Institute of Foundation Models",
-          "score": 16.1
+          "score": 16
         },
         {
           "model": "Nemotron 3 Ultra 550B A55B",
           "creator": "NVIDIA",
-          "score": 15.3
+          "score": 15
         },
         {
           "model": "A.X-K2",
           "creator": "SK Telecom",
-          "score": 12.7
-        },
-        {
-          "model": "Claude 4.5 Haiku",
-          "creator": "Anthropic",
-          "score": 11.2
+          "score": 13
         },
         {
           "model": "K-EXAONE 2.0",
           "creator": "LG AI Research",
-          "score": 10.9
+          "score": 11
         },
         {
-          "model": "Gemini 3.1 Flash-Lite",
-          "creator": "Google",
-          "score": 10.5
-        },
-        {
-          "model": "Ling 3.0 Tiny",
-          "creator": "InclusionAI",
-          "score": 9.7
+          "model": "Claude 4.5 Haiku",
+          "creator": "Anthropic",
+          "score": 11
         },
         {
           "model": "Muse Glimmer",
           "creator": "Meta",
-          "score": 9.6
+          "score": 10
+        },
+        {
+          "model": "Gemini 3.1 Flash-Lite",
+          "creator": "Google",
+          "score": 10
+        },
+        {
+          "model": "Ling 3.0 Tiny",
+          "creator": "InclusionAI",
+          "score": 10
+        },
+        {
+          "model": "LFM3-1.7B",
+          "creator": "Liquid AI",
+          "score": 9
         },
         {
           "model": "Mistral Medium 3.5",
           "creator": "Mistral",
-          "score": 9.4
+          "score": 9
         },
         {
           "model": "Ring-2.6-1T",
@@ -2019,89 +2039,84 @@
           "score": 9
         },
         {
-          "model": "LFM3-1.7B",
-          "creator": "Liquid AI",
-          "score": 8.7
-        },
-        {
-          "model": "Command A+",
-          "creator": "Cohere",
-          "score": 7.4
-        },
-        {
           "model": "Granite 4.2 30B",
           "creator": "IBM",
-          "score": 7.3
+          "score": 7
         },
         {
           "model": "Nemotron 3.5 Lightning",
           "creator": "NVIDIA",
-          "score": 7.1
+          "score": 7
         },
         {
-          "model": "Granite 4.2 8B",
-          "creator": "IBM",
-          "score": 6.9
-        },
-        {
-          "model": "Gemma 4 31B",
-          "creator": "Google",
-          "score": 6.9
+          "model": "Command A+",
+          "creator": "Cohere",
+          "score": 7
         },
         {
           "model": "Mistral Small 4",
           "creator": "Mistral",
-          "score": 6.8
+          "score": 7
+        },
+        {
+          "model": "Granite 4.2 8B",
+          "creator": "IBM",
+          "score": 7
+        },
+        {
+          "model": "Gemma 4 31B",
+          "creator": "Google",
+          "score": 7
         },
         {
           "model": "Granite 4.2 3B",
           "creator": "IBM",
-          "score": 6.4
+          "score": 6
         },
         {
           "model": "North Mini Code",
           "creator": "Cohere",
-          "score": 6.2
+          "score": 6
         },
         {
           "model": "Gemma 4 E4B",
           "creator": "Google",
-          "score": 5.9
+          "score": 6
         },
         {
           "model": "gpt-oss-120b",
           "creator": "OpenAI",
-          "score": 5.5
+          "score": 6
         },
         {
           "model": "Gemma 4 26B A4B",
           "creator": "Google",
-          "score": 5.3
+          "score": 5
         },
         {
           "model": "Solar Pro 3",
           "creator": "Upstage",
-          "score": 5.2
+          "score": 5
         },
         {
           "model": "Gemma 4 12B",
           "creator": "Google",
-          "score": 4.8
-        },
-        {
-          "model": "K2 Horizon 0.9B",
-          "creator": "Institute of Foundation Models",
-          "score": 3.4
-        },
-        {
-          "model": "NVIDIA Nemotron 3 Nano 4B",
-          "creator": "NVIDIA",
-          "score": 2.7
+          "score": 5
         },
         {
           "model": "LFM3-VL-2B",
           "creator": "Liquid AI",
-          "score": 2.5
+          "score": 3
+        },
+        {
+          "model": "K2 Horizon 0.9B",
+          "creator": "Institute of Foundation Models",
+          "score": 3
+        },
+        {
+          "model": "NVIDIA Nemotron 3 Nano 4B",
+          "creator": "NVIDIA",
+          "score": 3
         }
       ]
     },
@@ -2112,29 +2127,29 @@
       "description": "Índice de domínio da AA para direito",
       "unit": "índice (0–100)",
       "is_fraction": false,
-      "models_evaluated": 171,
-      "families_evaluated": 93,
+      "models_evaluated": 172,
+      "families_evaluated": 94,
       "top": [
         {
           "model": "Gemini 4 Neon",
           "variant": "Xhigh",
           "creator": "Google",
-          "score": 63.8,
+          "score": 64,
           "release_date": "2026-11-18",
           "price_1m_blended": 6,
-          "cost_per_task": 6.4448,
-          "tok_per_sec": 125.95,
+          "cost_per_task": 6.44,
+          "tok_per_sec": 109,
           "open_weights": null
         },
         {
           "model": "Claude Fable 5.2",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 63.3,
+          "score": 63,
           "release_date": "2026-11-09",
           "price_1m_blended": 16,
-          "cost_per_task": 26.5386,
-          "tok_per_sec": 92.53,
+          "cost_per_task": 26.54,
+          "tok_per_sec": 94,
           "open_weights": null
         },
         {
@@ -2144,19 +2159,19 @@
           "score": 62,
           "release_date": "2026-10-28",
           "price_1m_blended": 8,
-          "cost_per_task": 7.7555,
-          "tok_per_sec": 76.27,
+          "cost_per_task": 7.76,
+          "tok_per_sec": 70,
           "open_weights": null
         },
         {
           "model": "GPT-6.2 Astra",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 58.7,
+          "score": 59,
           "release_date": "2026-11-17",
           "price_1m_blended": 16,
-          "cost_per_task": 3.9979,
-          "tok_per_sec": 51.72,
+          "cost_per_task": 4,
+          "tok_per_sec": 44,
           "open_weights": null
         },
         {
@@ -2166,30 +2181,30 @@
           "score": 58,
           "release_date": "2026-09-22",
           "price_1m_blended": 8,
-          "cost_per_task": 10.0364,
-          "tok_per_sec": 96.21,
+          "cost_per_task": 10.04,
+          "tok_per_sec": 96,
           "open_weights": null
         },
         {
           "model": "Gemini 4 Hydrogen",
           "variant": "Xhigh",
           "creator": "Google",
-          "score": 56.7,
+          "score": 57,
           "release_date": "2026-11-12",
           "price_1m_blended": 3,
-          "cost_per_task": 3.1602,
-          "tok_per_sec": 230.93,
+          "cost_per_task": 3.16,
+          "tok_per_sec": 207,
           "open_weights": null
         },
         {
           "model": "GPT-6 Astra",
           "variant": "Xhigh",
           "creator": "OpenAI",
-          "score": 55.7,
+          "score": 56,
           "release_date": "2026-09-03",
           "price_1m_blended": 20,
-          "cost_per_task": 3.6589,
-          "tok_per_sec": 56.03,
+          "cost_per_task": 3.66,
+          "tok_per_sec": 49,
           "open_weights": null
         },
         {
@@ -2199,70 +2214,70 @@
           "score": 55,
           "release_date": "2026-11-17",
           "price_1m_blended": 4,
-          "cost_per_task": 1.0144,
-          "tok_per_sec": 85.86,
+          "cost_per_task": 1.01,
+          "tok_per_sec": 67,
           "open_weights": null
         },
         {
           "model": "Gemini 4 Argon",
           "variant": "High",
           "creator": "Google",
-          "score": 54.6,
+          "score": 55,
           "release_date": "2026-09-30",
           "price_1m_blended": 8,
-          "cost_per_task": 7.0616,
-          "tok_per_sec": 99.99,
+          "cost_per_task": 7.06,
+          "tok_per_sec": 100,
           "open_weights": null
         },
         {
           "model": "Claude Fable 5.1",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 54.5,
+          "score": 54,
           "release_date": "2026-09-01",
           "price_1m_blended": 20,
-          "cost_per_task": 12.994,
-          "tok_per_sec": 62.37,
+          "cost_per_task": 12.99,
+          "tok_per_sec": 68,
           "open_weights": null
         },
         {
           "model": "GPT-6.1 Sol",
           "variant": "Xhigh",
           "creator": "OpenAI",
-          "score": 53.7,
+          "score": 54,
           "release_date": "2026-09-29",
           "price_1m_blended": 4,
-          "cost_per_task": 0.764,
-          "tok_per_sec": 69.66,
+          "cost_per_task": 0.76,
+          "tok_per_sec": 54,
           "open_weights": null
         },
         {
           "model": "Claude Sonnet 5.5",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 52.2,
+          "score": 52,
           "release_date": "2026-09-28",
           "price_1m_blended": 4,
-          "cost_per_task": 10.0206,
-          "tok_per_sec": 133.91,
+          "cost_per_task": 10.02,
+          "tok_per_sec": 131,
           "open_weights": null
         },
         {
           "model": "Claude Opus 5",
           "variant": "Max",
           "creator": "Anthropic",
-          "score": 50.9,
+          "score": 51,
           "release_date": "2026-07-24",
           "price_1m_blended": 10,
-          "cost_per_task": 11.8215,
-          "tok_per_sec": 51.06,
+          "cost_per_task": 11.82,
+          "tok_per_sec": 50,
           "open_weights": null
         },
         {
           "model": "Muse Wonder Full",
           "variant": "Max",
           "creator": "Meta",
-          "score": 50.7,
+          "score": 51,
           "release_date": "2026-10-12",
           "price_1m_blended": null,
           "cost_per_task": null,
@@ -2273,66 +2288,66 @@
           "model": "Qwen4 Max",
           "variant": null,
           "creator": "Alibaba",
-          "score": 49.6,
+          "score": 50,
           "release_date": "2026-11-16",
           "price_1m_blended": 2.25,
-          "cost_per_task": 3.2681,
-          "tok_per_sec": 91.23,
+          "cost_per_task": 3.27,
+          "tok_per_sec": 83,
           "open_weights": null
         },
         {
           "model": "Kimi K3.1 Pro",
           "variant": null,
           "creator": "Moonshot AI",
-          "score": 49.2,
+          "score": 49,
           "release_date": "2026-10-23",
           "price_1m_blended": 4,
-          "cost_per_task": 3.6812,
-          "tok_per_sec": 30.89,
-          "open_weights": null
-        },
-        {
-          "model": "Grok 4.7",
-          "variant": "Xhigh",
-          "creator": "xAI",
-          "score": 47.2,
-          "release_date": "2026-09-21",
-          "price_1m_blended": 3,
-          "cost_per_task": 7.7715,
-          "tok_per_sec": 84.92,
+          "cost_per_task": 3.68,
+          "tok_per_sec": 29,
           "open_weights": null
         },
         {
           "model": "Step 5",
           "variant": null,
           "creator": "StepFun",
-          "score": 46.9,
+          "score": 47,
           "release_date": "2026-11-30",
           "price_1m_blended": 1.425,
-          "cost_per_task": 2.5331,
-          "tok_per_sec": 110.15,
+          "cost_per_task": 2.53,
+          "tok_per_sec": 130,
+          "open_weights": null
+        },
+        {
+          "model": "Grok 4.7",
+          "variant": "High",
+          "creator": "xAI",
+          "score": 47,
+          "release_date": "2026-09-21",
+          "price_1m_blended": 3,
+          "cost_per_task": 6.18,
+          "tok_per_sec": 84,
           "open_weights": null
         },
         {
           "model": "Muse Wonder",
           "variant": "Max",
           "creator": "Meta",
-          "score": 46.9,
+          "score": 47,
           "release_date": "2026-10-12",
           "price_1m_blended": 8,
-          "cost_per_task": 6.952,
-          "tok_per_sec": 83.35,
+          "cost_per_task": 6.95,
+          "tok_per_sec": 89,
           "open_weights": null
         },
         {
           "model": "GPT-6.1 Terra",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 46.4,
+          "score": 46,
           "release_date": "2026-10-26",
           "price_1m_blended": 2,
-          "cost_per_task": 0.9611,
-          "tok_per_sec": 103.07,
+          "cost_per_task": 0.96,
+          "tok_per_sec": 84,
           "open_weights": null
         }
       ],
@@ -2340,12 +2355,12 @@
         {
           "model": "Gemini 4 Neon",
           "creator": "Google",
-          "score": 63.8
+          "score": 64
         },
         {
           "model": "Claude Fable 5.2",
           "creator": "Anthropic",
-          "score": 63.3
+          "score": 63
         },
         {
           "model": "Gemini 4 Carbon",
@@ -2355,7 +2370,7 @@
         {
           "model": "GPT-6.2 Astra",
           "creator": "OpenAI",
-          "score": 58.7
+          "score": 59
         },
         {
           "model": "Claude Opus 5.5",
@@ -2365,12 +2380,12 @@
         {
           "model": "Gemini 4 Hydrogen",
           "creator": "Google",
-          "score": 56.7
+          "score": 57
         },
         {
           "model": "GPT-6 Astra",
           "creator": "OpenAI",
-          "score": 55.7
+          "score": 56
         },
         {
           "model": "GPT-6.2 Sol",
@@ -2380,87 +2395,92 @@
         {
           "model": "Gemini 4 Argon",
           "creator": "Google",
-          "score": 54.6
+          "score": 55
         },
         {
           "model": "Claude Fable 5.1",
           "creator": "Anthropic",
-          "score": 54.5
+          "score": 54
         },
         {
           "model": "GPT-6.1 Sol",
           "creator": "OpenAI",
-          "score": 53.7
+          "score": 54
         },
         {
           "model": "Claude Sonnet 5.5",
           "creator": "Anthropic",
-          "score": 52.2
+          "score": 52
         },
         {
           "model": "Claude Opus 5",
           "creator": "Anthropic",
-          "score": 50.9
+          "score": 51
         },
         {
           "model": "Muse Wonder Full",
           "creator": "Meta",
-          "score": 50.7
+          "score": 51
         },
         {
           "model": "Qwen4 Max",
           "creator": "Alibaba",
-          "score": 49.6
+          "score": 50
         },
         {
           "model": "Kimi K3.1 Pro",
           "creator": "Moonshot AI",
-          "score": 49.2
-        },
-        {
-          "model": "Grok 4.7",
-          "creator": "xAI",
-          "score": 47.2
+          "score": 49
         },
         {
           "model": "Step 5",
           "creator": "StepFun",
-          "score": 46.9
+          "score": 47
+        },
+        {
+          "model": "Grok 4.7",
+          "creator": "xAI",
+          "score": 47
         },
         {
           "model": "Muse Wonder",
           "creator": "Meta",
-          "score": 46.9
+          "score": 47
         },
         {
           "model": "GPT-6.1 Terra",
           "creator": "OpenAI",
-          "score": 46.4
+          "score": 46
         },
         {
           "model": "GPT-6 Sol",
           "creator": "OpenAI",
-          "score": 46.3
+          "score": 46
         },
         {
           "model": "Muse Spark 1.3",
           "creator": "Meta",
-          "score": 45.2
+          "score": 45
         },
         {
           "model": "Grok 4.6",
           "creator": "xAI",
-          "score": 43.5
+          "score": 43
         },
         {
           "model": "Gemini 3.8 Flash",
           "creator": "Google",
-          "score": 41.7
+          "score": 42
+        },
+        {
+          "model": "Amazon Ergo",
+          "creator": "Amazon",
+          "score": 42
         },
         {
           "model": "Inkling 2 Small",
           "creator": "Thinking Machines",
-          "score": 41.6
+          "score": 42
         },
         {
           "model": "Qwen3.8 Max",
@@ -2470,32 +2490,32 @@
         {
           "model": "Muse Spark Open",
           "creator": "Meta",
-          "score": 39.6
-        },
-        {
-          "model": "Claude Haiku 5.5",
-          "creator": "Anthropic",
-          "score": 38.7
+          "score": 40
         },
         {
           "model": "Step 5 Preview",
           "creator": "StepFun",
-          "score": 38.6
+          "score": 39
         },
         {
-          "model": "Muse Ember",
-          "creator": "Meta",
-          "score": 38.5
+          "model": "Claude Haiku 5.5",
+          "creator": "Anthropic",
+          "score": 39
         },
         {
           "model": "ERNIE 5.5 Flash Preview",
           "creator": "Baidu",
-          "score": 37.8
+          "score": 38
         },
         {
           "model": "DeepSeek V4.1 Flash 1017",
           "creator": "DeepSeek",
-          "score": 37.7
+          "score": 38
+        },
+        {
+          "model": "Muse Ember",
+          "creator": "Meta",
+          "score": 38
         },
         {
           "model": "Qwen3.8 2.4T A95B",
@@ -2503,29 +2523,24 @@
           "score": 37
         },
         {
+          "model": "Ling 3.1 Flash 1019",
+          "creator": "InclusionAI",
+          "score": 36
+        },
+        {
           "model": "JoyAI-VL-Preview",
           "creator": "Joy Future Academy",
-          "score": 36.1
+          "score": 36
         },
         {
           "model": "GLM-5.3",
           "creator": "Zhipu AI",
-          "score": 35.8
+          "score": 36
         },
         {
-          "model": "Ling 3.1 Flash 1019",
-          "creator": "InclusionAI",
-          "score": 35.5
-        },
-        {
-          "model": "Tencent Hy4",
-          "creator": "Tencent",
-          "score": 35.4
-        },
-        {
-          "model": "Qwen3.8-Flash-Next",
-          "creator": "Alibaba",
-          "score": 35.1
+          "model": "GLM-5.3-Flash",
+          "creator": "Zhipu AI",
+          "score": 35
         },
         {
           "model": "MiMo-V2.6-Pro",
@@ -2533,29 +2548,34 @@
           "score": 35
         },
         {
-          "model": "GLM-5.3-Flash",
-          "creator": "Zhipu AI",
-          "score": 34.8
-        },
-        {
           "model": "Mistral Large 4",
           "creator": "Mistral",
-          "score": 34.6
+          "score": 35
+        },
+        {
+          "model": "Qwen3.8-Flash-Next",
+          "creator": "Alibaba",
+          "score": 35
+        },
+        {
+          "model": "Tencent Hy4",
+          "creator": "Tencent",
+          "score": 35
         },
         {
           "model": "MiMo-V2.6-Flash",
           "creator": "Xiaomi",
-          "score": 33.8
+          "score": 34
+        },
+        {
+          "model": "Mistral Large 4 Preview",
+          "creator": "Mistral",
+          "score": 33
         },
         {
           "model": "Qwen3.8 27B",
           "creator": "Alibaba",
-          "score": 33.2
-        },
-        {
-          "model": "Agnes 2.5 Pro Theta",
-          "creator": "Sapiens AI",
-          "score": 33.1
+          "score": 33
         },
         {
           "model": "MiniMax-M3.1-Flash",
@@ -2563,14 +2583,14 @@
           "score": 33
         },
         {
-          "model": "Mistral Large 4 Preview",
-          "creator": "Mistral",
-          "score": 32.9
+          "model": "Agnes 2.5 Pro Theta",
+          "creator": "Sapiens AI",
+          "score": 33
         },
         {
           "model": "GPT-6 Luna",
           "creator": "OpenAI",
-          "score": 32.2
+          "score": 32
         },
         {
           "model": "GPT-5.6 Terra",
@@ -2578,124 +2598,124 @@
           "score": 32
         },
         {
+          "model": "JT-4.1 Flash 236B A21B",
+          "creator": "China Mobile",
+          "score": 31
+        },
+        {
           "model": "Inkling 2 Mini",
           "creator": "Thinking Machines",
           "score": 31
         },
         {
-          "model": "JT-4.1 Flash 236B A21B",
-          "creator": "China Mobile",
-          "score": 30.9
+          "model": "K2 Horizon 375B A23B",
+          "creator": "Institute of Foundation Models",
+          "score": 29
         },
         {
           "model": "Ling-3.2-air",
           "creator": "InclusionAI",
-          "score": 29.4
-        },
-        {
-          "model": "K2 Horizon 375B A23B",
-          "creator": "Institute of Foundation Models",
-          "score": 28.9
+          "score": 29
         },
         {
           "model": "GLM-5.2",
           "creator": "Zhipu AI",
-          "score": 28.5
-        },
-        {
-          "model": "Beam 1.0",
-          "creator": "Reflection",
-          "score": 28.1
+          "score": 29
         },
         {
           "model": "GPT-5.6 Luna",
           "creator": "OpenAI",
-          "score": 27.7
+          "score": 28
         },
         {
           "model": "Kimi K3",
           "creator": "Moonshot AI",
-          "score": 27.7
+          "score": 28
+        },
+        {
+          "model": "Beam 1.0",
+          "creator": "Reflection",
+          "score": 28
         },
         {
           "model": "DeepSeek V4 Pro 0813",
           "creator": "DeepSeek",
-          "score": 27.5
+          "score": 28
         },
         {
           "model": "Nanbeige4.3-33B",
           "creator": "Nanbeige",
-          "score": 27.2
+          "score": 27
         },
         {
           "model": "Quasar 1.2 358B",
           "creator": "Multiverse Computing",
-          "score": 26.4
-        },
-        {
-          "model": "Nemotron 3.5 Super VL",
-          "creator": "NVIDIA",
-          "score": 25.3
+          "score": 26
         },
         {
           "model": "Solar Pro 4",
           "creator": "Upstage",
-          "score": 25.1
+          "score": 25
         },
         {
-          "model": "K2 Horizon MoVA 36B A4B",
-          "creator": "Institute of Foundation Models",
-          "score": 24.5
-        },
-        {
-          "model": "K2 Horizon 32B",
-          "creator": "Institute of Foundation Models",
-          "score": 24.3
+          "model": "Nemotron 3.5 Super VL",
+          "creator": "NVIDIA",
+          "score": 25
         },
         {
           "model": "Gemini 3.5 Flash-Lite",
           "creator": "Google",
-          "score": 23.9
+          "score": 24
         },
         {
           "model": "MiniMax-M3",
           "creator": "MiniMax",
-          "score": 23.5
+          "score": 24
+        },
+        {
+          "model": "K2 Horizon MoVA 36B A4B",
+          "creator": "Institute of Foundation Models",
+          "score": 24
+        },
+        {
+          "model": "K2 Horizon 32B",
+          "creator": "Institute of Foundation Models",
+          "score": 24
         },
         {
           "model": "Inkling",
           "creator": "Thinking Machines",
-          "score": 23.1
+          "score": 23
         },
         {
           "model": "Nemotron 3 Ultra 550B A55B",
           "creator": "NVIDIA",
-          "score": 22.6
+          "score": 23
         },
         {
           "model": "Inkling Small",
           "creator": "Thinking Machines",
-          "score": 21.7
+          "score": 22
         },
         {
           "model": "Mi:dm K 3.0 Pro",
           "creator": "Korea Telecom",
-          "score": 21.6
+          "score": 22
+        },
+        {
+          "model": "Apodex 1.1",
+          "creator": "Apodex",
+          "score": 21
+        },
+        {
+          "model": "K2 Horizon 7B",
+          "creator": "Institute of Foundation Models",
+          "score": 21
         },
         {
           "model": "A.X-K2",
           "creator": "SK Telecom",
           "score": 21
-        },
-        {
-          "model": "Apodex 1.1",
-          "creator": "Apodex",
-          "score": 20.6
-        },
-        {
-          "model": "K2 Horizon 7B",
-          "creator": "Institute of Foundation Models",
-          "score": 20.5
         },
         {
           "model": "Claude 4.5 Haiku",
@@ -2705,102 +2725,102 @@
         {
           "model": "K-EXAONE 2.0",
           "creator": "LG AI Research",
-          "score": 17.1
+          "score": 17
         },
         {
           "model": "K2 Horizon 3.7B",
           "creator": "Institute of Foundation Models",
-          "score": 16.7
-        },
-        {
-          "model": "LFM3-1.7B",
-          "creator": "Liquid AI",
-          "score": 16.1
+          "score": 17
         },
         {
           "model": "Command A+",
           "creator": "Cohere",
-          "score": 15.9
+          "score": 16
         },
         {
-          "model": "Granite 4.2 30B",
-          "creator": "IBM",
-          "score": 15.3
+          "model": "LFM3-1.7B",
+          "creator": "Liquid AI",
+          "score": 16
         },
         {
           "model": "Granite 4.2 3B",
           "creator": "IBM",
-          "score": 14.7
+          "score": 15
+        },
+        {
+          "model": "Granite 4.2 30B",
+          "creator": "IBM",
+          "score": 15
         },
         {
           "model": "Gemini 3.1 Flash-Lite",
           "creator": "Google",
-          "score": 14.7
+          "score": 15
         },
         {
           "model": "Granite 4.2 8B",
           "creator": "IBM",
-          "score": 14.6
+          "score": 15
         },
         {
           "model": "Nemotron 3.5 Lightning",
           "creator": "NVIDIA",
-          "score": 14.2
-        },
-        {
-          "model": "Gemma 4 E4B",
-          "creator": "Google",
-          "score": 13.2
+          "score": 14
         },
         {
           "model": "Muse Glimmer",
           "creator": "Meta",
-          "score": 12.5
+          "score": 13
+        },
+        {
+          "model": "Gemma 4 E4B",
+          "creator": "Google",
+          "score": 13
         },
         {
           "model": "Mistral Small 4",
           "creator": "Mistral",
-          "score": 11.6
+          "score": 12
         },
         {
           "model": "Mistral Medium 3.5",
           "creator": "Mistral",
-          "score": 9.7
-        },
-        {
-          "model": "gpt-oss-120b",
-          "creator": "OpenAI",
-          "score": 8.1
+          "score": 10
         },
         {
           "model": "North Mini Code",
           "creator": "Cohere",
-          "score": 7.9
+          "score": 8
         },
         {
-          "model": "K2 Horizon 0.9B",
-          "creator": "Institute of Foundation Models",
-          "score": 7.3
-        },
-        {
-          "model": "Gemma 4 31B",
-          "creator": "Google",
-          "score": 7.3
+          "model": "gpt-oss-120b",
+          "creator": "OpenAI",
+          "score": 8
         },
         {
           "model": "Gemma 4 26B A4B",
           "creator": "Google",
-          "score": 6.9
+          "score": 7
         },
         {
-          "model": "NVIDIA Nemotron 3 Nano 4B",
-          "creator": "NVIDIA",
-          "score": 4.8
+          "model": "K2 Horizon 0.9B",
+          "creator": "Institute of Foundation Models",
+          "score": 7
+        },
+        {
+          "model": "Gemma 4 31B",
+          "creator": "Google",
+          "score": 7
         },
         {
           "model": "LFM3-VL-2B",
           "creator": "Liquid AI",
-          "score": 4.6
+          "score": 5
+        },
+        {
+          "model": "NVIDIA Nemotron 3 Nano 4B",
+          "creator": "NVIDIA",
+          "score": 5
         }
       ]
     },
@@ -2811,40 +2831,51 @@
       "description": "Índice de domínio da AA para saúde e medicina; inclui o MLCR-AA, de raciocínio sobre registros médicos longos",
       "unit": "índice (0–100)",
       "is_fraction": false,
-      "models_evaluated": 124,
-      "families_evaluated": 65,
+      "models_evaluated": 125,
+      "families_evaluated": 66,
       "top": [
         {
           "model": "Claude Fable 5.2",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 65.4,
+          "score": 65,
           "release_date": "2026-11-09",
           "price_1m_blended": 16,
-          "cost_per_task": 26.5386,
-          "tok_per_sec": 92.53,
+          "cost_per_task": 26.54,
+          "tok_per_sec": 94,
           "open_weights": null
         },
         {
           "model": "Gemini 4 Neon",
           "variant": "Xhigh",
           "creator": "Google",
-          "score": 60.1,
+          "score": 60,
           "release_date": "2026-11-18",
           "price_1m_blended": 6,
-          "cost_per_task": 6.4448,
-          "tok_per_sec": 125.95,
+          "cost_per_task": 6.44,
+          "tok_per_sec": 109,
           "open_weights": null
         },
         {
           "model": "Claude Opus 5.5",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 57.9,
+          "score": 58,
           "release_date": "2026-09-22",
           "price_1m_blended": 8,
-          "cost_per_task": 10.0364,
-          "tok_per_sec": 96.21,
+          "cost_per_task": 10.04,
+          "tok_per_sec": 96,
+          "open_weights": null
+        },
+        {
+          "model": "Gemini 4 Carbon",
+          "variant": "High",
+          "creator": "Google",
+          "score": 57,
+          "release_date": "2026-10-28",
+          "price_1m_blended": 8,
+          "cost_per_task": 7.76,
+          "tok_per_sec": 70,
           "open_weights": null
         },
         {
@@ -2854,63 +2885,52 @@
           "score": 57,
           "release_date": "2026-11-17",
           "price_1m_blended": 16,
-          "cost_per_task": 3.9979,
-          "tok_per_sec": 51.72,
-          "open_weights": null
-        },
-        {
-          "model": "Gemini 4 Carbon",
-          "variant": "High",
-          "creator": "Google",
-          "score": 56.8,
-          "release_date": "2026-10-28",
-          "price_1m_blended": 8,
-          "cost_per_task": 7.7555,
-          "tok_per_sec": 76.27,
+          "cost_per_task": 4,
+          "tok_per_sec": 44,
           "open_weights": null
         },
         {
           "model": "Claude Sonnet 5.5",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 54.2,
+          "score": 54,
           "release_date": "2026-09-28",
           "price_1m_blended": 4,
-          "cost_per_task": 10.0206,
-          "tok_per_sec": 133.91,
+          "cost_per_task": 10.02,
+          "tok_per_sec": 131,
           "open_weights": null
         },
         {
           "model": "GPT-6 Astra",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 53.7,
+          "score": 54,
           "release_date": "2026-09-03",
           "price_1m_blended": 20,
-          "cost_per_task": 6.2447,
-          "tok_per_sec": 73.52,
+          "cost_per_task": 6.24,
+          "tok_per_sec": 54,
           "open_weights": null
         },
         {
           "model": "GPT-6.2 Sol",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 53.3,
+          "score": 53,
           "release_date": "2026-11-17",
           "price_1m_blended": 4,
-          "cost_per_task": 1.0144,
-          "tok_per_sec": 85.86,
+          "cost_per_task": 1.01,
+          "tok_per_sec": 67,
           "open_weights": null
         },
         {
           "model": "Gemini 4 Hydrogen",
           "variant": "Xhigh",
           "creator": "Google",
-          "score": 53.3,
+          "score": 53,
           "release_date": "2026-11-12",
           "price_1m_blended": 3,
-          "cost_per_task": 3.1602,
-          "tok_per_sec": 230.93,
+          "cost_per_task": 3.16,
+          "tok_per_sec": 207,
           "open_weights": null
         },
         {
@@ -2920,15 +2940,26 @@
           "score": 52,
           "release_date": "2026-09-29",
           "price_1m_blended": 4,
-          "cost_per_task": 1.2721,
-          "tok_per_sec": 66.92,
+          "cost_per_task": 1.27,
+          "tok_per_sec": 58,
+          "open_weights": null
+        },
+        {
+          "model": "Kimi K3.1 Pro",
+          "variant": null,
+          "creator": "Moonshot AI",
+          "score": 52,
+          "release_date": "2026-10-23",
+          "price_1m_blended": 4,
+          "cost_per_task": 3.68,
+          "tok_per_sec": 29,
           "open_weights": null
         },
         {
           "model": "Muse Wonder Full",
           "variant": "Max",
           "creator": "Meta",
-          "score": 51.9,
+          "score": 52,
           "release_date": "2026-10-12",
           "price_1m_blended": null,
           "cost_per_task": null,
@@ -2936,69 +2967,47 @@
           "open_weights": null
         },
         {
-          "model": "Kimi K3.1 Pro",
-          "variant": null,
-          "creator": "Moonshot AI",
-          "score": 51.6,
-          "release_date": "2026-10-23",
-          "price_1m_blended": 4,
-          "cost_per_task": 3.6812,
-          "tok_per_sec": 30.89,
+          "model": "Claude Fable 5.1",
+          "variant": "Max, Default Fallback",
+          "creator": "Anthropic",
+          "score": 51,
+          "release_date": "2026-09-01",
+          "price_1m_blended": 20,
+          "cost_per_task": 12.99,
+          "tok_per_sec": 68,
           "open_weights": null
         },
         {
           "model": "Gemini 4 Argon",
           "variant": "High",
           "creator": "Google",
-          "score": 51.3,
+          "score": 51,
           "release_date": "2026-09-30",
           "price_1m_blended": 8,
-          "cost_per_task": 7.0616,
-          "tok_per_sec": 99.99,
-          "open_weights": null
-        },
-        {
-          "model": "Claude Fable 5.1",
-          "variant": "Max, Default Fallback",
-          "creator": "Anthropic",
-          "score": 51.2,
-          "release_date": "2026-09-01",
-          "price_1m_blended": 20,
-          "cost_per_task": 12.994,
-          "tok_per_sec": 62.37,
+          "cost_per_task": 7.06,
+          "tok_per_sec": 100,
           "open_weights": null
         },
         {
           "model": "Muse Wonder",
           "variant": "Max",
           "creator": "Meta",
-          "score": 48.7,
+          "score": 49,
           "release_date": "2026-10-12",
           "price_1m_blended": 8,
-          "cost_per_task": 6.952,
-          "tok_per_sec": 83.35,
+          "cost_per_task": 6.95,
+          "tok_per_sec": 89,
           "open_weights": null
         },
         {
           "model": "Qwen4 Max",
           "variant": null,
           "creator": "Alibaba",
-          "score": 48.2,
+          "score": 48,
           "release_date": "2026-11-16",
           "price_1m_blended": 2.25,
-          "cost_per_task": 3.2681,
-          "tok_per_sec": 91.23,
-          "open_weights": null
-        },
-        {
-          "model": "Claude Opus 5",
-          "variant": "Max",
-          "creator": "Anthropic",
-          "score": 47.1,
-          "release_date": "2026-07-24",
-          "price_1m_blended": 10,
-          "cost_per_task": 11.8215,
-          "tok_per_sec": 51.06,
+          "cost_per_task": 3.27,
+          "tok_per_sec": 83,
           "open_weights": null
         },
         {
@@ -3008,30 +3017,41 @@
           "score": 47,
           "release_date": "2026-11-30",
           "price_1m_blended": 1.425,
-          "cost_per_task": 2.5331,
-          "tok_per_sec": 110.15,
+          "cost_per_task": 2.53,
+          "tok_per_sec": 130,
           "open_weights": null
         },
         {
           "model": "Grok 4.7",
           "variant": "Xhigh",
           "creator": "xAI",
-          "score": 46.6,
+          "score": 47,
           "release_date": "2026-09-21",
           "price_1m_blended": 3,
-          "cost_per_task": 7.7715,
-          "tok_per_sec": 84.92,
+          "cost_per_task": 7.77,
+          "tok_per_sec": 78,
           "open_weights": null
         },
         {
-          "model": "GPT-6 Sol",
+          "model": "Claude Opus 5",
           "variant": "Max",
-          "creator": "OpenAI",
-          "score": 45.1,
-          "release_date": "2026-09-22",
-          "price_1m_blended": 4,
-          "cost_per_task": 2.4658,
-          "tok_per_sec": 161.36,
+          "creator": "Anthropic",
+          "score": 47,
+          "release_date": "2026-07-24",
+          "price_1m_blended": 10,
+          "cost_per_task": 11.82,
+          "tok_per_sec": 50,
+          "open_weights": null
+        },
+        {
+          "model": "Amazon Ergo",
+          "variant": null,
+          "creator": "Amazon",
+          "score": 46,
+          "release_date": "2026-12-01",
+          "price_1m_blended": 1.5,
+          "cost_per_task": 1.67,
+          "tok_per_sec": 369,
           "open_weights": null
         }
       ],
@@ -3039,17 +3059,22 @@
         {
           "model": "Claude Fable 5.2",
           "creator": "Anthropic",
-          "score": 65.4
+          "score": 65
         },
         {
           "model": "Gemini 4 Neon",
           "creator": "Google",
-          "score": 60.1
+          "score": 60
         },
         {
           "model": "Claude Opus 5.5",
           "creator": "Anthropic",
-          "score": 57.9
+          "score": 58
+        },
+        {
+          "model": "Gemini 4 Carbon",
+          "creator": "Google",
+          "score": 57
         },
         {
           "model": "GPT-6.2 Astra",
@@ -3057,29 +3082,24 @@
           "score": 57
         },
         {
-          "model": "Gemini 4 Carbon",
-          "creator": "Google",
-          "score": 56.8
-        },
-        {
           "model": "Claude Sonnet 5.5",
           "creator": "Anthropic",
-          "score": 54.2
+          "score": 54
         },
         {
           "model": "GPT-6 Astra",
           "creator": "OpenAI",
-          "score": 53.7
+          "score": 54
         },
         {
           "model": "GPT-6.2 Sol",
           "creator": "OpenAI",
-          "score": 53.3
+          "score": 53
         },
         {
           "model": "Gemini 4 Hydrogen",
           "creator": "Google",
-          "score": 53.3
+          "score": 53
         },
         {
           "model": "GPT-6.1 Sol",
@@ -3087,39 +3107,34 @@
           "score": 52
         },
         {
-          "model": "Muse Wonder Full",
-          "creator": "Meta",
-          "score": 51.9
-        },
-        {
           "model": "Kimi K3.1 Pro",
           "creator": "Moonshot AI",
-          "score": 51.6
+          "score": 52
         },
         {
-          "model": "Gemini 4 Argon",
-          "creator": "Google",
-          "score": 51.3
+          "model": "Muse Wonder Full",
+          "creator": "Meta",
+          "score": 52
         },
         {
           "model": "Claude Fable 5.1",
           "creator": "Anthropic",
-          "score": 51.2
+          "score": 51
+        },
+        {
+          "model": "Gemini 4 Argon",
+          "creator": "Google",
+          "score": 51
         },
         {
           "model": "Muse Wonder",
           "creator": "Meta",
-          "score": 48.7
+          "score": 49
         },
         {
           "model": "Qwen4 Max",
           "creator": "Alibaba",
-          "score": 48.2
-        },
-        {
-          "model": "Claude Opus 5",
-          "creator": "Anthropic",
-          "score": 47.1
+          "score": 48
         },
         {
           "model": "Step 5",
@@ -3129,67 +3144,77 @@
         {
           "model": "Grok 4.7",
           "creator": "xAI",
-          "score": 46.6
+          "score": 47
         },
         {
-          "model": "GPT-6 Sol",
-          "creator": "OpenAI",
-          "score": 45.1
+          "model": "Claude Opus 5",
+          "creator": "Anthropic",
+          "score": 47
+        },
+        {
+          "model": "Amazon Ergo",
+          "creator": "Amazon",
+          "score": 46
         },
         {
           "model": "GPT-6.1 Terra",
           "creator": "OpenAI",
-          "score": 44.7
+          "score": 45
         },
         {
-          "model": "Grok 4.6",
-          "creator": "xAI",
-          "score": 44.1
+          "model": "GPT-6 Sol",
+          "creator": "OpenAI",
+          "score": 45
         },
         {
           "model": "Muse Spark 1.3",
           "creator": "Meta",
-          "score": 43.6
+          "score": 44
+        },
+        {
+          "model": "Grok 4.6",
+          "creator": "xAI",
+          "score": 44
         },
         {
           "model": "Tencent Hy4",
           "creator": "Tencent",
-          "score": 42.9
-        },
-        {
-          "model": "Muse Ember",
-          "creator": "Meta",
-          "score": 41.3
-        },
-        {
-          "model": "DeepSeek V4.1 Flash 1017",
-          "creator": "DeepSeek",
-          "score": 41.3
+          "score": 43
         },
         {
           "model": "Qwen3.8 Max",
           "creator": "Alibaba",
-          "score": 40.8
+          "score": 41
+        },
+        {
+          "model": "Muse Ember",
+          "creator": "Meta",
+          "score": 41
         },
         {
           "model": "Inkling 2 Small",
           "creator": "Thinking Machines",
-          "score": 40.8
+          "score": 41
+        },
+        {
+          "model": "DeepSeek V4.1 Flash 1017",
+          "creator": "DeepSeek",
+          "score": 41
         },
         {
           "model": "Step 5 Preview",
           "creator": "StepFun",
-          "score": 39.9
+          "score": 40
         },
         {
-          "model": "GLM-5.3",
-          "creator": "Zhipu AI",
-          "score": 39.3
+          "model": "ERNIE 5.5 Flash Preview",
+          "creator": "Baidu",
+          "score": 39
         },
         {
           "model": "Muse Spark Open",
           "creator": "Meta",
-          "score": 39.1
+          "score": 39
         },
         {
           "model": "Qwen3.8 2.4T A95B",
@@ -3197,24 +3222,29 @@
           "score": 39
         },
         {
-          "model": "ERNIE 5.5 Flash Preview",
-          "creator": "Baidu",
-          "score": 38.5
+          "model": "GLM-5.3",
+          "creator": "Zhipu AI",
+          "score": 39
         },
         {
           "model": "Ling 3.1 Flash 1019",
           "creator": "InclusionAI",
-          "score": 38.3
+          "score": 38
         },
         {
           "model": "Gemini 3.8 Flash",
           "creator": "Google",
-          "score": 38.3
+          "score": 38
+        },
+        {
+          "model": "GLM-5.3-Flash",
+          "creator": "Zhipu AI",
+          "score": 37
         },
         {
           "model": "Claude Haiku 5.5",
           "creator": "Anthropic",
-          "score": 37.5
+          "score": 37
         },
         {
           "model": "GPT-5.6 Terra",
@@ -3224,77 +3254,72 @@
         {
           "model": "MiniMax-M3.1-Flash",
           "creator": "MiniMax",
-          "score": 36.8
+          "score": 37
         },
         {
           "model": "Mistral Large 4",
           "creator": "Mistral",
-          "score": 36.7
-        },
-        {
-          "model": "GLM-5.3-Flash",
-          "creator": "Zhipu AI",
-          "score": 36.6
-        },
-        {
-          "model": "Qwen3.8-Flash-Next",
-          "creator": "Alibaba",
-          "score": 36.4
+          "score": 37
         },
         {
           "model": "MiMo-V2.6-Pro",
           "creator": "Xiaomi",
-          "score": 35.8
+          "score": 36
+        },
+        {
+          "model": "Qwen3.8-Flash-Next",
+          "creator": "Alibaba",
+          "score": 36
         },
         {
           "model": "MiMo-V2.6-Flash",
           "creator": "Xiaomi",
-          "score": 35.1
+          "score": 35
         },
         {
           "model": "GPT-6 Luna",
           "creator": "OpenAI",
-          "score": 34.8
+          "score": 35
         },
         {
           "model": "Qwen3.8 27B",
           "creator": "Alibaba",
-          "score": 34.6
+          "score": 35
         },
         {
           "model": "Mistral Large 4 Preview",
           "creator": "Mistral",
-          "score": 33.8
+          "score": 34
         },
         {
           "model": "GPT-5.6 Luna",
           "creator": "OpenAI",
-          "score": 32.4
+          "score": 32
         },
         {
           "model": "Beam 1.0",
           "creator": "Reflection",
-          "score": 30.7
-        },
-        {
-          "model": "K2 Horizon 375B A23B",
-          "creator": "Institute of Foundation Models",
-          "score": 29.5
+          "score": 31
         },
         {
           "model": "Kimi K3",
           "creator": "Moonshot AI",
-          "score": 29.2
+          "score": 29
+        },
+        {
+          "model": "K2 Horizon 375B A23B",
+          "creator": "Institute of Foundation Models",
+          "score": 29
         },
         {
           "model": "GLM-5.2",
           "creator": "Zhipu AI",
-          "score": 28.7
+          "score": 29
         },
         {
           "model": "MiniMax-M3",
           "creator": "MiniMax",
-          "score": 21.7
+          "score": 22
         },
         {
           "model": "Nemotron 3.5 Super VL",
@@ -3304,12 +3329,17 @@
         {
           "model": "Gemini 3.5 Flash-Lite",
           "creator": "Google",
-          "score": 20.5
+          "score": 20
         },
         {
           "model": "Inkling Small",
           "creator": "Thinking Machines",
-          "score": 18.6
+          "score": 19
+        },
+        {
+          "model": "Inkling",
+          "creator": "Thinking Machines",
+          "score": 18
         },
         {
           "model": "Nemotron 3 Ultra 550B A55B",
@@ -3317,29 +3347,24 @@
           "score": 18
         },
         {
-          "model": "Inkling",
-          "creator": "Thinking Machines",
-          "score": 17.6
-        },
-        {
           "model": "Claude 4.5 Haiku",
           "creator": "Anthropic",
-          "score": 12.1
+          "score": 12
         },
         {
           "model": "Command A+",
           "creator": "Cohere",
-          "score": 10.7
-        },
-        {
-          "model": "Mistral Medium 3.5",
-          "creator": "Mistral",
-          "score": 10.7
+          "score": 11
         },
         {
           "model": "Gemini 3.1 Flash-Lite",
           "creator": "Google",
-          "score": 10.6
+          "score": 11
+        },
+        {
+          "model": "Mistral Medium 3.5",
+          "creator": "Mistral",
+          "score": 11
         },
         {
           "model": "Nemotron 3.5 Lightning",
@@ -3349,17 +3374,17 @@
         {
           "model": "Mistral Small 4",
           "creator": "Mistral",
-          "score": 8.8
+          "score": 9
         },
         {
           "model": "North Mini Code",
           "creator": "Cohere",
-          "score": 6.3
+          "score": 6
         },
         {
           "model": "gpt-oss-120b",
           "creator": "OpenAI",
-          "score": 5.8
+          "score": 6
         }
       ]
     },
@@ -3370,18 +3395,18 @@
       "description": "Índice de domínio da AA para engenharia",
       "unit": "índice (0–100)",
       "is_fraction": false,
-      "models_evaluated": 160,
-      "families_evaluated": 88,
+      "models_evaluated": 161,
+      "families_evaluated": 89,
       "top": [
         {
           "model": "Claude Fable 5.2",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 72.8,
+          "score": 73,
           "release_date": "2026-11-09",
           "price_1m_blended": 16,
-          "cost_per_task": 26.5386,
-          "tok_per_sec": 92.53,
+          "cost_per_task": 26.54,
+          "tok_per_sec": 94,
           "open_weights": null
         },
         {
@@ -3391,151 +3416,140 @@
           "score": 67,
           "release_date": "2026-11-18",
           "price_1m_blended": 6,
-          "cost_per_task": 6.4448,
-          "tok_per_sec": 125.95,
+          "cost_per_task": 6.44,
+          "tok_per_sec": 109,
           "open_weights": null
         },
         {
           "model": "GPT-6.2 Astra",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 66.7,
+          "score": 67,
           "release_date": "2026-11-17",
           "price_1m_blended": 16,
-          "cost_per_task": 3.9979,
-          "tok_per_sec": 51.72,
+          "cost_per_task": 4,
+          "tok_per_sec": 44,
           "open_weights": null
         },
         {
           "model": "Gemini 4 Carbon",
           "variant": "High",
           "creator": "Google",
-          "score": 65.4,
+          "score": 65,
           "release_date": "2026-10-28",
           "price_1m_blended": 8,
-          "cost_per_task": 7.7555,
-          "tok_per_sec": 76.27,
+          "cost_per_task": 7.76,
+          "tok_per_sec": 70,
           "open_weights": null
         },
         {
           "model": "Claude Opus 5.5",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 65.3,
+          "score": 65,
           "release_date": "2026-09-22",
           "price_1m_blended": 8,
-          "cost_per_task": 10.0364,
-          "tok_per_sec": 96.21,
+          "cost_per_task": 10.04,
+          "tok_per_sec": 96,
           "open_weights": null
         },
         {
           "model": "GPT-6 Astra",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 61.8,
+          "score": 62,
           "release_date": "2026-09-03",
           "price_1m_blended": 20,
-          "cost_per_task": 6.2447,
-          "tok_per_sec": 73.52,
+          "cost_per_task": 6.24,
+          "tok_per_sec": 54,
           "open_weights": null
         },
         {
           "model": "GPT-6.2 Sol",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 61.2,
+          "score": 61,
           "release_date": "2026-11-17",
           "price_1m_blended": 4,
-          "cost_per_task": 1.0144,
-          "tok_per_sec": 85.86,
+          "cost_per_task": 1.01,
+          "tok_per_sec": 67,
           "open_weights": null
         },
         {
           "model": "Gemini 4 Hydrogen",
           "variant": "Xhigh",
           "creator": "Google",
-          "score": 60.2,
+          "score": 60,
           "release_date": "2026-11-12",
           "price_1m_blended": 3,
-          "cost_per_task": 3.1602,
-          "tok_per_sec": 230.93,
-          "open_weights": null
-        },
-        {
-          "model": "GPT-6.1 Sol",
-          "variant": "Max",
-          "creator": "OpenAI",
-          "score": 59.4,
-          "release_date": "2026-09-29",
-          "price_1m_blended": 4,
-          "cost_per_task": 1.2721,
-          "tok_per_sec": 66.92,
+          "cost_per_task": 3.16,
+          "tok_per_sec": 207,
           "open_weights": null
         },
         {
           "model": "Claude Sonnet 5.5",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 58.6,
+          "score": 59,
           "release_date": "2026-09-28",
           "price_1m_blended": 4,
-          "cost_per_task": 10.0206,
-          "tok_per_sec": 133.91,
+          "cost_per_task": 10.02,
+          "tok_per_sec": 131,
+          "open_weights": null
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "variant": "Max",
+          "creator": "OpenAI",
+          "score": 59,
+          "release_date": "2026-09-29",
+          "price_1m_blended": 4,
+          "cost_per_task": 1.27,
+          "tok_per_sec": 58,
+          "open_weights": null
+        },
+        {
+          "model": "Claude Fable 5.1",
+          "variant": "Max, Default Fallback",
+          "creator": "Anthropic",
+          "score": 57,
+          "release_date": "2026-09-01",
+          "price_1m_blended": 20,
+          "cost_per_task": 12.99,
+          "tok_per_sec": 68,
           "open_weights": null
         },
         {
           "model": "Gemini 4 Argon",
           "variant": "High",
           "creator": "Google",
-          "score": 57.4,
+          "score": 57,
           "release_date": "2026-09-30",
           "price_1m_blended": 8,
-          "cost_per_task": 7.0616,
-          "tok_per_sec": 99.99,
-          "open_weights": null
-        },
-        {
-          "model": "Claude Fable 5.1",
-          "variant": "Xhigh, Default Fallback",
-          "creator": "Anthropic",
-          "score": 57.3,
-          "release_date": "2026-09-01",
-          "price_1m_blended": 20,
-          "cost_per_task": 10.8475,
-          "tok_per_sec": 60.01,
-          "open_weights": null
-        },
-        {
-          "model": "Muse Wonder Full",
-          "variant": "Max",
-          "creator": "Meta",
-          "score": 55.2,
-          "release_date": "2026-10-12",
-          "price_1m_blended": null,
-          "cost_per_task": null,
-          "tok_per_sec": 0,
+          "cost_per_task": 7.06,
+          "tok_per_sec": 100,
           "open_weights": null
         },
         {
           "model": "GPT-6.1 Terra",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 54.8,
+          "score": 55,
           "release_date": "2026-10-26",
           "price_1m_blended": 2,
-          "cost_per_task": 0.9611,
-          "tok_per_sec": 103.07,
+          "cost_per_task": 0.96,
+          "tok_per_sec": 84,
           "open_weights": null
         },
         {
-          "model": "Claude Opus 5",
+          "model": "Muse Wonder Full",
           "variant": "Max",
-          "creator": "Anthropic",
-          "score": 51.3,
-          "release_date": "2026-07-24",
-          "price_1m_blended": 10,
-          "cost_per_task": 11.8215,
-          "tok_per_sec": 51.06,
+          "creator": "Meta",
+          "score": 55,
+          "release_date": "2026-10-12",
+          "price_1m_blended": null,
+          "cost_per_task": null,
+          "tok_per_sec": 0,
           "open_weights": null
         },
         {
@@ -3545,8 +3559,30 @@
           "score": 51,
           "release_date": "2026-10-23",
           "price_1m_blended": 4,
-          "cost_per_task": 3.6812,
-          "tok_per_sec": 30.89,
+          "cost_per_task": 3.68,
+          "tok_per_sec": 29,
+          "open_weights": null
+        },
+        {
+          "model": "Claude Opus 5",
+          "variant": "Max",
+          "creator": "Anthropic",
+          "score": 51,
+          "release_date": "2026-07-24",
+          "price_1m_blended": 10,
+          "cost_per_task": 11.82,
+          "tok_per_sec": 50,
+          "open_weights": null
+        },
+        {
+          "model": "Muse Wonder",
+          "variant": "Max",
+          "creator": "Meta",
+          "score": 50,
+          "release_date": "2026-10-12",
+          "price_1m_blended": 8,
+          "cost_per_task": 6.95,
+          "tok_per_sec": 89,
           "open_weights": null
         },
         {
@@ -3556,41 +3592,30 @@
           "score": 50,
           "release_date": "2026-11-16",
           "price_1m_blended": 2.25,
-          "cost_per_task": 3.2681,
-          "tok_per_sec": 91.23,
-          "open_weights": null
-        },
-        {
-          "model": "Muse Wonder",
-          "variant": "Max",
-          "creator": "Meta",
-          "score": 49.7,
-          "release_date": "2026-10-12",
-          "price_1m_blended": 8,
-          "cost_per_task": 6.952,
-          "tok_per_sec": 83.35,
+          "cost_per_task": 3.27,
+          "tok_per_sec": 83,
           "open_weights": null
         },
         {
           "model": "GPT-6 Sol",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 48.9,
+          "score": 49,
           "release_date": "2026-09-22",
           "price_1m_blended": 4,
-          "cost_per_task": 2.4658,
-          "tok_per_sec": 161.36,
+          "cost_per_task": 2.47,
+          "tok_per_sec": 146,
           "open_weights": null
         },
         {
           "model": "Step 5",
           "variant": null,
           "creator": "StepFun",
-          "score": 47.8,
+          "score": 48,
           "release_date": "2026-11-30",
           "price_1m_blended": 1.425,
-          "cost_per_task": 2.5331,
-          "tok_per_sec": 110.15,
+          "cost_per_task": 2.53,
+          "tok_per_sec": 130,
           "open_weights": null
         }
       ],
@@ -3598,7 +3623,7 @@
         {
           "model": "Claude Fable 5.2",
           "creator": "Anthropic",
-          "score": 72.8
+          "score": 73
         },
         {
           "model": "Gemini 4 Neon",
@@ -3608,67 +3633,62 @@
         {
           "model": "GPT-6.2 Astra",
           "creator": "OpenAI",
-          "score": 66.7
+          "score": 67
         },
         {
           "model": "Gemini 4 Carbon",
           "creator": "Google",
-          "score": 65.4
+          "score": 65
         },
         {
           "model": "Claude Opus 5.5",
           "creator": "Anthropic",
-          "score": 65.3
+          "score": 65
         },
         {
           "model": "GPT-6 Astra",
           "creator": "OpenAI",
-          "score": 61.8
+          "score": 62
         },
         {
           "model": "GPT-6.2 Sol",
           "creator": "OpenAI",
-          "score": 61.2
+          "score": 61
         },
         {
           "model": "Gemini 4 Hydrogen",
           "creator": "Google",
-          "score": 60.2
-        },
-        {
-          "model": "GPT-6.1 Sol",
-          "creator": "OpenAI",
-          "score": 59.4
+          "score": 60
         },
         {
           "model": "Claude Sonnet 5.5",
           "creator": "Anthropic",
-          "score": 58.6
+          "score": 59
         },
         {
-          "model": "Gemini 4 Argon",
-          "creator": "Google",
-          "score": 57.4
+          "model": "GPT-6.1 Sol",
+          "creator": "OpenAI",
+          "score": 59
         },
         {
           "model": "Claude Fable 5.1",
           "creator": "Anthropic",
-          "score": 57.3
+          "score": 57
         },
         {
-          "model": "Muse Wonder Full",
-          "creator": "Meta",
-          "score": 55.2
+          "model": "Gemini 4 Argon",
+          "creator": "Google",
+          "score": 57
         },
         {
           "model": "GPT-6.1 Terra",
           "creator": "OpenAI",
-          "score": 54.8
+          "score": 55
         },
         {
-          "model": "Claude Opus 5",
-          "creator": "Anthropic",
-          "score": 51.3
+          "model": "Muse Wonder Full",
+          "creator": "Meta",
+          "score": 55
         },
         {
           "model": "Kimi K3.1 Pro",
@@ -3676,79 +3696,79 @@
           "score": 51
         },
         {
+          "model": "Claude Opus 5",
+          "creator": "Anthropic",
+          "score": 51
+        },
+        {
+          "model": "Muse Wonder",
+          "creator": "Meta",
+          "score": 50
+        },
+        {
           "model": "Qwen4 Max",
           "creator": "Alibaba",
           "score": 50
         },
         {
-          "model": "Muse Wonder",
-          "creator": "Meta",
-          "score": 49.7
-        },
-        {
           "model": "GPT-6 Sol",
           "creator": "OpenAI",
-          "score": 48.9
+          "score": 49
         },
         {
           "model": "Step 5",
           "creator": "StepFun",
-          "score": 47.8
+          "score": 48
         },
         {
           "model": "Muse Spark 1.3",
           "creator": "Meta",
-          "score": 44.1
+          "score": 44
         },
         {
           "model": "Claude Haiku 5.5",
           "creator": "Anthropic",
-          "score": 42.6
+          "score": 43
         },
         {
-          "model": "Muse Ember",
-          "creator": "Meta",
-          "score": 41.8
+          "model": "Amazon Ergo",
+          "creator": "Amazon",
+          "score": 43
         },
         {
           "model": "Grok 4.7",
           "creator": "xAI",
-          "score": 41.7
+          "score": 42
+        },
+        {
+          "model": "Muse Ember",
+          "creator": "Meta",
+          "score": 42
         },
         {
           "model": "Tencent Hy4",
           "creator": "Tencent",
-          "score": 41.1
-        },
-        {
-          "model": "Qwen3.8 Max",
-          "creator": "Alibaba",
-          "score": 39.3
-        },
-        {
-          "model": "Inkling 2 Small",
-          "creator": "Thinking Machines",
-          "score": 38.9
+          "score": 41
         },
         {
           "model": "Gemini 3.8 Flash",
           "creator": "Google",
-          "score": 38.7
+          "score": 39
         },
         {
-          "model": "DeepSeek V4.1 Flash 1017",
-          "creator": "DeepSeek",
-          "score": 37.5
+          "model": "Qwen3.8 Max",
+          "creator": "Alibaba",
+          "score": 39
+        },
+        {
+          "model": "Inkling 2 Small",
+          "creator": "Thinking Machines",
+          "score": 39
         },
         {
           "model": "GLM-5.3",
           "creator": "Zhipu AI",
-          "score": 37.5
-        },
-        {
-          "model": "Grok 4.6",
-          "creator": "xAI",
-          "score": 37.4
+          "score": 38
         },
         {
           "model": "Step 5 Preview",
@@ -3756,169 +3776,179 @@
           "score": 37
         },
         {
+          "model": "DeepSeek V4.1 Flash 1017",
+          "creator": "DeepSeek",
+          "score": 37
+        },
+        {
           "model": "GPT-5.6 Terra",
           "creator": "OpenAI",
-          "score": 36.6
+          "score": 37
+        },
+        {
+          "model": "Grok 4.6",
+          "creator": "xAI",
+          "score": 37
         },
         {
           "model": "ERNIE 5.5 Flash Preview",
           "creator": "Baidu",
-          "score": 35.8
+          "score": 36
         },
         {
           "model": "Ling 3.1 Flash 1019",
           "creator": "InclusionAI",
-          "score": 35.5
+          "score": 36
         },
         {
           "model": "Muse Spark Open",
           "creator": "Meta",
-          "score": 35.1
+          "score": 35
         },
         {
           "model": "GLM-5.3-Flash",
           "creator": "Zhipu AI",
-          "score": 34.4
+          "score": 34
         },
         {
           "model": "MiMo-V2.6-Pro",
           "creator": "Xiaomi",
-          "score": 34.3
-        },
-        {
-          "model": "MiniMax-M3.1-Flash",
-          "creator": "MiniMax",
-          "score": 34.3
+          "score": 34
         },
         {
           "model": "JoyAI-VL-Preview",
           "creator": "Joy Future Academy",
-          "score": 33.8
+          "score": 34
         },
         {
-          "model": "Mistral Large 4",
-          "creator": "Mistral",
-          "score": 33.4
+          "model": "MiniMax-M3.1-Flash",
+          "creator": "MiniMax",
+          "score": 34
         },
         {
           "model": "GPT-6 Luna",
           "creator": "OpenAI",
-          "score": 33.3
+          "score": 33
+        },
+        {
+          "model": "Mistral Large 4",
+          "creator": "Mistral",
+          "score": 33
         },
         {
           "model": "Qwen3.8-Flash-Next",
           "creator": "Alibaba",
-          "score": 32.9
+          "score": 33
         },
         {
           "model": "MiMo-V2.6-Flash",
           "creator": "Xiaomi",
-          "score": 31.1
+          "score": 31
         },
         {
           "model": "Mistral Large 4 Preview",
           "creator": "Mistral",
-          "score": 30.9
+          "score": 31
         },
         {
           "model": "Agnes 2.5 Pro Theta",
           "creator": "Sapiens AI",
-          "score": 30.8
+          "score": 31
         },
         {
           "model": "DeepSeek V4 Pro 0813",
           "creator": "DeepSeek",
-          "score": 29.8
+          "score": 30
         },
         {
           "model": "GPT-5.6 Luna",
           "creator": "OpenAI",
-          "score": 29.4
+          "score": 29
         },
         {
           "model": "Ling-3.2-air",
           "creator": "InclusionAI",
-          "score": 28.8
+          "score": 29
         },
         {
           "model": "Quasar 1.2 358B",
           "creator": "Multiverse Computing",
-          "score": 28.1
+          "score": 28
         },
         {
           "model": "Qwen3.8 27B",
           "creator": "Alibaba",
-          "score": 28.1
+          "score": 28
         },
         {
           "model": "Inkling 2 Mini",
           "creator": "Thinking Machines",
-          "score": 27.6
+          "score": 28
         },
         {
           "model": "Nanbeige4.3-33B",
           "creator": "Nanbeige",
-          "score": 26.7
+          "score": 27
         },
         {
           "model": "K2 Horizon 375B A23B",
           "creator": "Institute of Foundation Models",
-          "score": 26.6
+          "score": 27
         },
         {
           "model": "MiniMax-M3",
           "creator": "MiniMax",
-          "score": 26.3
+          "score": 26
         },
         {
           "model": "JT-4.1 Flash 236B A21B",
           "creator": "China Mobile",
-          "score": 26.2
+          "score": 26
         },
         {
           "model": "Beam 1.0",
           "creator": "Reflection",
-          "score": 25.2
+          "score": 25
         },
         {
           "model": "Solar Pro 4",
           "creator": "Upstage",
-          "score": 24.4
-        },
-        {
-          "model": "Nemotron 3.5 Super VL",
-          "creator": "NVIDIA",
-          "score": 23.5
-        },
-        {
-          "model": "K2 Horizon MoVA 36B A4B",
-          "creator": "Institute of Foundation Models",
-          "score": 23.3
-        },
-        {
-          "model": "K2 Horizon 32B",
-          "creator": "Institute of Foundation Models",
-          "score": 23.3
-        },
-        {
-          "model": "Inkling Small",
-          "creator": "Thinking Machines",
-          "score": 23.1
+          "score": 24
         },
         {
           "model": "Kimi K3",
           "creator": "Moonshot AI",
-          "score": 22.8
+          "score": 23
+        },
+        {
+          "model": "K2 Horizon MoVA 36B A4B",
+          "creator": "Institute of Foundation Models",
+          "score": 23
         },
         {
           "model": "Nemotron 3 Ultra 550B A55B",
           "creator": "NVIDIA",
-          "score": 22.8
+          "score": 23
+        },
+        {
+          "model": "Inkling Small",
+          "creator": "Thinking Machines",
+          "score": 23
+        },
+        {
+          "model": "K2 Horizon 32B",
+          "creator": "Institute of Foundation Models",
+          "score": 23
+        },
+        {
+          "model": "Nemotron 3.5 Super VL",
+          "creator": "NVIDIA",
+          "score": 23
         },
         {
           "model": "Apodex 1.1",
           "creator": "Apodex",
-          "score": 22.3
+          "score": 22
         },
         {
           "model": "Inkling",
@@ -3928,7 +3958,7 @@
         {
           "model": "Gemini 3.5 Flash-Lite",
           "creator": "Google",
-          "score": 21.2
+          "score": 21
         },
         {
           "model": "Mi:dm K 3.0 Pro",
@@ -3938,17 +3968,17 @@
         {
           "model": "A.X-K2",
           "creator": "SK Telecom",
-          "score": 19.6
+          "score": 20
         },
         {
           "model": "K2 Horizon 7B",
           "creator": "Institute of Foundation Models",
-          "score": 19.3
+          "score": 19
         },
         {
           "model": "K-EXAONE 2.0",
           "creator": "LG AI Research",
-          "score": 18.2
+          "score": 18
         },
         {
           "model": "K2 Horizon 3.7B",
@@ -3963,32 +3993,32 @@
         {
           "model": "Command A+",
           "creator": "Cohere",
-          "score": 16.4
+          "score": 16
         },
         {
           "model": "LFM3-1.7B",
           "creator": "Liquid AI",
-          "score": 16.3
+          "score": 16
         },
         {
           "model": "Nemotron 3.5 Lightning",
           "creator": "NVIDIA",
-          "score": 15.5
+          "score": 15
         },
         {
           "model": "Muse Glimmer",
           "creator": "Meta",
-          "score": 15.4
+          "score": 15
         },
         {
           "model": "Gemini 3.1 Flash-Lite",
           "creator": "Google",
-          "score": 14.6
+          "score": 15
         },
         {
           "model": "Mistral Small 4",
           "creator": "Mistral",
-          "score": 13.3
+          "score": 13
         },
         {
           "model": "Gemma 4 E4B",
@@ -3996,44 +4026,44 @@
           "score": 13
         },
         {
-          "model": "Mistral Medium 3.5",
-          "creator": "Mistral",
-          "score": 12.2
-        },
-        {
           "model": "Gemma 4 31B",
           "creator": "Google",
-          "score": 11.9
+          "score": 12
         },
         {
-          "model": "gpt-oss-120b",
-          "creator": "OpenAI",
-          "score": 11.2
+          "model": "Mistral Medium 3.5",
+          "creator": "Mistral",
+          "score": 12
         },
         {
           "model": "Gemma 4 26B A4B",
           "creator": "Google",
-          "score": 11.1
+          "score": 11
+        },
+        {
+          "model": "gpt-oss-120b",
+          "creator": "OpenAI",
+          "score": 11
         },
         {
           "model": "North Mini Code",
           "creator": "Cohere",
-          "score": 9.9
+          "score": 10
         },
         {
           "model": "K2 Horizon 0.9B",
           "creator": "Institute of Foundation Models",
-          "score": 7.5
+          "score": 8
         },
         {
           "model": "NVIDIA Nemotron 3 Nano 4B",
           "creator": "NVIDIA",
-          "score": 5.9
+          "score": 6
         },
         {
           "model": "LFM3-VL-2B",
           "creator": "Liquid AI",
-          "score": 5.2
+          "score": 5
         }
       ]
     },
@@ -4044,106 +4074,106 @@
       "description": "Índice de domínio da AA para economia",
       "unit": "índice (0–100)",
       "is_fraction": false,
-      "models_evaluated": 171,
-      "families_evaluated": 93,
+      "models_evaluated": 172,
+      "families_evaluated": 94,
       "top": [
         {
           "model": "Claude Fable 5.2",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 66.5,
+          "score": 67,
           "release_date": "2026-11-09",
           "price_1m_blended": 16,
-          "cost_per_task": 26.5386,
-          "tok_per_sec": 92.53,
+          "cost_per_task": 26.54,
+          "tok_per_sec": 94,
           "open_weights": null
         },
         {
           "model": "Gemini 4 Neon",
           "variant": "Xhigh",
           "creator": "Google",
-          "score": 61.9,
+          "score": 62,
           "release_date": "2026-11-18",
           "price_1m_blended": 6,
-          "cost_per_task": 6.4448,
-          "tok_per_sec": 125.95,
+          "cost_per_task": 6.44,
+          "tok_per_sec": 109,
           "open_weights": null
         },
         {
           "model": "GPT-6.2 Astra",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 61.1,
+          "score": 61,
           "release_date": "2026-11-17",
           "price_1m_blended": 16,
-          "cost_per_task": 3.9979,
-          "tok_per_sec": 51.72,
-          "open_weights": null
-        },
-        {
-          "model": "Claude Opus 5.5",
-          "variant": "Max, Default Fallback",
-          "creator": "Anthropic",
-          "score": 60.3,
-          "release_date": "2026-09-22",
-          "price_1m_blended": 8,
-          "cost_per_task": 10.0364,
-          "tok_per_sec": 96.21,
+          "cost_per_task": 4,
+          "tok_per_sec": 44,
           "open_weights": null
         },
         {
           "model": "Gemini 4 Carbon",
           "variant": "High",
           "creator": "Google",
-          "score": 59.6,
+          "score": 60,
           "release_date": "2026-10-28",
           "price_1m_blended": 8,
-          "cost_per_task": 7.7555,
-          "tok_per_sec": 76.27,
+          "cost_per_task": 7.76,
+          "tok_per_sec": 70,
           "open_weights": null
         },
         {
-          "model": "GPT-6.2 Sol",
-          "variant": "Max",
-          "creator": "OpenAI",
-          "score": 57.4,
-          "release_date": "2026-11-17",
-          "price_1m_blended": 4,
-          "cost_per_task": 1.0144,
-          "tok_per_sec": 85.86,
+          "model": "Claude Opus 5.5",
+          "variant": "Max, Default Fallback",
+          "creator": "Anthropic",
+          "score": 60,
+          "release_date": "2026-09-22",
+          "price_1m_blended": 8,
+          "cost_per_task": 10.04,
+          "tok_per_sec": 96,
           "open_weights": null
         },
         {
           "model": "Claude Fable 5.1",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 57.3,
+          "score": 57,
           "release_date": "2026-09-01",
           "price_1m_blended": 20,
-          "cost_per_task": 12.994,
-          "tok_per_sec": 62.37,
+          "cost_per_task": 12.99,
+          "tok_per_sec": 68,
           "open_weights": null
         },
         {
           "model": "GPT-6 Astra",
-          "variant": "Max",
+          "variant": "Xhigh",
           "creator": "OpenAI",
-          "score": 57.2,
+          "score": 57,
           "release_date": "2026-09-03",
           "price_1m_blended": 20,
-          "cost_per_task": 6.2447,
-          "tok_per_sec": 73.52,
+          "cost_per_task": 3.66,
+          "tok_per_sec": 49,
+          "open_weights": null
+        },
+        {
+          "model": "GPT-6.2 Sol",
+          "variant": "Max",
+          "creator": "OpenAI",
+          "score": 57,
+          "release_date": "2026-11-17",
+          "price_1m_blended": 4,
+          "cost_per_task": 1.01,
+          "tok_per_sec": 67,
           "open_weights": null
         },
         {
           "model": "GPT-6.1 Sol",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 56.3,
+          "score": 56,
           "release_date": "2026-09-29",
           "price_1m_blended": 4,
-          "cost_per_task": 1.2721,
-          "tok_per_sec": 66.92,
+          "cost_per_task": 1.27,
+          "tok_per_sec": 58,
           "open_weights": null
         },
         {
@@ -4153,26 +4183,26 @@
           "score": 55,
           "release_date": "2026-11-12",
           "price_1m_blended": 3,
-          "cost_per_task": 3.1602,
-          "tok_per_sec": 230.93,
+          "cost_per_task": 3.16,
+          "tok_per_sec": 207,
           "open_weights": null
         },
         {
           "model": "Claude Sonnet 5.5",
           "variant": "Max, Default Fallback",
           "creator": "Anthropic",
-          "score": 54.1,
+          "score": 54,
           "release_date": "2026-09-28",
           "price_1m_blended": 4,
-          "cost_per_task": 10.0206,
-          "tok_per_sec": 133.91,
+          "cost_per_task": 10.02,
+          "tok_per_sec": 131,
           "open_weights": null
         },
         {
           "model": "Muse Wonder Full",
           "variant": "Max",
           "creator": "Meta",
-          "score": 54.1,
+          "score": 54,
           "release_date": "2026-10-12",
           "price_1m_blended": null,
           "cost_per_task": null,
@@ -4183,66 +4213,66 @@
           "model": "Gemini 4 Argon",
           "variant": "High",
           "creator": "Google",
-          "score": 52.6,
+          "score": 53,
           "release_date": "2026-09-30",
           "price_1m_blended": 8,
-          "cost_per_task": 7.0616,
-          "tok_per_sec": 99.99,
+          "cost_per_task": 7.06,
+          "tok_per_sec": 100,
           "open_weights": null
         },
         {
           "model": "Qwen4 Max",
           "variant": null,
           "creator": "Alibaba",
-          "score": 51.3,
+          "score": 51,
           "release_date": "2026-11-16",
           "price_1m_blended": 2.25,
-          "cost_per_task": 3.2681,
-          "tok_per_sec": 91.23,
-          "open_weights": null
-        },
-        {
-          "model": "Claude Opus 5",
-          "variant": "Max",
-          "creator": "Anthropic",
-          "score": 50.4,
-          "release_date": "2026-07-24",
-          "price_1m_blended": 10,
-          "cost_per_task": 11.8215,
-          "tok_per_sec": 51.06,
-          "open_weights": null
-        },
-        {
-          "model": "Kimi K3.1 Pro",
-          "variant": null,
-          "creator": "Moonshot AI",
-          "score": 49.9,
-          "release_date": "2026-10-23",
-          "price_1m_blended": 4,
-          "cost_per_task": 3.6812,
-          "tok_per_sec": 30.89,
+          "cost_per_task": 3.27,
+          "tok_per_sec": 83,
           "open_weights": null
         },
         {
           "model": "Muse Wonder",
           "variant": "Max",
           "creator": "Meta",
-          "score": 49.5,
+          "score": 50,
           "release_date": "2026-10-12",
           "price_1m_blended": 8,
-          "cost_per_task": 6.952,
-          "tok_per_sec": 83.35,
+          "cost_per_task": 6.95,
+          "tok_per_sec": 89,
+          "open_weights": null
+        },
+        {
+          "model": "Kimi K3.1 Pro",
+          "variant": null,
+          "creator": "Moonshot AI",
+          "score": 50,
+          "release_date": "2026-10-23",
+          "price_1m_blended": 4,
+          "cost_per_task": 3.68,
+          "tok_per_sec": 29,
+          "open_weights": null
+        },
+        {
+          "model": "Claude Opus 5",
+          "variant": "Max",
+          "creator": "Anthropic",
+          "score": 50,
+          "release_date": "2026-07-24",
+          "price_1m_blended": 10,
+          "cost_per_task": 11.82,
+          "tok_per_sec": 50,
           "open_weights": null
         },
         {
           "model": "GPT-6.1 Terra",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 48.5,
+          "score": 48,
           "release_date": "2026-10-26",
           "price_1m_blended": 2,
-          "cost_per_task": 0.9611,
-          "tok_per_sec": 103.07,
+          "cost_per_task": 0.96,
+          "tok_per_sec": 84,
           "open_weights": null
         },
         {
@@ -4252,19 +4282,19 @@
           "score": 48,
           "release_date": "2026-11-30",
           "price_1m_blended": 1.425,
-          "cost_per_task": 2.5331,
-          "tok_per_sec": 110.15,
+          "cost_per_task": 2.53,
+          "tok_per_sec": 130,
           "open_weights": null
         },
         {
           "model": "GPT-6 Sol",
           "variant": "Max",
           "creator": "OpenAI",
-          "score": 47.7,
+          "score": 48,
           "release_date": "2026-09-22",
           "price_1m_blended": 4,
-          "cost_per_task": 2.4658,
-          "tok_per_sec": 161.36,
+          "cost_per_task": 2.47,
+          "tok_per_sec": 146,
           "open_weights": null
         }
       ],
@@ -4272,47 +4302,47 @@
         {
           "model": "Claude Fable 5.2",
           "creator": "Anthropic",
-          "score": 66.5
+          "score": 67
         },
         {
           "model": "Gemini 4 Neon",
           "creator": "Google",
-          "score": 61.9
+          "score": 62
         },
         {
           "model": "GPT-6.2 Astra",
           "creator": "OpenAI",
-          "score": 61.1
-        },
-        {
-          "model": "Claude Opus 5.5",
-          "creator": "Anthropic",
-          "score": 60.3
+          "score": 61
         },
         {
           "model": "Gemini 4 Carbon",
           "creator": "Google",
-          "score": 59.6
+          "score": 60
         },
         {
-          "model": "GPT-6.2 Sol",
-          "creator": "OpenAI",
-          "score": 57.4
+          "model": "Claude Opus 5.5",
+          "creator": "Anthropic",
+          "score": 60
         },
         {
           "model": "Claude Fable 5.1",
           "creator": "Anthropic",
-          "score": 57.3
+          "score": 57
         },
         {
           "model": "GPT-6 Astra",
           "creator": "OpenAI",
-          "score": 57.2
+          "score": 57
+        },
+        {
+          "model": "GPT-6.2 Sol",
+          "creator": "OpenAI",
+          "score": 57
         },
         {
           "model": "GPT-6.1 Sol",
           "creator": "OpenAI",
-          "score": 56.3
+          "score": 56
         },
         {
           "model": "Gemini 4 Hydrogen",
@@ -4322,42 +4352,42 @@
         {
           "model": "Claude Sonnet 5.5",
           "creator": "Anthropic",
-          "score": 54.1
+          "score": 54
         },
         {
           "model": "Muse Wonder Full",
           "creator": "Meta",
-          "score": 54.1
+          "score": 54
         },
         {
           "model": "Gemini 4 Argon",
           "creator": "Google",
-          "score": 52.6
+          "score": 53
         },
         {
           "model": "Qwen4 Max",
           "creator": "Alibaba",
-          "score": 51.3
-        },
-        {
-          "model": "Claude Opus 5",
-          "creator": "Anthropic",
-          "score": 50.4
-        },
-        {
-          "model": "Kimi K3.1 Pro",
-          "creator": "Moonshot AI",
-          "score": 49.9
+          "score": 51
         },
         {
           "model": "Muse Wonder",
           "creator": "Meta",
-          "score": 49.5
+          "score": 50
+        },
+        {
+          "model": "Kimi K3.1 Pro",
+          "creator": "Moonshot AI",
+          "score": 50
+        },
+        {
+          "model": "Claude Opus 5",
+          "creator": "Anthropic",
+          "score": 50
         },
         {
           "model": "GPT-6.1 Terra",
           "creator": "OpenAI",
-          "score": 48.5
+          "score": 48
         },
         {
           "model": "Step 5",
@@ -4367,32 +4397,32 @@
         {
           "model": "GPT-6 Sol",
           "creator": "OpenAI",
-          "score": 47.7
+          "score": 48
         },
         {
           "model": "Muse Spark 1.3",
           "creator": "Meta",
-          "score": 46.9
+          "score": 47
         },
         {
           "model": "Grok 4.7",
           "creator": "xAI",
-          "score": 45.7
-        },
-        {
-          "model": "Inkling 2 Small",
-          "creator": "Thinking Machines",
-          "score": 43.4
+          "score": 46
         },
         {
           "model": "Claude Haiku 5.5",
           "creator": "Anthropic",
-          "score": 42.7
+          "score": 43
         },
         {
           "model": "Qwen3.8 Max",
           "creator": "Alibaba",
-          "score": 42.5
+          "score": 43
+        },
+        {
+          "model": "Inkling 2 Small",
+          "creator": "Thinking Machines",
+          "score": 43
         },
         {
           "model": "Grok 4.6",
@@ -4405,104 +4435,114 @@
           "score": 41
         },
         {
-          "model": "Gemini 3.8 Flash",
-          "creator": "Google",
-          "score": 40.1
+          "model": "Amazon Ergo",
+          "creator": "Amazon",
+          "score": 41
         },
         {
           "model": "Muse Spark Open",
           "creator": "Meta",
-          "score": 39.6
+          "score": 40
+        },
+        {
+          "model": "Gemini 3.8 Flash",
+          "creator": "Google",
+          "score": 40
         },
         {
           "model": "Step 5 Preview",
           "creator": "StepFun",
-          "score": 38.6
+          "score": 39
         },
         {
           "model": "DeepSeek V4.1 Flash 1017",
           "creator": "DeepSeek",
-          "score": 38.5
+          "score": 38
         },
         {
           "model": "Tencent Hy4",
           "creator": "Tencent",
-          "score": 38.3
-        },
-        {
-          "model": "MiniMax-M3.1-Flash",
-          "creator": "MiniMax",
-          "score": 37.4
+          "score": 38
         },
         {
           "model": "ERNIE 5.5 Flash Preview",
           "creator": "Baidu",
-          "score": 37.3
+          "score": 37
         },
         {
           "model": "Qwen3.8 2.4T A95B",
           "creator": "Alibaba",
-          "score": 37.3
+          "score": 37
         },
         {
           "model": "GLM-5.3",
           "creator": "Zhipu AI",
-          "score": 37.3
+          "score": 37
         },
         {
-          "model": "Ling 3.1 Flash 1019",
-          "creator": "InclusionAI",
-          "score": 36.5
-        },
-        {
-          "model": "JoyAI-VL-Preview",
-          "creator": "Joy Future Academy",
-          "score": 36.2
+          "model": "MiniMax-M3.1-Flash",
+          "creator": "MiniMax",
+          "score": 37
         },
         {
           "model": "MiMo-V2.6-Pro",
           "creator": "Xiaomi",
-          "score": 36.1
-        },
-        {
-          "model": "Qwen3.8-Flash-Next",
-          "creator": "Alibaba",
-          "score": 36.1
+          "score": 36
         },
         {
           "model": "GPT-5.6 Terra",
           "creator": "OpenAI",
-          "score": 35.7
+          "score": 36
         },
         {
           "model": "Mistral Large 4",
           "creator": "Mistral",
-          "score": 35.6
+          "score": 36
+        },
+        {
+          "model": "Ling 3.1 Flash 1019",
+          "creator": "InclusionAI",
+          "score": 36
+        },
+        {
+          "model": "JoyAI-VL-Preview",
+          "creator": "Joy Future Academy",
+          "score": 36
+        },
+        {
+          "model": "Qwen3.8-Flash-Next",
+          "creator": "Alibaba",
+          "score": 36
         },
         {
           "model": "GLM-5.3-Flash",
           "creator": "Zhipu AI",
-          "score": 35.3
+          "score": 35
         },
         {
           "model": "GPT-6 Luna",
           "creator": "OpenAI",
-          "score": 34.5
+          "score": 35
         },
         {
           "model": "Mistral Large 4 Preview",
           "creator": "Mistral",
-          "score": 34.4
-        },
-        {
-          "model": "Agnes 2.5 Pro Theta",
-          "creator": "Sapiens AI",
-          "score": 34.4
+          "score": 34
         },
         {
           "model": "Qwen3.8 27B",
           "creator": "Alibaba",
-          "score": 33.7
+          "score": 34
+        },
+        {
+          "model": "Agnes 2.5 Pro Theta",
+          "creator": "Sapiens AI",
+          "score": 34
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "creator": "OpenAI",
+          "score": 33
         },
         {
           "model": "Inkling 2 Mini",
@@ -4510,29 +4550,19 @@
           "score": 33
         },
         {
-          "model": "GPT-5.6 Luna",
-          "creator": "OpenAI",
-          "score": 32.8
-        },
-        {
           "model": "MiMo-V2.6-Flash",
           "creator": "Xiaomi",
-          "score": 32.2
-        },
-        {
-          "model": "GLM-5.2",
-          "creator": "Zhipu AI",
-          "score": 32.1
+          "score": 32
         },
         {
           "model": "Ling-3.2-air",
           "creator": "InclusionAI",
-          "score": 31.6
+          "score": 32
         },
         {
-          "model": "K2 Horizon 375B A23B",
-          "creator": "Institute of Foundation Models",
-          "score": 30.1
+          "model": "GLM-5.2",
+          "creator": "Zhipu AI",
+          "score": 32
         },
         {
           "model": "JT-4.1 Flash 236B A21B",
@@ -4540,114 +4570,124 @@
           "score": 30
         },
         {
-          "model": "DeepSeek V4 Pro 0813",
-          "creator": "DeepSeek",
-          "score": 29.3
+          "model": "K2 Horizon 375B A23B",
+          "creator": "Institute of Foundation Models",
+          "score": 30
         },
         {
-          "model": "Nanbeige4.3-33B",
-          "creator": "Nanbeige",
-          "score": 28.3
+          "model": "DeepSeek V4 Pro 0813",
+          "creator": "DeepSeek",
+          "score": 29
         },
         {
           "model": "Quasar 1.2 358B",
           "creator": "Multiverse Computing",
-          "score": 27.7
+          "score": 28
+        },
+        {
+          "model": "Nanbeige4.3-33B",
+          "creator": "Nanbeige",
+          "score": 28
         },
         {
           "model": "Kimi K3",
           "creator": "Moonshot AI",
-          "score": 27.7
-        },
-        {
-          "model": "MiniMax-M3",
-          "creator": "MiniMax",
-          "score": 27.4
-        },
-        {
-          "model": "K2 Horizon 32B",
-          "creator": "Institute of Foundation Models",
-          "score": 27.3
+          "score": 28
         },
         {
           "model": "Solar Pro 4",
           "creator": "Upstage",
-          "score": 27.2
+          "score": 27
+        },
+        {
+          "model": "MiniMax-M3",
+          "creator": "MiniMax",
+          "score": 27
         },
         {
           "model": "K2 Horizon MoVA 36B A4B",
           "creator": "Institute of Foundation Models",
-          "score": 27.1
+          "score": 27
         },
         {
           "model": "Beam 1.0",
           "creator": "Reflection",
-          "score": 27.1
+          "score": 27
+        },
+        {
+          "model": "K2 Horizon 32B",
+          "creator": "Institute of Foundation Models",
+          "score": 27
         },
         {
           "model": "Nemotron 3.5 Super VL",
           "creator": "NVIDIA",
-          "score": 26.1
-        },
-        {
-          "model": "Inkling Small",
-          "creator": "Thinking Machines",
-          "score": 24.9
+          "score": 26
         },
         {
           "model": "Inkling",
           "creator": "Thinking Machines",
-          "score": 24.7
+          "score": 25
+        },
+        {
+          "model": "Inkling Small",
+          "creator": "Thinking Machines",
+          "score": 25
         },
         {
           "model": "Nemotron 3 Ultra 550B A55B",
           "creator": "NVIDIA",
-          "score": 24.1
+          "score": 24
         },
         {
           "model": "K2 Horizon 7B",
           "creator": "Institute of Foundation Models",
-          "score": 23.3
+          "score": 23
         },
         {
           "model": "Gemini 3.5 Flash-Lite",
           "creator": "Google",
-          "score": 21.9
+          "score": 22
         },
         {
           "model": "A.X-K2",
           "creator": "SK Telecom",
-          "score": 21.6
+          "score": 22
         },
         {
           "model": "Mi:dm K 3.0 Pro",
           "creator": "Korea Telecom",
-          "score": 21.6
+          "score": 22
         },
         {
           "model": "Apodex 1.1",
           "creator": "Apodex",
-          "score": 21.4
+          "score": 21
         },
         {
           "model": "K2 Horizon 3.7B",
           "creator": "Institute of Foundation Models",
-          "score": 19.5
+          "score": 20
         },
         {
           "model": "Claude 4.5 Haiku",
           "creator": "Anthropic",
-          "score": 19.1
+          "score": 19
         },
         {
           "model": "K-EXAONE 2.0",
           "creator": "LG AI Research",
-          "score": 18.4
+          "score": 18
         },
         {
           "model": "Command A+",
           "creator": "Cohere",
-          "score": 16.7
+          "score": 17
+        },
+        {
+          "model": "Granite 4.2 30B",
+          "creator": "IBM",
+          "score": 16
         },
         {
           "model": "LFM3-1.7B",
@@ -4655,64 +4695,59 @@
           "score": 16
         },
         {
-          "model": "Granite 4.2 30B",
+          "model": "Granite 4.2 3B",
           "creator": "IBM",
-          "score": 15.7
+          "score": 15
         },
         {
           "model": "Nemotron 3.5 Lightning",
           "creator": "NVIDIA",
-          "score": 14.8
-        },
-        {
-          "model": "Granite 4.2 3B",
-          "creator": "IBM",
-          "score": 14.6
+          "score": 15
         },
         {
           "model": "Granite 4.2 8B",
           "creator": "IBM",
-          "score": 14.6
-        },
-        {
-          "model": "Gemma 4 E4B",
-          "creator": "Google",
-          "score": 14.3
+          "score": 15
         },
         {
           "model": "Gemini 3.1 Flash-Lite",
           "creator": "Google",
-          "score": 13.7
+          "score": 14
         },
         {
-          "model": "Muse Glimmer",
-          "creator": "Meta",
-          "score": 12.2
+          "model": "Gemma 4 E4B",
+          "creator": "Google",
+          "score": 14
         },
         {
           "model": "Mistral Small 4",
           "creator": "Mistral",
-          "score": 11.7
+          "score": 12
+        },
+        {
+          "model": "Muse Glimmer",
+          "creator": "Meta",
+          "score": 12
         },
         {
           "model": "Mistral Medium 3.5",
           "creator": "Mistral",
-          "score": 11.6
+          "score": 12
         },
         {
           "model": "North Mini Code",
           "creator": "Cohere",
-          "score": 9.9
+          "score": 10
         },
         {
           "model": "Gemma 4 31B",
           "creator": "Google",
-          "score": 9.5
+          "score": 10
         },
         {
           "model": "K2 Horizon 0.9B",
           "creator": "Institute of Foundation Models",
-          "score": 9.3
+          "score": 9
         },
         {
           "model": "gpt-oss-120b",
@@ -4722,17 +4757,17 @@
         {
           "model": "Gemma 4 26B A4B",
           "creator": "Google",
-          "score": 8.2
+          "score": 8
+        },
+        {
+          "model": "LFM3-VL-2B",
+          "creator": "Liquid AI",
+          "score": 5
         },
         {
           "model": "NVIDIA Nemotron 3 Nano 4B",
           "creator": "NVIDIA",
           "score": 5
-        },
-        {
-          "model": "LFM3-VL-2B",
-          "creator": "Liquid AI",
-          "score": 4.7
         }
       ]
     }
@@ -4744,69 +4779,33 @@
       "variants": [
         {
           "variant": "low",
-          "intelligence": 53.9,
-          "cost_per_task": 3.0972,
-          "tok_per_sec": 77.41
+          "intelligence": 54,
+          "cost_per_task": 3.1,
+          "tok_per_sec": 76
         },
         {
           "variant": "medium",
-          "intelligence": 56.3,
-          "cost_per_task": 3.8026,
-          "tok_per_sec": 76.61
+          "intelligence": 56,
+          "cost_per_task": 3.8,
+          "tok_per_sec": 75
         },
         {
           "variant": "high",
-          "intelligence": 61.9,
-          "cost_per_task": 9.0784,
-          "tok_per_sec": 80.83
+          "intelligence": 62,
+          "cost_per_task": 9.08,
+          "tok_per_sec": 72
         },
         {
           "variant": "xhigh",
-          "intelligence": 62.2,
-          "cost_per_task": 14.8286,
-          "tok_per_sec": 82.06
+          "intelligence": 62,
+          "cost_per_task": 14.83,
+          "tok_per_sec": 80
         },
         {
           "variant": "max",
-          "intelligence": 64.8,
-          "cost_per_task": 26.5386,
-          "tok_per_sec": 92.53
-        }
-      ]
-    },
-    {
-      "model": "GPT-6.2 Astra",
-      "creator": "OpenAI",
-      "variants": [
-        {
-          "variant": "low",
-          "intelligence": 45.7,
-          "cost_per_task": 0.6617,
-          "tok_per_sec": 35.61
-        },
-        {
-          "variant": "medium",
-          "intelligence": 57,
-          "cost_per_task": 1.6177,
-          "tok_per_sec": 34.45
-        },
-        {
-          "variant": "high",
-          "intelligence": 60.3,
-          "cost_per_task": 2.0739,
-          "tok_per_sec": 36.57
-        },
-        {
-          "variant": "xhigh",
-          "intelligence": 61.8,
-          "cost_per_task": 2.5211,
-          "tok_per_sec": 37.69
-        },
-        {
-          "variant": "max",
-          "intelligence": 62.2,
-          "cost_per_task": 3.9979,
-          "tok_per_sec": 51.72
+          "intelligence": 65,
+          "cost_per_task": 26.54,
+          "tok_per_sec": 94
         }
       ]
     },
@@ -4816,27 +4815,63 @@
       "variants": [
         {
           "variant": "low",
-          "intelligence": 44.1,
-          "cost_per_task": 0.8819,
-          "tok_per_sec": 114.49
+          "intelligence": 44,
+          "cost_per_task": 0.88,
+          "tok_per_sec": 112
         },
         {
           "variant": "medium",
-          "intelligence": 54.9,
-          "cost_per_task": 1.9046,
-          "tok_per_sec": 114.81
+          "intelligence": 55,
+          "cost_per_task": 1.9,
+          "tok_per_sec": 112
         },
         {
           "variant": "high",
-          "intelligence": 59.8,
-          "cost_per_task": 3.7427,
-          "tok_per_sec": 112.89
+          "intelligence": 60,
+          "cost_per_task": 3.74,
+          "tok_per_sec": 105
         },
         {
           "variant": "xhigh",
-          "intelligence": 61.5,
-          "cost_per_task": 6.4448,
-          "tok_per_sec": 125.95
+          "intelligence": 62,
+          "cost_per_task": 6.44,
+          "tok_per_sec": 109
+        }
+      ]
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "creator": "OpenAI",
+      "variants": [
+        {
+          "variant": "low",
+          "intelligence": 46,
+          "cost_per_task": 0.66,
+          "tok_per_sec": 30
+        },
+        {
+          "variant": "medium",
+          "intelligence": 57,
+          "cost_per_task": 1.62,
+          "tok_per_sec": 32
+        },
+        {
+          "variant": "high",
+          "intelligence": 60,
+          "cost_per_task": 2.07,
+          "tok_per_sec": 33
+        },
+        {
+          "variant": "xhigh",
+          "intelligence": 62,
+          "cost_per_task": 2.52,
+          "tok_per_sec": 33
+        },
+        {
+          "variant": "max",
+          "intelligence": 62,
+          "cost_per_task": 4,
+          "tok_per_sec": 44
         }
       ]
     },
@@ -4846,21 +4881,21 @@
       "variants": [
         {
           "variant": "low",
-          "intelligence": 54.2,
-          "cost_per_task": 7.1866,
-          "tok_per_sec": 66.6
+          "intelligence": 54,
+          "cost_per_task": 7.19,
+          "tok_per_sec": 69
         },
         {
           "variant": "medium",
-          "intelligence": 58.4,
-          "cost_per_task": 6.5858,
-          "tok_per_sec": 71.66
+          "intelligence": 58,
+          "cost_per_task": 6.59,
+          "tok_per_sec": 63
         },
         {
           "variant": "high",
-          "intelligence": 60.1,
-          "cost_per_task": 7.7555,
-          "tok_per_sec": 76.27
+          "intelligence": 60,
+          "cost_per_task": 7.76,
+          "tok_per_sec": 70
         }
       ]
     },
@@ -4870,69 +4905,33 @@
       "variants": [
         {
           "variant": "low",
-          "intelligence": 34.8,
-          "cost_per_task": 0.9755,
-          "tok_per_sec": 76.46
+          "intelligence": 35,
+          "cost_per_task": 0.98,
+          "tok_per_sec": 76
         },
         {
           "variant": "medium",
-          "intelligence": 48.3,
-          "cost_per_task": 2.4511,
-          "tok_per_sec": 79.32
+          "intelligence": 48,
+          "cost_per_task": 2.45,
+          "tok_per_sec": 78
         },
         {
           "variant": "high",
-          "intelligence": 51.8,
-          "cost_per_task": 3.4647,
-          "tok_per_sec": 80.26
+          "intelligence": 52,
+          "cost_per_task": 3.46,
+          "tok_per_sec": 75
         },
         {
           "variant": "xhigh",
-          "intelligence": 57.5,
-          "cost_per_task": 6.0472,
-          "tok_per_sec": 82.72
+          "intelligence": 58,
+          "cost_per_task": 6.05,
+          "tok_per_sec": 80
         },
         {
           "variant": "max",
-          "intelligence": 59.1,
-          "cost_per_task": 10.0364,
-          "tok_per_sec": 96.21
-        }
-      ]
-    },
-    {
-      "model": "GPT-6.2 Sol",
-      "creator": "OpenAI",
-      "variants": [
-        {
-          "variant": "low",
-          "intelligence": 40.6,
-          "cost_per_task": 0.1836,
-          "tok_per_sec": 66.46
-        },
-        {
-          "variant": "medium",
-          "intelligence": 52.4,
-          "cost_per_task": 0.4061,
-          "tok_per_sec": 68.55
-        },
-        {
-          "variant": "high",
-          "intelligence": 54.8,
-          "cost_per_task": 0.5636,
-          "tok_per_sec": 71.37
-        },
-        {
-          "variant": "xhigh",
-          "intelligence": 55.6,
-          "cost_per_task": 0.648,
-          "tok_per_sec": 75.12
-        },
-        {
-          "variant": "max",
-          "intelligence": 57.3,
-          "cost_per_task": 1.0144,
-          "tok_per_sec": 85.86
+          "intelligence": 59,
+          "cost_per_task": 10.04,
+          "tok_per_sec": 96
         }
       ]
     },
@@ -4942,33 +4941,69 @@
       "variants": [
         {
           "variant": "low",
-          "intelligence": 43.5,
-          "cost_per_task": 1.4237,
-          "tok_per_sec": 53.32
+          "intelligence": 43,
+          "cost_per_task": 1.42,
+          "tok_per_sec": 44
         },
         {
           "variant": "medium",
-          "intelligence": 51.7,
-          "cost_per_task": 2.7324,
-          "tok_per_sec": 49.46
+          "intelligence": 52,
+          "cost_per_task": 2.73,
+          "tok_per_sec": 43
         },
         {
           "variant": "high",
-          "intelligence": 54.9,
-          "cost_per_task": 3.2386,
-          "tok_per_sec": 61.17
+          "intelligence": 55,
+          "cost_per_task": 3.24,
+          "tok_per_sec": 47
         },
         {
           "variant": "xhigh",
-          "intelligence": 55.4,
-          "cost_per_task": 3.6589,
-          "tok_per_sec": 56.03
+          "intelligence": 55,
+          "cost_per_task": 3.66,
+          "tok_per_sec": 49
         },
         {
           "variant": "max",
-          "intelligence": 56.9,
-          "cost_per_task": 6.2447,
-          "tok_per_sec": 73.52
+          "intelligence": 57,
+          "cost_per_task": 6.24,
+          "tok_per_sec": 54
+        }
+      ]
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "creator": "OpenAI",
+      "variants": [
+        {
+          "variant": "low",
+          "intelligence": 41,
+          "cost_per_task": 0.18,
+          "tok_per_sec": 51
+        },
+        {
+          "variant": "medium",
+          "intelligence": 52,
+          "cost_per_task": 0.41,
+          "tok_per_sec": 61
+        },
+        {
+          "variant": "high",
+          "intelligence": 55,
+          "cost_per_task": 0.56,
+          "tok_per_sec": 55
+        },
+        {
+          "variant": "xhigh",
+          "intelligence": 56,
+          "cost_per_task": 0.65,
+          "tok_per_sec": 58
+        },
+        {
+          "variant": "max",
+          "intelligence": 57,
+          "cost_per_task": 1.01,
+          "tok_per_sec": 67
         }
       ]
     },
@@ -4978,33 +5013,33 @@
       "variants": [
         {
           "variant": "low",
-          "intelligence": 25.6,
-          "cost_per_task": 0.5113,
-          "tok_per_sec": 96.63
+          "intelligence": 26,
+          "cost_per_task": 0.51,
+          "tok_per_sec": 97
         },
         {
           "variant": "medium",
-          "intelligence": 30.9,
-          "cost_per_task": 0.7807,
-          "tok_per_sec": 98.46
+          "intelligence": 31,
+          "cost_per_task": 0.78,
+          "tok_per_sec": 102
         },
         {
           "variant": "high",
-          "intelligence": 41.5,
-          "cost_per_task": 1.6361,
-          "tok_per_sec": 103.77
+          "intelligence": 41,
+          "cost_per_task": 1.64,
+          "tok_per_sec": 97
         },
         {
           "variant": "xhigh",
-          "intelligence": 49.9,
-          "cost_per_task": 4.092,
-          "tok_per_sec": 107.51
+          "intelligence": 50,
+          "cost_per_task": 4.09,
+          "tok_per_sec": 101
         },
         {
           "variant": "max",
-          "intelligence": 54.7,
-          "cost_per_task": 10.0206,
-          "tok_per_sec": 133.91
+          "intelligence": 55,
+          "cost_per_task": 10.02,
+          "tok_per_sec": 131
         }
       ]
     },
@@ -5014,33 +5049,33 @@
       "variants": [
         {
           "variant": "low",
-          "intelligence": 34.8,
-          "cost_per_task": 0.1615,
-          "tok_per_sec": 53.85
+          "intelligence": 35,
+          "cost_per_task": 0.16,
+          "tok_per_sec": 43
         },
         {
           "variant": "medium",
-          "intelligence": 46.3,
-          "cost_per_task": 0.3594,
-          "tok_per_sec": 59.78
+          "intelligence": 46,
+          "cost_per_task": 0.36,
+          "tok_per_sec": 46
         },
         {
           "variant": "high",
-          "intelligence": 50.3,
-          "cost_per_task": 0.591,
-          "tok_per_sec": 63.6
+          "intelligence": 50,
+          "cost_per_task": 0.59,
+          "tok_per_sec": 48
         },
         {
           "variant": "xhigh",
-          "intelligence": 52.4,
-          "cost_per_task": 0.764,
-          "tok_per_sec": 69.66
+          "intelligence": 52,
+          "cost_per_task": 0.76,
+          "tok_per_sec": 54
         },
         {
           "variant": "max",
-          "intelligence": 54.7,
-          "cost_per_task": 1.2721,
-          "tok_per_sec": 66.92
+          "intelligence": 55,
+          "cost_per_task": 1.27,
+          "tok_per_sec": 58
         }
       ]
     },
@@ -5050,69 +5085,27 @@
       "variants": [
         {
           "variant": "low",
-          "intelligence": 26.9,
-          "cost_per_task": 0.3674,
-          "tok_per_sec": 225.92
+          "intelligence": 27,
+          "cost_per_task": 0.37,
+          "tok_per_sec": 217
         },
         {
           "variant": "medium",
-          "intelligence": 41.1,
-          "cost_per_task": 0.798,
-          "tok_per_sec": 213.7
+          "intelligence": 41,
+          "cost_per_task": 0.8,
+          "tok_per_sec": 198
         },
         {
           "variant": "high",
           "intelligence": 51,
-          "cost_per_task": 1.8733,
-          "tok_per_sec": 201.9
+          "cost_per_task": 1.87,
+          "tok_per_sec": 209
         },
         {
           "variant": "xhigh",
-          "intelligence": 54.1,
-          "cost_per_task": 3.1602,
-          "tok_per_sec": 230.93
-        }
-      ]
-    },
-    {
-      "model": "GPT-6.1 Terra",
-      "creator": "OpenAI",
-      "variants": [
-        {
-          "variant": "non-reasoning",
-          "intelligence": 30.5,
-          "cost_per_task": 0.2259,
-          "tok_per_sec": 78.54
-        },
-        {
-          "variant": "low",
-          "intelligence": 29.4,
-          "cost_per_task": 0.0713,
-          "tok_per_sec": 90.51
-        },
-        {
-          "variant": "medium",
-          "intelligence": 38.1,
-          "cost_per_task": 0.1688,
-          "tok_per_sec": 83.46
-        },
-        {
-          "variant": "high",
-          "intelligence": 42.5,
-          "cost_per_task": 0.2593,
-          "tok_per_sec": 78.13
-        },
-        {
-          "variant": "xhigh",
-          "intelligence": 45.3,
-          "cost_per_task": 0.4007,
-          "tok_per_sec": 83.52
-        },
-        {
-          "variant": "max",
-          "intelligence": 51.4,
-          "cost_per_task": 0.9611,
-          "tok_per_sec": 103.07
+          "intelligence": 54,
+          "cost_per_task": 3.16,
+          "tok_per_sec": 207
         }
       ]
     },
@@ -5122,15 +5115,57 @@
       "variants": [
         {
           "variant": "medium",
-          "intelligence": 47.7,
-          "cost_per_task": 8.6292,
-          "tok_per_sec": 95.04
+          "intelligence": 48,
+          "cost_per_task": 8.63,
+          "tok_per_sec": 97
         },
         {
           "variant": "high",
-          "intelligence": 50.5,
-          "cost_per_task": 7.0616,
-          "tok_per_sec": 99.99
+          "intelligence": 51,
+          "cost_per_task": 7.06,
+          "tok_per_sec": 100
+        }
+      ]
+    },
+    {
+      "model": "GPT-6.1 Terra",
+      "creator": "OpenAI",
+      "variants": [
+        {
+          "variant": "non-reasoning",
+          "intelligence": 30,
+          "cost_per_task": 0.23,
+          "tok_per_sec": 59
+        },
+        {
+          "variant": "low",
+          "intelligence": 29,
+          "cost_per_task": 0.0713,
+          "tok_per_sec": 67
+        },
+        {
+          "variant": "medium",
+          "intelligence": 38,
+          "cost_per_task": 0.17,
+          "tok_per_sec": 63
+        },
+        {
+          "variant": "high",
+          "intelligence": 43,
+          "cost_per_task": 0.26,
+          "tok_per_sec": 67
+        },
+        {
+          "variant": "xhigh",
+          "intelligence": 45,
+          "cost_per_task": 0.4,
+          "tok_per_sec": 66
+        },
+        {
+          "variant": "max",
+          "intelligence": 51,
+          "cost_per_task": 0.96,
+          "tok_per_sec": 84
         }
       ]
     },
@@ -5140,33 +5175,33 @@
       "variants": [
         {
           "variant": "low",
-          "intelligence": 38.7,
-          "cost_per_task": 4.4711,
-          "tok_per_sec": 54.85
+          "intelligence": 39,
+          "cost_per_task": 4.47,
+          "tok_per_sec": 56
         },
         {
           "variant": "medium",
-          "intelligence": 43.2,
-          "cost_per_task": 5.5643,
-          "tok_per_sec": 53.9
+          "intelligence": 43,
+          "cost_per_task": 5.56,
+          "tok_per_sec": 54
         },
         {
           "variant": "high",
-          "intelligence": 47.2,
+          "intelligence": 47,
           "cost_per_task": 7.54,
-          "tok_per_sec": 57.31
+          "tok_per_sec": 56
         },
         {
           "variant": "xhigh",
           "intelligence": 50,
-          "cost_per_task": 10.8475,
-          "tok_per_sec": 60.01
+          "cost_per_task": 10.85,
+          "tok_per_sec": 57
         },
         {
           "variant": "max",
-          "intelligence": 49.3,
-          "cost_per_task": 12.994,
-          "tok_per_sec": 62.37
+          "intelligence": 49,
+          "cost_per_task": 12.99,
+          "tok_per_sec": 68
         }
       ]
     },
@@ -5176,15 +5211,15 @@
       "variants": [
         {
           "variant": "high",
-          "intelligence": 40.5,
-          "cost_per_task": 4.5605,
-          "tok_per_sec": 84.88
+          "intelligence": 41,
+          "cost_per_task": 4.56,
+          "tok_per_sec": 90
         },
         {
           "variant": "max",
-          "intelligence": 43.7,
-          "cost_per_task": 6.952,
-          "tok_per_sec": 83.35
+          "intelligence": 44,
+          "cost_per_task": 6.95,
+          "tok_per_sec": 89
         }
       ]
     },
@@ -5194,33 +5229,33 @@
       "variants": [
         {
           "variant": "low",
-          "intelligence": 18.6,
+          "intelligence": 19,
           "cost_per_task": 0.0438,
-          "tok_per_sec": 160.6
+          "tok_per_sec": 143
         },
         {
           "variant": "medium",
-          "intelligence": 24.6,
+          "intelligence": 25,
           "cost_per_task": 0.0918,
-          "tok_per_sec": 162.32
+          "tok_per_sec": 144
         },
         {
           "variant": "high",
           "intelligence": 30,
-          "cost_per_task": 0.1586,
-          "tok_per_sec": 178.38
+          "cost_per_task": 0.16,
+          "tok_per_sec": 159
         },
         {
           "variant": "xhigh",
-          "intelligence": 34.6,
-          "cost_per_task": 0.2484,
-          "tok_per_sec": 180.54
+          "intelligence": 35,
+          "cost_per_task": 0.25,
+          "tok_per_sec": 180
         },
         {
           "variant": "max",
-          "intelligence": 36.5,
-          "cost_per_task": 0.411,
-          "tok_per_sec": 236.41
+          "intelligence": 37,
+          "cost_per_task": 0.41,
+          "tok_per_sec": 231
         }
       ]
     },
@@ -5230,15 +5265,15 @@
       "variants": [
         {
           "variant": "xhigh",
-          "intelligence": 34.2,
-          "cost_per_task": 0.1162,
-          "tok_per_sec": 467.36
+          "intelligence": 34,
+          "cost_per_task": 0.12,
+          "tok_per_sec": 448
         },
         {
           "variant": "max",
-          "intelligence": 36.1,
-          "cost_per_task": 0.1359,
-          "tok_per_sec": 518.58
+          "intelligence": 36,
+          "cost_per_task": 0.14,
+          "tok_per_sec": 464
         }
       ]
     },
@@ -5248,21 +5283,21 @@
       "variants": [
         {
           "variant": "low",
-          "intelligence": 31.1,
-          "cost_per_task": 2.9222,
-          "tok_per_sec": 72.55
+          "intelligence": 31,
+          "cost_per_task": 2.92,
+          "tok_per_sec": 75
         },
         {
           "variant": "high",
-          "intelligence": 35.2,
-          "cost_per_task": 6.1836,
-          "tok_per_sec": 84.99
+          "intelligence": 35,
+          "cost_per_task": 6.18,
+          "tok_per_sec": 84
         },
         {
           "variant": "xhigh",
-          "intelligence": 35.4,
-          "cost_per_task": 7.7715,
-          "tok_per_sec": 84.92
+          "intelligence": 35,
+          "cost_per_task": 7.77,
+          "tok_per_sec": 78
         }
       ]
     },
@@ -5272,21 +5307,21 @@
       "variants": [
         {
           "variant": "non-reasoning",
-          "intelligence": 18.5,
-          "cost_per_task": 0.4254,
-          "tok_per_sec": 188.19
+          "intelligence": 19,
+          "cost_per_task": 0.43,
+          "tok_per_sec": 140
         },
         {
           "variant": "high",
-          "intelligence": 28.7,
-          "cost_per_task": 0.4562,
-          "tok_per_sec": 179.49
+          "intelligence": 29,
+          "cost_per_task": 0.46,
+          "tok_per_sec": 151
         },
         {
           "variant": "max",
-          "intelligence": 32.4,
-          "cost_per_task": 0.6021,
-          "tok_per_sec": 179.05
+          "intelligence": 32,
+          "cost_per_task": 0.6,
+          "tok_per_sec": 148
         }
       ]
     },
@@ -5296,15 +5331,15 @@
       "variants": [
         {
           "variant": "low",
-          "intelligence": 23.1,
-          "cost_per_task": 1.5749,
-          "tok_per_sec": 85.35
+          "intelligence": 23,
+          "cost_per_task": 1.57,
+          "tok_per_sec": 89
         },
         {
           "variant": "max",
-          "intelligence": 31.6,
-          "cost_per_task": 5.0093,
-          "tok_per_sec": 86.73
+          "intelligence": 32,
+          "cost_per_task": 5.01,
+          "tok_per_sec": 89
         }
       ]
     },
@@ -5314,21 +5349,21 @@
       "variants": [
         {
           "variant": "low",
-          "intelligence": 22.5,
+          "intelligence": 22,
           "cost_per_task": null,
-          "tok_per_sec": 117.19
+          "tok_per_sec": 113
         },
         {
           "variant": "medium",
-          "intelligence": 30.1,
-          "cost_per_task": 2.6064,
-          "tok_per_sec": 110.78
+          "intelligence": 30,
+          "cost_per_task": 2.61,
+          "tok_per_sec": 117
         },
         {
           "variant": "high",
-          "intelligence": 30.7,
-          "cost_per_task": 3.0217,
-          "tok_per_sec": 106.89
+          "intelligence": 31,
+          "cost_per_task": 3.02,
+          "tok_per_sec": 117
         }
       ]
     },
@@ -5338,39 +5373,39 @@
       "variants": [
         {
           "variant": "non-reasoning",
-          "intelligence": 9.4,
+          "intelligence": 9,
           "cost_per_task": 0.0714,
-          "tok_per_sec": 146.12
+          "tok_per_sec": 134
         },
         {
           "variant": "low",
-          "intelligence": 9.7,
+          "intelligence": 10,
           "cost_per_task": 0.0051,
-          "tok_per_sec": 146.91
+          "tok_per_sec": 145
         },
         {
           "variant": "medium",
-          "intelligence": 18.5,
+          "intelligence": 18,
           "cost_per_task": 0.0422,
-          "tok_per_sec": 142.56
+          "tok_per_sec": 144
         },
         {
           "variant": "high",
-          "intelligence": 21.5,
+          "intelligence": 21,
           "cost_per_task": 0.0729,
-          "tok_per_sec": 149.13
+          "tok_per_sec": 143
         },
         {
           "variant": "xhigh",
-          "intelligence": 23.5,
-          "cost_per_task": 0.1041,
-          "tok_per_sec": 150.78
+          "intelligence": 23,
+          "cost_per_task": 0.1,
+          "tok_per_sec": 139
         },
         {
           "variant": "max",
-          "intelligence": 27.9,
-          "cost_per_task": 0.152,
-          "tok_per_sec": 163.72
+          "intelligence": 28,
+          "cost_per_task": 0.15,
+          "tok_per_sec": 141
         }
       ]
     },
@@ -5380,15 +5415,15 @@
       "variants": [
         {
           "variant": "medium",
-          "intelligence": 23.1,
-          "cost_per_task": 1.4121,
-          "tok_per_sec": 102.23
+          "intelligence": 23,
+          "cost_per_task": 1.41,
+          "tok_per_sec": 90
         },
         {
           "variant": "high",
-          "intelligence": 26.1,
-          "cost_per_task": 2.0617,
-          "tok_per_sec": 90.72
+          "intelligence": 26,
+          "cost_per_task": 2.06,
+          "tok_per_sec": 91
         }
       ]
     },
@@ -5398,21 +5433,21 @@
       "variants": [
         {
           "variant": "non-reasoning",
-          "intelligence": 12.6,
-          "cost_per_task": 0.977,
-          "tok_per_sec": 85.42
+          "intelligence": 13,
+          "cost_per_task": 0.98,
+          "tok_per_sec": 61
         },
         {
           "variant": "high",
-          "intelligence": 20.8,
-          "cost_per_task": 0.8485,
-          "tok_per_sec": 79.5
+          "intelligence": 21,
+          "cost_per_task": 0.85,
+          "tok_per_sec": 61
         },
         {
           "variant": "max",
-          "intelligence": 23.1,
-          "cost_per_task": 1.7691,
-          "tok_per_sec": 78.06
+          "intelligence": 23,
+          "cost_per_task": 1.77,
+          "tok_per_sec": 64
         }
       ]
     },
@@ -5423,26 +5458,26 @@
         {
           "variant": "non-reasoning",
           "intelligence": 10,
-          "cost_per_task": 4.6287,
-          "tok_per_sec": 65.15
+          "cost_per_task": 4.63,
+          "tok_per_sec": 55
         },
         {
           "variant": "low",
-          "intelligence": 15.7,
-          "cost_per_task": 1.9059,
-          "tok_per_sec": 64.2
+          "intelligence": 16,
+          "cost_per_task": 1.91,
+          "tok_per_sec": 60
         },
         {
           "variant": "medium",
-          "intelligence": 17.5,
-          "cost_per_task": 2.5081,
-          "tok_per_sec": 68.49
+          "intelligence": 18,
+          "cost_per_task": 2.51,
+          "tok_per_sec": 62
         },
         {
           "variant": "xhigh",
-          "intelligence": 20.1,
-          "cost_per_task": 3.5323,
-          "tok_per_sec": 64.44
+          "intelligence": 20,
+          "cost_per_task": 3.53,
+          "tok_per_sec": 60
         }
       ]
     },
@@ -5453,14 +5488,14 @@
         {
           "variant": "high",
           "intelligence": 11,
-          "cost_per_task": 0.617,
-          "tok_per_sec": 154.21
+          "cost_per_task": 0.62,
+          "tok_per_sec": 153
         },
         {
           "variant": "xhigh",
-          "intelligence": 12.5,
-          "cost_per_task": 1.352,
-          "tok_per_sec": 167.94
+          "intelligence": 13,
+          "cost_per_task": 1.35,
+          "tok_per_sec": 168
         }
       ]
     }
