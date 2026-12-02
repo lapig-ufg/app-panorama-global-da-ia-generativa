@@ -1,0 +1,258 @@
+{
+  "_leia": "Cadastro do radar. 'openrouter' = autor no id do OpenRouter; 'hf' = organizações no Hugging Face consultadas todo dia; 'apelidos' = outras grafias. Empresas cadastradas automaticamente entram aqui com origem 'auto' e a fonte de cada dado.",
+  "empresas": {
+    "OpenAI": {
+      "openrouter": [
+        "openai"
+      ],
+      "hf": [
+        "openai"
+      ]
+    },
+    "Anthropic": {
+      "openrouter": [
+        "anthropic"
+      ]
+    },
+    "Google": {
+      "openrouter": [
+        "google"
+      ],
+      "hf": [
+        "google"
+      ]
+    },
+    "Meta": {
+      "openrouter": [
+        "meta",
+        "meta-llama"
+      ],
+      "hf": [
+        "meta-llama",
+        "facebook"
+      ]
+    },
+    "Microsoft": {
+      "openrouter": [
+        "microsoft"
+      ],
+      "hf": [
+        "microsoft"
+      ]
+    },
+    "NVIDIA": {
+      "openrouter": [
+        "nvidia"
+      ],
+      "hf": [
+        "nvidia"
+      ]
+    },
+    "IBM": {
+      "openrouter": [
+        "ibm-granite"
+      ],
+      "hf": [
+        "ibm-granite"
+      ]
+    },
+    "xAI": {
+      "openrouter": [
+        "x-ai"
+      ],
+      "hf": [
+        "xai-org"
+      ],
+      "apelidos": [
+        "SpaceXSI"
+      ]
+    },
+    "Alibaba": {
+      "openrouter": [
+        "qwen"
+      ],
+      "hf": [
+        "Qwen"
+      ]
+    },
+    "DeepSeek": {
+      "openrouter": [
+        "deepseek"
+      ],
+      "hf": [
+        "deepseek-ai"
+      ]
+    },
+    "Moonshot AI": {
+      "openrouter": [
+        "moonshotai"
+      ],
+      "hf": [
+        "moonshotai"
+      ],
+      "apelidos": [
+        "MoonshotAI"
+      ]
+    },
+    "Zhipu AI": {
+      "openrouter": [
+        "z-ai"
+      ],
+      "hf": [
+        "zai-org"
+      ],
+      "apelidos": [
+        "Z.ai"
+      ]
+    },
+    "MiniMax": {
+      "openrouter": [
+        "minimax"
+      ],
+      "hf": [
+        "MiniMaxAI"
+      ]
+    },
+    "Xiaomi": {
+      "openrouter": [
+        "xiaomi"
+      ],
+      "hf": [
+        "XiaomiMiMo"
+      ]
+    },
+    "Mistral": {
+      "openrouter": [
+        "mistralai"
+      ],
+      "hf": [
+        "mistralai"
+      ]
+    },
+    "Baidu": {
+      "openrouter": [
+        "baidu"
+      ],
+      "hf": [
+        "baidu"
+      ]
+    },
+    "Sakana AI": {
+      "openrouter": [
+        "sakana"
+      ],
+      "hf": [
+        "SakanaAI"
+      ],
+      "apelidos": [
+        "Sakana"
+      ]
+    },
+    "Amazon": {
+      "openrouter": [
+        "amazon"
+      ],
+      "hf": [
+        "amazon",
+        "Amazon-FMR"
+      ]
+    },
+    "Tencent": {
+      "openrouter": [
+        "tencent"
+      ],
+      "hf": [
+        "tencent"
+      ]
+    },
+    "ByteDance Seed": {
+      "openrouter": [
+        "bytedance-seed",
+        "bytedance"
+      ],
+      "hf": [
+        "ByteDance-Seed"
+      ],
+      "apelidos": [
+        "ByteDance"
+      ]
+    },
+    "StepFun": {
+      "openrouter": [
+        "stepfun"
+      ],
+      "hf": [
+        "stepfun-ai"
+      ]
+    },
+    "InclusionAI": {
+      "openrouter": [
+        "inclusionai"
+      ],
+      "hf": [
+        "inclusionAI"
+      ],
+      "apelidos": [
+        "Ant Group",
+        "Ant Ling"
+      ]
+    },
+    "Cohere": {
+      "openrouter": [
+        "cohere"
+      ],
+      "hf": [
+        "CohereLabs"
+      ]
+    },
+    "Korea Telecom": {
+      "openrouter": [
+        "kt"
+      ],
+      "apelidos": [
+        "KT"
+      ]
+    },
+    "Liquid AI": {
+      "openrouter": [
+        "liquid"
+      ],
+      "apelidos": [
+        "LiquidAI"
+      ]
+    },
+    "Thinking Machines": {
+      "openrouter": [
+        "thinkingmachines"
+      ]
+    },
+    "Motif Technologies": {
+      "openrouter": [
+        "motif-technologies"
+      ]
+    },
+    "MBZUAI Institute of Foundation Models": {
+      "apelidos": [
+        "Institute of Foundation Models",
+        "MBZUAI",
+        "MBZUAI IFM"
+      ]
+    }
+  },
+  "ignorar_autores": [
+    "openrouter",
+    "thedrummer",
+    "anthracite-org",
+    "sao10k",
+    "mancer",
+    "undi95",
+    "gryphe",
+    "cognitivecomputations",
+    "unbiased",
+    "fireworks",
+    "inference-net",
+    "nousresearch",
+    "tngtech",
+    "aion-labs"
+  ]
+}

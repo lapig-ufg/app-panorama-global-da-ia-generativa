@@ -122,6 +122,12 @@
     border-radius:100px; letter-spacing:.08em; text-transform:uppercase;
   }
   .badge-new { background:var(--warn-soft); color:var(--warn); border:1px solid rgba(180,83,9,.35); }
+  .badge-radar, .badge-radar-dest, .badge-radar-marco { border:1px solid rgba(0,0,0,.15); }
+  .badge-radar-marco { background:#fde7e7; color:#9b1c1c; border-color:rgba(155,28,28,.35); }
+  .badge-radar-dest { background:#e7effd; color:#1d4ed8; border-color:rgba(29,78,216,.3); }
+  details.radar { font-size:12.5px; line-height:1.5; color:var(--ink-light); margin:0 0 12px; }
+  details.radar summary { cursor:pointer; }
+  details.radar p { margin:4px 0 0; white-space:pre-wrap; word-break:break-word; }
 
   .mod { font-size:16px; font-weight:700; line-height:1.25; letter-spacing:-.01em; margin:2px 0 8px; color:var(--ink); }
   .impacto { font-size:13.5px; line-height:1.55; color:var(--ink-light); margin:0 0 12px; }
@@ -268,6 +274,10 @@
   var SHEET_ID = (typeof CONFIG !== "undefined" && CONFIG.SHEET_ID) ? CONFIG.SHEET_ID : "";
   var KNOWN = {};
   try { Object.keys(COMPANY_COLORS).forEach(function (k) { KNOWN[k.trim().toUpperCase()] = true; }); } catch (e) {}
+  // Empresas sem trilha própria, mas com cor (inclui as que o radar cadastrou no data.js).
+  try { Object.keys(BENCH_ONLY_COLORS).forEach(function (k) { KNOWN[k.trim().toUpperCase()] = true; }); } catch (e) {}
+  var TEM_LOGO = {};
+  try { Object.keys(LOGO_MAP).forEach(function (k) { TEM_LOGO[k.trim().toUpperCase()] = true; }); } catch (e) {}
 
   var listEl = document.getElementById("list");
   var statusEl = document.getElementById("status");
@@ -319,7 +329,8 @@
     for (var i = 0; i < raw.length; i++) {
       var it = raw[i];
       if (!it || !it.data || !it.empresa || !it.modelo) continue;
-      items.push({ date: it.data, emp: it.empresa, mod: it.modelo, impacto: it.impacto || "", ref: it.referencia || "" });
+      items.push({ date: it.data, emp: it.empresa, mod: it.modelo, impacto: it.impacto || "", ref: it.referencia || "",
+                   origem: it.origem || "", radar: it.radar || "" });
     }
 
     if (!items.length) {
@@ -349,13 +360,26 @@
         '<div class="mod">' + esc(it.mod) + '</div>' +
         (it.impacto ? '<p class="impacto">' + esc(it.impacto) + "</p>" : "") +
         (it.ref ? '<div class="ref"><a href="' + esc(it.ref) + '" target="_blank" rel="noopener">fonte ↗</a></div>' : "") +
-        (nova ? '<p class="impacto" style="color:#f59e0b">⚠ Aplique o snippet em <b>data.js</b> (logo/cor/grupo) e suba o <b>?v=</b> antes de aprovar, senão a pílula sai sem logo.</p>' : "") +
+        radarHtml(it) +
+        (nova && !TEM_LOGO[it.emp.trim().toUpperCase()] ? '<p class="impacto" style="color:var(--warn)">Empresa sem logo no site: a pílula sai com a inicial. O radar cadastra cor, logo e país sozinho quando acha um logo vetorial.</p>' : "") +
         '<div class="actions">' +
           '<button class="btn-ok">✓ Marco</button>' +
           '<button class="btn-sec" title="Publica só na régua ampliada (status secundario)">≡ Ampliada</button>' +
           '<button class="btn-no">✕ Rejeitar</button>' +
         "</div>" +
       "</div>";
+  }
+
+  // Sugestão do radar (coluna `radar` de Pendentes): nível em destaque, o resto recolhido.
+  function radarHtml(it) {
+    if (!it.radar) return "";
+    var linhas = String(it.radar).replace(/^'/, "").split("\n");
+    var nivel = (linhas[0].split(" · ")[0] || "").trim();
+    var cls = /MARCO/.test(nivel) ? "badge-radar-marco" : /DESTAQUE/.test(nivel) ? "badge-radar-dest" : "badge-radar";
+    var motivos = linhas[0].slice(nivel.length).replace(/^\s*·\s*/, "");
+    return '<details class="radar"><summary><span class="badge ' + cls + '">radar: ' + esc(nivel.toLowerCase()) + '</span> ' +
+      esc(motivos) + '</summary>' +
+      linhas.slice(1).map(function (l) { return '<p>' + esc(l) + '</p>'; }).join("") + '</details>';
   }
 
   // ── ação aprovar/rejeitar → POST text/plain (sem preflight CORS) ──

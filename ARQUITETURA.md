@@ -2,7 +2,7 @@
 
 Documento de arquitetura e operação do sistema completo: o site, a planilha (banco de
 dados), a automação semanal de pesquisa, o Apps Script e a PWA de curadoria.
-Última atualização: **05/ago/2026**.
+Última atualização: **02/dez/2026** (radar de lançamentos, seção 16).
 
 > Este documento é sobre o **sistema de lançamentos** (timeline + curadoria). O
 > subsistema de **benchmarks** (cron da Artificial Analysis → `benchmarks.json` → página
@@ -373,14 +373,16 @@ título "Panorama LLMs"). Gerenciado por **clasp** a partir de `automation/apps-
 | Função | Papel |
 |---|---|
 | `doGet(e)` | Roteador de leitura. `?action=listar` → `{candidatos:[…]}`; `?action=ping` → latência/estado. Devolve **JSON puro** via `_json` (lido pela PWA via `fetch` CORS). |
-| `doPost(e)` | Roteador de escrita. `action`=`aprovar`/`rejeitar` → admin (PWA); `rodar` → dispara a workflow; senão → ingestão (Actions). |
+| `doPost(e)` | Roteador de escrita. `action`=`aprovar`/`rejeitar` → admin (PWA); `rodar` → dispara a workflow; `radar` → radar de lançamentos; `migrar_base` → ajustes únicos da base; sem `action` → ingestão (agente manual). Ação desconhecida devolve erro. Toda escrita passa pela trava única `_comTrava_` (LockService), inclusive o `onEdit`. |
 | `_listarData_` | Devolve os `Pendentes` (`status=pendente`) como `{candidatos:[…]}`. Lê a aba de uma vez (batch) e pula linhas vazias (checkboxes sem dados). |
 | `_pingData_` | Devolve `{ok, serverTime, pendentesRows, execMs, ghToken}` — diagnóstico de latência do web app (botão ⏱ da PWA). |
 | `_handleIngestao_` | Recebe `rows[]` do `publish.mjs`, grava em `Pendentes` (dedup), manda e-mail. |
 | `_handleAdmin_` | Aprovar/rejeitar uma linha (casa pela chave `data\|empresa\|modelo`). Lê a aba de uma vez (batch), tem **idempotência** (se já em `Lancamentos`, só remove) e `SpreadsheetApp.flush()`. `nivel:'secundario'` no corpo publica com `status=secundario` em vez de `publicado`. |
 | `_rodarWorkflow_` | Dispara `auto-update.yml` via API do GitHub (POST `/actions/workflows/.../dispatch`). Requer `GH_TOKEN` em Script Properties. |
 | `onEdit(e)` | Checkbox `Aprovar?` → promove a linha. |
-| `_promoverLinha_` | Helper: copia p/ `Lancamentos` como `publicado`. |
+| `_promoverLinha_` | Helper: copia p/ `Lancamentos` como `publicado`. Converte `tipo`/`timestamp` antigos em `categoria`/`data_criacao`. |
+| `_handleRadar_` | Ação `radar`: insere, atualiza e anota linhas de `Pendentes` pelo `radar_id`, com um recibo por linha. Valida cada campo e grava texto literal (`_lit_`). A op `publicar` (secundario direto) só vale com a Script Property `RADAR_PUBLICAR=true`. |
+| `_migrarBase_` | Ação `migrar_base` (dez/2026, uma vez só): operações fixas no código, ensaio por padrão, backup das três abas antes de gravar. |
 | `setup()` | **Rodar 1x:** cria a aba `Pendentes`+checkbox e o gatilho instalável `onEdit`. |
 
 Detalhes importantes:
@@ -684,3 +686,25 @@ popover de explicação avisa.
 `CONFIG.MAX_LANES_AMPLIADA` (48, contra 24 do padrão) existe pelo mesmo motivo: no teto
 antigo, um punhado de pílulas não achava lane e era empilhado em cima do eixo — sobreposição
 silenciosa.
+
+---
+
+## 16. Radar de lançamentos (desde dez/2026)
+
+O radar (`automation/radar/`, detalhes no `LEIA-ME.md` de lá) substitui a busca manual como
+fonte principal da fila. A cada 3 horas, o workflow `radar.yml` cruza OpenRouter, Artificial
+Analysis, Hugging Face, Hacker News e a própria planilha, sem agente. A IA (Claude Haiku, sem
+ferramentas, no máximo 8 chamadas por rodada) só lê o material que o código baixou, para escrever a
+ficha de um lançamento forte ou triar postagens novas do HN.
+
+- Marco sugerido e destaque entram em `Pendentes` com `origem=radar`, o `radar_id` e a coluna
+  `radar` (nível, motivos, sinais e ficha). A PWA mostra essa sugestão no card. **Marco continua
+  sendo decisão humana**, e por enquanto também o `secundario`: a publicação direta existe, mas
+  está desligada (`RADAR_PUBLICAR`).
+- Empresa nova com linha na fila ganha cor, logo vetorial, país e apelidos no bloco
+  `// <radar-empresas>` do fim de `assets/data.js`, regenerado e commitado pelo workflow. O
+  Observatório lê o mesmo `data.js`, então recebe a empresa sem mudar código.
+- O estado entre rodadas fica em `automation/radar/estado.json`, também commitado pelo workflow.
+- Só escreve com a variável `RADAR_ESCREVER=true` no repositório; sem ela, é ensaio (relatório no
+  resumo e no artefato do run).
+- O agente semanal antigo (`auto-update.yml`) continua disponível pelo botão da PWA.

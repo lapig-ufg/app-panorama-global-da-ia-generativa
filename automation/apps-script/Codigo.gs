@@ -11,6 +11,12 @@
  *     entra em Lancamentos mas o site só a desenha no modo "régua ampliada". Serve para o
  *     lançamento real que não é marco (point-release, variante, ferramenta menor).
  *  3) onEdit(e): marcar "Aprovar?" numa linha de "Pendentes" também promove p/ "Lancamentos".
+ *  4) doPost(e) action:'radar' (automation/radar, a cada 3 h): insere, atualiza e anota
+ *     linhas de "Pendentes" com id próprio (radar_id) e devolve um recibo por linha.
+ *  5) doPost(e) action:'migrar_base': ajustes únicos e fixos da base (dez/2026), com backup.
+ *
+ * Toda escrita passa pela mesma trava (LockService): PWA, radar, onEdit e ingestão não
+ * se atropelam (a remoção por posição de linha exige isso).
  *
  * SETUP (uma vez, nesta ordem):
  *  - Project Settings → Script Properties → adicionar a propriedade "SECRET" com um token
@@ -30,7 +36,7 @@ var COL_APROVAR = 'Aprovar?';
 // chamadas repetidas (PWA recarrega, reconciliação pós-POST, gviz-concorrente).
 // TTL curto DE PROPÓSITO: qualquer edição manual na planilha só aparece no
 // `listar` no máximo em LISTAR_TTL_S_S. TODA escrita por script invalida na hora.
-var CACHE_LISTAR = 'panorama-llms-listar-v1';
+var CACHE_LISTAR = 'panorama-llms-listar-v2'; // v2: listar traz origem/radar/radar_id
 var LISTAR_TTL_S = 300;
 
 function _invalidarListar_() {
@@ -78,16 +84,33 @@ function setup() {
 function doPost(e) {
   try {
     var body = JSON.parse(e.postData.contents);
-    if (body && (body.action === 'aprovar' || body.action === 'rejeitar')) {
-      return _handleAdmin_(body, body.action);
-    }
-    if (body && body.action === 'rodar') {
-      return _rodarWorkflow_(body);
-    }
-    return _handleIngestao_(body);
+    if (!body || typeof body !== 'object') return _json({ ok: false, error: 'corpo invalido' });
+    var a = body.action;
+    if (a === 'aprovar' || a === 'rejeitar') return _comTrava_(function () { return _handleAdmin_(body, a); });
+    if (a === 'rodar') return _rodarWorkflow_(body);
+    if (a === 'radar') return _comTrava_(function () { return _handleRadar_(body); });
+    if (a === 'migrar_base') return _comTrava_(function () { return _migrarBase_(body); });
+    // Sem action: ingestão legada (automation/publish.mjs do agente manual).
+    if (a === undefined || a === null || a === '') return _comTrava_(function () { return _handleIngestao_(body); });
+    return _json({ ok: false, error: 'acao desconhecida: ' + String(a).slice(0, 40) });
   } catch (err) {
     return _json({ ok: false, error: String(err) });
   }
+}
+
+// ── trava única de escrita ──
+// Duas escritas ao mesmo tempo (PWA aprovando enquanto o radar insere) podiam apagar a
+// linha errada: _handleAdmin_ acha a linha e depois apaga pela POSIÇÃO.
+function _comTrava_(fn) {
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(30000)) return _json({ ok: false, error: 'planilha ocupada; tente de novo em instantes' });
+  try { return fn(); } finally { lock.releaseLock(); }
+}
+
+// Texto que começa com = + - @ vira fórmula no Sheets. Tudo o que vem de fora entra literal.
+function _lit_(v) {
+  var s = String(v == null ? '' : v);
+  return /^[=+\-@]/.test(s) ? "'" + s : s;
 }
 
 // ── limpeza (rodar 1x, opcional): remove as linhas-fantasma de "Pendentes" ──
@@ -163,7 +186,8 @@ function _listarCompute_() {
   if (!pend) return { candidatos: [] };
   var h = _headers(pend);
   var iD = _col(h, 'data'), iE = _col(h, 'empresa'), iM = _col(h, 'modelo'),
-      iImp = _col(h, 'impacto'), iRef = _col(h, 'referencia'), iSt = _col(h, 'status');
+      iImp = _col(h, 'impacto'), iRef = _col(h, 'referencia'), iSt = _col(h, 'status'),
+      iOri = _col(h, 'origem'), iRad = _col(h, 'radar'), iRid = _col(h, 'radar_id'), iCat = _col(h, 'categoria');
   if (iD < 0 || iE < 0 || iM < 0) return { candidatos: [] };
   var last = pend.getLastRow(), out = [];
   if (last >= 2) {
@@ -179,7 +203,11 @@ function _listarCompute_() {
       out.push({
         data: dataV, empresa: empV, modelo: modV,
         impacto: iImp >= 0 ? String(v[iImp] || '') : '',
-        referencia: iRef >= 0 ? String(v[iRef] || '') : ''
+        referencia: iRef >= 0 ? String(v[iRef] || '') : '',
+        categoria: iCat >= 0 ? String(v[iCat] || '') : '',
+        origem: iOri >= 0 ? String(v[iOri] || '') : '',
+        radar: iRad >= 0 ? String(v[iRad] || '') : '',
+        radar_id: iRid >= 0 ? String(v[iRid] || '') : ''
       });
     }
   }
@@ -217,10 +245,10 @@ function _handleIngestao_(body) {
     if (existing[key]) { skipped++; return; }
     existing[key] = true;
     var obj = {
-      data: r.data, empresa: r.empresa, modelo: r.modelo, impacto: r.impacto,
-      referencia: r.referencia, status: 'pendente', tipo: r.tipo || 'modelo',
+      data: r.data, empresa: _lit_(r.empresa), modelo: _lit_(r.modelo), impacto: _lit_(r.impacto),
+      referencia: r.referencia, status: 'pendente', categoria: r.categoria || r.tipo || 'modelo',
       dias: '', origem: r.origem || 'auto',
-      timestamp: new Date(), data_atualizacao: new Date(),
+      data_criacao: new Date(), data_atualizacao: new Date(),
       grupo: r.grupo || '', pais: r.pais || ''
     };
     pend.appendRow(_rowFromObj(headers, obj));
@@ -332,16 +360,38 @@ function onEdit(e) {
 
   var checked = e.range.getValue() === true || String(e.value).toUpperCase() === 'TRUE';
   if (!checked) return;
-  var row = e.range.getRow();
-  if (row === 1) return;
+  if (e.range.getRow() === 1) return;
+  var iD = _col(headers, 'data'), iE = _col(headers, 'empresa'), iM = _col(headers, 'modelo'), iStatus = _col(headers, 'status');
 
-  _promoverLinha_(e.source, sh, headers, row);
-
-  // Marca a linha como publicada p/ sair da fila da PWA (sem apagar, deixa rastro na planilha).
-  var iStatus = _col(headers, 'status');
-  if (iStatus >= 0) sh.getRange(row, iStatus + 1).setValue('publicado');
-  sh.getRange(row, aprovarCol).setNote('Aprovado e publicado em ' + new Date());
-  _invalidarListar_(); // a linha mudou de status: não pode aparecer como pendente no cache
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(20000)) {
+    // Não mexe em nada pela posição (a fila pode ter mudado): a marcação fica, e a próxima
+    // edição sob a trava promove toda linha marcada.
+    console.log('[onEdit] trava ocupada; a linha marcada sera promovida na proxima edicao');
+    return;
+  }
+  try {
+    // A posição da linha não é confiável (a PWA pode ter apagado uma linha acima antes ou
+    // durante a espera da trava). A identidade é o próprio checkbox: sob a trava, promove
+    // toda linha pendente que esteja MARCADA agora. Nenhuma linha desmarcada é tocada.
+    var vals = sh.getRange(2, 1, Math.max(sh.getLastRow() - 1, 1), sh.getLastColumn()).getValues();
+    var noLanc = _existingKeys(e.source, [TAB_LANC]);
+    for (var r = 0; r < vals.length; r++) {
+      if (vals[r][aprovarCol - 1] !== true) continue;
+      var st = iStatus >= 0 ? String(vals[r][iStatus]).trim().toLowerCase() : 'pendente';
+      if (st && st !== 'pendente') continue;
+      var row = r + 2;
+      var chave = _chave_(vals[r][iD], vals[r][iE], vals[r][iM]);
+      // Idempotência: se a linha já está em Lancamentos (tentativa anterior), só marca.
+      if (!noLanc[chave]) { _promoverLinha_(e.source, sh, headers, row); noLanc[chave] = true; }
+      // Marca a linha como publicada p/ sair da fila da PWA (sem apagar, deixa rastro na planilha).
+      if (iStatus >= 0) sh.getRange(row, iStatus + 1).setValue('publicado');
+      sh.getRange(row, aprovarCol).setNote('Aprovado e publicado em ' + new Date());
+    }
+    _invalidarListar_(); // a linha mudou de status: não pode aparecer como pendente no cache
+  } finally {
+    lock.releaseLock();
+  }
 }
 
 // ── helper compartilhado: copia a linha de Pendentes p/ Lancamentos ──
@@ -356,8 +406,328 @@ function _promoverLinha_(ss, pend, pendHeaders, rowIndex, status) {
   var obj = {};
   pendHeaders.forEach(function (h, i) { obj[h] = vals[i]; });
   obj.status = (status === 'secundario') ? 'secundario' : 'publicado';
+  // Linhas gravadas antes da correção da ingestão traziam tipo/timestamp: vira categoria/data_criacao.
+  if (!obj.categoria) obj.categoria = obj.tipo || 'modelo';
+  if (!obj.data_criacao) obj.data_criacao = obj.timestamp || new Date();
   obj.data_atualizacao = new Date();
   lanc.appendRow(_rowFromObj(lancHeaders, obj));
+}
+
+// ───────────────────── radar (automation/radar, a cada 3 h) ─────────────────────
+// Corpo: { action:'radar', versao:1, token, dry_run?, linhas:[{ op, radar_id, data, empresa,
+// modelo, impacto?, referencia?, categoria?, origem?, grupo?, pais?, radar }] }
+//   op 'inserir'   → nova linha em Pendentes (status pendente). Recusa chave já existente.
+//   op 'atualizar' → linha do radar ainda pendente (por radar_id): troca a coluna radar e só
+//                    preenche impacto/referencia se estiverem vazios (não pisa na edição do curador).
+//   op 'anotar'    → pendente de outra origem (por data|empresa|modelo): grava só a coluna radar.
+//   op 'publicar'  → secundario direto em Lancamentos. DESLIGADO: só vale com a Script
+//                    Property RADAR_PUBLICAR = "true".
+// Devolve um recibo por linha: inserido | atualizado | anotado | publicado | duplicado |
+// ausente | recusado (com motivo). O radar só marca como feito o que tem recibo.
+var RADAR_COLS = ['radar_id', 'radar'];
+var RADAR_MAX_LINHAS = 200;
+
+function _handleRadar_(body) {
+  var t0 = Date.now();
+  if (body.token !== getSecret_()) return _json({ ok: false, error: 'token invalido' });
+  if (body.versao !== 1) return _json({ ok: false, error: 'versao do radar nao suportada: ' + body.versao });
+  var linhas = body.linhas;
+  if (!(linhas instanceof Array) || linhas.length > RADAR_MAX_LINHAS) return _json({ ok: false, error: 'linhas invalidas (lista de ate ' + RADAR_MAX_LINHAS + ')' });
+  var dry = body.dry_run === true;
+
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var pend = ss.getSheetByName(TAB_PEND), lanc = ss.getSheetByName(TAB_LANC);
+  if (!pend || !lanc) return _json({ ok: false, error: 'abas Pendentes/Lancamentos nao encontradas' });
+  if (!dry) { _ensureExtraCols_(ss); _ensureCols_(pend, RADAR_COLS); }
+
+  var h = _headers(pend);
+  var iD = _col(h, 'data'), iE = _col(h, 'empresa'), iM = _col(h, 'modelo'), iSt = _col(h, 'status'),
+      iImp = _col(h, 'impacto'), iRef = _col(h, 'referencia'), iRad = _col(h, 'radar'), iRid = _col(h, 'radar_id');
+  var last = pend.getLastRow();
+  var rows = last >= 2 ? pend.getRange(2, 1, last - 1, pend.getLastColumn()).getValues() : [];
+  var porId = {}, porChave = {};
+  rows.forEach(function (v, r) {
+    var st = iSt >= 0 ? String(v[iSt]).trim().toLowerCase() : 'pendente';
+    if (st && st !== 'pendente') return;
+    var rid = iRid >= 0 ? String(v[iRid] || '') : '';
+    if (rid) porId[rid] = r + 2;
+    porChave[_chave_(v[iD], v[iE], v[iM])] = { linha: r + 2, rid: rid };
+  });
+  var existentes = _existingKeys(ss);
+  var publicarLigado = PropertiesService.getScriptProperties().getProperty('RADAR_PUBLICAR') === 'true';
+
+  var recibos = [], inseridos = [];
+  linhas.forEach(function (l) {
+    var rc = { radar_id: String(l && l.radar_id || ''), op: String(l && l.op || '') };
+    recibos.push(rc);
+    var erro = _validarLinhaRadar_(l);
+    if (erro) { rc.resultado = 'recusado'; rc.motivo = erro; return; }
+    var chave = _chave_(l.data, l.empresa, l.modelo);
+
+    if (l.op === 'inserir' || l.op === 'publicar') {
+      if (porId[l.radar_id] || existentes[chave]) { rc.resultado = 'duplicado'; return; }
+      var obj = {
+        data: l.data, empresa: _lit_(l.empresa), modelo: _lit_(l.modelo), impacto: _lit_(l.impacto || ''),
+        referencia: _lit_(l.referencia || ''), categoria: l.categoria === 'ferramenta' ? 'ferramenta' : 'modelo',
+        dias: '', origem: 'radar', data_criacao: new Date(), data_atualizacao: new Date(),
+        grupo: _lit_(l.grupo || ''), pais: _lit_(l.pais || ''), radar_id: l.radar_id, radar: _lit_(l.radar || '')
+      };
+      if (l.op === 'publicar') {
+        if (!publicarLigado) { rc.resultado = 'recusado'; rc.motivo = 'publicacao direta desligada (RADAR_PUBLICAR)'; return; }
+        if (!/^https:\/\//.test(l.referencia || '') || !l.impacto) { rc.resultado = 'recusado'; rc.motivo = 'publicar exige referencia https e impacto'; return; }
+        obj.status = 'secundario';
+        if (!dry) lanc.appendRow(_rowFromObj(_headers(lanc), obj));
+        rc.resultado = 'publicado';
+      } else {
+        obj.status = 'pendente';
+        if (!dry) pend.appendRow(_rowFromObj(_headers(pend), obj));
+        rc.resultado = 'inserido';
+      }
+      existentes[chave] = true;
+      porId[l.radar_id] = -1;
+      inseridos.push(l);
+      return;
+    }
+    if (l.op === 'atualizar') {
+      var n = porId[l.radar_id];
+      if (!n || n < 0) { rc.resultado = 'ausente'; return; }
+      if (!dry) {
+        pend.getRange(n, iRad + 1).setValue(_lit_(l.radar || ''));
+        if (iImp >= 0 && l.impacto && !String(pend.getRange(n, iImp + 1).getValue()).trim()) pend.getRange(n, iImp + 1).setValue(_lit_(l.impacto));
+        if (iRef >= 0 && l.referencia && !String(pend.getRange(n, iRef + 1).getValue()).trim()) pend.getRange(n, iRef + 1).setValue(_lit_(l.referencia));
+      }
+      rc.resultado = 'atualizado';
+      return;
+    }
+    if (l.op === 'anotar') {
+      var alvo = porChave[chave];
+      if (!alvo || alvo.rid) { rc.resultado = 'ausente'; return; }
+      if (!dry) pend.getRange(alvo.linha, iRad + 1).setValue(_lit_(l.radar || ''));
+      rc.resultado = 'anotado';
+      return;
+    }
+    rc.resultado = 'recusado'; rc.motivo = 'op desconhecida';
+  });
+
+  if (!dry) {
+    SpreadsheetApp.flush();
+    _invalidarListar_();
+    // O e-mail é aviso, não parte da escrita: se falhar, o recibo volta igual.
+    if (inseridos.length) { try { _emailRadar_(inseridos); } catch (err) { console.log('[radar] e-mail falhou: ' + err); } }
+  }
+  console.log('[radar] linhas=' + linhas.length + ' dry=' + dry + ' exec=' + (Date.now() - t0) + 'ms');
+  return _json({ ok: true, dry_run: dry, recibos: recibos });
+}
+
+function _validarLinhaRadar_(l) {
+  if (!l || typeof l !== 'object') return 'linha invalida';
+  if (['inserir', 'atualizar', 'anotar', 'publicar'].indexOf(l.op) < 0) return 'op invalida';
+  if (!/^rd-[0-9a-f]{10}$/.test(String(l.radar_id || ''))) return 'radar_id invalido';
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(l.data || ''))) return 'data invalida';
+  var curto = function (v, n) { return typeof v === 'string' && v.trim() && v.length <= n; };
+  if (!curto(l.empresa, 80) || !curto(l.modelo, 120)) return 'empresa/modelo invalidos';
+  if (l.referencia && !/^https?:\/\/[^\s]{4,500}$/.test(l.referencia)) return 'referencia invalida';
+  if (String(l.impacto || '').length > 1200 || String(l.radar || '').length > 3000) return 'texto longo demais';
+  return '';
+}
+
+function _chave_(data, empresa, modelo) {
+  return [_fmtDate(data), String(empresa || '').trim().toUpperCase(), String(modelo || '').trim().toUpperCase()].join('|');
+}
+
+function _ensureCols_(sh, cols) {
+  cols.forEach(function (c) {
+    if (_col(_headers(sh), c) === -1) sh.getRange(1, sh.getLastColumn() + 1).setValue(c).setFontWeight('bold');
+  });
+}
+
+function _emailRadar_(linhas) {
+  var itens = linhas.map(function (l) {
+    return '<li><b>' + _esc(l.empresa) + ' · ' + _esc(l.modelo) + '</b> (' + _esc(l.data) + ')<br><span style="white-space:pre-wrap;color:#444">' +
+      _esc(String(l.radar || '').split('\n')[0]) + '</span></li>';
+  }).join('');
+  MailApp.sendEmail({
+    to: EMAIL,
+    subject: '[Panorama IA] radar: ' + linhas.length + ' lançamento(s) em Pendentes',
+    htmlBody: '<p>O radar pôs na fila:</p><ul>' + itens + '</ul><p>Decida na PWA de curadoria (Marco, Ampliada ou Rejeitar).</p>'
+  });
+}
+
+// ───────────────── migrar_base: ajustes únicos da base (dez/2026) ─────────────────
+// Operações FIXAS no código (não é uma API genérica de edição). Cada uma acha a linha por
+// empresa+modelo (e pelo valor antigo) e exige exatamente o número esperado de linhas;
+// se alguma não bater, nada é gravado. Antes de gravar, copia Lancamentos, Pendentes e
+// Lancamentos_EN para abas *_backup_20261202. Roda uma vez só (Script Property
+// MIGRACAO_20261202). Corpo: { action:'migrar_base', token, dry_run }. dry_run é o padrão.
+var MIGRACAO_ID = 'MIGRACAO_20261202';
+
+function _opsMigracao_() {
+  var ref = function (empresa, modelo, antigo, novo) {
+    return { empresa: empresa, modelo: modelo, onde: { referencia: antigo }, mudar: { referencia: novo } };
+  };
+  return [
+    // Duplicata exata do marco zero: fica a primeira linha.
+    { empresa: 'OpenAI', modelo: 'ChatGPT (GPT-3.5)', esperadas: 2, removerExtras: true },
+    // Anúncio vira lançamento: o Sora ficou disponível ao público em 09/12/2024.
+    { empresa: 'OpenAI', modelo: 'Sora (Anúncio)', onde: { referencia: 'https://openai.com/index/sora/' },
+      mudar: { modelo: 'Sora', data: '2024-12-09', categoria: 'modelo', referencia: 'https://openai.com/index/sora-is-here/',
+               impacto: 'A OpenAI libera o Sora, seu modelo de geração de vídeo a partir de texto e imagem, para assinantes do ChatGPT Plus e Pro, em um aplicativo próprio (sora.com).' },
+      en: { impacto: 'OpenAI releases Sora, its text- and image-to-video model, to ChatGPT Plus and Pro subscribers in a standalone app (sora.com).' } },
+    { empresa: 'Xiaomi', modelo: 'MiMo-V2.5-Pro', onde: { status: 'Publicado' },
+      mudar: { status: 'publicado', referencia: 'https://mimo.xiaomi.com/mimo-v2-5-pro' } },
+    // Links quebrados (404) ou atrás de paywall, trocados por fontes conferidas (HTTP 200).
+    ref('Baidu', 'ERNIE Bot', 'https://www.reuters.com/technology/chinese-search-giant-baidu-introduces-ernie-bot-2023-03-16/',
+        'https://www.technologyreview.com/2023/03/16/1069919/baidu-ernie-bot-chatgpt-launch/'),
+    ref('Cursor', 'Composer 2.5', 'https://cursor.com/blog/2-5', 'https://cursor.com/blog/composer-2-5'),
+    ref('Google', 'Gemini 3.5 Flash', 'https://blog.google/innovation-and-ai/models-and-research/gemini-3-5-flash',
+        'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/'),
+    ref('MiniMax', 'MiniMax M3', 'https://minimax.io/blog/m3', 'https://minimax.io/blog/minimax-m3'),
+    ref('NVIDIA', 'Nemotron 3 Ultra', 'https://nvidia.com/en-us/ai/nemotron/',
+        'https://developer.nvidia.com/blog/nvidia-nemotron-3-ultra-powers-faster-more-efficient-reasoning-for-long-running-agents/'),
+    ref('Anthropic', 'Claude Fable 5', 'https://www.anthropic.com/news/claude-fable-5', 'https://www.anthropic.com/claude/fable'),
+    ref('Google', 'DiffusionGemma', 'https://blog.google/technology/google-deepmind/diffusiongemma/', 'https://ai.google.dev/gemma/docs/diffusiongemma'),
+    // Categoria vazia: todas as 36 são modelos (conferido em 02/12/2026), MiMo-V2.5-Pro incluída.
+    { categoriaVazia: 'modelo', esperadas: 36 }
+  ];
+}
+
+function _migrarBase_(body) {
+  if (body.token !== getSecret_()) return _json({ ok: false, error: 'token invalido' });
+  var props = PropertiesService.getScriptProperties();
+  var dry = body.dry_run !== false; // padrão: ensaio
+  if (props.getProperty(MIGRACAO_ID)) return _json({ ok: false, error: 'migracao ja aplicada em ' + props.getProperty(MIGRACAO_ID) });
+
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var lanc = ss.getSheetByName(TAB_LANC);
+  var h = _headers(lanc);
+  var vals = lanc.getRange(2, 1, lanc.getLastRow() - 1, lanc.getLastColumn()).getValues();
+  var iE = _col(h, 'empresa'), iM = _col(h, 'modelo'), iCat = _col(h, 'categoria'), iAt = _col(h, 'data_atualizacao');
+  var achar = function (empresa, modelo, onde) {
+    var out = [];
+    vals.forEach(function (v, r) {
+      if (String(v[iE]).trim() !== empresa || String(v[iM]).trim() !== modelo) return;
+      for (var k in (onde || {})) if (String(v[_col(h, k)]).trim() !== onde[k]) return;
+      out.push(r);
+    });
+    return out;
+  };
+
+  var ops = _opsMigracao_();
+  var plano = [], erros = [], remover = [], celulas = [], en = [];
+  ops.forEach(function (op) {
+    if (op.categoriaVazia) return;
+    // A tradução é planejada e conferida à parte (aba EN), mesmo se o português já foi feito.
+    if (op.en) en.push({ empresa: op.empresa, modelos: [op.modelo, op.mudar.modelo || op.modelo], impacto: op.en.impacto });
+    var rs = achar(op.empresa, op.modelo, op.onde);
+    var esperadas = op.esperadas || 1;
+    // Retomada: se uma execução anterior parou no meio, a operação já feita é reconhecida
+    // pelo estado novo (e pulada), em vez de travar as pré-condições.
+    if (op.removerExtras && rs.length === 1) { plano.push(op.modelo + ': já sem duplicata'); return; }
+    // "Já aplicado" só quando TODOS os campos novos conferem (data comparada como dia).
+    if (!rs.length && op.mudar) {
+      var novoOnde = {};
+      for (var k0 in op.mudar) if (k0 !== 'data' && k0 !== 'modelo') novoOnde[k0] = op.mudar[k0];
+      var feitos = achar(op.empresa, op.mudar.modelo || op.modelo, novoOnde).filter(function (r0) {
+        return !op.mudar.data || _fmtDate(vals[r0][_col(h, 'data')]) === op.mudar.data;
+      });
+      if (feitos.length === 1) { plano.push(op.modelo + ': já aplicado'); return; }
+    }
+    if (rs.length !== esperadas) { erros.push(op.empresa + ' · ' + op.modelo + ': ' + rs.length + ' linha(s), esperadas ' + esperadas); return; }
+    if (op.removerExtras) {
+      rs.slice(1).forEach(function (r) { remover.push(r); plano.push('remover linha ' + (r + 2) + ' (' + op.modelo + ', duplicata)'); });
+      return;
+    }
+    var r = rs[0];
+    // Ordem de escrita: os campos que identificam a linha (modelo e os de `onde`) por último.
+    // Se a execução parar no meio, a linha ainda é achada pelo estado antigo e tudo é refeito.
+    var chaves = Object.keys(op.mudar).sort(function (a, b) {
+      var ia = (a === 'modelo' || (op.onde && a in op.onde)) ? 1 : 0, ib = (b === 'modelo' || (op.onde && b in op.onde)) ? 1 : 0;
+      return ia - ib;
+    });
+    if (iAt >= 0) celulas.push({ r: r, c: iAt, v: new Date() });
+    for (var kk = 0; kk < chaves.length; kk++) {
+      var k = chaves[kk];
+      var c = _col(h, k);
+      if (c < 0) { erros.push('coluna ' + k + ' nao existe'); continue; }
+      var novo = op.mudar[k];
+      if (k === 'data' && vals[r][c] instanceof Date) { var p = novo.split('-'); novo = new Date(+p[0], +p[1] - 1, +p[2]); }
+      celulas.push({ r: r, c: c, v: novo });
+      plano.push('linha ' + (r + 2) + ' ' + op.modelo + ': ' + k + ' "' + String(vals[r][c]).slice(0, 60) + '" → "' + String(op.mudar[k]).slice(0, 60) + '"');
+    }
+  });
+  var opCat = ops.filter(function (o) { return o.categoriaVazia; })[0];
+  var vazias = [];
+  vals.forEach(function (v, r) { if (!String(v[iCat]).trim() && remover.indexOf(r) < 0) vazias.push(r); });
+  // Até 36 (menos, se uma execução anterior já preencheu parte).
+  if (vazias.length > opCat.esperadas) erros.push('categoria vazia: ' + vazias.length + ' linha(s), esperadas no máximo ' + opCat.esperadas);
+  else vazias.forEach(function (r) { celulas.push({ r: r, c: iCat, v: opCat.categoriaVazia }); });
+  plano.push('categoria vazia → "' + opCat.categoriaVazia + '" em ' + vazias.length + ' linha(s)');
+
+  // Tradução: as linhas da aba inglesa que mudam entram no plano já no ensaio.
+  var abaEn = ss.getSheetByName('Lancamentos_EN');
+  var celulasEn = [];
+  if (abaEn && abaEn.getLastRow() >= 2 && en.length) {
+    var he = _headers(abaEn);
+    var eE = _col(he, 'empresa') >= 0 ? _col(he, 'empresa') : _col(he, 'company');
+    var eM = _col(he, 'modelo') >= 0 ? _col(he, 'modelo') : _col(he, 'model');
+    var eI = _col(he, 'impacto') >= 0 ? _col(he, 'impacto') : _col(he, 'impact');
+    if (eE >= 0 && eM >= 0 && eI >= 0) {
+      var ve = abaEn.getRange(2, 1, abaEn.getLastRow() - 1, abaEn.getLastColumn()).getValues();
+      en.forEach(function (t) {
+        ve.forEach(function (v, r) {
+          if (String(v[eE]).trim() === t.empresa && t.modelos.indexOf(String(v[eM]).trim()) >= 0 &&
+              (String(v[eM]).trim() !== t.modelos[1] || String(v[eI]).trim() !== t.impacto)) {
+            celulasEn.push({ r: r, c: eM, v: t.modelos[1] }, { r: r, c: eI, v: t.impacto });
+            plano.push('Lancamentos_EN linha ' + (r + 2) + ': ' + t.modelos[1] + ' traduzido');
+          }
+        });
+      });
+    } else plano.push('Lancamentos_EN sem colunas empresa/modelo/impacto: nada a traduzir');
+  } else plano.push('Lancamentos_EN sem linhas a mudar');
+
+  if (erros.length) return _json({ ok: false, error: 'pre-condicoes falharam; nada foi gravado', erros: erros, plano: plano });
+  if (dry) return _json({ ok: true, dry_run: true, plano: plano });
+
+  // Backup das três abas (uma vez só, mesmo se a migração for retomada), depois grava.
+  var sufixo = '_backup_20261202';
+  [TAB_LANC, TAB_PEND, 'Lancamentos_EN'].forEach(function (nome) {
+    var sh = ss.getSheetByName(nome);
+    if (sh && !ss.getSheetByName(nome + sufixo)) sh.copyTo(ss).setName(nome + sufixo);
+  });
+  // Uma escrita por linha (setValues num trecho só): os campos de uma operação mudam juntos,
+  // sem estado intermediário. Fórmulas do trecho (ex.: `dias`) são regravadas como fórmula.
+  var porLinha = {};
+  celulas.forEach(function (x) { (porLinha[x.r] = porLinha[x.r] || []).push(x); });
+  Object.keys(porLinha).forEach(function (rk) {
+    var xs = porLinha[rk], r = +rk;
+    var c0 = Math.min.apply(null, xs.map(function (x) { return x.c; }));
+    var c1 = Math.max.apply(null, xs.map(function (x) { return x.c; }));
+    var rg = lanc.getRange(r + 2, c0 + 1, 1, c1 - c0 + 1);
+    var linha = rg.getValues()[0], formulas = rg.getFormulas()[0];
+    for (var i = 0; i < linha.length; i++) if (formulas[i]) linha[i] = formulas[i];
+    xs.forEach(function (x) { linha[x.c - c0] = x.v; });
+    rg.setValues([linha]);
+  });
+  celulasEn.forEach(function (x) { abaEn.getRange(x.r + 2, x.c + 1).setValue(x.v); });
+  remover.sort(function (a, b) { return b - a; }).forEach(function (r) { lanc.deleteRow(r + 2); });
+  SpreadsheetApp.flush();
+  _invalidarListar_();
+
+  // Pós-condições: um marco zero só, nenhuma categoria vazia, nenhum "(Anúncio)".
+  var final = lanc.getRange(2, 1, lanc.getLastRow() - 1, lanc.getLastColumn()).getValues();
+  var depois = final.filter(function (v) { return String(v[iE]).trim() === 'OpenAI' && String(v[iM]).trim() === 'ChatGPT (GPT-3.5)'; }).length;
+  var catVazia = final.filter(function (v) { return !String(v[iCat]).trim(); }).length;
+  var anuncio = final.filter(function (v) { return /\(An[uú]ncio\)/i.test(String(v[iM])); }).length;
+  var anuncioEn = 0;
+  if (abaEn && abaEn.getLastRow() >= 2 && typeof eM !== 'undefined' && eM >= 0) {
+    anuncioEn = abaEn.getRange(2, eM + 1, abaEn.getLastRow() - 1, 1).getValues()
+      .filter(function (v) { return /\(An[uú]ncio\)/i.test(String(v[0])); }).length;
+  }
+  var okFinal = depois === 1 && catVazia === 0 && anuncio === 0 && anuncioEn === 0;
+  // Só marca como concluída se as pós-condições batem; senão pode ser retomada.
+  if (okFinal) props.setProperty(MIGRACAO_ID, new Date().toISOString());
+  plano.push('pós-condições: chatgpt=' + depois + ' categoria_vazia=' + catVazia + ' anuncio=' + anuncio + ' anuncio_en=' + anuncioEn);
+  return _json({ ok: okFinal, dry_run: false, plano: plano, backup: sufixo });
 }
 
 // ───────────────────────────── helpers ──────────────────────────────────────
