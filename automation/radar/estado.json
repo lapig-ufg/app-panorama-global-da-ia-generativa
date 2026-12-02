@@ -364,6 +364,7 @@
   "Google|alphagenomefold3": "rd-0aedaaeb69",
   "Google|antigravity": "rd-fb63a23395",
   "Google|antigravity20": "rd-0b299f46cb",
+  "Google|cellgemma": "rd-f35ad6ee0d",
   "Google|cellgemmae4b": "rd-211382db7e",
   "Google|diffusiongemma": "rd-892204b4eb",
   "Google|diffusiongemma26ba4b": "rd-892204b4eb",
@@ -467,6 +468,7 @@
   "IBM|granite4230b": "rd-72b36c2c86",
   "IBM|granite423b": "rd-72b36c2c86",
   "IBM|granite428b": "rd-72b36c2c86",
+  "IBM|granitedocling22b": "rd-2ed8c13f18",
   "IBM|granitedocling2500m": "rd-55e9fa2998",
   "IBM|granitelibcorer10": "rd-78586830cd",
   "IBM|granitelibraggptossr10": "rd-2c68eca3b3",
@@ -1087,6 +1089,8 @@
   "PrismML|ternarybonsai29b": "rd-476fb42ff8",
   "RadixArk|daisyrose27b": "rd-502cf37926",
   "Reflection AI|beam": "rd-aed061d61c",
+  "Reflection AI|beam10": "rd-aed061d61c",
+  "Reflection AI|beam10501ba23b": "rd-aed061d61c",
   "Reflection|beam10": "rd-a23da81b04",
   "Reflection|beam10501ba23b": "rd-a23da81b04",
   "Reka AI|flash": "rd-1abe01d240",
@@ -1602,6 +1606,7 @@
   "rd-2dcc085a71": "2026-12-02T22:14:29.862Z",
   "rd-2e4b09142f": "2026-12-02T22:14:29.862Z",
   "rd-2ec8faa35b": "2026-12-02T22:14:29.862Z",
+  "rd-2ed8c13f18": "2026-12-02T22:44:02.268Z",
   "rd-2eeb640620": "2026-12-02T22:14:29.862Z",
   "rd-2ef074ff22": "2026-12-02T22:14:29.862Z",
   "rd-2f1b925c10": "2026-12-02T22:14:29.862Z",
@@ -2549,6 +2554,7 @@
   "rd-f2f87190f6": "2026-12-02T22:14:29.862Z",
   "rd-f31e32d87c": "2026-12-02T22:14:29.862Z",
   "rd-f33017ec16": "2026-12-02T22:14:29.862Z",
+  "rd-f35ad6ee0d": "2026-12-02T22:44:02.268Z",
   "rd-f391ba38ab": "2026-12-02T22:14:29.862Z",
   "rd-f3e62d0e88": "2026-12-02T22:14:29.862Z",
   "rd-f403908ce4": "2026-12-02T22:14:29.862Z",
@@ -3026,6 +3032,12 @@
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "destaque",
    "hash": "1990ef959216",
+   "destino": "inserido"
+  },
+  "rd-f35ad6ee0d": {
+   "em": "2026-12-02T22:44:02.268Z",
+   "nivel": "destaque",
+   "hash": "8e17d6ec6350",
    "destino": "inserido"
   },
   "rd-f8f33d1fdf": {
@@ -3688,6 +3700,17 @@
    "fonte_oficial": "https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2",
    "empresa_pais": "desconhecido",
    "confianca": 0.8
+  },
+  "rd-f35ad6ee0d": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [],
+   "pesos_abertos": "sim",
+   "impacto": "CellGemma é um modelo fundamental de biologia, construído sobre a arquitetura Gemma 4 E4B, que prevê como células humanas reagem a medicamentos. Possui cerca de 20 mil tokens dedicados a genes humanos e representa cada célula como uma sequência ordenada de genes ativos.",
+   "fonte_oficial": "https://deepmind.google/models/gemma/cellgemma/",
+   "empresa_pais": "",
+   "confianca": 0.6
   },
   "rd-fcd45cef18": {
    "eh_lancamento_publico": true,
@@ -6034,8 +6057,20 @@
    "em": "2026-12-02T22:14:29.862Z",
    "resultado": []
   },
+  "50599762": {
+   "em": "2026-12-02T22:44:02.268Z",
+   "resultado": []
+  },
+  "50601280": {
+   "em": "2026-12-02T22:44:02.268Z",
+   "resultado": []
+  },
   "50602843": {
    "em": "2026-12-02T22:14:29.862Z",
+   "resultado": []
+  },
+  "50603845": {
+   "em": "2026-12-02T22:44:02.268Z",
    "resultado": []
   },
   "50607261": {
@@ -6054,6 +6089,10 @@
    "em": "2026-12-02T22:14:29.862Z",
    "resultado": []
   },
+  "50627340": {
+   "em": "2026-12-02T22:44:02.268Z",
+   "resultado": []
+  },
   "50627783": {
    "em": "2026-12-02T22:14:29.862Z",
    "resultado": []
@@ -6064,6 +6103,10 @@
   },
   "50630809": {
    "em": "2026-12-02T22:14:29.862Z",
+   "resultado": []
+  },
+  "50634658": {
+   "em": "2026-12-02T22:44:02.268Z",
    "resultado": []
   },
   "50637056": {
@@ -6090,6 +6133,10 @@
    "em": "2026-12-02T22:14:29.862Z",
    "resultado": []
   },
+  "50643158": {
+   "em": "2026-12-02T22:44:02.268Z",
+   "resultado": []
+  },
   "50647673": {
    "em": "2026-12-02T22:14:29.862Z",
    "resultado": []
@@ -6098,8 +6145,16 @@
    "em": "2026-12-02T22:14:29.862Z",
    "resultado": []
   },
+  "50648823": {
+   "em": "2026-12-02T22:44:02.268Z",
+   "resultado": []
+  },
   "50650892": {
    "em": "2026-12-02T22:14:29.862Z",
+   "resultado": []
+  },
+  "50651117": {
+   "em": "2026-12-02T22:44:02.268Z",
    "resultado": []
   },
   "50652184": {
@@ -6166,12 +6221,20 @@
    "em": "2026-12-02T22:14:29.862Z",
    "resultado": []
   },
+  "50676390": {
+   "em": "2026-12-02T22:44:02.268Z",
+   "resultado": []
+  },
   "50676672": {
    "em": "2026-12-02T22:14:29.862Z",
    "resultado": []
   },
   "50676723": {
    "em": "2026-12-02T22:14:29.862Z",
+   "resultado": []
+  },
+  "50676752": {
+   "em": "2026-12-02T22:44:02.268Z",
    "resultado": []
   },
   "50678901": {
@@ -6188,6 +6251,10 @@
   },
   "50682659": {
    "em": "2026-12-02T22:14:29.862Z",
+   "resultado": []
+  },
+  "50686688": {
+   "em": "2026-12-02T22:44:02.268Z",
    "resultado": []
   },
   "50687973": {
@@ -6212,6 +6279,10 @@
   },
   "50698903": {
    "em": "2026-12-02T22:14:29.862Z",
+   "resultado": []
+  },
+  "50699217": {
+   "em": "2026-12-02T22:44:02.268Z",
    "resultado": []
   },
   "50699609": {
@@ -6246,6 +6317,20 @@
    "em": "2026-12-02T22:14:29.862Z",
    "resultado": []
   },
+  "50717029": {
+   "em": "2026-12-02T22:44:02.268Z",
+   "resultado": []
+  },
+  "50717614": {
+   "em": "2026-12-02T22:44:02.268Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "Google",
+     "nome": "CellGemma"
+    }
+   ]
+  },
   "50720975": {
    "em": "2026-12-02T22:14:29.862Z",
    "resultado": []
@@ -6254,12 +6339,26 @@
    "em": "2026-12-02T22:14:29.862Z",
    "resultado": []
   },
+  "50726701": {
+   "em": "2026-12-02T22:44:02.268Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "Google",
+     "nome": "CellGemma"
+    }
+   ]
+  },
   "50727922": {
    "em": "2026-12-02T22:14:29.862Z",
    "resultado": []
   },
   "50729515": {
    "em": "2026-12-02T22:14:29.862Z",
+   "resultado": []
+  },
+  "50735572": {
+   "em": "2026-12-02T22:44:02.268Z",
    "resultado": []
   }
  },
