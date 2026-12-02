@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-26T22:21:23Z",
+  "generated_at": "2026-12-02T12:21:01Z",
   "sources": {
     "lmarena": {
       "name": "LMArena",
       "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
-      "collected_at": "2026-11-26T22:21:21.102572+00:00",
+      "collected_at": "2026-12-02T12:20:59.874284+00:00",
       "measures": "preferência humana em conversas às cegas (Arena Score, Bradley-Terry)",
       "license": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/ (dataset: https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset)",
       "attribution": "LMArena — Arena Leaderboard Dataset (Hugging Face)",
@@ -15,7 +15,7 @@
     "epoch": {
       "name": "Epoch AI",
       "url": "https://epoch.ai/benchmarks",
-      "collected_at": "2026-11-26T22:20:51.841774+00:00",
+      "collected_at": "2026-12-02T12:20:13.530346+00:00",
       "measures": "benchmarks de fronteira em matemática, ciência, código, agentes e conhecimento",
       "license": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/ (https://epoch.ai/benchmarks/use-this-data); benchmarks de terceiros no hub mantêm a licença original",
       "attribution": "Epoch AI — Capabilities & benchmarking (epoch.ai)",
@@ -25,7 +25,7 @@
     "vals": {
       "name": "Vals AI",
       "url": "https://vals.ai",
-      "collected_at": "2026-11-26T22:20:51.889427+00:00",
+      "collected_at": "2026-12-02T12:20:13.574584+00:00",
       "measures": "benchmarks de trabalho real em finanças, direito, saúde, código e agentes",
       "license": "Sem licença de republicação identificada (conferido em 17/11/2026): conteúdo © Vals AI, todos os direitos reservados (https://vals.ai; não encontrei termos de uso nem licença de dados publicados no site). Os números não foram incluídos.",
       "attribution": "Vals AI — vals.ai",
@@ -2112,6 +2112,10 @@
             "score": 57.3,
             "label": "SimpleQA Verified"
           },
+          "chess_puzzles": {
+            "score": 66.0,
+            "label": "Chess Puzzles"
+          },
           "mystery_game_puzzles": {
             "score": 74.0,
             "label": "Mystery Game Puzzles"
@@ -2296,7 +2300,64 @@
             }
           }
         }
-      ]
+      ],
+      "epoch": {
+        "effort": "max",
+        "benchmarks": {
+          "gpqa_diamond": {
+            "score": 96.2,
+            "label": "GPQA Diamond"
+          },
+          "otis_mock_aime_2024_2025": {
+            "score": 100.0,
+            "label": "AIME 2024-2025"
+          },
+          "frontiermath_tiers_1_3_v2": {
+            "score": 92.6,
+            "label": "FrontierMath Tiers 1-3"
+          },
+          "frontiermath_tier_4_v2": {
+            "score": 95.1,
+            "label": "FrontierMath Tier 4"
+          },
+          "ebr_bench": {
+            "score": 67.6,
+            "label": "Earthborne Rangers"
+          },
+          "simpleqa_verified": {
+            "score": 70.8,
+            "label": "SimpleQA Verified"
+          },
+          "chess_puzzles": {
+            "score": 78.0,
+            "label": "Chess Puzzles"
+          },
+          "mystery_game_puzzles": {
+            "score": 93.0,
+            "label": "Mystery Game Puzzles"
+          },
+          "mirrorcode": {
+            "score": 70.0,
+            "label": "MirrorCode"
+          },
+          "furniture_assembly": {
+            "score": 90.8,
+            "label": "Furniture Assembly"
+          },
+          "spireclimb": {
+            "score": 19.8,
+            "label": "SpireClimb"
+          },
+          "spireclimb_sts1_a20_heart": {
+            "score": 18.3,
+            "label": "Spireclimb Sts1 A20 Heart"
+          },
+          "spireclimb_sts2_a10": {
+            "score": 21.3,
+            "label": "Spireclimb Sts2 A10"
+          }
+        }
+      }
     },
     "gpt-6-astra": {
       "lmarena": [
@@ -3161,6 +3222,14 @@
             "score": 92.5,
             "label": "AIME 2024-2025"
           },
+          "frontiermath_tiers_1_3_v2": {
+            "score": 41.0,
+            "label": "FrontierMath Tiers 1-3"
+          },
+          "frontiermath_tier_4_v2": {
+            "score": 9.8,
+            "label": "FrontierMath Tier 4"
+          },
           "simpleqa_verified": {
             "score": 9.0,
             "label": "SimpleQA Verified"
@@ -3168,6 +3237,10 @@
           "chess_puzzles": {
             "score": 39.0,
             "label": "Chess Puzzles"
+          },
+          "furniture_assembly": {
+            "score": 17.5,
+            "label": "Furniture Assembly"
           }
         }
       }
@@ -3377,10 +3450,6 @@
           "mystery_game_puzzles": {
             "score": 26.0,
             "label": "Mystery Game Puzzles"
-          },
-          "mirrorcode": {
-            "score": 54.4,
-            "label": "MirrorCode"
           },
           "frontiermath_erdos": {
             "score": 0.0,
@@ -4129,7 +4198,7 @@
         }
       ]
     },
-    "step-5": {
+    "step-5-preview": {
       "lmarena": [
         {
           "effort": "single",
