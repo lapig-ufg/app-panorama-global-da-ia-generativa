@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { svgSeguro, podePublicarSozinho, montarBloco, registroEmpresa, textoRadar } from './lib/publicar.mjs';
+import { svgSeguro, podePublicarSozinho, montarBloco, registroEmpresa, textoRadar, categoria } from './lib/publicar.mjs';
 import { avaliar } from './lib/avaliacao.mjs';
 
 test('svg: só caminhos com caracteres de desenho', () => {
@@ -57,4 +57,26 @@ test('bloco estável: o data.js com o bloco gera o mesmo bloco de novo', async (
   const dataJs = 'const BENCH_ONLY_COLORS = {};\n\n' + b1 + '\n';
   assert.equal(semBlocoRadar(dataJs).trim(), 'const BENCH_ONLY_COLORS = {};');
   assert.equal(montarBloco(emp, cfg), b1);
+});
+
+test('tipo do lançamento: ferramenta, mídia gerada, tarefa do HF, nome', () => {
+  const casos = [
+    [{ nome: 'Codex Desktop', tipo_sinal: 'ferramenta' }, 'ferramenta'],
+    [{ nome: 'X', ficha: { tipo: 'ferramenta', modalidades_saida: ['codigo'] } }, 'ferramenta'],
+    [{ nome: 'Seedance 3', ficha: { tipo: 'modelo', modalidades_saida: ['video'] } }, 'video'],
+    [{ nome: 'Omni', ficha: { tipo: 'modelo', modalidades_saida: ['texto', 'imagem', 'voz'] } }, 'linguagem'],
+    [{ nome: 'Nano Banana 3', saida: ['image', 'text'] }, 'imagem'],
+    [{ nome: 'Gemini 3.9 Live', saida: ['text', 'audio'] }, 'audio'],
+    [{ nome: 'GPT-6.2', saida: ['text'] }, 'linguagem'],
+    [{ nome: 'Kolors', tarefa_hf: 'text-to-image' }, 'imagem'],
+    [{ nome: 'Wan 3', tarefa_hf: 'image-to-video' }, 'video'],
+    [{ nome: 'Kokoro', tarefa_hf: 'text-to-speech' }, 'audio'],
+    [{ nome: 'Voxtral 4', saida: ['text'] }, 'audio'],
+    [{ nome: 'MAI-Image-3' }, 'imagem'],
+    [{ nome: 'CellGemma 2', tarefa_hf: 'text-generation' }, 'outros'],
+    [{ nome: 'Gemini Robotics 3' }, 'outros'],
+    [{ nome: 'DiffusionGemma 2' }, 'linguagem'],
+    [{ nome: 'Muse Spark 1.3' }, 'linguagem'],
+  ];
+  for (const [c, esperado] of casos) assert.equal(categoria(c), esperado, c.nome);
 });

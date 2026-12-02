@@ -23,9 +23,52 @@ function referencia(c) {
   return direta || c.urls[0] || '';
 }
 
-function categoria(c) {
+/* Tipo do lançamento (coluna `categoria`), na taxonomia dos dois sites e do
+   Apps Script: linguagem, imagem, video, audio, ferramenta, outros.
+   Ordem de confiança:
+   1. ferramenta, se a ficha ou a triagem do HN disserem;
+   2. a mídia que o modelo GERA, pela ficha da IA, pela tarefa do Hugging
+      Face ou pelas modalidades de saída do OpenRouter. Texto/código junto
+      com duas mídias ou mais é modelo de linguagem omni (GPT-4o), não mídia;
+   3. pistas no nome (Image, Video, Voice, TTS, Music, Transcribe, Robotics,
+      Cell…), que pegam o que gera texto mas é de outro domínio (Voxtral,
+      CellGemma);
+   4. linguagem. */
+const MIDIA = { imagem: 'imagem', image: 'imagem', video: 'video', voz: 'audio', musica: 'audio', audio: 'audio', speech: 'audio',
+  '3d': 'outros', acao_robotica: 'outros' };
+const TAREFA_HF = [
+  [/^(text|image)-to-image$|^unconditional-image-generation$/, 'imagem'],
+  [/^(text|image)-to-video$/, 'video'],
+  [/^text-to-(speech|audio)$|^automatic-speech-recognition$|^audio-to-audio$|^audio-classification$/, 'audio'],
+  [/^(robotics|text-to-3d|image-to-3d|reinforcement-learning|time-series-forecasting)$/, 'outros'],
+];
+const NOME = [
+  [/\b(video|veo|sora|seedance|kling|hailuo)\b/i, 'video'],
+  [/\b(image|imagen|flux|diffusion|banana|seedream)\b|-image\b/i, 'imagem'],
+  [/\b(voice|tts|speech|music|lyria|audio|transcribe|asr|whisper|voxtral|eleven)\b/i, 'audio'],
+  [/\b(robo\w*|embodied|vla|cell\w*|bio\w*|protein|genom\w*|codon\w*|esm\d\w*|dna|rna|weather|climate|cosmos|alphafold)\b/i, 'outros'],
+];
+const PRIORIDADE = ['video', 'imagem', 'audio', 'outros'];
+
+function tipoPelasMidias(lista) {
+  const norm = (lista || []).map(m => String(m).toLowerCase());
+  const midias = new Set(norm.map(m => MIDIA[m]).filter(Boolean));
+  if (!midias.size) return '';
+  const temTexto = norm.some(m => m === 'texto' || m === 'text' || m === 'codigo' || m === 'code');
+  if (temTexto && midias.size >= 2) return 'linguagem';
+  return PRIORIDADE.find(t => midias.has(t));
+}
+
+export function categoria(c) {
   if (c.ficha?.tipo === 'ferramenta' || c.tipo_sinal === 'ferramenta') return 'ferramenta';
-  return 'modelo';
+  const porFicha = tipoPelasMidias(c.ficha?.modalidades_saida);
+  if (porFicha) return porFicha;
+  const tarefa = TAREFA_HF.find(([re]) => re.test(c.tarefa_hf || ''));
+  if (tarefa) return tarefa[1];
+  const porOr = tipoPelasMidias(c.saida);
+  if (porOr) return porOr;
+  const nome = NOME.find(([re]) => re.test(c.nome || ''));
+  return nome ? nome[1] : 'linguagem';
 }
 
 /* Texto da coluna `radar`: o que o curador precisa para decidir sem abrir

@@ -7,11 +7,11 @@
    Assim um modelo pequeno dá conta, e a alucinação de fonte fica impossível.
 
    Backends (RADAR_IA):
-     claude  — `claude -p` local, sem ferramentas (uso manual no PC);
-     openai  — qualquer API compatível (GitHub Models, OpenRouter, Ollama
-               Cloud): RADAR_IA_URL, RADAR_IA_CHAVE, RADAR_IA_MODELO.
-               É o que o workflow usa: GitHub Models com o GITHUB_TOKEN,
-               sem custo e sem gastar a assinatura Claude. */
+     claude  — `claude -p` local, sem ferramentas (uso manual no PC e fallback do workflow);
+     openai  — qualquer API compatível (Ollama Cloud, OpenRouter, API do
+               Gemini): RADAR_IA_URL, RADAR_IA_CHAVE, RADAR_IA_MODELO.
+               É o que o workflow usa quando há RADAR_IA_CHAVE (Ollama
+               Cloud), para não gastar a assinatura Claude. */
 import { spawnSync } from 'node:child_process';
 import { buscar, textoDeHtml } from './util.mjs';
 
@@ -98,8 +98,8 @@ async function dossie(c, extra = {}) {
     if (txt.length > 300) { partes.push(`[Página — ${u}]\n${txt}`); urls.add(u); }
   }
   if (c.nota != null) partes.push(`[Artificial Analysis] índice de inteligência ${c.nota}, ${Math.round(c.nota_relativa * 100)}% do melhor modelo dos 180 dias anteriores.`);
-  /* O plano gratuito do GitHub Models aceita ~8 mil tokens de entrada por
-     chamada: o material é cortado num teto em caracteres (RADAR_IA_MAX_CHARS). */
+  /* Teto do material em caracteres (RADAR_IA_MAX_CHARS), para APIs com janela
+     de entrada pequena. */
   return { texto: partes.join('\n\n').slice(0, Number(process.env.RADAR_IA_MAX_CHARS) || 60_000), urls: [...urls] };
 }
 

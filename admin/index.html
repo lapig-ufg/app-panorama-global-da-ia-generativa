@@ -163,6 +163,12 @@
   .btn-no:hover { background:var(--danger-soft); border-color:var(--danger); }
   .btn-no:active { transform:translateY(1px); }
   .actions button:disabled { opacity:.5; cursor:default; transform:none; }
+  /* Tipo do lançamento: vai para a coluna `categoria` ao aprovar e alimenta o
+     filtro "Tipos" dos sites. Vem preenchido com o palpite do radar. */
+  .tipo { display:flex; align-items:center; gap:8px; margin-top:12px; font-size:12.5px; color:var(--ink-muted, #5b6b63); }
+  .tipo select { flex:1; max-width:220px; padding:7px 9px; border:1px solid var(--hair); border-radius:8px;
+    background:var(--white); color:var(--ink); font:inherit; font-size:13px; }
+  .tipo select:disabled { opacity:.5; }
 
   .spinner {
     display:inline-block; width:13px; height:13px; vertical-align:-2px; margin-right:7px;
@@ -330,7 +336,7 @@
       var it = raw[i];
       if (!it || !it.data || !it.empresa || !it.modelo) continue;
       items.push({ date: it.data, emp: it.empresa, mod: it.modelo, impacto: it.impacto || "", ref: it.referencia || "",
-                   origem: it.origem || "", radar: it.radar || "" });
+                   origem: it.origem || "", radar: it.radar || "", categoria: it.categoria || "" });
     }
 
     if (!items.length) {
@@ -362,12 +368,29 @@
         (it.ref ? '<div class="ref"><a href="' + esc(it.ref) + '" target="_blank" rel="noopener">fonte ↗</a></div>' : "") +
         radarHtml(it) +
         (nova && !TEM_LOGO[it.emp.trim().toUpperCase()] ? '<p class="impacto" style="color:var(--warn)">Empresa sem logo no site: a pílula sai com a inicial. O radar cadastra cor, logo e país sozinho quando acha um logo vetorial.</p>' : "") +
+        tipoHtml(it) +
         '<div class="actions">' +
           '<button class="btn-ok">✓ Marco</button>' +
           '<button class="btn-sec" title="Publica só na régua ampliada (status secundario)">≡ Ampliada</button>' +
           '<button class="btn-no">✕ Rejeitar</button>' +
         "</div>" +
       "</div>";
+  }
+
+  // Mesma taxonomia de CATEGORIAS no Apps Script e de TIPOS no data.js.
+  // Valores antigos (modelo, open-weight, reasoning, vazio) são linguagem.
+  var TIPOS = [["linguagem", "Linguagem"], ["imagem", "Imagem"], ["video", "Vídeo"], ["audio", "Áudio"],
+               ["ferramenta", "Ferramenta"], ["outros", "Ciência e outros"]];
+  function tipoDe(cat) {
+    var c = String(cat || "").trim().toLowerCase();
+    for (var i = 0; i < TIPOS.length; i++) if (TIPOS[i][0] === c) return c;
+    return "linguagem";
+  }
+  function tipoHtml(it) {
+    var atual = tipoDe(it.categoria);
+    return '<label class="tipo">Tipo <select class="sel-tipo" aria-label="Tipo do lançamento">' +
+      TIPOS.map(function (t) { return '<option value="' + t[0] + '"' + (t[0] === atual ? " selected" : "") + '>' + t[1] + '</option>'; }).join("") +
+      '</select></label>';
   }
 
   // Sugestão do radar (coluna `radar` de Pendentes): nível em destaque, o resto recolhido.
@@ -407,11 +430,14 @@
     var clicked = cardEl.querySelector(seletor);
     var label = clicked.innerHTML; // guarda p/ restaurar se não confirmar
     btns.forEach(function (b) { b.disabled = true; });
+    var selTipo = cardEl.querySelector(".sel-tipo");
+    if (selTipo) selTipo.disabled = true;
     cardEl.classList.add("busy");
     clicked.innerHTML = '<span class="spinner"></span>Enviando…';
 
     var payload = { action: action, token: getToken(), data: it.date, empresa: it.emp, modelo: it.mod };
     if (secundario) payload.nivel = "secundario";
+    if (action === "aprovar" && selTipo) payload.campos = { categoria: selTipo.value };
 
     // Dispara o POST. redirect:"manual" resolve na hora do 302 (o processamento já
     // terminou); NÃO dependemos da resposta — confirmamos pelo estado real (listar).
@@ -459,6 +485,7 @@
       clicked.innerHTML = label;
       cardEl.classList.remove("busy");
       btns.forEach(function (b) { b.disabled = false; });
+      if (selTipo) selTipo.disabled = false;
       toast("Não confirmado ainda (processando?). Recarregue ↻ e tente de novo.", true);
     }
   }

@@ -407,6 +407,7 @@ Detalhes importantes:
 
 | Segredo | Onde está | Para quê |
 |---|---|---|
+| `RADAR_IA_CHAVE` | GitHub → Secrets (Actions) | Chave de API do Ollama Cloud (ollama.com → Settings → Keys) para a IA do radar. Sem ela, o radar usa o Claude Haiku. |
 | `CLAUDE_CODE_OAUTH_TOKEN` | GitHub → Secrets (Actions) | Autentica o Claude na sua assinatura (sem API paga). Gerado com `claude setup-token`. |
 | `APPS_SCRIPT_URL` | GitHub → Secrets (Actions) | URL `/exec` do web app (destino do POST do `publish.mjs`). |
 | `APPS_SCRIPT_TOKEN` | GitHub → Secrets (Actions) | **= Script Property `SECRET` = token da PWA.** Protege o web app. |
@@ -693,8 +694,9 @@ silenciosa.
 
 O radar (`automation/radar/`, detalhes no `LEIA-ME.md` de lá) substitui a busca manual como
 fonte principal da fila. A cada 3 horas, o workflow `radar.yml` cruza OpenRouter, Artificial
-Analysis, Hugging Face, Hacker News e a própria planilha, sem agente. A IA (GitHub Models pelo
-`GITHUB_TOKEN`, sem custo, no máximo 8 chamadas por rodada) só lê o material que o código baixou, para escrever a
+Analysis, Hugging Face, Hacker News e a própria planilha, sem agente. A IA (Ollama Cloud pela
+API compatível com OpenAI, chave em `RADAR_IA_CHAVE`; sem ela, Claude Haiku; no máximo 8 chamadas
+por rodada) só lê o material que o código baixou, para escrever a
 ficha de um lançamento forte ou triar postagens novas do HN.
 
 - Marco sugerido e destaque entram em `Pendentes` com `origem=radar`, o `radar_id` e a coluna

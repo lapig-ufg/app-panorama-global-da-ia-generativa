@@ -5,11 +5,13 @@ name: Radar de lançamentos
 # de um lançamento forte ainda sem ficha ou para triar postagens novas do HN.
 # Rodada sem novidade não chama IA nenhuma.
 #
-# A IA é o GitHub Models, autenticado pelo próprio GITHUB_TOKEN (permissão
-# models: read): não custa nada e não usa a assinatura Claude. O modelo vem
-# da variável do repositório RADAR_IA_MODELO (padrão openai/gpt-4.1-mini).
-# Se o serviço recusar (limite de taxa, permissão), a rodada segue sem IA e
-# os itens esperam a próxima.
+# A IA é uma API compatível com OpenAI, para não gastar a assinatura Claude:
+# com o secret RADAR_IA_CHAVE definido, usa o Ollama Cloud (variáveis
+# RADAR_IA_URL, padrão https://ollama.com/v1, e RADAR_IA_MODELO, padrão
+# deepseek-v4.1-flash). Sem o secret, cai no Claude Haiku pela CLI, como
+# antes (CLAUDE_CODE_OAUTH_TOKEN). O GitHub Models, que seria gratuito,
+# foi desativado em 30/07/2026. Se o serviço recusar (limite de taxa,
+# credencial, fora do ar), a rodada segue sem IA e os itens esperam a próxima.
 #
 # Escreve só quando a variável do repositório RADAR_ESCREVER = "true" (ou no
 # disparo manual com "escrever" marcado). Sem isso, é ensaio: relatório no log
@@ -30,7 +32,6 @@ on:
 
 permissions:
   contents: write
-  models: read
 
 concurrency:
   group: radar
@@ -49,18 +50,23 @@ jobs:
         with:
           node-version: '22'
 
+      # Só instala a CLI do Claude quando não há chave de API para a IA.
+      - name: Instalar o Claude Code (fallback sem RADAR_IA_CHAVE)
+        env:
+          TEM_CHAVE: ${{ secrets.RADAR_IA_CHAVE != '' }}
+        run: |
+          if [ "$TEM_CHAVE" = "true" ]; then echo "IA pela API (RADAR_IA_CHAVE); sem Claude Code."; else npm install -g @anthropic-ai/claude-code; fi
+
       - name: Testes do radar
         run: node --test automation/radar/teste-nomes.mjs automation/radar/teste-publicar.mjs
 
       - name: Rodar o radar
         id: radar
         env:
-          RADAR_IA: openai
-          RADAR_IA_URL: https://models.github.ai/inference
-          RADAR_IA_CHAVE: ${{ secrets.GITHUB_TOKEN }}
-          RADAR_IA_MODELO: ${{ vars.RADAR_IA_MODELO || 'openai/gpt-4.1-mini' }}
-          # Teto do plano gratuito: ~8 mil tokens de entrada por chamada.
-          RADAR_IA_MAX_CHARS: '18000'
+          RADAR_IA_CHAVE: ${{ secrets.RADAR_IA_CHAVE }}
+          RADAR_IA_URL: ${{ vars.RADAR_IA_URL || 'https://ollama.com/v1' }}
+          RADAR_IA_MODELO_API: ${{ vars.RADAR_IA_MODELO || 'deepseek-v4.1-flash' }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           APPS_SCRIPT_URL: ${{ secrets.APPS_SCRIPT_URL }}
           APPS_SCRIPT_TOKEN: ${{ secrets.APPS_SCRIPT_TOKEN }}
           # Escrita só a partir do main (um disparo manual noutra branch é sempre ensaio).
@@ -68,6 +74,13 @@ jobs:
           DESDE: ${{ inputs.desde }}
         run: |
           set -o pipefail
+          if [ -n "$RADAR_IA_CHAVE" ]; then
+            export RADAR_IA=openai RADAR_IA_MODELO="$RADAR_IA_MODELO_API"
+            echo "IA: $RADAR_IA_MODELO em $RADAR_IA_URL"
+          else
+            export RADAR_IA=claude RADAR_IA_MODELO=haiku
+            echo "::warning::sem o secret RADAR_IA_CHAVE: IA pelo Claude Haiku (gasta a assinatura)"
+          fi
           ARGS=(--ia --ia-max 8)
           if [ "$ESCREVER" = "true" ]; then ARGS+=(--escrever); fi
           if [ -n "$DESDE" ]; then
