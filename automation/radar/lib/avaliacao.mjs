@@ -149,7 +149,10 @@ export function avaliar(c, cfg, agoraMs = Date.now()) {
   if (tetoTranscricao && nivel !== 'ignorar') { nivel = 'registro'; motivos.push('transcrição de fala: no máximo registro'); }
   /* Só o Hacker News viu (nenhum catálogo): no máximo destaque, salvo
      repercussão muito alta. A ficha da IA ainda confere se é lançamento. */
-  if (c.fontes.every(f => f === 'hn') && nivel === 'marco_sugerido' && hn < L.hnMarco) { nivel = 'destaque'; motivos.push('visto só no Hacker News'); }
+  /* A planilha não conta como catálogo aqui: um item que o próprio radar pôs
+     em Pendentes não pode subir de nível por estar em Pendentes. */
+  const catalogos = c.fontes.filter(f => f !== 'hn' && f !== 'planilha');
+  if (!catalogos.length && nivel === 'marco_sugerido' && hn < L.hnMarco && c.situacao !== 'na planilha') { nivel = 'destaque'; motivos.push('sem catálogo (OpenRouter, AA ou HF): no máximo destaque'); }
   if (c.data_aproximada) motivos.push('data aproximada (criação do repositório no HF)');
 
   const desde = c.primeira_vista ? Date.parse(c.primeira_vista) : Date.parse(`${c.data}T00:00:00Z`);

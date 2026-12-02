@@ -244,6 +244,9 @@ const cfgPais = { ...cfg, pais: nome => cfg.pais(nome) || paisRadar(nome) };
    - pendente de outra origem (PWA, agente antigo) → anota a sugestão do radar na coluna `radar`;
    - rejeitado na PWA (enviado e fora da planilha) → nada. */
 const ops = [];
+/* O que justifica mexer de novo numa linha já enviada: nível, impacto ou
+   fonte. Os pontos do HN mudando a cada rodada não contam. */
+const hashConteudo = (c, linha) => hashLinha({ n: c.nivel, i: linha.impacto, r: linha.referencia });
 /* Visto só no HN: só vai para a fila com a ficha confirmando lançamento
    público (sem ficha, espera a próxima rodada). */
 const confirmado = c => !c.fontes.every(f => f === 'hn') || c.ficha?.eh_lancamento_publico === true;
@@ -254,7 +257,7 @@ for (const c of naJanela) {
     if (!confirmado(c)) { aguardandoFicha++; continue; }
     const linha = linhaPendente(c, c.id, cfgPais, empresasNovas);
     const direto = publicarSozinho && podePublicarSozinho(c, cfgPais);
-    ops.push({ op: direto ? 'publicar' : 'inserir', ...linha, _hash: hashLinha(linha), _nivel: c.nivel });
+    ops.push({ op: direto ? 'publicar' : 'inserir', ...linha, _hash: hashConteudo(c, linha), _nivel: c.nivel });
     continue;
   }
   if (c.situacao !== 'pendente na fila') continue;
@@ -264,12 +267,12 @@ for (const c of naJanela) {
      reconstrói o enviado e deixa a atualização acertar o conteúdo. */
   if (doRadar && !enviado) enviado = estado.enviados[c.id] = { em: agoraIso, nivel: c.nivel, hash: '', destino: 'reconstruido' };
   if (doRadar) {
-    const h = hashLinha(linha);
+    const h = hashConteudo(c, linha);
     if (enviado && enviado.hash !== h && (forte(c) || ordemNivel[c.nivel] < ordemNivel[enviado.nivel])) ops.push({ op: 'atualizar', ...linha, _hash: h, _nivel: c.nivel });
     continue;
   }
   /* Pendente de outra origem: só a coluna `radar`, uma vez por mudança de texto. */
-  const h = hashLinha({ radar: linha.radar.split('\n')[0] });
+  const h = hashLinha({ n: c.nivel });
   if (enviado?.hash === h) continue;
   for (const p of c.pendentes.filter(p => !p.radar_id)) ops.push({ op: 'anotar', radar_id: c.id, data: p.data, empresa: p.empresa, modelo: p.modelo, radar: linha.radar, _hash: h, _nivel: c.nivel });
 }
