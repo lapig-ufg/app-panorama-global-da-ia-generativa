@@ -19,7 +19,7 @@ O protótipo (`automation/radar/`, ver `LEIA-ME.md`) foi aprovado pelo Victor. E
 - Cron `23 */3 * * *` (a cada 3 h) e disparo manual (`workflow_dispatch` com `desde` e `escrever`). Grupo de concorrência para não sobrepor rodadas.
 - `permissions: contents: write`. O workflow só faz commit de `automation/radar/estado.json`, do bloco gerado em `assets/data.js` e do `?v=` do data.js nos HTML.
 - Janela: os últimos 10 dias.
-- IA: `claude -p --model haiku --tools ""`, autenticado com o `CLAUDE_CODE_OAUTH_TOKEN` que já existe nos secrets. Só roda para:
+- IA: GitHub Models (`RADAR_IA=openai`, `https://models.github.ai/inference`, `GITHUB_TOKEN` com `permissions: models: read`), sem custo e fora da assinatura Claude; até dez/2026 era o `claude -p --model haiku`. Só roda para:
   - (a) candidatos de nível marco sugerido ou destaque que ainda não têm ficha no estado;
   - (b) postagens do HN com 300 pontos ou mais que ainda não foram triadas.
   

@@ -7,9 +7,11 @@
    Assim um modelo pequeno dá conta, e a alucinação de fonte fica impossível.
 
    Backends (RADAR_IA):
-     claude  — `claude -p` local, sem ferramentas (padrão do protótipo);
+     claude  — `claude -p` local, sem ferramentas (uso manual no PC);
      openai  — qualquer API compatível (GitHub Models, OpenRouter, Ollama
-               Cloud): RADAR_IA_URL, RADAR_IA_CHAVE, RADAR_IA_MODELO. */
+               Cloud): RADAR_IA_URL, RADAR_IA_CHAVE, RADAR_IA_MODELO.
+               É o que o workflow usa: GitHub Models com o GITHUB_TOKEN,
+               sem custo e sem gastar a assinatura Claude. */
 import { spawnSync } from 'node:child_process';
 import { buscar, textoDeHtml } from './util.mjs';
 
@@ -30,7 +32,17 @@ async function perguntar(prompt) {
       body: JSON.stringify({ model: process.env.RADAR_IA_MODELO, messages: [{ role: 'user', content: prompt }], temperature: 0 }),
       signal: AbortSignal.timeout(300_000),
     });
-    if (!res.ok) throw new Error(`backend de IA: HTTP ${res.status}`);
+    if (!res.ok) {
+      const corpo = (await res.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 200);
+      /* Limite de taxa (429), credencial sem permissão (401/403) ou serviço
+         fora (5xx) não são culpa do item: a rodada para de chamar a IA e o
+         item espera a próxima, sem gastar uma das duas tentativas da ficha. */
+      if (res.status === 429 || res.status === 401 || res.status === 403 || res.status >= 500) {
+        orcamento.restante = 0;
+        throw new OrcamentoEsgotado(`backend de IA indisponível (HTTP ${res.status}) ${corpo}`.trim());
+      }
+      throw new Error(`backend de IA: HTTP ${res.status} ${corpo}`.trim());
+    }
     const j = await res.json();
     return j.choices?.[0]?.message?.content || '';
   }
@@ -86,7 +98,9 @@ async function dossie(c, extra = {}) {
     if (txt.length > 300) { partes.push(`[Página — ${u}]\n${txt}`); urls.add(u); }
   }
   if (c.nota != null) partes.push(`[Artificial Analysis] índice de inteligência ${c.nota}, ${Math.round(c.nota_relativa * 100)}% do melhor modelo dos 180 dias anteriores.`);
-  return { texto: partes.join('\n\n'), urls: [...urls] };
+  /* O plano gratuito do GitHub Models aceita ~8 mil tokens de entrada por
+     chamada: o material é cortado num teto em caracteres (RADAR_IA_MAX_CHARS). */
+  return { texto: partes.join('\n\n').slice(0, Number(process.env.RADAR_IA_MAX_CHARS) || 60_000), urls: [...urls] };
 }
 
 export async function ficha(c, extra = {}) {

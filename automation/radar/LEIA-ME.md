@@ -24,7 +24,7 @@ A busca semanal das segundas deixava a régua uma semana atrasada quando um mode
    Os limiares estão em `LIMIARES`. Lançamentos com menos de 3 dias ficam marcados para reavaliar, porque a repercussão ainda está crescendo.
 4. **Empresa nova** (`lib/cadastro.mjs`): logo pelo Lobe Icons (MIT), Simple Icons ou avatar do Hugging Face; cor da versão colorida do ícone; país e site pelo Wikidata. Cada dado sai com a fonte. Substitui o "snippet para colar em data.js".
 5. **Trilha própria por atividade**: três famílias em pelo menos dois trimestres nos últimos 24 meses, ou um marco.
-6. **IA só quando há novidade** (`lib/ia.mjs`). A IA não pesquisa: o código baixa os textos e ela só lê e escreve. A fonte oficial que ela indicar precisa estar no material, senão é descartada. Backend `claude -p` (Haiku, sem ferramentas) ou qualquer API compatível com OpenAI (`RADAR_IA=openai`, `RADAR_IA_URL`, `RADAR_IA_CHAVE`, `RADAR_IA_MODELO`).
+6. **IA só quando há novidade** (`lib/ia.mjs`). A IA não pesquisa: o código baixa os textos e ela só lê e escreve. A fonte oficial que ela indicar precisa estar no material, senão é descartada. No GitHub Actions o backend é o **GitHub Models** (API compatível com OpenAI: `RADAR_IA=openai`, `RADAR_IA_URL`, `RADAR_IA_CHAVE`, `RADAR_IA_MODELO`), autenticado pelo próprio `GITHUB_TOKEN`: sem custo e sem gastar a assinatura Claude. No PC dá para usar `claude -p` (padrão quando `RADAR_IA` não está definido).
 
 ## Rodar
 
@@ -43,14 +43,14 @@ Saída em `automation/radar/_saida/`: `relatorio.md`, `relatorio.html` (pílulas
 - **Workflow** `.github/workflows/radar.yml`: a cada 3 horas (minuto 23) e por disparo manual. Só escreve com a variável do repositório `RADAR_ESCREVER = true` (ou com "escrever" marcado no disparo manual); sem ela, é ensaio.
 - **Destino**: marco sugerido e destaque vão para **Pendentes**, com a coluna `radar` (nível, motivos, sinais e ficha da IA) e o `radar_id`. O Victor decide na PWA (Marco, Ampliada ou Rejeitar). Registro não escreve nada. Pendente de outra origem ganha só a anotação na coluna `radar`.
 - **Memória** em `estado.json` (versionado, commitado pelo workflow): ids estáveis entre grafias, primeira vez visto, o que já foi enviado, fichas da IA e postagens do HN já triadas. Linha rejeitada na PWA não volta.
-- **IA**: no máximo 8 chamadas por rodada (Claude Haiku pelo `CLAUDE_CODE_OAUTH_TOKEN`, sem ferramentas). Rodada sem novidade não chama IA. O que não coube no orçamento fica para a rodada seguinte.
+- **IA**: no máximo 8 chamadas por rodada, pelo GitHub Models (modelo na variável do repositório `RADAR_IA_MODELO`, padrão `openai/gpt-4.1-mini`; o plano gratuito aceita ~8 mil tokens de entrada, por isso o material vai cortado em `RADAR_IA_MAX_CHARS`). Rodada sem novidade não chama IA. O que não coube no orçamento fica para a rodada seguinte, e o mesmo vale quando o serviço recusa (HTTP 429, 401/403 ou 5xx): a rodada para de chamar a IA sem gastar as tentativas da ficha.
 - **Falha fechada**: se a planilha não puder ser lida, a rodada para antes de escrever. Triagem que falhou não conta como triada.
 - **Empresa nova**: quando uma linha dela entra em Pendentes, cor, logo vetorial (só `<path d>` com caracteres de desenho), país e apelidos vão para o bloco `// <radar-empresas>` no fim de `assets/data.js`, e o `?v=` sobe. O bloco só completa o que o `data.js` não define à mão.
 - **Publicação direta como `secundario`**: implementada e **desligada** (`RADAR_PUBLICAR` no workflow e Script Property `RADAR_PUBLICAR` no Apps Script). Antes de ligar: os dois sites precisam rotular a origem "radar" e é preciso medir a precisão dos destaques na fila.
 
 ## Ensaio de 01/06 a 02/12/2026
 
-- Rodada completa: cerca de 4 min sem IA (a maior parte em consultas ao HN, que ficam em cache) e alguns minutos a mais com triagem e 25 fichas pelo Claude Haiku. Uma rodada diária de 7 dias, sem IA, leva cerca de 20 s.
+- Rodada completa: cerca de 4 min sem IA (a maior parte em consultas ao HN, que ficam em cache) e alguns minutos a mais com triagem e 25 fichas pela IA. Uma rodada diária de 7 dias, sem IA, leva cerca de 20 s.
 - Conferência com a curadoria: dos 59 lançamentos publicados na planilha dentro da janela, o radar põe 48 como marco sugerido ou destaque. Os 11 restantes, como Sakana Fugu, Nemotron e MiMo, servem de material para a revisão dos marcos.
 - Lançamentos de peso fora da planilha: Amazon Ergo, Gemini 4 Carbon, Gemini 4 Argon, Claude Fable 5.1, Inkling 2 Mini, Particle-1, GPT-6.1 Terra e Grok 4.7.
 - Fila de 39 pendentes: 6 marcos sugeridos, 9 destaques, 4 registros e 20 ignorados.

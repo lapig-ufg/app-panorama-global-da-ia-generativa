@@ -693,8 +693,8 @@ silenciosa.
 
 O radar (`automation/radar/`, detalhes no `LEIA-ME.md` de lá) substitui a busca manual como
 fonte principal da fila. A cada 3 horas, o workflow `radar.yml` cruza OpenRouter, Artificial
-Analysis, Hugging Face, Hacker News e a própria planilha, sem agente. A IA (Claude Haiku, sem
-ferramentas, no máximo 8 chamadas por rodada) só lê o material que o código baixou, para escrever a
+Analysis, Hugging Face, Hacker News e a própria planilha, sem agente. A IA (GitHub Models pelo
+`GITHUB_TOKEN`, sem custo, no máximo 8 chamadas por rodada) só lê o material que o código baixou, para escrever a
 ficha de um lançamento forte ou triar postagens novas do HN.
 
 - Marco sugerido e destaque entram em `Pendentes` com `origem=radar`, o `radar_id` e a coluna

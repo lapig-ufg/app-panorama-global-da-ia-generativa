@@ -1,9 +1,15 @@
 name: Radar de lançamentos
 
 # Roda a cada 3 horas, sem agente: o código lê OpenRouter, Artificial Analysis,
-# Hugging Face, Hacker News e a planilha, e só chama a IA (Claude Haiku, sem
-# ferramentas) para ler o material de um lançamento forte ainda sem ficha ou
-# para triar postagens novas do HN. Rodada sem novidade não chama IA nenhuma.
+# Hugging Face, Hacker News e a planilha, e só chama a IA para ler o material
+# de um lançamento forte ainda sem ficha ou para triar postagens novas do HN.
+# Rodada sem novidade não chama IA nenhuma.
+#
+# A IA é o GitHub Models, autenticado pelo próprio GITHUB_TOKEN (permissão
+# models: read): não custa nada e não usa a assinatura Claude. O modelo vem
+# da variável do repositório RADAR_IA_MODELO (padrão openai/gpt-4.1-mini).
+# Se o serviço recusar (limite de taxa, permissão), a rodada segue sem IA e
+# os itens esperam a próxima.
 #
 # Escreve só quando a variável do repositório RADAR_ESCREVER = "true" (ou no
 # disparo manual com "escrever" marcado). Sem isso, é ensaio: relatório no log
@@ -24,6 +30,7 @@ on:
 
 permissions:
   contents: write
+  models: read
 
 concurrency:
   group: radar
@@ -42,16 +49,18 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Instalar o Claude Code (só a CLI, para as fichas)
-        run: npm install -g @anthropic-ai/claude-code
-
       - name: Testes do radar
         run: node --test automation/radar/teste-nomes.mjs automation/radar/teste-publicar.mjs
 
       - name: Rodar o radar
         id: radar
         env:
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          RADAR_IA: openai
+          RADAR_IA_URL: https://models.github.ai/inference
+          RADAR_IA_CHAVE: ${{ secrets.GITHUB_TOKEN }}
+          RADAR_IA_MODELO: ${{ vars.RADAR_IA_MODELO || 'openai/gpt-4.1-mini' }}
+          # Teto do plano gratuito: ~8 mil tokens de entrada por chamada.
+          RADAR_IA_MAX_CHARS: '18000'
           APPS_SCRIPT_URL: ${{ secrets.APPS_SCRIPT_URL }}
           APPS_SCRIPT_TOKEN: ${{ secrets.APPS_SCRIPT_TOKEN }}
           # Escrita só a partir do main (um disparo manual noutra branch é sempre ensaio).

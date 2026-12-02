@@ -134,7 +134,7 @@ if (usarIa && novosSinais.length) {
       for (const s of lote) estado.hn_triados[s.id] = { em: agoraIso, resultado: r.filter(t => String(t.id) === s.id).map(t => ({ tipo: t.tipo, empresa: t.empresa, nome: t.nome })) };
     } catch (e) {
       triagemPendente += lote.length;
-      avisos.push(e instanceof OrcamentoEsgotado ? `triagem adiada (${lote.length} postagens): orçamento de IA esgotado` : `triagem falhou (${lote.length} postagens, tenta de novo na próxima rodada): ${e.message}`);
+      avisos.push(e instanceof OrcamentoEsgotado ? `triagem adiada (${lote.length} postagens): ${e.message}` : `triagem falhou (${lote.length} postagens, tenta de novo na próxima rodada): ${e.message}`);
     }
   }
 } else triagemPendente = novosSinais.length;
@@ -216,7 +216,7 @@ for (const c of elegiveis) {
     fichasAdiadas++;
   }
 }
-if (fichasAdiadas) avisos.push(`${fichasAdiadas} ficha(s) adiada(s) para a próxima rodada (orçamento de IA)`);
+if (fichasAdiadas) avisos.push(`${fichasAdiadas} ficha(s) adiada(s) para a próxima rodada (IA: orçamento esgotado ou serviço indisponível)`);
 /* A ficha diz que não é lançamento público: se só o HN viu, sai; se uma
    fonte estruturada viu, fica, marcado para o curador conferir. */
 for (const c of naJanela) {
