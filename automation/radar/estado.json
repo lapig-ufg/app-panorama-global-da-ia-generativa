@@ -438,6 +438,7 @@
   "Google|magentarealtime2": "rd-b1016a3dee",
   "Google|medasr": "rd-addeb5c01d",
   "Google|medgemma154b": "rd-77dc765550",
+  "Google|medgemma226ba4b": "rd-315e10b8d2",
   "Google|nanobanana": "rd-b7512517ba",
   "Google|nanobanana2": "rd-af02b3fb2e",
   "Google|nanobanana21": "rd-954937b422",
@@ -803,6 +804,7 @@
   "MiniMax|m27": "rd-4f579feebf",
   "MiniMax|m3": "rd-3b4deb665f",
   "MiniMax|m31flash": "rd-4d73e03c2c",
+  "MiniMax|m4": "rd-0b50a7e99b",
   "MiniMax|music3": "rd-d631de1514",
   "MiniMax|synlogic32b": "rd-1b2f3eafbc",
   "MiniMax|synlogicmix332b": "rd-d5da597e4b",
@@ -1438,6 +1440,7 @@
   "rd-0b26df4a34": "2026-12-02T22:14:29.862Z",
   "rd-0b299f46cb": "2026-12-02T22:14:29.862Z",
   "rd-0b49b11a37": "2026-12-02T22:14:29.862Z",
+  "rd-0b50a7e99b": "2026-12-03T18:22:32.846Z",
   "rd-0b50f8ba3e": "2026-12-02T22:14:29.862Z",
   "rd-0b5994be1d": "2026-12-02T22:14:29.862Z",
   "rd-0b8059ba44": "2026-10-21T00:00:00.000Z",
@@ -1639,6 +1642,7 @@
   "rd-30c93761ab": "2026-11-11T00:00:00.000Z",
   "rd-30fe6a6296": "2026-12-02T22:14:29.862Z",
   "rd-312560b82d": "2026-12-02T22:14:29.862Z",
+  "rd-315e10b8d2": "2026-12-03T18:22:32.846Z",
   "rd-316031403a": "2026-12-02T22:14:29.862Z",
   "rd-31665db427": "2026-12-02T22:14:29.862Z",
   "rd-3176df396a": "2026-12-02T22:14:29.862Z",
@@ -2654,6 +2658,12 @@
    "hash": "7582e93aee23",
    "destino": "anotado"
   },
+  "rd-0b50a7e99b": {
+   "em": "2026-12-03T18:22:32.846Z",
+   "nivel": "destaque",
+   "hash": "d6b3d5cb0e07",
+   "destino": "inserido"
+  },
   "rd-0c1ed1b64f": {
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "marco_sugerido",
@@ -3107,6 +3117,17 @@
    "fonte_oficial": "https://mistral.ai/news/leanstral-1-5/",
    "empresa_pais": "",
    "confianca": 0.85
+  },
+  "rd-0b50a7e99b": {
+   "eh_lancamento_publico": false,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [],
+   "pesos_abertos": "nao",
+   "impacto": "MiniMax M4 é um modelo MoE multimodal nativo com 2,74T parâmetros totais, 66B ativos por token e janela de contexto de 1M tokens. O material descreve MSA2 e MFlashKV para offload de KV cache em SSDs e uma estratégia scale-out-then-scale-in para RL; o README informa que os pesos serão liberados em breve.",
+   "fonte_oficial": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "empresa_pais": "",
+   "confianca": 0.65
   },
   "rd-0c1ed1b64f": {
    "eh_lancamento_publico": true,
