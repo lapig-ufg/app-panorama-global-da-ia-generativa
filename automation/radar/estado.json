@@ -1079,6 +1079,7 @@
   "OpenBMB|minicpm52b": "rd-098928f3bb",
   "OpenChat|35": "rd-90ac823d3f",
   "OpenClaw|openclaw": "rd-7b97e7e503",
+  "OpenEuroLLM|prelude9b": "rd-f98565bd43",
   "Particle AI|1": "rd-cdcb6d3b7f",
   "Perceptron|mk1": "rd-9aced2001d",
   "Perceptron|mk15": "rd-275e9b794d",
@@ -2613,6 +2614,7 @@
   "rd-f8f33d1fdf": "2026-11-04T00:00:00.000Z",
   "rd-f919a64e15": "2026-12-02T22:14:29.862Z",
   "rd-f93938578d": "2026-10-01T00:00:00.000Z",
+  "rd-f98565bd43": "2026-12-03T21:22:32.403Z",
   "rd-f991509b65": "2026-12-02T22:14:29.862Z",
   "rd-fa2ac86791": "2026-09-21T00:00:00.000Z",
   "rd-fa3431a386": "2026-09-22T00:00:00.000Z",
@@ -3077,6 +3079,12 @@
    "nivel": "ignorar",
    "hash": "7582e93aee23",
    "destino": "anotado"
+  },
+  "rd-f98565bd43": {
+   "em": "2026-12-03T21:22:32.403Z",
+   "nivel": "destaque",
+   "hash": "936d89469acd",
+   "destino": "inserido"
   },
   "rd-fcd45cef18": {
    "em": "2026-12-02T22:40:44.148Z",
@@ -3754,6 +3762,19 @@
    "fonte_oficial": "https://deepmind.google/models/gemma/cellgemma/",
    "empresa_pais": "",
    "confianca": 0.6
+  },
+  "rd-f98565bd43": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "texto"
+   ],
+   "pesos_abertos": "sim",
+   "impacto": "O Prelude 9B é o primeiro modelo oficial do consórcio OpenEuroLLM: um modelo base denso, somente texto, com arquitetura Qwen 3 de 36 camadas, treinado em cerca de 10 trilhões de tokens com 1.024 GPUs no supercomputador Leonardo. Ele é lançado de forma aberta de ponta a ponta, incluindo checkpoints, dados de treino, configuração, código, logs e resultados sob Apache 2.0, e cobre 35 idiomas.",
+   "fonte_oficial": "https://openeurollm.eu/blog/prelude-announcement",
+   "empresa_pais": "desconhecido",
+   "confianca": 0.95
   },
   "rd-fcd45cef18": {
    "eh_lancamento_publico": true,
@@ -6455,6 +6476,24 @@
   "50742477": {
    "em": "2026-12-03T15:22:35.849Z",
    "resultado": []
+  },
+  "50748168": {
+   "em": "2026-12-03T21:22:32.403Z",
+   "resultado": []
+  },
+  "50748433": {
+   "em": "2026-12-03T21:22:32.403Z",
+   "resultado": []
+  },
+  "50749376": {
+   "em": "2026-12-03T21:22:32.403Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "OpenEuroLLM",
+     "nome": "Prelude 9B"
+    }
+   ]
   }
  },
  "empresas": {
@@ -6540,6 +6579,16 @@
    "pais_fonte": "data.js (CREATOR_COUNTRY)",
    "apelidos": [],
    "cadastrada_em": "2026-12-02"
+  },
+  "OpenEuroLLM": {
+   "nome": "OpenEuroLLM",
+   "cor": "#3f6fb5",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "",
+   "pais_fonte": "não encontrado: a IA precisa confirmar",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-03"
   },
   "PrismML": {
    "nome": "PrismML",
