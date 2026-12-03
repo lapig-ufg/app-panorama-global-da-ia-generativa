@@ -13,16 +13,25 @@ name: Radar de lançamentos
 # foi desativado em 30/07/2026. Se o serviço recusar (limite de taxa,
 # credencial, fora do ar), a rodada segue sem IA e os itens esperam a próxima.
 #
-# Escreve só quando a variável do repositório RADAR_ESCREVER = "true" (ou no
-# disparo manual com "escrever" marcado). Sem isso, é ensaio: relatório no log
-# e no artefato, nada na planilha, nada no repositório.
+# Quem marca o tempo é o Apps Script da planilha (função radarRelogio, gatilho
+# de 3 em 3 horas), que dispara este workflow com relogio=true. O cron do
+# GitHub neste repositório atrasa de 6 a 12 horas e, de 3 em 3 h, não chegava
+# a disparar; ficou só como reserva, duas vezes por dia.
+#
+# Escreve só quando a variável do repositório RADAR_ESCREVER = "true" (rodadas
+# do relógio e do cron) ou no disparo manual com "escrever" marcado. Sem isso,
+# é ensaio: relatório no log e no artefato, nada na planilha nem no repositório.
 on:
   schedule:
-    - cron: '23 */3 * * *'
+    - cron: '41 5,17 * * *'
   workflow_dispatch:
     inputs:
       escrever:
         description: 'Escrever na planilha e no data.js (desmarcado = ensaio)'
+        type: boolean
+        default: false
+      relogio:
+        description: 'Rodada do relógio (Apps Script): escreve conforme RADAR_ESCREVER'
         type: boolean
         default: false
       desde:
@@ -70,7 +79,7 @@ jobs:
           APPS_SCRIPT_URL: ${{ secrets.APPS_SCRIPT_URL }}
           APPS_SCRIPT_TOKEN: ${{ secrets.APPS_SCRIPT_TOKEN }}
           # Escrita só a partir do main (um disparo manual noutra branch é sempre ensaio).
-          ESCREVER: ${{ github.ref == 'refs/heads/main' && ((github.event_name == 'workflow_dispatch' && inputs.escrever) || (github.event_name == 'schedule' && vars.RADAR_ESCREVER == 'true')) }}
+          ESCREVER: ${{ github.ref == 'refs/heads/main' && ((github.event_name == 'workflow_dispatch' && inputs.escrever) || ((github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.relogio)) && vars.RADAR_ESCREVER == 'true')) }}
           DESDE: ${{ inputs.desde }}
         run: |
           set -o pipefail

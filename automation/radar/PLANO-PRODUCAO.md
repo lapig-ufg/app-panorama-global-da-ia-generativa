@@ -16,7 +16,7 @@ O protótipo (`automation/radar/`, ver `LEIA-ME.md`) foi aprovado pelo Victor. E
 
 ## 1. Workflow `radar.yml`
 
-- Cron `23 */3 * * *` (a cada 3 h) e disparo manual (`workflow_dispatch` com `desde` e `escrever`). Grupo de concorrência para não sobrepor rodadas.
+- Relógio do Apps Script a cada 3 h (`workflow_dispatch` com `relogio=true`), cron `41 5,17 * * *` como reserva e disparo manual (`workflow_dispatch` com `desde` e `escrever`). Grupo de concorrência para não sobrepor rodadas.
 - `permissions: contents: write`. O workflow só faz commit de `automation/radar/estado.json`, do bloco gerado em `assets/data.js` e do `?v=` do data.js nos HTML.
 - Janela: os últimos 10 dias.
 - IA: Ollama Cloud pela API compatível com OpenAI (`https://ollama.com/v1`, `deepseek-v4.1-flash`, chave no secret `RADAR_IA_CHAVE`), fora da assinatura Claude; sem o secret, `claude -p --model haiku` como antes. Só roda para:

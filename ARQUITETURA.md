@@ -693,7 +693,8 @@ silenciosa.
 ## 16. Radar de lançamentos (desde dez/2026)
 
 O radar (`automation/radar/`, detalhes no `LEIA-ME.md` de lá) substitui a busca manual como
-fonte principal da fila. A cada 3 horas, o workflow `radar.yml` cruza OpenRouter, Artificial
+fonte principal da fila. A cada 3 horas (disparado pelo gatilho de tempo `radarRelogio` do Apps
+Script, porque o cron do GitHub aqui atrasa horas), o workflow `radar.yml` cruza OpenRouter, Artificial
 Analysis, Hugging Face, Hacker News e a própria planilha, sem agente. A IA (Ollama Cloud pela
 API compatível com OpenAI, chave em `RADAR_IA_CHAVE`; sem ela, Claude Haiku; no máximo 8 chamadas
 por rodada) só lê o material que o código baixou, para escrever a

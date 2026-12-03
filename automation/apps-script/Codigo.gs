@@ -76,8 +76,59 @@ function setup() {
   var removidos = 0;
   ScriptApp.getProjectTriggers().forEach(function (t) { ScriptApp.deleteTrigger(t); removidos++; });
   ScriptApp.newTrigger('onEdit').forSpreadsheet(ss).onEdit().create();
+  _instalarRelogio_();
 
-  return 'setup ok: aba "' + TAB_PEND + '" pronta + gatilho onEdit instalado (gatilhos antigos removidos: ' + removidos + ').';
+  return 'setup ok: aba "' + TAB_PEND + '" pronta + gatilhos onEdit e relógio do radar instalados (gatilhos antigos removidos: ' + removidos + ').';
+}
+
+// ──────────────── relógio do radar (gatilho de tempo do Apps Script) ────────────────
+// O cron do GitHub Actions neste repositório atrasa de 6 a 12 horas e, num
+// intervalo de 3 h, simplesmente não disparava. O relógio do Apps Script é
+// pontual: a cada 3 h ele dispara o radar.yml no main com `relogio=true`, e o
+// workflow decide escrever ou não pela variável RADAR_ESCREVER (a mesma chave
+// de antes). Usa o GH_TOKEN das Script Properties (Actions: write no repo).
+var RADAR_RELOGIO_FN = 'radarRelogio';
+
+function radarRelogio() {
+  var ghToken = PropertiesService.getScriptProperties().getProperty('GH_TOKEN');
+  if (!ghToken) { console.log('[relogio] sem GH_TOKEN'); return; }
+  var url = 'https://api.github.com/repos/lapig-ufg/app-panorama-global-da-ia-generativa/actions/workflows/radar.yml/dispatches';
+  try {
+    var resp = UrlFetchApp.fetch(url, {
+      method: 'post',
+      contentType: 'application/vnd.github+json',
+      headers: { Authorization: 'Bearer ' + ghToken, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' },
+      payload: JSON.stringify({ ref: 'main', inputs: { relogio: 'true' } }),
+      muteHttpExceptions: true
+    });
+    var code = resp.getResponseCode();
+    PropertiesService.getScriptProperties().setProperty('RADAR_RELOGIO_ULTIMO', new Date().toISOString() + ' http ' + code);
+    console.log('[relogio] github_http=' + code + (code === 204 ? '' : ' ' + resp.getContentText().slice(0, 300)));
+  } catch (err) {
+    console.log('[relogio] erro: ' + err);
+  }
+}
+
+function _relogios_() {
+  return ScriptApp.getProjectTriggers().filter(function (t) { return t.getHandlerFunction() === RADAR_RELOGIO_FN; });
+}
+
+// Idempotente: deixa exatamente um gatilho do relógio.
+function _instalarRelogio_() {
+  _relogios_().forEach(function (t) { ScriptApp.deleteTrigger(t); });
+  ScriptApp.newTrigger(RADAR_RELOGIO_FN).timeBased().everyHours(3).create();
+}
+
+// action `relogio` (com o token da curadoria): ligar | desligar | status.
+function _acaoRelogio_(body) {
+  if (!body || body.token !== getSecret_()) return _json({ ok: false, error: 'token invalido' });
+  var op = String(body.op || 'status');
+  if (op === 'ligar') _instalarRelogio_();
+  else if (op === 'desligar') _relogios_().forEach(function (t) { ScriptApp.deleteTrigger(t); });
+  else if (op === 'disparar') radarRelogio();
+  else if (op !== 'status') return _json({ ok: false, error: 'op desconhecida' });
+  return _json({ ok: true, op: op, gatilhos: _relogios_().length,
+    ultimo: PropertiesService.getScriptProperties().getProperty('RADAR_RELOGIO_ULTIMO') || '' });
 }
 
 // ───────────────────────────── doPost (roteador) ─────────────────────────────
@@ -88,6 +139,7 @@ function doPost(e) {
     var a = body.action;
     if (a === 'aprovar' || a === 'rejeitar') return _comTrava_(function () { return _handleAdmin_(body, a); });
     if (a === 'rodar') return _rodarWorkflow_(body);
+    if (a === 'relogio') return _comTrava_(function () { return _acaoRelogio_(body); });
     if (a === 'radar') return _comTrava_(function () { return _handleRadar_(body); });
     if (a === 'editar') return _comTrava_(function () { return _editarLancamento_(body); });
     if (a === 'migrar_base') return _comTrava_(function () { return _migrarBase_(body); });
