@@ -184,12 +184,15 @@ const forte = c => ['marco_sugerido', 'destaque'].includes(c.nivel);
 const fortes = new Set(naJanela.filter(forte).map(c => c.empresa));
 const semIdentidade = e => e && !cfg.site.COMPANY_COLORS[e] && !cfg.site.BENCH_ONLY_COLORS[e];
 const paraCadastrar = [...fortes].filter(e => semIdentidade(e) && !estado.empresas[e]);
+// Cores já em uso no site e no estado: empresa nova nunca repete a de outra.
+const coresUsadas = new Set([...Object.values(cfg.site.COMPANY_COLORS), ...Object.values(cfg.site.BENCH_ONLY_COLORS),
+  ...Object.values(estado.empresas).map(e => e.cor)].filter(Boolean).map(c => String(c).toLowerCase()));
 let empresasNovas = await mapLimit(paraCadastrar, 3, async nome => {
   const reg = cfg.registro.empresas[nome] || {};
   const autores = [...new Set([...(reg.openrouter || []), ...naJanela.filter(c => c.empresa === nome).flatMap(c => c.autores)])];
   const orgsHf = [...new Set([...(reg.hf || []), ...naJanela.filter(c => c.empresa === nome).flatMap(c => c.hf_ids.map(id => id.split('/')[0]))])];
   const urls = [...new Set(naJanela.filter(c => c.empresa === nome).flatMap(c => [...c.urls, c.hn?.url].filter(Boolean)))];
-  const f = await cadastrarEmpresa(cfg, { nome, autores, orgsHf, urls });
+  const f = await cadastrarEmpresa(cfg, { nome, autores, orgsHf, urls, usadas: coresUsadas });
   return { ...f, motivo: 'lançamento forte', trilha: tabelaTrilhas.find(x => x.empresa === nome) || null };
 });
 const empresasConhecidasRadar = Object.values(estado.empresas).filter(e => fortes.has(e.nome));

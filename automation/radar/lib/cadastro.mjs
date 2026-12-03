@@ -41,13 +41,20 @@ function corDoSvg(svg) {
   return cores.find(c => !/^#(fff|000|ffffff|000000)$/i.test(c)) || '';
 }
 
-/* Cor estável derivada do nome, quando não há cor da marca. Tons médios
-   para o branco do logo continuar legível. */
-function corDoNome(nome) {
+/* Cor derivada do nome, quando não há cor da marca. Tons médios para o branco
+   do logo continuar legível. Começa na posição que o nome sorteia e pula as
+   cores já usadas por outra empresa (`usadas`, em minúsculas): com 8 cores e
+   sem esse cuidado, Thinking Machines saiu igual à Liquid AI. */
+const PALETA = ['#2f6f9f', '#7a4fb3', '#b0523b', '#3c8a5c', '#a5762b', '#4f5fbf', '#9c3f6e', '#2c7d84',
+  '#8a5a2b', '#3f6fb5', '#6b4c9a', '#a3434f', '#2e8b6f', '#7c6a1f', '#5a6f8a', '#b4572a'];
+export function corDoNome(nome, usadas = new Set()) {
   let h = 0;
   for (const ch of nome) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-  const paleta = ['#2f6f9f', '#7a4fb3', '#b0523b', '#3c8a5c', '#a5762b', '#4f5fbf', '#9c3f6e', '#2c7d84'];
-  return paleta[h % paleta.length];
+  for (let k = 0; k < PALETA.length; k++) {
+    const cor = PALETA[(h + k) % PALETA.length];
+    if (!usadas.has(cor)) return cor;
+  }
+  return PALETA[h % PALETA.length];
 }
 
 async function logo(nome, autores, orgsHf) {
@@ -108,12 +115,16 @@ async function montar(hit, e, site, ua) {
 
 /* Ficha de empresa nova. O país e a cor que o site já conhece
    (CREATOR_COUNTRY, BENCH_ONLY_COLORS) têm precedência. */
-export async function cadastrarEmpresa(cfg, { nome, autores = [], orgsHf = [], urls = [] }) {
+export async function cadastrarEmpresa(cfg, { nome, autores = [], orgsHf = [], urls = [], usadas = new Set() }) {
   const [l0, w] = await Promise.all([logo(nome, autores, orgsHf), wikidata(nome, urls)]);
   const corSite = cfg.site.BENCH_ONLY_COLORS[nome];
   const l = corSite ? { ...l0, cor: corSite, corFonte: 'data.js (BENCH_ONLY_COLORS)' } : l0;
   const paisSite = cfg.pais(nome);
   const pais = paisSite || w?.pais || '';
+  /* A escolha é síncrona depois dos awaits: cadastros em paralelo não
+     pegam a mesma cor. */
+  const cor = l.cor || corDoNome(nome, usadas);
+  usadas.add(cor.toLowerCase());
   return {
     nome,
     origem: 'auto',
@@ -121,7 +132,7 @@ export async function cadastrarEmpresa(cfg, { nome, autores = [], orgsHf = [], u
     pais_fonte: paisSite ? 'data.js (CREATOR_COUNTRY)' : w?.pais ? `Wikidata ${w.id} ("${w.descricao}")` : 'não encontrado: a IA precisa confirmar',
     grupo: pais ? cfg.grupoDoPais(pais) : '',
     site: w?.site || '',
-    cor: l.cor || corDoNome(nome),
+    cor,
     cor_fonte: l.corFonte || 'gerada a partir do nome',
     logo_path: l.path || '',
     logo_imagem: l.imagem || '',
