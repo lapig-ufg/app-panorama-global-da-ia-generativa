@@ -3,8 +3,8 @@
   "source_url": "https://artificialanalysis.ai/",
   "attribution": "Dados: Artificial Analysis — artificialanalysis.ai",
   "api_tier": "free",
-  "fetched_at": "2026-12-02T12:20:00.379Z",
-  "familias_total": 520,
+  "fetched_at": "2026-12-04T11:16:19.502Z",
+  "familias_total": 524,
   "descartados": {
     "entradas_sem_data": 0,
     "anteriores_ao_marco": 0
@@ -3567,6 +3567,13 @@
       "open_weights": null
     },
     {
+      "mod": "Tencent Hy4 Flash",
+      "emp": "Tencent",
+      "date": "2026-11-16",
+      "score": 24,
+      "open_weights": null
+    },
+    {
       "mod": "JoyAI-VL-Preview",
       "emp": "Joy Future Academy",
       "date": "2026-11-17",
@@ -3648,6 +3655,27 @@
       "emp": "Amazon",
       "date": "2026-12-01",
       "score": 38,
+      "open_weights": null
+    },
+    {
+      "mod": "GLM-5.4",
+      "emp": "Zhipu AI",
+      "date": "2026-12-02",
+      "score": 42,
+      "open_weights": null
+    },
+    {
+      "mod": "MiniCPM5-15B-A2.5B",
+      "emp": "OpenBMB",
+      "date": "2026-12-03",
+      "score": 11,
+      "open_weights": null
+    },
+    {
+      "mod": "Qwen4 35B A3B",
+      "emp": "Alibaba",
+      "date": "2026-12-04",
+      "score": 25,
       "open_weights": null
     }
   ]
