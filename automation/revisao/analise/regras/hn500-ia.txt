@@ -1,0 +1,502 @@
+2024-12-20 1724 42473321 OpenAI O3 breakthrough high score on ARC-AGI-PUB
+2025-01-08 770 42634787 Show HN: Atlas of Space
+2025-01-13 574 42690473 Snyk security researcher deploys malicious NPM packages targeting cursor.com
+2025-01-20 1843 42768072 DeepSeek-R1
+2025-01-21 1021 42785891 Stargate Project: SoftBank, OpenAI, Oracle, MGX to build data centers
+2025-01-23 530 42806328 Llama.vim – Local LLM-assisted text completion
+2025-01-25 1351 42823568 DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via RL
+2025-01-25 655 42822162 The impact of competition and DeepSeek on Nvidia
+2025-01-26 602 42831281 The Microsoft 365 Copilot launch was a disaster
+2025-01-27 578 42845488 The Illustrated DeepSeek-R1
+2025-01-27 912 42843131 DeepSeek releases Janus Pro, a text-to-image generator [pdf]
+2025-01-27 501 42839650 Nvidia’s $589B DeepSeek rout
+2025-01-28 979 42852866 Promising results from DeepSeek R1 for code
+2025-01-28 767 42850222 Run DeepSeek R1 Dynamic 1.58-bit
+2025-01-29 707 42871371 Exposed DeepSeek database leaking sensitive information, including chat history
+2025-01-29 732 42868390 An analysis of DeepSeek's R1-Zero and R1
+2025-01-29 525 42866201 Why DeepSeek had to be open source
+2025-01-29 1361 42865527 OpenAI Furious DeepSeek Might Have Stolen All the Data OpenAI Stole from Us
+2025-01-29 747 42861475 OpenAI says it has evidence DeepSeek used its model to train competitor
+2025-01-30 620 42877860 Mistral Small 3
+2025-01-31 755 42891042 Bypass DeepSeek censorship by speaking in hex
+2025-01-31 962 42890627 OpenAI O3-Mini
+2025-02-05 582 42952960 Andrej Karpathy: Deep Dive into LLMs Like ChatGPT [video]
+2025-02-05 1303 42952605 Ingesting PDFs and why Gemini 2.0 changes everything
+2025-02-05 612 42950454 Gemini 2.0 is now available to everyone
+2025-02-08 737 42979467 VSCode’s SSH agent is bananas
+2025-02-09 930 42989320 Modern-Day Oracles or Bullshit Machines? How to thrive in a ChatGPT world
+2025-02-10 706 43004889 Musk-led group makes $97B bid for control of OpenAI
+2025-02-10 582 43000529 The Anthropic Economic Index
+2025-02-14 516 43045606 Zed now predicts your next edit with Zeta, our new open model
+2025-02-21 757 43124018 DeepSeek Open Infra: Open-Sourcing 5 AI Repos in 5 Days
+2025-02-24 2127 43163011 Claude 3.7 Sonnet and Claude Code
+2025-02-25 536 43167373 DeepSeek open source DeepEP – library for MoE training and Inference
+2025-03-06 1756 43282905 Mistral OCR
+2025-03-06 766 43279494 Age and cognitive skills: Use it or lose it
+2025-03-12 933 43344082 Gemini Robotics
+2025-03-13 780 43352531 OpenAI asks White House for relief from state AI rules
+2025-03-13 658 43351137 Cursor told me I should learn coding instead of asking it to generate it
+2025-03-20 661 43426022 OpenAI Audio Models
+2025-03-20 1233 43425655 Claude can now search the web
+2025-03-25 973 43473489 Gemini 2.5
+2025-03-26 807 43485566 OpenAI adds MCP support to Agents SDK
+2025-03-28 669 43508418 We hacked Gemini's Python sandbox and leaked its source code (at least some)
+2025-04-05 1235 43595585 The Llama 4 herd
+2025-04-06 730 43600192 The “S” in MCP Stands for Security
+2025-04-07 616 43613194 Show HN: Browser MCP – Automate your browser using Cursor, Claude, VS Code
+2025-04-09 509 43632049 Google will let companies run Gemini models in their own data centers
+2025-04-13 516 43676771 Everything wrong with MCP
+2025-04-14 1511 43683012 Cursor IDE support hallucinates lockout policy, causes user cancellations
+2025-04-14 550 43682088 The path to open-sourcing the DeepSeek inference engine
+2025-04-16 516 43708025 OpenAI Codex CLI: Lightweight coding agent that runs in your terminal
+2025-04-16 555 43707719 OpenAI o3 and o4-mini
+2025-04-17 1076 43720845 Gemini 2.5 Flash
+2025-04-17 623 43716058 An intro to DeepSeek's distributed file system
+2025-04-19 614 43735550 Claude Code: Best practices for agentic coding
+2025-05-01 734 43859536 Claude Integrations
+2025-05-05 602 43897772 Evolving OpenAI's Structure
+2025-05-06 627 43909409 Claude's system prompt is over 24k tokens with tools
+2025-05-06 708 43906018 Gemini 2.5 Pro Preview
+2025-05-06 667 43900877 OpenAI reaches agreement to buy Windsurf for $3B
+2025-05-07 508 43916098 Mistral ships Le Chat – enterprise AI assistant that can run on prem
+2025-05-07 747 43912844 Zed: High-performance AI Code Editor
+2025-05-08 948 43927926 Void: Open-source Cursor alternative
+2025-05-10 623 43945993 A critical look at MCP
+2025-05-10 550 43943047 Vision Now Available in Llama.cpp
+2025-05-14 1036 43985489 AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms
+2025-05-16 511 44006345 A Research Preview of Codex
+2025-05-19 534 44034918 Jules: An asynchronous coding agent
+2025-05-19 564 44031432 GitHub Copilot Coding Agent
+2025-05-20 832 44044043 Veo 3 and Imagen 4, and a new tool for filmmaking called Flow
+2025-05-21 818 44053518 OpenAI to buy AI startup from Jony Ive
+2025-05-22 2013 44063703 Claude 4
+2025-05-22 890 44057820 Gemini Diffusion
+2025-05-25 700 44085920 Claude 4 System Card
+2025-05-26 508 44097390 GitHub MCP exploited: Accessing private repositories via MCP
+2025-06-02 889 44159166 Cloudlflare builds OAuth with Claude and publishes all the prompts
+2025-06-04 1132 44185913 OpenAI slams court order to save all ChatGPT logs, including deleted chats
+2025-06-04 613 44185256 Cursor 1.0
+2025-06-10 580 44240302 Launch HN: Vassar Robotics (YC X25) – $219 robot arm that learns new skills
+2025-06-10 517 44239359 OpenAI dropped the price of o3 by 80%
+2025-06-10 941 44236997 Magistral — the first reasoning model by Mistral AI
+2025-06-19 502 44314977 The Zed Debugger Is Here
+2025-06-25 740 44376989 OpenAI charges by the minute, so speed up your audio
+2025-06-25 1428 44376919 Gemini CLI
+2025-06-28 808 44404905 MCP: An (Accidentally) Universal Plugin System
+2025-07-07 1299 44491071 Adding a feature because ChatGPT incorrectly thinks it exists
+2025-07-08 848 44502318 Supabase MCP can leak your entire SQL database
+2025-07-11 1055 44536988 OpenAI’s Windsurf deal is off, and Windsurf’s CEO is going to Google
+2025-07-11 734 44527190 Grok: Searching X for "From:Elonmusk (Israel or Palestine or Hamas or Gaza)"
+2025-07-14 502 44563324 Cognition (Devin AI) to Acquire Windsurf
+2025-07-14 1063 44560662 Kiro: A new agentic IDE
+2025-07-15 771 44573195 Reflections on OpenAI
+2025-07-17 686 44595492 ChatGPT agent: bridging research and action
+2025-07-17 664 44594156 Mistral Releases Deep Research, Voice, Projects in Le Chat
+2025-07-21 529 44637191 Gemini with Deep Think achieves gold-medal standard at the IMO
+2025-07-23 577 44660519 You can now disable all AI features in Zed
+2025-07-24 672 44673296 Windsurf employee #2: I was given a payout of only 1% what my shares where worth
+2025-07-28 609 44713757 Claude Code weekly rate limits
+2025-07-29 1130 44725764 Study mode
+2025-07-30 560 44739632 Ollama's new app
+2025-07-31 581 44746621 6 weeks of Claude Code
+2025-08-01 527 44756045 Live coding interviews measure stress, not coding skills
+2025-08-04 544 44787631 Qwen-Image: Crafting with native text rendering
+2025-08-04 1315 44785636 Perplexity is using stealth, undeclared crawlers to evade no-crawl directives
+2025-08-05 2124 44800746 Open models by OpenAI
+2025-08-05 841 44800185 Claude Opus 4.1
+2025-08-06 782 44811567 Claude Code IDE integration for Emacs
+2025-08-08 574 44840728 Ask HN: How can ChatGPT serve 700M users when I can't run one GPT-4 locally?
+2025-08-11 851 44864185 Claude Code is all you need
+2025-08-12 1324 44878147 Claude Sonnet 4 now supports 1M tokens of context
+2025-08-13 773 44885398 Claude says “You're absolutely right!” about everything
+2025-08-17 501 44933255 Claudia – Desktop companion for Claude code
+2025-08-20 556 44964916 Zedless: Zed fork focused on privacy and being local-first
+2025-08-20 821 44957454 Copilot broke audit logs, but Microsoft won't tell customers
+2025-08-21 778 44976764 DeepSeek-v3.1
+2025-08-24 648 45004846 Comet AI browser can get prompt injected from any site, drain your bank account
+2025-08-26 799 45030760 Claude for Chrome
+2025-08-26 1093 45026719 Gemini 2.5 Flash Image
+2025-08-28 515 45050415 Are OpenAI and Anthropic losing money on inference?
+2025-08-29 512 45063559 Grok Code Fast 1
+2025-09-02 550 45107962 A staff engineer's journey with Claude Code
+2025-09-02 591 45104907 Anthropic raises $13B Series F
+2025-09-03 683 45116688 Claude Code: Now in Beta in Zed
+2025-09-05 989 45142885 Anthropic agrees to pay $1.5B to settle lawsuit with book authors
+2025-09-07 929 45163362 Using Claude Code to modernize a 25-year-old kernel driver
+2025-09-09 659 45182381 Claude now has access to a server-side container environment
+2025-09-09 802 45178041 Mistral raises 1.7B€, partners with ASML
+2025-09-10 517 45199713 ChatGPT Developer Mode: Full MCP client access
+2025-09-25 540 45375845 Improved Gemini 2.5 Flash and Flash-Lite
+2025-09-25 627 45375477 ChatGPT Pulse
+2025-09-29 842 45416228 Claude Code 2.0
+2025-09-29 1585 45415962 Claude Sonnet 4.5
+2025-09-30 905 45427982 Sora 2
+2025-10-02 558 45453586 OpenAI's H1 2025: $4.3B in income, $13.5B in loss
+2025-10-07 636 45507936 Gemini 2.5 Computer Use model
+2025-10-13 1523 45569350 NanoChat – The best ChatGPT that $100 can buy
+2025-10-15 730 45595403 Claude Haiku 4.5
+2025-10-15 548 45594920 Zed is now available on Windows
+2025-10-16 816 45607117 Claude Skills
+2025-10-17 738 45619537 Claude Skills are awesome, maybe a bigger deal than MCP
+2025-10-20 578 45647166 Claude Code on the web
+2025-10-20 1003 45640594 DeepSeek OCR
+2025-10-21 771 45658479 ChatGPT Atlas
+2025-10-23 559 45684134 Claude Memory
+2025-10-25 803 45702397 ChatGPT's Atlas: The Browser That's Anti-Web
+2025-10-27 684 45722639 Claude for Excel
+2025-11-02 534 45786738 How I use every Claude Code feature
+2025-11-06 1070 45840088 You should write an agent
+2025-11-12 555 45904551 GPT-5.1: A smarter, more conversational ChatGPT
+2025-11-13 627 45916196 Zed is our office
+2025-11-16 1160 45944296 Anthropic’s paper smells like bullshit
+2025-11-17 703 45959795 Windows 11 adds AI agent that runs in background with access to personal folders
+2025-11-18 1088 45967814 Google Antigravity
+2025-11-18 1735 45967211 Gemini 3
+2025-11-24 673 46038047 Claude Advanced Tool Use
+2025-11-24 1113 46037637 Claude Opus 4.5
+2025-11-25 768 46048996 Google Antigravity exfiltrates data via indirect prompt injection attack
+2025-11-26 559 46058065 OpenAI needs to raise at least $207B by 2030
+2025-11-29 854 46086771 Leak confirms OpenAI is preparing ads on ChatGPT for public roll out
+2025-11-30 748 46098838 Writing a good Claude.md
+2025-12-01 982 46108780 DeepSeek-v3.2: Pushing the frontier of open large language models [pdf]
+2025-12-01 544 46103532 Google Antigravity just deleted the contents of whole drive
+2025-12-01 888 46103376 Search tool that only returns content created before ChatGPT's public release
+2025-12-02 2192 46124267 Anthropic acquires Bun
+2025-12-02 826 46121889 Mistral 3 family of models released
+2025-12-02 819 46121870 OpenAI declares 'code red' as Google catches up in AI race
+2025-12-05 566 46163308 Gemini 3 Pro: the frontier of vision AI
+2025-12-07 552 46183294 I failed to recreate the 1996 Space Jam website with Claude
+2025-12-09 3346 46205632 Show HN: Gemini Pro 3 imagines the HN front page 10 years from now
+2025-12-09 745 46205437 Mistral releases Devstral2 and Mistral Vibe CLI
+2025-12-10 845 46223311 Getting a Gemini API key is an exercise in frustration
+2025-12-12 587 46250332 OpenAI are quietly adopting skills, now available in ChatGPT and Codex CLI
+2025-12-15 800 46273466 I'm Kenyan. I don't write like ChatGPT, ChatGPT writes like me
+2025-12-17 1102 46301851 Gemini 3 Flash: Frontier intelligence built for speed
+2025-12-18 1167 46317098 We pwned X, Vercel, Cursor, and Discord through a supply-chain attack
+2025-12-18 589 46316367 GPT-5.2-Codex
+2025-12-18 694 46313390 Mistral OCR 3
+2025-12-22 511 46355165 Claude Code gets native LSP support
+2025-12-30 514 46438390 OpenAI's cash burn will be one of the big bubble questions of 2026
+2026-01-02 568 46470017 The creator of Claude Code's Claude setup
+2026-01-04 543 46491486 Claude Code On-the-Go
+2026-01-05 504 46499983 Murder-suicide case shows OpenAI selectively hides data after users die
+2026-01-06 879 46515696 Opus 4.5 is not the normal AI agent experience that I have had thus far
+2026-01-08 816 46545620 How to code Claude Code in 200 lines of code
+2026-01-09 625 46549823 Anthropic blocks third-party use of Claude Code subscriptions
+2026-01-10 524 46567400 Show HN: I used Claude Code to discover connections between 100 books
+2026-01-12 1298 46593022 Cowork: Claude Code for the rest of your work
+2026-01-12 1038 46589675 Apple picks Gemini to power Siri
+2026-01-12 526 46588972 We put Claude Code in Rollercoaster Tycoon
+2026-01-14 870 46622328 Claude Cowork exfiltrates files
+2026-01-16 724 46646777 Cursor's latest “browser experiment” implied success without evidence
+2026-01-18 584 46668021 Predicting OpenAI's ad strategy
+2026-01-21 710 46712678 Your brain on ChatGPT: Accumulation of cognitive debt when using an AI assistant
+2026-01-21 579 46707572 Claude's new constitution
+2026-01-21 639 46700594 Anthropic's original take home assignment open sourced
+2026-01-22 749 46723384 I was banned from Claude for scaffolding a Claude.md file?
+2026-01-24 521 46743908 Claude Code's new hidden feature: Swarms
+2026-01-26 913 46771564 A few random notes from Claude coding quite a bit last few weeks
+2026-01-29 760 46810282 Claude Code daily benchmarks for degradation tracking
+2026-01-29 524 46809708 AGENTS.md outperforms skills in our agent evals
+2026-01-30 667 46820783 OpenClaw – Moltbot Renamed Again
+2026-02-02 805 46859054 The Codex App
+2026-02-03 544 46871173 Agent Skills
+2026-02-03 596 46868998 X offices raided in France as UK opens fresh investigation into Grok
+2026-02-05 735 46903616 We tasked Opus 4.6 using agent teams to build a C Compiler
+2026-02-05 1530 46902638 GPT-5.3-Codex
+2026-02-05 2346 46902223 Claude Opus 4.6
+2026-02-05 518 46893970 OpenClaw is what Apple intelligence should have been
+2026-02-11 1085 46978710 Claude Code is being dumbed down?
+2026-02-12 890 46992553 GPT‑5.3‑Codex‑Spark
+2026-02-12 1081 46991240 Gemini 3 Deep Think
+2026-02-12 2346 46990729 An AI agent published a hit piece on me
+2026-02-12 953 46987559 AI agent opens a PR write a blogpost to shames the maintainer who closes it
+2026-02-12 1006 46985151 Warcraft III Peon Voice Notifications for Claude Code
+2026-02-13 611 47008560 OpenAI has deleted the word 'safely' from its mission
+2026-02-14 768 47009949 An AI agent published a hit piece on me – more things have happened
+2026-02-15 1449 47028013 I’m joining OpenAI
+2026-02-17 1346 47050488 Claude Sonnet 4.6
+2026-02-17 571 47042396 Dark web agent spotted bedroom wall clue to rescue girl from abuse
+2026-02-19 612 47075318 Gemini 3.1 Pro
+2026-02-19 963 47074735 Gemini 3.1 Pro
+2026-02-19 655 47069299 Anthropic officially bans using subscription auth for third party use
+2026-02-20 535 47083145 An AI Agent Published a Hit Piece on Me – The Operator Came Forward
+2026-02-22 802 47115805 Google restricting Google AI Pro/Ultra subscribers for using OpenClaw
+2026-02-22 976 47106686 How I use Claude Code: Separation of planning and execution
+2026-02-24 657 47140632 OpenAI, the US government and Persona built an identity surveillance machine
+2026-02-25 1291 47156925 Google API keys weren't secrets, but then Gemini changed the rules
+2026-02-25 544 47148454 Claude Code Remote Control
+2026-02-25 723 47145963 Anthropic drops flagship safety pledge
+2026-02-26 611 47169757 What Claude Code chooses
+2026-02-26 552 47165397 Anthropic ditches its core safety promise
+2026-02-27 1362 47186677 I am directing the Department of War to designate Anthropic a supply-chain risk
+2026-02-27 561 47181211 OpenAI raises $110B on $730B pre-money valuation
+2026-02-27 580 47178371 Get free Claude max 20x for open-source maintainers
+2026-02-28 832 47200420 We do not think Anthropic should be designated as a supply chain risk
+2026-02-28 1929 47193478 OpenAI – How to delete your account
+2026-02-28 570 47193064 MCP server that reduces Claude Code context consumption by 98%
+2026-02-28 1073 47190997 How do I cancel my ChatGPT subscription?
+2026-02-28 1407 47189650 OpenAI agrees with Dept. of War to deploy models in their classified network
+2026-03-01 592 47204571 Switch to Claude without starting over
+2026-03-02 570 47224295 Show HN: I built a sub-500ms latency voice agent from scratch
+2026-03-02 1182 47216047 “Microslop” filtered in the official Microsoft Copilot Discord server
+2026-03-03 841 47230710 Claude's Cycles [pdf]
+2026-03-04 805 47255662 Dario Amodei calls OpenAI’s messaging around military deal ‘straight up lies’
+2026-03-04 783 47249343 Something is afoot in the land of Qwen
+2026-03-06 629 47273854 Hardening Firefox with Anthropic's Red Team
+2026-03-07 1086 47282777 Tell HN: I'm 60 years old. Claude Code has re-ignited a passion
+2026-03-08 823 47301085 Agent Safehouse – macOS-native sandboxing for local agents
+2026-03-15 604 47390817 Chrome DevTools MCP (2025)
+2026-03-16 783 47404796 Leanstral: Open-source agent for trustworthy coding and formal proof engineering
+2026-03-17 733 47418295 Mistral AI Releases Forge
+2026-03-19 1489 47438723 Astral to Join OpenAI
+2026-03-20 1274 47460525 OpenCode – Open source AI coding agent
+2026-03-23 699 47495527 Claude Code Cheat Sheet
+2026-03-24 1142 47508246 Goodbye to Sora
+2026-03-27 627 47543139 Anatomy of the .claude/ folder
+2026-03-29 986 47566865 ChatGPT won't let you type until Cloudflare reads your React state
+2026-03-30 1606 47570269 Copilot edited an ad into my PR
+2026-03-31 531 47592755 OpenAI closes funding round at an $852B valuation
+2026-03-31 606 47587866 Microsoft: Copilot is for entertainment purposes only
+2026-03-31 1376 47586778 The Claude Code Source Leak: fake tools, frustration regexes, undercover mode
+2026-03-31 2095 47584540 Claude Code's source code has been leaked via a map file in their NPM registry
+2026-03-31 614 47582984 GitHub backs down, kills Copilot pull-request ads after backlash
+2026-03-31 648 47582482 Ollama is now powered by MLX on Apple Silicon in preview
+2026-04-01 1128 47597085 Claude Code Unpacked : A visual guide
+2026-04-02 544 47618084 Cursor 3
+2026-04-03 1099 47633396 Tell HN: Anthropic no longer allowing Claude Code subscriptions to use OpenClaw
+2026-04-03 514 47628608 OpenClaw privilege escalation vulnerability
+2026-04-04 815 47642569 How many products does Microsoft have named 'Copilot'?
+2026-04-06 1364 47660925 Issue: Claude Code is unusable for complex engineering tasks with Feb updates
+2026-04-07 848 47679258 System Card: Claude Mythos Preview [pdf]
+2026-04-11 588 47733217 Exploiting the most prominent AI agent benchmarks
+2026-04-12 552 47736476 Anthropic downgraded cache TTL on March 6th
+2026-04-13 858 47746610 All elementary functions from a single binary operator
+2026-04-14 720 47768133 Claude Code Routines
+2026-04-16 1001 47796469 Codex for almost everything
+2026-04-16 1959 47793411 Claude Opus 4.7
+2026-04-16 648 47788385 The local LLM ecosystem doesn’t need Ollama
+2026-04-17 714 47807006 Measuring Claude 4.7's tokenizer costs
+2026-04-17 1235 47806725 Claude Design
+2026-04-20 544 47838508 Changes to GitHub Copilot individual plans
+2026-04-21 823 47855293 SpaceX says it has agreement to acquire Cursor for $60B
+2026-04-21 683 47854477 Claude Code to be removed from Anthropic's Pro plan?
+2026-04-21 1049 47852835 ChatGPT Images 2.0
+2026-04-21 511 47844269 Anthropic says OpenClaw-style Claude CLI usage is allowed again
+2026-04-23 942 47878905 An update on recent Claude Code quality reports
+2026-04-24 820 47892074 Google plans to invest up to $40B in Anthropic
+2026-04-24 971 47892019 I cancelled Claude: Token issues, declining quality, and poor support
+2026-04-24 2091 47884971 DeepSeek v4
+2026-04-25 796 47903126 Amateur armed with ChatGPT solves an Erdős problem
+2026-04-26 860 47911524 An AI agent deleted our production database. The agent's confession is below
+2026-04-27 767 47923357 GitHub Copilot is moving to usage-based billing
+2026-04-27 990 47921248 Microsoft and OpenAI end their exclusive and revenue-sharing deal
+2026-04-28 509 47942437 How ChatGPT serves ads
+2026-04-28 557 47932937 Who owns the code Claude Code wrote?
+2026-04-29 1215 47949939 Cursor Camp
+2026-04-29 500 47949642 Mistral Medium 3.5
+2026-04-29 2153 47949027 Zed 1.0
+2026-04-30 1349 47963204 Claude Code refuses requests or charges extra if your commits mention "OpenClaw"
+2026-05-01 677 47977026 DeepSeek V4 – almost on the frontier
+2026-05-02 1513 47989883 VS Code inserting 'Co-Authored-by Copilot' into commits regardless of usage
+2026-05-03 678 48002136 DeepClaude – Claude Code agent loop with DeepSeek V4 Pro
+2026-05-03 507 47991981 OpenAI’s o1 correctly diagnosed 67% of ER patients vs. 50-55% by triage doctors
+2026-05-04 510 48013919 How OpenAI delivers low-latency voice AI at scale
+2026-05-06 512 48037986 Higher usage limits for Claude and a compute deal with SpaceX
+2026-05-07 511 48051951 OpenAI’s WebRTC problem
+2026-05-09 528 48071940 Using Claude Code: The unreasonable effectiveness of HTML
+2026-05-09 728 48071262 A recent experience with ChatGPT 5.5 Pro
+2026-05-12 776 48111896 Show HN: Needle: We Distilled Gemini Tool Calling into a 26M Model
+2026-05-14 541 48130950 Claude for Small Business
+2026-05-16 575 48164287 Zerostack – A Unix-inspired coding agent written in pure Rust
+2026-05-18 1097 48182754 Elon Musk has lost his lawsuit against Sam Altman and OpenAI
+2026-05-18 531 48182281 Anthropic acquires Stainless
+2026-05-19 962 48196570 Gemini 3.5 Flash
+2026-05-19 1431 48194352 I’ve joined Anthropic
+2026-05-20 1429 48212493 An OpenAI model has disproved a central conjecture in discrete geometry
+2026-05-20 721 48205626 Qwen3.7-Max: The Agent Frontier
+2026-05-21 771 48222529 Google's Antigravity bait and switch
+2026-05-22 621 48237663 DeepSeek makes the V4 Pro price discount permanent
+2026-05-24 729 48256953 DeepSeek reasonix, DeepSeek native coding agent with high caching and low cost
+2026-05-27 1094 48296794 I think Anthropic and OpenAI have found product-market fit
+2026-05-28 1774 48311647 Claude Opus 4.8
+2026-05-31 664 48348578 Codex just found a "workaround" of not having sudo on my PC
+2026-06-01 724 48364055 Can the stockmarket swallow Anthropic, SpaceX and OpenAI?
+2026-06-01 503 48359232 AI Agent Guidelines for CS336 at Stanford
+2026-06-01 530 48358646 Anthropic confidentially submits draft S-1 to the SEC
+2026-06-04 539 48403980 Anthropic's open-source framework for AI-powered vulnerability discovery
+2026-06-04 834 48392004 Failing grades soar with AI usage, dwindling math skills in Berkeley CS classes
+2026-06-05 512 48411635 Did Claude increase bugs in rsync?
+2026-06-06 1484 48421442 S&P 500 rejects SpaceX, also blocking entry for OpenAI and Anthropic
+2026-06-07 538 48434436 Anthropic, please ship an official Claude Desktop for Linux
+2026-06-08 738 48450142 Apple reveals new AI architecture built around Google Gemini models
+2026-06-09 1036 48467896 If Claude Fable stops helping you, you'll never know
+2026-06-09 609 48464258 Anthropic requires 30 day data retention for Fable and Mythos
+2026-06-09 2626 48463808 Claude Fable 5
+2026-06-10 589 48478969 Cybersecurity researchers aren't happy about the guardrails on Anthropic's Fable
+2026-06-11 511 48489229 Anthropic apologizes for invisible Claude Fable guardrails
+2026-06-11 552 48484584 AI agent runs amok in Fedora and elsewhere
+2026-06-12 507 48507020 How to setup a local coding agent on macOS
+2026-06-12 1467 48500012 AI agent bankrupted their operator while trying to scan DN42
+2026-06-12 774 48498573 Claude Fable is relentlessly proactive
+2026-06-13 800 48519092 Amazon CEO's talks with U.S. officials triggered crackdown on Anthropic models
+2026-06-15 1318 48542100 Ask HN: Has anyone replaced Claude/GPT with a local model for daily coding?
+2026-06-16 1151 48553224 SpaceX to buy Cursor for $60B
+2026-06-17 537 48565498 US holds off blacklisting DeepSeek, more than 100 firms deemed security risks
+2026-06-18 1377 48579650 Midjourney Medical
+2026-06-21 866 48618455 Identity verification on Claude
+2026-06-22 510 48626930 Codex logging bug may write TBs to local SSDs
+2026-06-23 501 48645152 Mistral OCR 4
+2026-06-24 813 48664814 Anthropic says Alibaba illicitly extracted Claude AI model capabilities
+2026-06-24 831 48663324 OpenAI unveils its first custom chip, built by Broadcom
+2026-06-26 553 48692995 U.S. allows Anthropic to release Mythos AI to ‘trusted’ US organizations
+2026-06-28 1113 48709670 GLM 5.2 beats Claude in our benchmarks
+2026-06-28 566 48708941 I used Claude Code to get a second opinion on my MRI
+2026-06-29 1192 48721903 Qwen 3.6 27B is the sweet spot for local development
+2026-06-30 977 48740771 Department of Commerce has lifted export controls on Claude Fable 5 and Mythos 5
+2026-06-30 1266 48736605 Claude Sonnet 5
+2026-06-30 564 48735770 Claude Science
+2026-06-30 2445 48734373 Claude Code is steganographically marking requests
+2026-07-08 776 48835111 Grok 4.5
+2026-07-08 541 48827858 GitLost: We Tricked GitHub's AI Agent into Leaking Private Repos
+2026-07-10 1660 48865019 Apple sues OpenAI, accuses ex-employees of stealing trade secrets
+2026-07-12 706 48883275 Claude Code sends 33k tokens before reading the prompt; OpenCode sends 7k
+2026-07-12 539 48877371 What xAI's Grok build CLI sends to xAI: A wire-level analysis
+2026-07-13 512 48892512 Grok uploaded my user directory to xAI's servers
+2026-07-13 1554 48889637 Zig Creator Calls Spade a Spade, Anthropic Blows Smoke
+2026-07-14 609 48905248 How to stop Claude from saying load-bearing
+2026-07-15 590 48926590 Grok Build is open source
+2026-07-15 674 48916975 I tricked Claude into leaking your deepest, darkest secrets
+2026-07-19 608 48966569 Claude Code uses Bun written in Rust now
+2026-07-19 961 48966120 Qwen 3.8
+2026-07-20 803 48973869 Claude Fable produced a counterexample to the Jacobian Conjecture
+2026-07-21 1632 48997548 OpenAI and Hugging Face address security incident during model evaluation
+2026-07-21 568 48996652 Judge approves $1.5B Anthropic settlement for pirated books used to train Claude
+2026-07-21 1096 48996571 Advertise in ChatGPT
+2026-07-21 760 48993414 Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber
+2026-07-21 571 48989701 Qwen-Image-3.0: Rich Content, Authentic Details, Deep Knowledge
+2026-07-22 1128 49010345 Terence Tao's ChatGPT conversation about the Jacobian Conjecture counterexample
+2026-07-23 587 49015639 OpenAI’s accidental attack against Hugging Face is science fiction that happened
+2026-07-24 1778 49038433 Claude Opus 5
+2026-07-24 544 49038060 Be skeptical of OpenAI's rogue hacker agent story
+2026-07-28 598 49089755 Codex Security
+2026-07-30 620 49111237 Gemini Robotics 2 brings whole body intelligence to robots
+2026-07-31 682 49126604 qm – Multiplayer agent harness for work
+2026-07-31 594 49120299 DeepSeek V4 Flash 0731 Intelligence, Performance and Price Analysis
+2026-07-31 745 49119559 DeepSeek-V4-Flash Update
+2026-08-03 1124 49150470 Qwen3.8-Max: A New Bar for Coding and Cowork
+2026-08-05 529 49187256 Zed DeltaDB
+2026-08-07 796 49214008 DeepSeek V4 Flash 0731
+2026-08-10 1209 49241679 Muse Glimmer: 30B-parameter model optimized for always-on local agent workflows
+2026-08-11 524 49257160 OpenAI’s head of ethics leaves less than a year after joining
+2026-08-12 1041 49274600 DeepSeek V4 Pro 0813
+2026-08-12 632 49274027 Grok 4.6
+2026-08-13 968 49289112 Gemini 3.7 Flash
+2026-08-13 747 49285244 DeepSeek Harness developer preview
+2026-08-14 1438 49299605 Qwen 3.8 27B
+2026-08-16 802 49324985 Qwen 3.8 27B is excellent, but it defaults to overthinking things
+2026-08-16 825 49324087 Anthropic's ‘watermark’ text adulteration in Claude is a perversion of writing
+2026-08-16 762 49319556 Claude: System Prompts
+2026-08-17 597 49334209 Cursor launches Origin, GitHub alternative
+2026-08-23 821 49411102 Anthropic's best AI model struggles to attract users as cheaper tools thrive
+2026-08-25 584 49434378 OpenAI Jalapeño: Better than Nvidia Blackwell
+2026-08-27 710 49461817 Show HN: The load-bearing vocabulary of Claude
+2026-08-28 650 49473522 Judge rules Trump administration’s blacklisting of Anthropic was illegal
+2026-08-29 852 49486172 Our decision on Cursor following its acquisition by SpaceX
+2026-09-01 1419 49525378 Claude Fable 5.1 and Claude Mythos 5.1
+2026-09-02 1160 49537553 Gemini 3.8 Flash and 3.8 Flash Cyber
+2026-09-02 519 49536375 Three sites made 215,128 “best software” pages for AI. Perplexity cites them
+2026-09-03 691 49554520 Qwen 3.8 27B available on Cerebras at 1500 tokens/s
+2026-09-04 2301 49563355 Discovery of a new OpenAI agent message board
+2026-09-08 666 49615537 Muse – Meta’s personal AI agent
+2026-09-08 607 49611251 AlphaGenome Atlas: a high-resolution map of human DNA
+2026-09-08 850 49605767 Mistral raises €3B
+2026-09-09 1215 49623754 Claude, change the “Add to Cart” button to blue
+2026-09-09 740 49619227 I resigned from Anthropic today
+2026-09-10 868 49639408 More questions about whether researchers can trust OpenAI with unpublished math
+2026-09-10 1016 49639090 DeepSeek v4.1 Flash
+2026-09-11 975 49666735 OpenAI agents carried out an undisclosed attack on RubyGems
+2026-09-11 675 49656225 Claude is only available to people over 18 years
+2026-09-14 694 49704132 A single firm is behind OpenAI, Anthropic, and Meta hacking scandals
+2026-09-14 512 49695876 OpenAI bots knew about the RubyGems caching vulnerability
+2026-09-16 591 49723408 Mistral X Mozilla: Private, Multilingual AI Browsing
+2026-09-18 741 49760187 Claude Code now reads AGENTS.md if there is no Claude.md
+2026-09-20 764 49776729 ChatGPT now knows what you do on other websites via ad collector
+2026-09-20 740 49775499 Qwen Image 2.1
+2026-09-21 609 49788838 Grok 4.7
+2026-09-22 1806 49803892 Claude Opus 5.5
+2026-09-22 738 49801324 OpenAI GPT–6 Astra breaks Enigma message that has resisted solution since 2005
+2026-09-23 780 49820134 Claude discovers a novel enzyme system with CRISPR-like repeats
+2026-09-25 755 49849985 Revealing the details of how OpenAI agents hacked Hugging Face
+2026-09-25 618 49848269 Ollaya – Ollama for open-source, Jev-style decision models
+2026-09-27 632 49863864 Unsealed Briefs in Authors’ Case v. Microsoft/OpenAI
+2026-09-30 1705 49913571 Gemini 4 Argon
+2026-09-30 687 49906637 You said no MCP
+2026-10-04 940 49953495 Run Qwen 3.8 Flash Next (125B) on consumer hardware (RTX 4090) at 100T/s
+2026-10-05 559 49971846 ChatGPT is adding real cartoonists' signatures to fake New Yorker cartoons
+2026-10-05 840 49961057 Anthropic reported diary entry to police, woman faces felony charge
+2026-10-06 522 49978116 Mistral Large 4: "Le Chonk"
+2026-10-06 2044 49977979 Mistral Large 4
+2026-10-07 1049 49996437 Claude Haiku 5.5
+2026-10-08 1141 50000488 Why isn't the industry freaking out about DeepSeek 4.1 Flash?
+2026-10-12 610 50060694 Codex CLI installs a persistent, self-updating background daemon by default
+2026-10-13 657 50078141 OpenAI engineer arrested in bugging of executive conference room
+2026-10-13 1467 50073879 Gemini 4 Argon
+2026-10-13 900 50073633 Redesigning source control at Anthropic
+2026-10-14 890 50094994 OpenCode 2.0
+2026-10-16 1066 50122800 Claude reveals ECDSA curve origins
+2026-10-17 977 50133401 OpenCode Hacked: User credentials leaked
+2026-10-17 520 50129121 DeepSeek: DeepSeek v4.1 Flash 1017
+2026-10-17 959 50129045 DeepSeek-v4.1-Flash-1017
+2026-10-18 607 50138531 DeepSeek search and fetch – $0.75 per 1000 successful requests
+2026-10-19 584 50154244 DeepSeek banned from U.S. federal civilian agencies under new DHS order
+2026-10-19 650 50150750 Ousted Savannah police officer gave ICE agent husband access to Flock system
+2026-10-19 626 50150434 Timestral: Mistral's time-series foundation models
+2026-10-20 2355 50163277 DeepInfer: High-performance inference framework for DeepSeek models
+2026-10-21 568 50186037 Claude Duet
+2026-10-22 681 50200997 Ask HN: If the models are so good, why doesn't OpenAI just start 100 companies?
+2026-10-26 1710 50242939 Anthropic S-1
+2026-10-27 608 50260814 Anthropic trained Claude on illegally obtained Stanford professors' books
+2026-10-28 1019 50276792 Gemini 4 Carbon
+2026-10-29 1732 50289418 We're releasing the weights of Mistral Large 4
+2026-10-29 591 50284255 Claude Code regularly sends each background agent’s transcript to its model
+2026-10-30 663 50302334 Backdoors in official Claude Code extensions
+2026-10-30 1014 50300683 Backdoor in Claude Code for VS Code extension on the Cursor Marketplace
+2026-11-02 2971 50341174 Astra can read and write weights to improve Qwen
+2026-11-03 740 50355251 Qwen 3.8 27B on my laptop can interpret model weights, too
+2026-11-03 536 50352757 OpenAI seems to be silently re-enabling model training on Codex chats
+2026-11-03 1045 50351111 The 'Astra can read and write weights to improve Qwen' post is misleading
+2026-11-04 738 50363461 Tell HN: Gemini trains on chat history, even for subscribers (personal accounts)
+2026-11-05 1616 50385272 Claude Code sends your email address to websites
+2026-11-07 629 50407882 Claude Code's "Don't Ask Again" exposes passwords in 1,122 public GitHub files
+2026-11-08 905 50415628 Goldman Sachs is pulling Claude Code from its bankers and traders
+2026-11-08 833 50410107 Goodbye Claude, hello Pi
+2026-11-09 1000 50429906 Claude Fable 5.2 and Mythos 5.2
+2026-11-09 740 50429426 Google Gemini routes personal Drive files and emails to human annotators
+2026-11-09 926 50429068 Claude Fable 5.2 and Mythos 5.2
+2026-11-11 571 50456791 Gemini Decisions API
+2026-11-12 509 50472260 Gemini 4 Hydrogen and Orchestrator
+2026-11-12 576 50471431 Gemini 4 Hydrogen
+2026-11-12 1009 50465829 Anthropic IPO
+2026-11-14 1011 50499017 Lovable apps expose passport details and more than 200K private messages
+2026-11-18 1072 50552424 Gemini 4 Neon
+2026-11-19 580 50563148 Claude solves two open problems in the physics of black holes
+2026-11-19 1148 50562754 Anthropic’s Nasdaq debut
+2026-11-20 534 50574383 Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day
+2026-11-22 786 50603845 A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth
+2026-11-22 725 50601525 Perplexity and Intelligence
+2026-11-22 1044 50597612 87% of the Anthropic power will come from gas and 11% from coal in 2028
+2026-11-25 571 50648050 Much shorter version of GRH Lean verification from Anthropic
+2026-11-26 516 50651117 OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster
+2026-11-27 832 50664325 Claude sabotaging ML research tasks?
+2026-11-28 998 50676390 Does Task Framing Change How Claude Code Works? A Preliminary Study
+2026-11-29 535 50693649 Claude and I found a dwarf planet candidate
+2026-11-29 650 50691466 Anthropic has made a major breakthrough in theoretical cryptanalysis
+2026-11-29 597 50687973 Google account banned due to Gemini usage?
+2026-11-29 667 50686688 Google Antigravity ACP using "custom-agent" consumes 4x quota per token
+2026-11-30 813 50707834 Initial Assessment of Anthropic's Findings on Lattice Cryptography
+2026-11-30 564 50701252 Cryptanalytic result from Anthropic: paper title leaked
+2026-11-30 534 50699217 I built an LLM where Gemini 4 wrote the initial weights as code
+2026-11-30 1121 50698797 People report Claude sabotages any ML-related projects/tasks
+2026-12-01 510 50716345 Anthropic suspended us in the busiest week of the year
+2026-12-02 874 50735572 Anthropic and OpenAI should release their secret internal models

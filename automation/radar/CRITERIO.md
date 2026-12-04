@@ -29,23 +29,41 @@ público, entra com a **data da abertura**, e a data do anúncio fica no impacto
 ## Regras
 
 **Princípio comum.** Nos 12 grandes laboratórios de linguagem (regras N1 a N8), toda versão nova é
-marco, inclusive decimal e linha nova, porque há uma medida comum (a ECI da Epoch AI) que mostra
-que cada versão deles move a fronteira ou o próprio laboratório. No resto do mercado não há essa
-medida para todos, então **marco por versão é só a versão inteira nova** (ver "Versão inteira
-nova", abaixo). O resto vira marco só por um sinal
-externo verificável (Hacker News para ferramentas, recorde da ECI para linguagem) ou por ser o
-primeiro de um tipo no mercado.
+marco, inclusive decimal e linha nova: são os laboratórios que disputam a fronteira, e a ECI da
+Epoch AI mede quase todas as versões deles, o que permite medir **à parte** se cada versão bateu
+recorde (N2, N7). A contagem de versões é uma medida de **cadência**, não de avanço: uma versão nova
+pode ficar abaixo do melhor modelo do próprio laboratório (o GPT-4.1 marcou menos que o o1). No resto
+do mercado, **marco por versão é só a versão inteira nova** (ver "Versão inteira nova", abaixo). O
+resto vira marco só por um sinal externo verificável (Hacker News para ferramentas, recorde da ECI
+para linguagem) ou por ser o primeiro de um tipo no mercado.
 
-**Versão inteira nova** (vale para F2, M1 e L1): a primeira liberação de um número inteiro maior
-que o de qualquer versão anterior da série, lido no **nome oficial** (Veo 2, Gen-4, Midjourney V7,
-Kling 2.0, Gemini 3 Pro Image, Cursor 3, Mistral Medium 3). Um número **2 ou maior** já mostra que
-houve versão anterior, esteja ela na régua ou não: a régua quase não tem mídia nem ferramentas antes
-de 2025, e exigir a antecessora na régua puniria 2025. A passagem de 0.x para **1.0** só conta se a
-versão 0.x está na régua (OpenCode 1.0, Pi 1.0). Série sem número, que começa em 1 ou com nome
-novo é **série nova**: secundário. Decimal (3.1, 2.5) é secundário. Letras antes do número fazem
-parte do nome (Vidu Q2 é a versão 2 da série Q). Número que é da família e não da série não conta:
-Qwen3-ASR é a primeira série de reconhecimento de fala da família Qwen3 (série nova); já o Gemini
-3.1 Flash TTS vem depois de um Gemini 2.5 TTS na mesma série, então é versão inteira nova.
+**Versão inteira nova** (vale para F2, M1 e L1): a **primeira liberação pública** de um número inteiro
+maior que o de qualquer versão anterior da série, lido no **nome oficial** (Veo 2, Gen-4, Midjourney
+V7, Kling 2.0, Gemini 3 Pro Image, Cursor 3, Mistral Medium 3). Os detalhes:
+- **Antecessora fora da régua conta.** Um número **2 ou maior** já mostra que houve versão anterior,
+  esteja ela na régua ou não: a régua quase não tem mídia nem ferramentas antes de 2025, e exigir a
+  antecessora na régua puniria 2025. Pelo mesmo motivo, a passagem de **0.x para 1.0** conta sempre
+  que houve versões 0.x públicas, na régua ou não (OpenCode 1.0, Pi 1.0, Zed 1.0).
+- **O decimal que abre o inteiro conta.** Uma versão x.y é versão inteira nova quando é a primeira
+  liberação pública do inteiro x (Wan2.1, Gemini 3.1 Flash TTS depois do Gemini 2.5 TTS, Cosmos
+  Transfer2.5 depois do Transfer1). Se já saiu antes uma x.0 ou outra x.z, na régua ou fora dela,
+  ela é **decimal**: secundário (ERNIE 4.5 depois do ERNIE 4.0; HunyuanImage 2.1 depois do 2.0). A
+  conferência é no histórico oficial da série, não só na régua; a antecessora achada que falta na
+  régua entra nela.
+- **A primeira liberação é o marco**, em qualquer nível ou tamanho (Lite, Flash, mini, Turbo, prévia
+  pública); no mesmo dia, o nível de cima. Níveis e tamanhos que chegam depois são secundários
+  (FLUX.2: [pro] em 25/11/2025 é o marco, o [max] de 16/12 é nível; Olmo 2 32B, de março de 2025,
+  é nível da versão aberta em novembro de 2024). Diferente da N1, não há janela de 30 dias: a regra
+  usa só o que se sabia no dia, e assim o corte de uma contagem não muda a decisão.
+- **Nome técnico oficial manda.** Quando o produto tem nome comercial e nome técnico, a numeração é
+  a do nome técnico (Nano Banana 2 é o Gemini 3.1 Flash Image, decimal da geração 3, que abriu com o
+  Gemini 3 Pro Image).
+- **Série nova é secundário:** série sem número, que começa em 1 ou com nome novo, ainda que suceda
+  outro modelo (GPT-Transcribe depois do gpt-4o-transcribe). Letras antes do número fazem parte do
+  nome (Vidu Q2 é a versão 2 da série Q). Número que é da família e não da série não conta:
+  Qwen3-ASR é a primeira série de reconhecimento de fala da família Qwen3 (série nova).
+- **Níveis com numeração própria são séries.** Quando os níveis de uma família têm numeração
+  independente, cada nível é uma série (na Mistral: Large, Medium, Small, Ministral).
 
 ### I. Inclusão (vale para todos os tipos)
 
@@ -64,8 +82,15 @@ própria.
 - ampliação de acesso ou de região, ou saída de beta, de algo que já está na régua (a data certa é
   a da abertura; o resto vai para o impacto da linha original);
 - evento, pesquisa, artigo ou benchmark sem produto ou modelo que se possa usar;
-- modelo não generativo (OCR, embeddings, classificação, reranqueamento, detecção);
-- quantização, ajuste fino ou derivado de modelo de outra empresa, feito por terceiros;
+- modelo não generativo (OCR, embeddings, classificação, reranqueamento, detecção, segmentação,
+  decisões de escolha fechada);
+- **derivado de modelo de outra empresa**: o anúncio, o artigo ou a ficha do modelo diz que ele parte
+  dos pesos de um modelo de outra empresa (ajuste fino, reforço, destilação sobre pesos prontos,
+  pré-treino continuado, quantização, fusão), mesmo com componentes novos (codificador de visão,
+  dados próprios). Exemplos: K2 Think (Qwen2.5-32B), Intern-S1 (Qwen3-235B), SWE-2 (Kimi K3),
+  Composer 2.5 (Kimi K2.5), Hermes 4. Uma família com pelo menos um tamanho sobre base própria entra
+  (Molmo 2, com uma versão sobre o Olmo; InternVL3, com uma sobre o InternLM3). Sem declaração da
+  base, o modelo entra;
 - duplicata de outra linha (mesmo lançamento com outro nome).
 
 Na dúvida entre I1 e I2, a pergunta é: **isso tem endereço, app, programa, extensão ou API
@@ -116,10 +141,10 @@ de um modelo aberto e um fechado, ou de tipos diferentes (texto e imagem).
 
 | Regra | Nível | Quando |
 |---|---|---|
-| **F1** | marco | Produto novo (primeira linha da régua com esse nome) ou recurso (ver I2) com **post no Hacker News de 500 pontos ou mais** sobre o lançamento, de 3 dias antes a 14 dias depois. Confira se o post é mesmo sobre este lançamento (busca no hn.algolia.com com o nome no título). |
+| **F1** | marco | Produto novo, cliente novo, extensão ou recurso (ver I2) com **post no Hacker News de 500 pontos ou mais** sobre o lançamento, de 3 dias antes a 14 dias depois (dia inteiro). A busca não depende da grafia da régua: baixam-se todos os posts de 500+ do período (`analise/regras/hn500.json`) e cada um que fala de um lançamento de IA é ligado à sua linha, ou vira linha nova se for de empresa que já está na régua. O recurso precisa de página de anúncio própria (blog, notícia ou documentação do recurso); linha de changelog não basta. |
 | **F2** | marco | **Versão inteira nova** de um produto (ver o topo). |
 | **F3** | secundário | Produto novo sem o sinal de F1; versão menor (1.5, 2.1); cliente para outra plataforma; extensão, plugin, integração; padrão ou protocolo; qualquer ferramenta que não cumpre F1, F2 ou F4. |
-| **F4** | marco | **Primeiro de um tipo no mercado**: capacidade que nenhum produto anterior tinha. Diga qual e dê uma fonte que não seja só o material da própria empresa. "Primeiro da empresa" não conta. |
+| **F4** | marco | **Primeiro de um tipo no mercado** (ver "Primeiro de um tipo", abaixo). |
 
 ### M. Mídia (imagem, vídeo, áudio: voz, fala, música) e "outros" (ciência, robótica)
 
@@ -128,25 +153,37 @@ Banana, FLUX, Sora, Eleven v, Lyria...). Uma empresa pode ter várias séries.
 
 | Regra | Nível | Quando |
 |---|---|---|
-| **M1** | marco | **Versão inteira nova** de uma série (ver o topo). Se a versão só saiu como Turbo, Lite ou Fast, ela conta; se abriu com um nível menor e o de cima chegou até 30 dias depois, o marco é o de cima; no mesmo dia, o de cima; prévia pública abre a versão. |
+| **M1** | marco | **Versão inteira nova** de uma série (ver o topo): a primeira liberação da versão, em qualquer nível; no mesmo dia, o nível de cima; prévia pública abre a versão. |
 | **M2** | secundário | Versão decimal (3.1, 2.5); série nova (inclusive o primeiro modelo da empresa num tipo); nível menor; atualização, snapshot, patch; variante (edição, avatar, lip-sync, efeitos, upscaler, try-on, controle de câmera, referências, tradução de imagem). |
-| **M3** | marco | **Primeiro de um tipo no mercado**: capacidade nova que nenhum lançamento anterior tinha. Diga qual e dê uma fonte que não seja só o material de marketing da própria empresa. |
+| **M3** | marco | **Primeiro de um tipo no mercado** (ver "Primeiro de um tipo", abaixo). |
 
 ### L. Modelos de linguagem de outras empresas (fora dos 12 laboratórios)
 
 | Regra | Nível | Quando |
 |---|---|---|
-| **L1** | marco | **Versão inteira nova** de uma série (ver o topo), com as cláusulas da N1 sobre nível de cima em 30 dias, mesmo dia e prévia pública. Na Mistral, cada nível com numeração própria (Large, Medium, Small, Ministral) é uma série. |
+| **L1** | marco | **Versão inteira nova** de uma série (ver o topo): a primeira liberação da versão, em qualquer nível; no mesmo dia, o nível de cima; prévia pública abre a versão. |
 | **N7** | marco | Recorde da ECI, geral ou dos modelos abertos, na data. |
-| **N8** | marco | Primeiro de um tipo no mercado, com fonte independente. |
+| **N8** | marco | Primeiro de um tipo no mercado (ver "Primeiro de um tipo", abaixo). |
 | **L2** | secundário | Todo o resto: versão decimal, primeira versão de série nova, nível menor, atualização, variante especializada, modo de raciocínio, modelo aberto que não bate recorde. |
+
+### Primeiro de um tipo (F4, M3 e N8)
+
+Vale só para uma **categoria ampla** de capacidade que não existia em nenhum produto ou modelo
+anterior, de qualquer empresa (o primeiro LLM comercial por difusão). A nota da decisão diz: a
+capacidade, o **predecessor mais próximo** e uma **fonte independente** (imprensa ou artigo de
+terceiros) que faz essa comparação. Não contam: recorte que soma qualificadores ("primeiro aberto
++ de tal tamanho + em tal domínio"), "primeiro da empresa", e fonte que é só o anúncio ou o artigo
+dos próprios autores. Exemplos de pedidos negados em 04/12/2026: BitNet b1.58 (o TriLM de 2024 já
+era ternário e aberto), Kling O1 (o Wan2.1-VACE já unia geração e edição), Marble (o HunyuanWorld
+1.0 já gerava mundos 3D abertos), TerraMind (só o artigo dos autores).
 
 ### Granularidade
 
 - Tamanhos e variantes técnicas do **mesmo lançamento** ficam numa linha só (Qwen3.8 com
   vários tamanhos no mesmo dia = uma linha; as diferenças vão no impacto).
 - Irmãos do mesmo dia que só diferem por sufixo de tamanho ou velocidade contam uma vez.
-- Cada série do Qwen-Audio é uma linha.
+- Séries diferentes de uma mesma família de modelos (as séries do Qwen-Audio, por exemplo) têm uma
+  linha cada.
 - Modelos com nome próprio no mesmo anúncio (GPT-6.2 Astra e GPT-6.2 Sol) seguem com uma
   linha cada, como em "Irmãos do mesmo anúncio".
 

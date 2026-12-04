@@ -1,3 +1,5 @@
+> **Histórico.** Estas são as regras como foram passadas aos lotes em 04/12/2026. Elas ainda têm a exigência de "trilha" (3 linhas da empresa no tipo), que saiu antes da consolidação; as decisões que ainda a usavam foram corrigidas na segunda revisão externa (`revisao2.py`). A regra vigente é `automation/radar/CRITERIO.md`.
+
 # Regras de inclusão e nível: ferramentas, mídia, ciência e modelos de linguagem de outras empresas
 
 Estas regras completam as regras N1 a N8 (modelos de linguagem dos 12 grandes laboratórios, em

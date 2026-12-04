@@ -35,13 +35,13 @@ chave	decisao	regra	tipo	nota	lote
 2025-10-31|Anomaly|OpenCode 1.0	publicado	F2	versao	Versão principal 1.0 (0.x → 1.0) do OpenCode; Anomaly com trilha (3 linhas); F2.	A-ferramentas
 2025-02-24|Anthropic|Claude Code	publicado	F1	novo	2127 pts no HN: 'Claude 3.7 Sonnet and Claude Code' (id 43163011); F1.	A-ferramentas
 2026-06-30|Anthropic|Claude Science	publicado	F1	novo	564 pts no HN: 'Claude Science' (id 48735770), dentro da janela; F1.	A-ferramentas
-2026-01-12|Anthropic|Claude Cowork	secundario	F3	novo	Agente de desktop novo; o post de 870 pts é sobre falha de segurança ('exfiltrates files', id 46622328), não sobre o lançamento; o de primeiras impressões tem 238 pts; F3.	A-ferramentas
+2026-01-12|Anthropic|Claude Cowork	publicado	F1	novo	1298 pts no Hacker News ('Cowork: Claude Code for the rest of your work', id 46593022); F1. [revisão externa 2]	A-ferramentas
 2025-04-15|Anthropic|Research no Claude	descartado	I2	recurso	Modo de pesquisa dentro do Claude, sem post de 500+ no HN; recurso, I2.	A-ferramentas
 2025-06-25|Anthropic|Artifacts com aplicativos de IA	descartado	I2	recurso	Aplicativos dentro do Artifacts/Claude, sem post de 500+ no HN; recurso, I2.	A-ferramentas
 2025-09-29|Anthropic|Claude Code 2.0	publicado	F2	versao	Versão principal 2.0 (1.x → 2.0) do Claude Code; Anthropic com trilha (23 linhas); F2.	A-ferramentas
 2025-09-29|Anthropic|Claude Code para VS Code	secundario	F3	extensao	Extensão do Claude Code para o VS Code; F3 (extensão), sem post de 500+ no HN.	A-ferramentas
-2025-10-16|Anthropic|Agent Skills	descartado	I2	recurso	Conjuntos de instruções e scripts instalados dentro do Claude, sem post de 500+ no HN; recurso, I2.	A-ferramentas
-2025-10-20|Anthropic|Claude Code on the web	secundario	F3	cliente	Cliente web do Claude Code, 578 pts no HN (id 45647166); F3 (cliente), não F1.	A-ferramentas
+2025-10-16|Anthropic|Agent Skills	publicado	F1	recurso	816 pts no Hacker News ('Claude Skills', id 45607117); recurso com o sinal da F1 entra como marco. [revisão externa 2]	A-ferramentas
+2025-10-20|Anthropic|Claude Code on the web	publicado	F1	cliente	578 pts no Hacker News ('Claude Code on the web', id 45647166); F1 vale também para cliente novo. [revisão externa 2]	A-ferramentas
 2025-10-20|Anthropic|Claude for Life Sciences	secundario	F3	extensao	Pacote de conectores e skills para ciências da vida; F3 (integração).	A-ferramentas
 2025-11-24|Anthropic|Claude Code no aplicativo desktop	secundario	F3	cliente	Cliente desktop do Claude Code; F3 (cliente).	A-ferramentas
 2025-11-24|Anthropic|Claude for Chrome	secundario	F3	extensao	Extensão para o Chrome; F3 (extensão).	A-ferramentas
@@ -128,7 +128,7 @@ chave	decisao	regra	tipo	nota	lote
 2026-04-27|Lovable|Lovable para iOS e Android	secundario	F3	cliente	App cliente móvel; F3 (cliente).	A-ferramentas
 2025-06-04|Luma|Modify Video	descartado	I2	recurso	Edição de vídeo dentro do Dream Machine, sem post de 500+ no HN; I2.	A-ferramentas
 2026-06-16|Luma|Luma Skills	descartado	I2	recurso	Fluxos reutilizáveis dentro do Luma Agents, sem post de 500+ no HN; I2.	A-ferramentas
-2026-08-11|Luma|Luma Scenes	secundario	F3	novo	Editor novo dentro do Luma, sem post de 500+ no HN; F3.	A-ferramentas
+2026-08-11|Luma|Luma Scenes	descartado	I2	recurso	Editor dentro do app do Luma, sem endereço, app ou API próprios e sem post de 500+ no HN; recurso. [revisão externa 2]	A-ferramentas
 2025-05-12|Manus|Manus	secundario	F3	novo	Agente autônomo novo, sem post de 500+ no HN sobre o lançamento (os 5 pts são sobre a revisão do investimento da Benchmark); F4(b) não existe mais; F3.	A-ferramentas
 2025-10-16|Manus|Manus 1.5	secundario	F3	versao-menor	Versão menor 1.5; F3.	A-ferramentas
 2026-09-28|Manus|Manus 2.0	publicado	F2	versao	Versão principal 2.0 (1.x → 2.0) do Manus; Manus com trilha (3 linhas); F2.	A-ferramentas
@@ -157,7 +157,7 @@ chave	decisao	regra	tipo	nota	lote
 2025-06-19|MiniMax|MiniMax Agent	secundario	F3	novo	Agente novo, sem post de 500+ no HN; MiniMax com 2 linhas (sem trilha); F3.	A-ferramentas
 2026-05-29|MiniMax|MiniMax Code	secundario	F3	novo	Agente novo e rebrand, sem post de 500+ no HN; MiniMax com 2 linhas (sem trilha); F3.	A-ferramentas
 2025-02-06|Mistral|Le Chat para iOS e Android	secundario	F3	cliente	App cliente móvel; F3 (cliente).	A-ferramentas
-2025-07-17|Mistral|Le Chat – Deep Research	descartado	I2	recurso	Modo de pesquisa dentro do Le Chat, sem post de 500+ no HN; I2.	A-ferramentas
+2025-07-17|Mistral|Le Chat – Deep Research	publicado	F1	recurso	664 pts no Hacker News ('Mistral Releases Deep Research, Voice, Projects in Le Chat', id 44594156); recurso com o sinal da F1 entra como marco. [revisão externa 2]	A-ferramentas
 2025-12-09|Mistral|Mistral Vibe CLI	publicado	F1	novo	745 pts no HN: 'Mistral releases Devstral2 and Mistral Vibe CLI' (id 46205437); F1.	A-ferramentas
 2026-01-27|Mistral|Mistral Vibe 2.0	publicado	F2	versao	Versão principal 2.0 (1.x → 2.0) do Vibe CLI; Mistral com trilha (5 linhas); F2.	A-ferramentas
 2026-05-28|Mistral|Vibe	secundario	F3	novo	Rebrand do Le Chat para Vibe; os posts de 553 e 215 pts são sobre 'vibe coding' em geral, não sobre o lançamento; F3.	A-ferramentas
@@ -171,17 +171,17 @@ chave	decisao	regra	tipo	nota	lote
 2026-10-19|Notion|Notion Agents (reconstruído)	descartado	I2	recurso	Reconstrução do harness dos agentes do Notion, sem post de 500+ no HN; I2.	A-ferramentas
 2026-12-01|Notion|Notion Notetaker	secundario	F3	novo	Gravador de reuniões novo, sem post de 500+ no HN; F3.	A-ferramentas
 2026-02-25|Nous Research|Hermes Agent	secundario	F3	novo	Agente novo, 4 pts no HN (id 47264225); Nous com 1 linha (sem trilha); F3.	A-ferramentas
-2025-07-30|Ollama|Ollama app	secundario	F3	cliente	App gráfico cliente; F3 (cliente).	A-ferramentas
+2025-07-30|Ollama|Ollama app	publicado	F1	novo	560 pts no Hacker News ('Ollama's new app', id 44739632); F1. [revisão externa 2]	A-ferramentas
 2026-01-23|Ollama|ollama launch	descartado	I2	recurso	Novo comando dentro do Ollama, sem post de 500+ no HN; I2.	A-ferramentas
 2025-05-16|OpenAI|Codex	publicado	F1	novo	511 pts no HN: 'A Research Preview of Codex' (id 44006345); F1.	A-ferramentas
 2026-09-29|OpenAI|Dots	publicado	F1	novo	770 pts no HN: 'Dots: Always-on agents' (id 49896604); F1.	A-ferramentas
 2025-04-16|OpenAI|Codex CLI	publicado	F1	novo	516 pts no HN: 'OpenAI Codex CLI: Lightweight coding agent...' (id 43708025); F1.	A-ferramentas
 2025-07-17|OpenAI|ChatGPT agent	publicado	F1	recurso	Modo agente dentro do ChatGPT com 686 pts no HN sobre o lançamento (id 44595492); exceção da I2; F1.	A-ferramentas
-2026-02-02|OpenAI|Codex app	secundario	F3	cliente	App desktop do Codex, 805 pts no HN (id 46859054); F3 (cliente), como no exemplo do CRITERIO.	A-ferramentas
+2026-02-02|OpenAI|Codex app	publicado	F1	cliente	805 pts no Hacker News ('The Codex App', id 46859054); F1 vale também para cliente novo. [revisão externa 2]	A-ferramentas
 2025-01-23|OpenAI|Operator	secundario	F3	novo	Agente de navegador novo, 436 pts no HN (id 42806301), abaixo de 500; F4(b) não existe mais; F3.	A-ferramentas
 2025-02-02|OpenAI|Deep research	publicado	F1	recurso	Modo de pesquisa dentro do ChatGPT com 593 pts no HN sobre o lançamento (id 42913251); exceção da I2; F1.	A-ferramentas
 2025-05-19|OpenAI|Codex no ChatGPT para iOS	secundario	F3	cliente	Cliente iOS do Codex; F3 (cliente).	A-ferramentas
-2025-07-29|OpenAI|Study mode no ChatGPT	descartado	I2	modo	Modo de estudo dentro do ChatGPT, sem post de 500+ no HN; I2.	A-ferramentas
+2025-07-29|OpenAI|Study mode no ChatGPT	publicado	F1	recurso	1130 pts no Hacker News ('Study mode', id 44725764); recurso com o sinal da F1 entra como marco. [revisão externa 2]	A-ferramentas
 2025-08-27|OpenAI|Codex IDE extension	secundario	F3	extensao	Extensão do Codex para IDEs; F3 (extensão).	A-ferramentas
 2025-09-25|OpenAI|ChatGPT Pulse	publicado	F1	recurso	Recurso/feed dentro do ChatGPT com 627 pts no HN sobre o lançamento (id 45375477); exceção da I2; F1.	A-ferramentas
 2025-10-06|OpenAI|Agent Builder	secundario	F3	novo	Editor visual novo em beta, 79 pts no HN (id 45604700); F3.	A-ferramentas
@@ -241,8 +241,8 @@ chave	decisao	regra	tipo	nota	lote
 2025-06-24|Warp|Warp 2.0	publicado	F2	versao	versão inteira nova pelo nome (Warp 2.0); o número ≥ 2 mostra que houve versão anterior; F2.	A-ferramentas
 2026-02-10|Warp|Oz	secundario	F3	novo	Plataforma nova, sem post de 500+ no HN sobre ela (os 56 pts são sobre o Dr. Oz); F3.	A-ferramentas
 2026-01-21|World Labs|World API	secundario	F3	novo	API nova, 3 pts no HN (id 46711264); World Labs com 1 linha (sem trilha); F3.	A-ferramentas
-2025-05-07|Zed|Zed Agent	secundario	F3	novo	Agente novo integrado ao editor, sem post de 500+ no HN; Zed com 2 linhas (sem trilha); F3.	A-ferramentas
-2026-04-29|Zed|Zed 1.0	secundario	F3	versao	Versão principal 1.0 (0.x → 1.0) do Zed, mas Zed tem 2 linhas (sem trilha); F2 não se aplica; 2153 pts no HN (id 47949027), mas F1 não vale para versão; F3.	A-ferramentas
+2025-05-07|Zed|Zed Agent	publicado	F1	novo	747 pts no Hacker News ('Zed: High-performance AI Code Editor', id 43912844), sobre o lançamento do agente; F1. [revisão externa 2]	A-ferramentas
+2026-04-29|Zed|Zed 1.0	publicado	F2	versao	Versão 1.0 do Zed, que teve versões 0.x públicas desde 2023 (fora da régua); 0.x → 1.0 é versão inteira nova; 2153 pts no Hacker News ('Zed 1.0', id 47949027); F2. [revisão externa 2]	A-ferramentas
 2026-05-14|xAI|Grok Build	secundario	F3	novo	CLI novo em beta, 100 pts no HN (id 48139115); xAI com 1 linha (sem trilha); F4(b) não existe mais; F3.	A-ferramentas
 2025-04-24|Adobe|Firefly Image Model 4 Ultra	publicado	M1	versao	versão inteira nova pelo nome oficial (Firefly Image Model 4, aberto no nível Ultra); o número ≥ 2 mostra que houve versão anterior; M1.	B1-video-imagem
 2025-10-28|Adobe|Firefly Image Model 5	publicado	M1	versao	versão inteira nova pelo nome oficial (Firefly Image Model 5); o número ≥ 2 mostra que houve versão anterior; M1.	B1-video-imagem
@@ -269,16 +269,16 @@ chave	decisao	regra	tipo	nota	lote
 2026-08-20|Alibaba|Wan3.0-Video-Prime	secundario	M2	nivel	Nível Prime da versão 3.0 já lançada; variante de referências, não versão nova.	B1-video-imagem
 2025-07-02|Amazon|Amazon Nova Canvas (virtual try-on)	descartado	I2	recurso	Virtual try-on é um modo/recurso dentro do Nova Canvas, recebido sem instalar nada à parte; I2.	B1-video-imagem
 2025-04-07|Amazon|Amazon Nova Reel 1.1	secundario	M2	versao-menor	versão decimal (1.1); M2.	B1-video-imagem
-2026-06-08|Apple|ADM 3 Cloud	secundario	M2	sem-trilha	3ª geração do ADM, mas a Apple tem só 1 linha em imagem (sem trilha); M2.	B1-video-imagem
-2026-04-15|Baidu|ERNIE-Image	secundario	M2	sem-trilha	Novo modelo de imagem da linha ERNIE, mas a Baidu tem só 1 linha em imagem (sem trilha); M2.	B1-video-imagem
+2026-06-08|Apple|ADM 3 Cloud	publicado	M1	versao	Terceira geração do ADM pelo nome oficial; o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; M1. [revisão externa 2]	B1-video-imagem
+2026-04-15|Baidu|ERNIE-Image	secundario	M2	serie-secundaria	Primeiro modelo da série ERNIE-Image, sem número de versão; série nova é M2. [revisão externa 2]	B1-video-imagem
 2026-07-23|Black Forest Labs|FLUX 3	publicado	M1	versao	versão inteira nova pelo nome oficial (FLUX 3); o número ≥ 2 mostra que houve versão anterior; M1.	B1-video-imagem
 2025-05-29|Black Forest Labs|FLUX.1 Kontext [max]	secundario	M2	novo	série nova (Kontext); M2.	B1-video-imagem
 2025-05-29|Black Forest Labs|FLUX.1 Kontext [pro]	secundario	M2	nivel	Nível [pro] abaixo do [max] lançado no mesmo dia; M2 por nível.	B1-video-imagem
 2025-06-26|Black Forest Labs|FLUX.1 Kontext [dev]	secundario	M2	nivel	Nível [dev] com pesos abertos, abaixo do [max]; HN 137 pts (id 44388387).	B1-video-imagem
-2025-11-25|Black Forest Labs|FLUX.2 [pro]	secundario	M2	nivel	Nível Pro da versão 2.0; o nível de cima [max] chegou 21 dias depois (16/12), então o marco da 2.0 é o [max].	B1-video-imagem
+2025-11-25|Black Forest Labs|FLUX.2 [pro]	publicado	M1	versao	Primeira liberação da versão 2 (com [dev] e [flex] no mesmo dia; [pro] é o nível de cima do dia); M1. [revisão externa 2]	B1-video-imagem
 2025-11-25|Black Forest Labs|FLUX.2 [dev]	secundario	M2	nivel	Nível [dev] com pesos, abaixo do [max]; mesmo lançamento da versão 2.0.	B1-video-imagem
 2025-11-25|Black Forest Labs|FLUX.2 [flex]	secundario	M2	nivel	Nível [flex] de controle de geração, abaixo do [max]; mesmo lançamento da versão 2.0.	B1-video-imagem
-2025-12-16|Black Forest Labs|FLUX.2 [max]	publicado	M1	versao	versão inteira nova pelo nome oficial (FLUX.2; o [max], nível de cima, chegou 21 dias depois do [pro]); o número ≥ 2 mostra que houve versão anterior; M1.	B1-video-imagem
+2025-12-16|Black Forest Labs|FLUX.2 [max]	secundario	M2	nivel	Nível [max] da versão 2, que abriu com o [pro] em 25/11/2025; M2. [revisão externa 2]	B1-video-imagem
 2026-01-15|Black Forest Labs|FLUX.2 [klein]	secundario	M2	nivel	Família compacta 4B/9B da versão 2.0; nível menor, não versão nova.	B1-video-imagem
 2026-10-15|Black Forest Labs|FLUX 3 Image Klein	secundario	M2	nivel	Versão compacta de 5,6B do FLUX 3 Image; nível menor, não versão nova.	B1-video-imagem
 2026-12-03|Black Forest Labs|FLUX 3.1 Image	secundario	M2	versao-menor	versão decimal (3.1); M2.	B1-video-imagem
@@ -298,7 +298,7 @@ chave	decisao	regra	tipo	nota	lote
 2025-08-14|Google|Imagen 4 Fast	secundario	M2	nivel	Nível Fast do Imagen 4 (versão 4.0 já lançada); nível menor, não versão nova.	B1-video-imagem
 2025-08-26|Google|Gemini 2.5 Flash Image (Nano Banana)	secundario	M2	versao-menor	versão decimal (2.5) da linha de imagem do Gemini, depois do 2.0 Flash; M2.	B1-video-imagem
 2025-11-20|Google|Nano Banana Pro (Gemini 3 Pro Image)	publicado	M1	versao	versão inteira nova pelo nome oficial (Gemini 3 Pro Image: geração 3 da linha de imagem do Gemini, depois do Gemini 2.5 Flash Image); o número ≥ 2 mostra que houve versão anterior; M1.	B1-video-imagem
-2026-02-26|Google|Nano Banana 2	publicado	M1	versao	versão inteira nova pelo nome oficial (Nano Banana 2, depois do Gemini 2.5 Flash Image); o número ≥ 2 mostra que houve versão anterior; M1.	B1-video-imagem
+2026-02-26|Google|Nano Banana 2	secundario	M2	versao-menor	O nome técnico oficial é Gemini 3.1 Flash Image; a geração 3 de imagem abriu com o Gemini 3 Pro Image (Nano Banana Pro, 20/11/2025); decimal; M2. [revisão externa 2]	B1-video-imagem
 2026-10-06|Google|Nano Banana 2.1	secundario	M2	versao-menor	versão decimal (2.1); M2.	B1-video-imagem
 2026-08-27|Google|Gemini Omni 1.1 Flash	secundario	M2	versao-menor	versão decimal (1.1); M2.	B1-video-imagem
 2026-11-05|Google|Gemini Omni 1.2 Flash	secundario	M2	versao-menor	versão decimal (1.2); M2.	B1-video-imagem
@@ -321,7 +321,7 @@ chave	decisao	regra	tipo	nota	lote
 2025-04-15|Kuaishou|Kling AI 2.0 Master Edition	publicado	M1	versao	versão inteira nova pelo nome oficial (Kling 2.0); o número ≥ 2 mostra que houve versão anterior; M1.	B1-video-imagem
 2025-05-29|Kuaishou|Kling 2.1	secundario	M2	versao-menor	versão decimal (2.1); M2.	B1-video-imagem
 2025-09-23|Kuaishou|Kling AI 2.5 Turbo	secundario	M2	versao-menor	versão decimal (2.5); M2.	B1-video-imagem
-2025-12-01|Kuaishou|Kling O1	publicado	M3	primeiro	Primeiro modelo de vídeo multimodal unificado do mercado, com cobertura independente do The Decoder (01/12/2025) além do anúncio da Kuaishou; HN 3 pts (id 46108361).	B1-video-imagem
+2025-12-01|Kuaishou|Kling O1	secundario	M2	serie-secundaria	M3 negada: o Wan2.1-VACE (maio de 2025) já unia geração e edição de vídeo com texto, imagem e vídeo; série nova é M2. [revisão externa 2]	B1-video-imagem
 2025-12-03|Kuaishou|Kling Video 2.6	secundario	M2	versao-menor	versão decimal (2.6); M2.	B1-video-imagem
 2026-01-31|Kuaishou|Kling Video 3.0	publicado	M1	versao	versão inteira nova pelo nome oficial (Kling 3.0); o número ≥ 2 mostra que houve versão anterior; M1.	B1-video-imagem
 2026-06-17|Kuaishou|Kling 3.0 Turbo	secundario	M2	nivel	Nível Turbo da versão 3.0 já lançada; nível menor, não versão nova.	B1-video-imagem
@@ -362,8 +362,8 @@ chave	decisao	regra	tipo	nota	lote
 2025-02-11|MiniMax|Hailuo 01 Director	secundario	M2	variante	Variantes Director (controle de câmera) do Hailuo 01; M2 por variante.	B1-video-imagem
 2025-06-18|MiniMax|MiniMax Hailuo 02	publicado	M1	versao	versão inteira nova pelo nome oficial (Hailuo 02); o número ≥ 2 mostra que houve versão anterior; M1.	B1-video-imagem
 2025-10-28|MiniMax|MiniMax Hailuo 2.3	secundario	M2	versao-menor	versão decimal (2.3); M2.	B1-video-imagem
-2025-07-08|Moonvalley|Marey	secundario	M2	sem-trilha	Gerador de vídeo aberto ao público, mas a Moonvalley tem só 1 linha em vídeo (sem trilha); M2.	B1-video-imagem
-2025-07-21|Motif Technologies|Motif Vision 6B Preview	secundario	M2	sem-trilha	Prévia de modelo de imagem de 6B, mas a Motif tem só 1 linha em imagem (sem trilha); M2.	B1-video-imagem
+2025-07-08|Moonvalley|Marey	secundario	M2	serie-secundaria	Primeiro modelo da série Marey, sem número de versão; série nova é M2. [revisão externa 2]	B1-video-imagem
+2025-07-21|Motif Technologies|Motif Vision 6B Preview	secundario	M2	serie-secundaria	Primeiro modelo de imagem da Motif, sem número de versão; série nova é M2. [revisão externa 2]	B1-video-imagem
 2025-03-16|NVIDIA|SANA-1.5	secundario	M2	versao-menor	versão decimal (1.5); M2.	B1-video-imagem
 2026-11-24|NVIDIA|Nemotron-Labs-Image-30B-A3B	secundario	M2	novo	série nova; M2.	B1-video-imagem
 2026-04-21|OpenAI|GPT Image 2.0	publicado	M1	versao	versão inteira nova pelo nome oficial (GPT Image 2.0); o número ≥ 2 mostra que houve versão anterior; M1.	B1-video-imagem
@@ -377,8 +377,8 @@ chave	decisao	regra	tipo	nota	lote
 2025-01-27|Pika|Pika 2.1	secundario	M2	versao-menor	versão decimal (2.1); M2.	B1-video-imagem
 2025-02-27|Pika|Pika 2.2	secundario	M2	versao-menor	versão decimal (2.2); M2.	B1-video-imagem
 2026-07-09|Pika|Pika 2.5	secundario	M2	versao-menor	versão decimal (2.5); M2.	B1-video-imagem
-2026-02-17|Recraft|Recraft V4	secundario	M2	sem-trilha	Nova geração V4, mas a Recraft tem só 2 linhas em imagem (sem trilha); M2.	B1-video-imagem
-2026-09-23|Recraft|Recraft V4.1 Flash	secundario	M2	nivel	Nível Flash da V4.1, Recraft tem só 2 linhas em imagem (sem trilha); M2 por nível.	B1-video-imagem
+2026-02-17|Recraft|Recraft V4	publicado	M1	versao	Versão inteira 4 da série Recraft pelo nome oficial (V3 é de 2024); M1. [revisão externa 2]	B1-video-imagem
+2026-09-23|Recraft|Recraft V4.1 Flash	secundario	M2	versao-menor	Versão decimal 4.1, em nível Flash; M2. [revisão externa 2]	B1-video-imagem
 2025-04-30|Runway|Gen-4 References	secundario	M2	variante	Variante de referências do Gen-4 para imagem; referências continuam M2 pela regra de variante, independentemente da trilha da Runway.	B1-video-imagem
 2025-04-01|Runway|Gen-4	publicado	M1	versao	versão inteira nova pelo nome oficial (Gen-4); o número ≥ 2 mostra que houve versão anterior; M1.	B1-video-imagem
 2025-04-07|Runway|Gen-4 Turbo	secundario	M2	nivel	Nível Turbo da versão 4.0 já lançada; nível menor, não versão nova.	B1-video-imagem
@@ -401,7 +401,7 @@ chave	decisao	regra	tipo	nota	lote
 2025-09-08|StepFun|Step1X-Edit v1.2	secundario	M2	versao-menor	versão decimal (1.2); M2.	B1-video-imagem
 2026-04-29|StepFun|Step Image Edit 2	publicado	M1	versao	versão inteira nova pelo nome oficial (Step Image Edit 2, depois do Step1X-Edit); o número ≥ 2 mostra que houve versão anterior; M1.	B1-video-imagem
 2025-02-17|StepFun|Step-Video	secundario	M2	novo	série nova; M2.	B1-video-imagem
-2025-09-08|Tencent|HunyuanImage 2.1	publicado	M1	versao	versão inteira nova pelo nome oficial (HunyuanImage 2, primeira liberação: 2.1); o número ≥ 2 mostra que houve versão anterior; M1.	B1-video-imagem
+2025-09-08|Tencent|HunyuanImage 2.1	secundario	M2	versao-menor	O HunyuanImage 2.0 saiu em 16/05/2025 (linha acrescentada nesta revisão); 2.1 é decimal; M2. [revisão externa 2]	B1-video-imagem
 2025-09-28|Tencent|HunyuanImage 3.0	publicado	M1	versao	versão inteira nova pelo nome oficial (HunyuanImage 3.0); o número ≥ 2 mostra que houve versão anterior; M1.	B1-video-imagem
 2026-01-26|Tencent|HunyuanImage 3.0-Instruct	secundario	M2	variante	Variante Instruct (edição) da HunyuanImage 3.0; M2 por variante.	B1-video-imagem
 2025-03-06|Tencent|HunyuanVideo-I2V	secundario	M2	variante	Variante imagem-para-vídeo do HunyuanVideo 1.0; M2 por variante.	B1-video-imagem
@@ -468,7 +468,7 @@ chave	decisao	regra	tipo	nota	lote
 2026-09-15|Google|Gemini 3.8 Live	secundario	M2	versao-menor	Versão 3.8 da série Gemini Live (3.1 → 3.8): decimal; M2.	B2-audio-outros
 2026-09-15|Google|Gemini 3.8 Live Extended Thinking	secundario	M2	modo	Modo de raciocínio estendido da Gemini 3.8 Live, lançado no mesmo dia; modo/variante, M2.	B2-audio-outros
 2026-07-29|Google|Lyria 3.5	secundario	M2	versao-menor	Versão 3.5 da série Lyria (3.0 → 3.5): decimal; M2.	B2-audio-outros
-2025-03-06|Google|Chirp 3: HD voices	secundario	M2	atualizacao	Expansão de vozes da geração Chirp 3 no TTS do Google Cloud (8 vozes em 31 locales), sem número novo; atualização, M2.	B2-audio-outros
+2025-03-06|Google|Chirp 3: HD voices	publicado	M1	versao	Primeira liberação da geração Chirp 3 (o Chirp 2 é de 2024); M1. [revisão externa 2]	B2-audio-outros
 2025-05-20|Google|Gemini 2.5 Flash Native Audio	secundario	M2	serie-secundaria	Primeira versão da série Gemini Live na régua (2.5 Flash Native Audio); série nova é M2.	B2-audio-outros
 2025-05-20|Google|Gemini 2.5 Flash Preview TTS	secundario	M2	serie-secundaria	Primeira versão da série Gemini TTS na régua (2.5 Flash Preview TTS); série nova é M2.	B2-audio-outros
 2025-05-20|Google|Lyria 2	publicado	M1	versao	versão inteira nova pelo nome oficial (Lyria 2); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; M1.	B2-audio-outros
@@ -488,16 +488,16 @@ chave	decisao	regra	tipo	nota	lote
 2025-09-25|Google|Gemini Robotics-ER 1.5	secundario	M2	serie-secundaria	Primeira versão da série Gemini Robotics-ER na régua; série nova é M2.	B2-audio-outros
 2026-04-14|Google|Gemini Robotics-ER 1.6	secundario	M2	versao-menor	Versão 1.6 da série Gemini Robotics-ER (1.5 → 1.6): decimal; M2.	B2-audio-outros
 2026-11-19|Google|Genie 4	publicado	M1	versao	versão inteira nova pelo nome oficial (Genie 4); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; M1.	B2-audio-outros
-2026-12-03|Google|MedGemma 2	secundario	M2	serie-secundaria	Primeira versão da série MedGemma na régua, sem MedGemma 1 no bloco; série nova é M2.	B2-audio-outros
+2026-12-03|Google|MedGemma 2	secundario	N5	especializada	Modelo de linguagem do Google (12 laboratórios), variante médica do Gemma; N5. [revisão externa 2]	B2-audio-outros
 2025-06-03|Hugging Face|SmolVLA	secundario	M2	serie-secundaria	Primeira versão da série SmolVLA na régua; série nova é M2.	B2-audio-outros
 2025-02-26|Hume AI|Octave	secundario	M2	serie-secundaria	Primeira versão da série Octave na régua; série nova é M2.	B2-audio-outros
 2025-10-01|Hume AI|Octave 2	publicado	M1	versao	Versão 2 da série Octave (1 → 2): inteiro novo e Octave na régua; M1.	B2-audio-outros
 2025-10-01|Hume AI|EVI 4 mini	publicado	M1	versao	versão inteira nova pelo nome oficial (EVI 4, que só saiu como mini); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; M1.	B2-audio-outros
 2026-03-10|Hume AI|TADA	secundario	M2	serie-secundaria	Primeira versão da série TADA na régua; série nova é M2.	B2-audio-outros
 2025-04-16|IBM|Granite Speech 3.3	secundario	M2	serie-secundaria	Primeira versão da série Granite Speech na régua; série nova é M2.	B2-audio-outros
-2026-04-29|IBM|Granite Speech 4.1	publicado	M1	versao	Versão 4.1 da série Granite Speech (3.3 → 4.1): inteiro novo (3 → 4) e 3.3 na régua; M1.	B2-audio-outros
+2026-04-29|IBM|Granite Speech 4.1	secundario	M2	versao-menor	O Granite 4.0 1B Speech saiu em 06/03/2026 (linha acrescentada nesta revisão); 4.1 é decimal; M2. [revisão externa 2]	B2-audio-outros
 2026-10-21|IBM|Granite Speech 5.0	publicado	M1	versao	Versão 5.0 da série Granite Speech (4.1 → 5.0): inteiro novo e 4.1 na régua; M1.	B2-audio-outros
-2025-04-22|IBM|TerraMind	publicado	M3	primeiro	Primeiro modelo foundation generativo multimodal any-to-any para observação da Terra; fonte: paper do ICCV 2025 (IBM/ESA).	B2-audio-outros
+2025-04-22|IBM|TerraMind	secundario	M2	serie-secundaria	M3 negada: a fonte é o artigo dos próprios autores e o recorte é de domínio (observação da Terra); série nova é M2. [revisão externa 2]	B2-audio-outros
 2025-02-06|Kyutai|Hibiki	secundario	M2	serie-secundaria	Primeira versão da série Hibiki na régua; série nova é M2.	B2-audio-outros
 2025-03-21|Kyutai|MoshiVis	secundario	M2	variante	Variante do Moshi que interpreta imagens durante a conversa; variante, M2.	B2-audio-outros
 2025-06-19|Kyutai|Kyutai STT	secundario	M2	serie-secundaria	Primeira versão da série Kyutai STT na régua; série nova é M2.	B2-audio-outros
@@ -505,7 +505,7 @@ chave	decisao	regra	tipo	nota	lote
 2026-01-13|Kyutai|Pocket TTS	secundario	M2	serie-secundaria	Primeira versão da série Pocket TTS na régua; série nova é M2.	B2-audio-outros
 2026-02-12|Kyutai|Hibiki-Zero	secundario	M2	variante	Variante da série Hibiki (treino sem dados alinhados, 4 idiomas), sem número de versão; M2.	B2-audio-outros
 2026-07-10|Kyutai|MuScriptor	secundario	M2	serie-secundaria	Primeira versão da série MuScriptor na régua; série nova é M2.	B2-audio-outros
-2026-07-06|Kyutai|MIRA	publicado	M3	primeiro	Primeiro world model multijogador jogável e aberto (2v2 de Rocket League a 20 fps); fonte independente: Cinevva/Neurohive.	B2-audio-outros
+2026-07-06|Kyutai|MIRA	secundario	M2	serie-secundaria	M3 negada: o pioneirismo só vale num recorte que soma qualificadores (multijogador + jogável + aberto); série nova é M2. [revisão externa 2]	B2-audio-outros
 2026-10-16|Kyutai|REKI	secundario	M2	serie-secundaria	Primeira versão da série REKI na régua; série nova é M2.	B2-audio-outros
 2025-10-01|Liquid AI|LFM2-Audio	secundario	M2	serie-secundaria	Primeira versão da série LFM-Audio na régua; série nova é M2.	B2-audio-outros
 2026-10-27|Liquid AI|LFM3-Audio-2B	publicado	M1	versao	Versão 3 da série LFM-Audio (LFM2 → LFM3): inteiro novo e LFM2-Audio na régua; M1.	B2-audio-outros
@@ -523,12 +523,12 @@ chave	decisao	regra	tipo	nota	lote
 2025-12-03|Microsoft|VibeVoice-Realtime	secundario	M2	variante	Variante em tempo real do VibeVoice (0,5B), sem número de versão novo; M2.	B2-audio-outros
 2026-01-21|Microsoft|VibeVoice-ASR	secundario	M2	serie-secundaria	Primeira versão da série VibeVoice-ASR (transcrição) na régua; série nova é M2.	B2-audio-outros
 2026-06-02|Microsoft|MAI-Voice-2	publicado	M1	versao	Versão 2 da série MAI-Voice (1 → 2): inteiro novo e MAI-Voice-1 na régua; M1.	B2-audio-outros
-2026-10-01|Microsoft|MAI Transcribe 2 Streaming	secundario	M2	variante	Variante em streaming da MAI-Transcribe-2, sem número de versão novo; M2.	B2-audio-outros
+2026-10-01|Microsoft|MAI Transcribe 2 Streaming	secundario	M2	variante	O MAI-Transcribe-2 saiu em 03/09/2026 (linha acrescentada nesta revisão); a versão em streaming é variante; M2. [revisão externa 2]	B2-audio-outros
 2026-12-03|Microsoft|MAI Transcribe 2.5	secundario	M2	versao-menor	Versão 2.5 da série MAI-Transcribe (2.0 → 2.5): decimal, com a versão 2 (Streaming) na régua; M2.	B2-audio-outros
 2025-02-19|Microsoft|Muse	secundario	M2	serie-secundaria	Primeira versão da série Muse na régua; série nova é M2 (o primeiro de mercado é alegação da própria Microsoft).	B2-audio-outros
-2025-12-16|Microsoft|TRELLIS.2	secundario	M2	serie-secundaria	Primeira versão da série TRELLIS na régua, sem TRELLIS 1 no bloco; série nova é M2.	B2-audio-outros
+2025-12-16|Microsoft|TRELLIS.2	publicado	M1	versao	Versão 2 da série TRELLIS (a 1 é de 2024, fora da régua); M1. [revisão externa 2]	B2-audio-outros
 2026-08-07|MiniMax|MiniMax Music 3	publicado	M1	versao	Versão 3 da série Music (2.6 → 3.0): inteiro novo e Music-2.6 na régua; M1.	B2-audio-outros
-2025-04-02|MiniMax|Speech-02	secundario	M2	serie-secundaria	Primeira versão da série Speech na régua (02), sem versão anterior; série nova é M2.	B2-audio-outros
+2025-04-02|MiniMax|Speech-02	publicado	M1	versao	Versão 02 da série Speech da MiniMax; o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua (como o Hailuo 02); M1. [revisão externa 2]	B2-audio-outros
 2025-06-20|MiniMax|Music-1.5	secundario	M2	serie-secundaria	Primeira versão da série Music na régua (1.5), sem versão anterior; série nova é M2.	B2-audio-outros
 2025-10-29|MiniMax|Music-2.0	publicado	M1	versao	Versão 2.0 da série Music (1.5 → 2.0): inteiro novo (1 → 2) e Music-1.5 na régua; M1.	B2-audio-outros
 2025-10-29|MiniMax|MiniMax Speech-2.6	secundario	M2	versao-menor	Versão 2.6 da série Speech (02 = 2.0 → 2.6): decimal; M2.	B2-audio-outros
@@ -572,7 +572,7 @@ chave	decisao	regra	tipo	nota	lote
 2025-10-06|OpenAI|gpt-audio-mini	secundario	M2	nivel	Nível mini da série gpt-audio na API de chat; nível menor, M2.	B2-audio-outros
 2025-10-06|OpenAI|gpt-realtime-mini	secundario	M2	nivel	Nível mini do gpt-realtime; nível menor, M2.	B2-audio-outros
 2026-05-07|OpenAI|GPT-Realtime-2	publicado	M1	versao	Versão 2 da série GPT-Realtime (1 → 2): inteiro novo e gpt-realtime na régua; M1.	B2-audio-outros
-2026-07-28|OpenAI|GPT-Transcribe	publicado	M1	versao	Sucessora direta do gpt-4o-transcribe (descontinuado em 2027) com outro nome; a antecessora está na régua, então conta como versão inteira; M1.	B2-audio-outros
+2026-07-28|OpenAI|GPT-Transcribe	secundario	M2	serie-secundaria	Nome novo, sem número de versão; ser sucessora de outro modelo não está na regra; série nova é M2. [revisão externa 2]	B2-audio-outros
 2025-02-04|Physical Intelligence|π₀	secundario	M2	serie-secundaria	Primeira versão da série π na régua; série nova é M2.	B2-audio-outros
 2025-09-08|Physical Intelligence|π0.5	secundario	M2	versao-menor	Versão 0.5 da série π (0 → 0.5): decimal; M2.	B2-audio-outros
 2026-04-16|Physical Intelligence|π0.7	secundario	M2	versao-menor	Versão 0.7 da série π (0.5 → 0.7): decimal; M2.	B2-audio-outros
@@ -607,9 +607,9 @@ chave	decisao	regra	tipo	nota	lote
 2025-07-26|Tencent|HunyuanWorld 1.0	secundario	M2	serie-secundaria	Primeira versão da série HunyuanWorld na régua; série nova é M2.	B2-audio-outros
 2025-09-26|Tencent|Hunyuan3D-Omni	secundario	M2	variante	Variante de controle do Hunyuan3D 2.1; variante, M2.	B2-audio-outros
 2025-12-30|Tencent|HY-Motion 1.0	secundario	M2	serie-secundaria	Primeira versão da série HY-Motion na régua; série nova é M2.	B2-audio-outros
-2026-11-27|Tencent|Hy3D 3.6	publicado	M1	versao	Versão 3.6 da série Hunyuan3D/Hy3D (2.1 → 3.6): inteiro novo (2 → 3) e 2.1 na régua; M1.	B2-audio-outros
+2026-11-27|Tencent|Hy3D 3.6	secundario	M2	versao-menor	O Hunyuan3D 3.0 saiu em 16/09/2025 (linha acrescentada nesta revisão); 3.6 é decimal; M2. [revisão externa 2]	B2-audio-outros
 2025-03-18|Udio|Allegro v1.5	secundario	M2	serie-secundaria	Primeira versão da série Allegro na régua (1.5), sem versão anterior; série nova é M2.	B2-audio-outros
-2025-11-12|World Labs|Marble	publicado	M3	primeiro	Primeiro world model 3D comercial aberto ao público; fonte independente: SiliconANGLE/DeepLearning.AI/AIBase.	B2-audio-outros
+2025-11-12|World Labs|Marble	secundario	M2	serie-secundaria	M3 negada: o HunyuanWorld 1.0 (26/07/2025, na régua) já gerava mundos 3D exploráveis com pesos abertos; série nova é M2. [revisão externa 2]	B2-audio-outros
 2025-09-19|Xiaomi|MiMo-Audio	secundario	M2	serie-secundaria	Primeira versão da série MiMo-Audio na régua; série nova é M2.	B2-audio-outros
 2026-03-18|Xiaomi|MiMo-V2-TTS	secundario	M2	serie-secundaria	Primeira versão da série MiMo TTS na régua; série nova é M2. O número do nome é o da família (Qwen3, MiMo-V2, 4o), não o da série de áudio, que é nova.	B2-audio-outros
 2026-04-23|Xiaomi|MiMo-V2.5-TTS	secundario	M2	versao-menor	Versão 2.5 da série MiMo TTS (2.0 → 2.5): decimal; M2.	B2-audio-outros
@@ -629,16 +629,16 @@ chave	decisao	regra	tipo	nota	lote
 2026-10-03|Aleph Alpha|Bienenelfe	secundario	L2	serie-secundaria	Primeira versão da série Bienenelfe na régua.	C-linguagem
 2025-08-20|Aleph Alpha|TFree-HAT 7B	secundario	L2	serie-secundaria	Primeira versão da série TFree-HAT na régua.	C-linguagem
 2026-11-23|Aleph Alpha|Bienenelfe 1.1	secundario	L2	versao-menor	Versão decimal 1.1 de Bienenelfe, após a 1.0 na régua.	C-linguagem
-2025-03-13|Allen AI|Olmo 2 32B	publicado	L1	versao	versão inteira nova pelo nome oficial (Olmo 2); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.	C-linguagem
-2025-11-18|Allen AI|DR Tulu-8B	secundario	L2	serie-secundaria	Primeira versão da série DR Tulu na régua.	C-linguagem
+2025-03-13|Allen AI|Olmo 2 32B	secundario	L2	nivel	O Olmo 2 abriu em 26/11/2024 com 7B e 13B; o 32B é nível posterior da mesma versão; L2. [revisão externa 2]	C-linguagem
+2025-11-18|Allen AI|DR Tulu-8B	descartado	I2	derivado	Treinado sobre o Qwen3-8B da Alibaba; derivado de modelo de outra empresa. [revisão externa 2]	C-linguagem
 2025-11-20|Allen AI|Olmo 3	publicado	L1	versao	Versão inteira 3 de Olmo, após Olmo 2 32B na régua.	C-linguagem
 2025-12-11|Allen AI|Molmo 2	publicado	L1	versao	versão inteira nova pelo nome oficial (Molmo 2); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.	C-linguagem
 2025-12-12|Allen AI|Olmo 3.1	secundario	L2	versao-menor	Versão decimal 3.1 de Olmo 3, que já está na régua.	C-linguagem
 2026-03-05|Allen AI|OLMo Hybrid	secundario	L2	serie-secundaria	Primeira versão da série OLMo Hybrid, sem versão anterior.	C-linguagem
-2026-03-24|Allen AI|MolmoWeb	secundario	L2	serie-secundaria	Primeira versão da série MolmoWeb, sem versão anterior.	C-linguagem
+2026-03-24|Allen AI|MolmoWeb	descartado	I2	derivado	Construído sobre o Molmo 2 de 8B, cuja base de linguagem é o Qwen3-8B (ficha do modelo); derivado de modelo de outra empresa. [revisão externa 2]	C-linguagem
 2026-10-02|Allen AI|AstaBrief 8B	secundario	L2	serie-secundaria	Primeira versão da série AstaBrief, sem versão anterior.	C-linguagem
 2026-11-30|Allen AI|Olmicro	secundario	L2	serie-secundaria	Primeira versão da série Olmicro, sem versão anterior.	C-linguagem
-2026-12-01|Allen AI|DR Tulu 2	publicado	L1	versao	Versão inteira 2 da série DR Tulu, após DR Tulu-8B na régua.	C-linguagem
+2026-12-01|Allen AI|DR Tulu 2	descartado	I2	derivado	Treinado sobre o Qwen3.5-4B da Alibaba; derivado de modelo de outra empresa. [revisão externa 2]	C-linguagem
 2026-12-02|Allen AI|MolmoWeb 2	publicado	L1	versao	Versão inteira 2 da série MolmoWeb, após MolmoWeb na régua.	C-linguagem
 2026-12-03|Allen AI|Molmo 3	publicado	L1	versao	Versão inteira 3 da série Molmo, após Molmo 2 na régua.	C-linguagem
 2026-12-01|Amazon|Amazon Ergo	secundario	L2	serie-secundaria	Primeira versão da série Ergo; primeiro modelo aberto da Amazon não é primeiro de um tipo no mercado pela L/N8.	C-linguagem
@@ -660,7 +660,7 @@ chave	decisao	regra	tipo	nota	lote
 2026-11-05|Baidu|ERNIE 5.5 Flash Base	secundario	L2	versao-menor	Versão decimal 5.5, após ERNIE 5.1 na régua; nível Base.	C-linguagem
 2025-10-29|Cognition|SWE-1.5	secundario	L2	serie-secundaria	Versão decimal 1.5, sem SWE-1 da Cognition na régua.	C-linguagem
 2026-04-07|Cognition|SWE-1.6	secundario	L2	versao-menor	Versão decimal 1.6, após SWE-1.5 na régua.	C-linguagem
-2026-09-10|Cognition|SWE-2	publicado	L1	versao	Versão inteira 2 da série SWE, após SWE-1.5/1.6 na régua.	C-linguagem
+2026-09-10|Cognition|SWE-2	descartado	I2	derivado	Pós-treinado a partir do Kimi K3 da Moonshot AI, como o SWE-2.1; derivado de modelo de outra empresa. [revisão externa 2]	C-linguagem
 2026-11-04|Cognition|SWE-2 Flash	descartado	I2	derivado	Variante do SWE-2 construída sobre o Inkling-Small da Thinking Machines, derivada de modelo de outra empresa.	C-linguagem
 2026-11-24|Cognition|SWE-2.1	descartado	I2	derivado	Atualização do SWE-2 treinada com reforço sobre o Kimi K3, derivada de modelo de outra empresa.	C-linguagem
 2025-02-27|Cohere|Command R7B Arabic	secundario	L2	serie-secundaria	Primeira versão da linha Command R7B na régua; especialização em árabe.	C-linguagem
@@ -672,7 +672,7 @@ chave	decisao	regra	tipo	nota	lote
 2026-05-20|Cohere|Command A+	secundario	L2	serie-secundaria	O + não muda o número da versão; nova linha Command A+ sem versão anterior.	C-linguagem
 2026-06-09|Cohere|North Mini Code	secundario	L2	serie-secundaria	Primeira versão da série North na régua.	C-linguagem
 2026-09-10|Cohere|North Small Translate	secundario	L2	especializada	Especialização em tradução da linha North, sem nova versão.	C-linguagem
-2026-05-18|Cursor|Composer 2.5	secundario	L2	versao-menor	Versão decimal 2.5, após Composer na régua.	C-linguagem
+2026-05-18|Cursor|Composer 2.5	descartado	I2	derivado	Construído sobre o Kimi K2.5 da Moonshot AI, como o Composer 2 (Cursor); derivado de modelo de outra empresa. [revisão externa 2]	C-linguagem
 2025-10-29|Cursor|Composer	secundario	L2	serie-secundaria	Primeira versão da série Composer na régua.	C-linguagem
 2025-12-05|Essential AI|Rnj-1	secundario	L2	serie-secundaria	Primeira versão da série Rnj na régua.	C-linguagem
 2026-04-22|Essential AI|Rnj-1.5	secundario	L2	versao-menor	Versão decimal 1.5, após Rnj-1 na régua.	C-linguagem
@@ -699,8 +699,8 @@ chave	decisao	regra	tipo	nota	lote
 2026-11-18|Inception Labs|Mercury 2.5	secundario	L2	versao-menor	Versão decimal 2.5, após Mercury 2 na régua.	C-linguagem
 2026-07-23|InclusionAI|Ling-3.0-flash	publicado	L1	versao	Versão inteira 3.0 da série Ling, após Ling-2.6 na régua; o nível Flash não impede a L1.	C-linguagem
 2025-05-28|InclusionAI|Ming-Lite-Omni	secundario	L2	serie-secundaria	Primeira versão da série Ming na régua.	C-linguagem
-2025-09-10|InclusionAI|Ling-mini-2.0	secundario	L2	nivel	Nível mini da Ling 2.0; o Flash, acima, chegou 8 dias depois e é o marco; L2.	C-linguagem
-2025-09-18|InclusionAI|Ling-flash-2.0	publicado	L1	versao	versão inteira nova pelo nome oficial (Ling 2.0; o Flash, nível acima do mini, chegou 8 dias depois); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.	C-linguagem
+2025-09-10|InclusionAI|Ling-mini-2.0	publicado	L1	versao	Primeira liberação da versão Ling 2.0 (o Flash veio 8 dias depois); L1. [revisão externa 2]	C-linguagem
+2025-09-18|InclusionAI|Ling-flash-2.0	secundario	L2	nivel	Nível Flash da versão Ling 2.0, que abriu com o mini em 10/09/2025; L2. [revisão externa 2]	C-linguagem
 2025-10-11|InclusionAI|Ling-1T	secundario	L2	nivel	1T é tamanho (1 trilhão), não número de versão; nível da série Ling 2.x.	C-linguagem
 2025-10-14|InclusionAI|Ring-1T	secundario	L2	serie-secundaria	Primeira versão da série Ring na régua.	C-linguagem
 2026-04-23|InclusionAI|Ling-2.6	secundario	L2	versao-menor	Versão decimal 2.6, após Ling 2.0 na régua.	C-linguagem
@@ -721,7 +721,7 @@ chave	decisao	regra	tipo	nota	lote
 2026-01-05|Liquid AI|LFM2.5	secundario	L2	versao-menor	Versão decimal 2.5, após LFM2 na régua.	C-linguagem
 2026-10-27|Liquid AI|LFM3-VL-2B	secundario	L2	variante	Variante visão-linguagem da LFM3, mesma versão.	C-linguagem
 2026-10-27|Liquid AI|LFM3-Omni-2B	secundario	L2	variante	Variante omni da LFM3, mesma versão.	C-linguagem
-2025-09-09|MBZUAI|K2 Think	secundario	L2	serie-secundaria	Primeira versão da série K2 Think na régua.	C-linguagem
+2025-09-09|MBZUAI|K2 Think	descartado	I2	derivado	Construído sobre o Qwen2.5-32B da Alibaba (artigo e ficha do modelo); derivado de modelo de outra empresa. [revisão externa 2]	C-linguagem
 2026-01-27|MBZUAI|K2 Think V2	publicado	L1	versao	Versão inteira 2 da série K2 Think, após K2 Think na régua.	C-linguagem
 2025-05-19|Marin|Marin 8B	secundario	L2	serie-secundaria	Primeira versão da série Marin na régua.	C-linguagem
 2026-10-29|Marin|Snowball 67B-A2B v0.1	secundario	L2	serie-secundaria	Primeira versão (0.1) da série Snowball na régua.	C-linguagem
@@ -745,7 +745,7 @@ chave	decisao	regra	tipo	nota	lote
 2026-11-17|Microsoft|MAI Code 2	publicado	L1	versao	Versão inteira 2 da série MAI Code, após MAI-Code-1-Flash na régua.	C-linguagem
 2026-11-17|Microsoft|MAI Code 2 Flash	secundario	L2	nivel	Nível Flash da MAI Code 2, mesma versão.	C-linguagem
 2026-11-17|Microsoft|MAI Cyber 2 Flash	publicado	L1	versao	versão inteira nova pelo nome oficial (MAI Cyber 2, que só saiu como Flash); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.	C-linguagem
-2025-04-14|Microsoft|BitNet b1.58 2B4T	publicado	N8	primeiro	Primeiro LLM aberto treinado nativamente com pesos ternários de 1,58 bit em escala de 2B; fonte independente: Ars Technica, 18/04/2025.	C-linguagem
+2025-04-14|Microsoft|BitNet b1.58 2B4T	secundario	L2	especializada	N8 negada: o TriLM de 2,4B (Spectra, 2024) já era LLM aberto treinado com pesos ternários; variante de arquitetura; L2. [revisão externa 2]	C-linguagem
 2025-04-30|Microsoft|Phi-4-mini-reasoning	secundario	L2	modo	Variante de raciocínio da Phi-4-mini, mesma versão.	C-linguagem
 2025-06-13|Microsoft|Mu	descartado	I2	recurso	Modelo usado dentro do agente de Configurações do Windows, sem modelo ou API próprios; recurso de produto existente.	C-linguagem
 2026-03-04|Microsoft|Phi-4-Reasoning-Vision-15B	secundario	L2	variante	Variante de raciocínio e visão da Phi-4, mesma versão.	C-linguagem
@@ -804,7 +804,7 @@ chave	decisao	regra	tipo	nota	lote
 2026-11-04|Ricursive|Ripple 65B Preview	secundario	L2	serie-secundaria	Primeira versão da série Ripple na régua; a prévia não tem versão anterior.	C-linguagem
 2025-01-15|Shanghai AI Laboratory|InternLM3-8B-Instruct	publicado	L1	versao	versão inteira nova pelo nome oficial (InternLM 3); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.	C-linguagem
 2025-04-16|Shanghai AI Laboratory|InternVL3	publicado	L1	versao	versão inteira nova pelo nome oficial (InternVL 3); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.	C-linguagem
-2025-07-26|Shanghai AI Laboratory|Intern-S1	publicado	N8	primeiro	Primeiro modelo multimodal aberto com raciocínio científico (241B); fonte independente: TMTPOST, 29/07/2025.	C-linguagem
+2025-07-26|Shanghai AI Laboratory|Intern-S1	descartado	I2	derivado	Construído sobre o Qwen3-235B da Alibaba, com pré-treino continuado (ficha do modelo); derivado de modelo de outra empresa. [revisão externa 2]	C-linguagem
 2025-09-03|Shanghai AI Laboratory|InternVL3.5	secundario	L2	versao-menor	Versão decimal 3.5, após InternVL3 na régua.	C-linguagem
 2025-07-31|StepFun|Step3	publicado	L1	versao	versão inteira nova pelo nome oficial (Step 3); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.	C-linguagem
 2026-02-02|StepFun|Step 3.5 Flash	secundario	L2	versao-menor	Versão decimal 3.5, após Step3 na régua; nível Flash.	C-linguagem
@@ -816,7 +816,7 @@ chave	decisao	regra	tipo	nota	lote
 2025-05-21|Technology Innovation Institute|Falcon-H1	secundario	L2	serie-secundaria	Primeira versão da série Falcon-H1 na régua.	C-linguagem
 2026-01-05|Technology Innovation Institute|Falcon-H1 Arabic	secundario	L2	variante	Variante árabe da Falcon-H1, mesma versão.	C-linguagem
 2026-01-05|Technology Innovation Institute|Falcon H1R 7B	secundario	L2	modo	Variante de raciocínio da Falcon-H1, mesma versão.	C-linguagem
-2026-05-03|Technology Innovation Institute|Falcon Perception	secundario	L2	serie-secundaria	Primeira versão da série Falcon Perception na régua.	C-linguagem
+2026-05-03|Technology Innovation Institute|Falcon Perception	descartado	I2	nao-generativo	Modelo de segmentação e percepção densa de imagens, como o WildDet3D; não generativo. [revisão externa 2]	C-linguagem
 2026-07-15|Thinking Machines|Inkling	secundario	L2	serie-secundaria	Primeira versão da série Inkling na régua; primeiro modelo da empresa não é primeiro de um tipo no mercado pela L/N8; nota 148,35 não bate o recorde aberto de 153,02.	C-linguagem
 2026-11-20|Thinking Machines|Inkling 2 Mini	publicado	L1	versao	Versão inteira 2 da série Inkling, após Inkling na régua.	C-linguagem
 2026-07-30|Thinking Machines|Inkling Small	secundario	L2	nivel	Nível menor da série Inkling, mesma versão.	C-linguagem
@@ -831,7 +831,7 @@ chave	decisao	regra	tipo	nota	lote
 2026-09-22|Xiaomi|MiMo-V2.6-Pro	secundario	L2	versao-menor	Versão decimal 2.6, após MiMo-V2.5 na régua.	C-linguagem
 2025-04-30|Xiaomi|MiMo-7B	secundario	L2	serie-secundaria	Primeira versão da série MiMo na régua.	C-linguagem
 2025-05-30|Xiaomi|MiMo-VL-7B	secundario	L2	variante	Variante visual da MiMo-7B, mesma versão.	C-linguagem
-2025-11-19|Xiaomi|MiMo-Embodied	publicado	N8	primeiro	Primeiro VLM aberto que integra direção autônoma e IA incorporada; fonte independente: SCMP, 22/11/2025.	C-linguagem
+2025-11-19|Xiaomi|MiMo-Embodied	secundario	L2	especializada	N8 negada: o pioneirismo só vale num recorte que soma qualificadores (aberto + direção + IA incorporada); variante especializada; L2. [revisão externa 2]	C-linguagem
 2026-03-18|Xiaomi|MiMo-V2-Omni	secundario	L2	variante	Variante omni da MiMo V2, mesma versão.	C-linguagem
 2025-01-15|iFlytek|Spark X1	secundario	L2	serie-secundaria	Primeira versão da série Spark X na régua.	C-linguagem
 2025-04-21|iFlytek|Spark X1 (upgrade 0420)	secundario	L2	atualizacao	Atualização do Spark X1, mesma versão.	C-linguagem
@@ -840,3 +840,26 @@ chave	decisao	regra	tipo	nota	lote
 2026-06-11|iFlytek|Spark X2-VL	secundario	L2	variante	Variante visual do Spark X2, mesma versão.	C-linguagem
 2026-09-07|iFlytek|Spark X2.5	secundario	L2	versao-menor	Versão decimal 2.5, após Spark X2 na régua.	C-linguagem
 2026-10-22|iFlytek|Spark X2.6	secundario	L2	versao-menor	Versão decimal 2.6, após Spark X2.5 na régua.	C-linguagem
+2025-03-20|Anthropic|Pesquisa na web no Claude	publicado	F1	recurso	1233 pts no Hacker News ('Claude can now search the web', id 43425655) [revisão externa 2]	R2-revisao-externa
+2025-05-01|Anthropic|Integrations no Claude	publicado	F1	recurso	734 pts no Hacker News ('Claude Integrations', id 43859536) [revisão externa 2]	R2-revisao-externa
+2025-09-09|Anthropic|Criação de arquivos no Claude	publicado	F1	recurso	659 pts no Hacker News ('Claude now has access to a server-side container environment', id 45182381) [revisão externa 2]	R2-revisao-externa
+2025-09-10|OpenAI|Developer Mode no ChatGPT	publicado	F1	recurso	517 pts no Hacker News ('ChatGPT Developer Mode: Full MCP client access', id 45199713) [revisão externa 2]	R2-revisao-externa
+2025-10-23|Anthropic|Memória no Claude	publicado	F1	recurso	559 pts no Hacker News ('Claude Memory', id 45684134) [revisão externa 2]	R2-revisao-externa
+2025-02-14|Zed|Edit Prediction (Zeta) no Zed	publicado	F1	recurso	516 pts no Hacker News ('Zed now predicts your next edit with Zeta, our new open model', id 43045606) [revisão externa 2]	R2-revisao-externa
+2025-05-07|Mistral|Le Chat Enterprise	publicado	F1	novo	508 pts no Hacker News ('Mistral ships Le Chat – enterprise AI assistant that can run on prem', id 43916098) [revisão externa 2]	R2-revisao-externa
+2025-05-16|Tencent|HunyuanImage 2.0	publicado	M1	versao	Versão inteira 2 da série HunyuanImage; faltava na régua (achada na conferência do HunyuanImage 2.1). [revisão externa 2]	R2-revisao-externa
+2025-09-16|Tencent|Hunyuan3D 3.0	publicado	M1	versao	Versão inteira 3 da série Hunyuan3D, após a 2.1; faltava na régua (achada na conferência do Hy3D 3.6). [revisão externa 2]	R2-revisao-externa
+2026-02-13|ByteDance|Seedream 5.0 Lite	publicado	M1	versao	Versão inteira 5 da série Seedream, aberta pela Lite; faltava na régua (apontada pela revisão do Astra). [revisão externa 2]	R2-revisao-externa
+2026-03-05|Lightricks|LTX Desktop	secundario	F3	novo	Produto novo sem post de 500+ no HN; faltava na régua (apontado pela revisão do Astra). [revisão externa 2]	R2-revisao-externa
+2026-05-07|Anthropic|Claude for Outlook	secundario	F3	cliente	Extensão nova sem post de 500+ no HN; faltava na régua (apontada pela revisão do Astra). [revisão externa 2]	R2-revisao-externa
+2026-02-15|InclusionAI|Ring-2.5-1T	publicado	L1	versao	Primeira liberação do inteiro 2 da série Ring, após o Ring-1T; faltava na régua (achado na conferência do Ring-2.6). [revisão externa 2]	R2-revisao-externa
+2026-03-06|IBM|Granite 4.0 1B Speech	publicado	M1	versao	Versão inteira 4 da série Granite Speech, após a 3.3; faltava na régua (achado na conferência do Granite Speech 4.1). [revisão externa 2]	R2-revisao-externa
+2026-03-27|IBM|Granite 4.0 3B Vision	publicado	L1	versao	Versão inteira 4 da série Granite Vision, após a 3.2; faltava na régua (achado na conferência do Granite Vision 4.1). [revisão externa 2]	R2-revisao-externa
+2026-09-03|Microsoft|MAI-Transcribe-2	publicado	M1	versao	Versão inteira 2 da série MAI-Transcribe, após a 1; faltava na régua (achado na conferência do MAI Transcribe 2 Streaming). [revisão externa 2]	R2-revisao-externa
+2026-02-25|Anthropic|Remote Control no Claude Code	publicado	F1	recurso	544 pts no Hacker News ('Claude Code Remote Control', id 47148454) [revisão externa 2]	R2-revisao-externa
+2026-03-01|Anthropic|Importação de memória no Claude	publicado	F1	recurso	592 pts no Hacker News ('Switch to Claude without starting over', id 47204571) [revisão externa 2]	R2-revisao-externa
+2026-03-17|Mistral|Mistral Forge	publicado	F1	novo	733 pts no Hacker News ('Mistral AI Releases Forge', id 47418295) [revisão externa 2]	R2-revisao-externa
+2026-03-31|Ollama|Ollama com MLX no Apple Silicon	publicado	F1	recurso	648 pts no Hacker News ('Ollama is now powered by MLX on Apple Silicon in preview', id 47582482) [revisão externa 2]	R2-revisao-externa
+2026-04-14|Anthropic|Routines no Claude Code	publicado	F1	recurso	720 pts no Hacker News ('Claude Code Routines', id 47768133) [revisão externa 2]	R2-revisao-externa
+2026-04-16|OpenAI|Codex for (almost) everything	publicado	F1	recurso	1001 pts no Hacker News ('Codex for almost everything', id 47796469) [revisão externa 2]	R2-revisao-externa
+2026-05-13|Anthropic|Claude for Small Business	publicado	F1	recurso	541 pts no Hacker News ('Claude for Small Business', id 48130950) [revisão externa 2]	R2-revisao-externa

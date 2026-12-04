@@ -87,3 +87,13 @@ nenhuma mudança pulada. Lista completa em [`2026-12-04.md`](2026-12-04.md).
   ser aplicada por `2026-12-04-niveis-2`, que incorpora as revisões do GPT-6.2 Astra e do
   Gemini 4 Neon (34 mudanças e 2 lançamentos novos).
 - Método, métricas e limites da comparação 2025 × 2026: [`METODO.md`](METODO.md).
+
+### 2026-12-04 (5 e 6)
+
+- `2026-12-04-regras`: inclusão e nível de todas as linhas de 2025 e 2026 por regra escrita (I, F,
+  M, L e N1 a N8). Substituída antes de ser aplicada por `2026-12-04-regras-2`.
+- `2026-12-04-regras-2`: incorpora a segunda revisão do GPT-6.2 Astra e do Gemini 4 Neon (regras
+  de versão inteira nova, derivados, F1 e "primeiro de um tipo"; busca no Hacker News refeita) e é
+  gerada comparando as duas tabelas de decisões com a planilha inteira, então substitui todas as
+  revisões anteriores não aplicadas: 376 mudanças e 25 lançamentos novos. Gerada por
+  `analise/regras/revisao2.py`; lista em [`2026-12-04-regras-2.md`](2026-12-04-regras-2.md).

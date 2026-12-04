@@ -1,5 +1,5 @@
-/* Revisão da régua (2026-12-04-regras). GERADO por automation/revisao/gerar.mjs a partir de
-   automation/revisao/2026-12-04-regras.json: edite o JSON e gere de novo, não este arquivo.
+/* Revisão da régua (2026-12-04-regras-2). GERADO por automation/revisao/gerar.mjs a partir de
+   automation/revisao/2026-12-04-regras-2.json: edite o JSON e gere de novo, não este arquivo.
 
    Uso, no editor do Apps Script:
    1) revisaoReguaEnsaio(): não muda nada; escreve na aba "Revisao" o que seria feito.
@@ -12,322 +12,9 @@
    chave já existe em Lancamentos ou Pendentes também é pulado. Rodar duas vezes é seguro. */
 
 var REVISAO_REGUA = {
- "id": "2026-12-04-regras",
+ "id": "2026-12-04-regras-2",
  "direto": true,
  "mudancas": [
-  {
-   "grupo": "D",
-   "data": "2026-06-01",
-   "empresa": "Alibaba",
-   "modelo": "Qwen3.7-Plus",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 3.7, chegou depois."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-06-30",
-   "empresa": "Anthropic",
-   "modelo": "Claude Sonnet 5",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 5."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-07-31",
-   "empresa": "DeepSeek",
-   "modelo": "DeepSeek-V4-Flash-0731",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N4, atualização, snapshot ou prévia: atualização datada."
-  },
-  {
-   "grupo": "D",
-   "data": "2025-04-16",
-   "empresa": "OpenAI",
-   "modelo": "o4-mini",
-   "set": {
-    "status": "publicado"
-   },
-   "de": {
-    "status": "secundario"
-   },
-   "motivo": "Regra N1, primeira liberação de uma versão nova da linha principal: versão o4, que só saiu como mini; é versão diferente do o3, lançado no mesmo dia (N1 vale por versão, não por anúncio)."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-02-17",
-   "empresa": "Anthropic",
-   "modelo": "Claude Sonnet 4.6",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 4.6."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-08-10",
-   "empresa": "Meta",
-   "modelo": "Muse Glimmer",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N6, liberação aberta (a principal de cada versão é marco): modelo aberto menor da família Muse (30B); o principal aberto é o Muse Spark Open."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-08-14",
-   "empresa": "Alibaba",
-   "modelo": "Qwen3.8-27B",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N6, liberação aberta (a principal de cada versão é marco): tamanho menor da mesma geração aberta 3.8."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-08-13",
-   "empresa": "DeepSeek",
-   "modelo": "DeepSeek-V4-Pro-0813",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N4, atualização, snapshot ou prévia: atualização datada."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-08-26",
-   "empresa": "Alibaba",
-   "modelo": "Qwen3.8-Flash-Next",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 3.8."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-08-26",
-   "empresa": "Zhipu AI",
-   "modelo": "GLM-5.3-Flash",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 5.3."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-09-22",
-   "empresa": "OpenAI",
-   "modelo": "GPT-6 Sol",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 6 (163,5 contra 168,9 do Astra)."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-09-28",
-   "empresa": "Anthropic",
-   "modelo": "Claude Sonnet 5.5",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 5.5."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-10-12",
-   "empresa": "Meta",
-   "modelo": "Muse Wonder Full",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N5, variante especializada ou modo de mais computação: variante de maior esforço do mesmo anúncio, só para assinantes do Muse Code; sem medição própria."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-10-12",
-   "empresa": "Meta",
-   "modelo": "Muse Wonder",
-   "set": {
-    "status": "publicado"
-   },
-   "de": {
-    "status": "secundario"
-   },
-   "motivo": "Regra N2, modelo posterior da mesma versão que superou o melhor do próprio laboratório na ECI por 1 ponto ou mais: nível acima do Spark, acesso por API; superou o melhor da Meta por 3,6 pontos (161,7 contra 158,1)."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-10-07",
-   "empresa": "Anthropic",
-   "modelo": "Claude Haiku 5.5",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 5.5."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-11-09",
-   "empresa": "Meta",
-   "modelo": "Muse Ember",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: sem ganho sobre o melhor da Meta (158,1 contra 161,7)."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-11-12",
-   "empresa": "Google",
-   "modelo": "Gemini 4 Hydrogen",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível rápido da versão 4, sem ganho sobre o melhor do Google (166,3 contra 168,9)."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-11-11",
-   "empresa": "Alibaba",
-   "modelo": "Qwen4-Max (Preview)",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N4, atualização, snapshot ou prévia: prévia do Qwen4-Max, que abriu 5 dias depois."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-09-30",
-   "empresa": "Google",
-   "modelo": "Gemini 4 Argon",
-   "set": {
-    "status": "secundario",
-    "data": "2026-10-13"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Data da abertura ao público (API paga, app Gemini para AI Pro e Ultra); de 30/09 a 13/10 só o programa Fairwind tinha acesso. Regra N3, nível menor ou irmão menor da mesma versão: (N1 examinada) a versão 4 abriu ao público com o Argon (13/10); o Carbon, acima dele, abriu 28 dias depois: o marco da versão é o Carbon."
-  },
-  {
-   "grupo": "A",
-   "data": "2026-10-28",
-   "empresa": "Google",
-   "modelo": "Gemini 4 Carbon",
-   "set": {
-    "data": "2026-11-10"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Data da abertura ao público (API paga, AI Studio, app Gemini); em 28/10 só defensores de cibersegurança e parceiros tinham acesso."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-10-26",
-   "empresa": "OpenAI",
-   "modelo": "GPT-6.1 Terra",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível da versão 6.1 sem ganho sobre o 6.1 Sol (167,1 contra 168,3)."
-  },
-  {
-   "grupo": "D",
-   "data": "2026-07-06",
-   "empresa": "Tencent",
-   "modelo": "Hunyuan Hy3",
-   "set": {
-    "status": "publicado"
-   },
-   "de": {
-    "status": "secundario"
-   },
-   "motivo": "Regra N1, primeira liberação de uma versão nova da linha principal: versão Hy3."
-  },
-  {
-   "grupo": "D",
-   "data": "2025-12-17",
-   "empresa": "Google",
-   "modelo": "Gemini 3 Flash",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 3 (152,3 contra 153,0 do 3 Pro)."
-  },
-  {
-   "grupo": "D",
-   "data": "2025-05-28",
-   "empresa": "DeepSeek",
-   "modelo": "DeepSeek-R1-0528",
-   "set": {
-    "status": "publicado"
-   },
-   "de": {
-    "status": "secundario"
-   },
-   "motivo": "Regra N7, recorde da ECI (geral ou dos abertos): recorde dos modelos abertos na ECI: 140,7 contra 138,6 do DeepSeek-R1."
-  },
   {
    "grupo": "D",
    "data": "2025-07-21",
@@ -339,33 +26,7 @@ var REVISAO_REGUA = {
    "de": {
     "status": "secundario"
    },
-   "motivo": "Regra N7, recorde da ECI (geral ou dos abertos): o Qwen3-235B-A22B-Thinking-2507 (25/7) bateu o recorde dos abertos na ECI: 143,3 contra 141,2 do Kimi K2."
-  },
-  {
-   "grupo": "D",
-   "data": "2025-08-20",
-   "empresa": "ByteDance",
-   "modelo": "Seed-OSS-36B",
-   "set": {
-    "status": "publicado"
-   },
-   "de": {
-    "status": "secundario"
-   },
-   "motivo": "Regra N6, liberação aberta (a principal de cada versão é marco): primeiro modelo de linguagem aberto da ByteDance Seed."
-  },
-  {
-   "grupo": "D",
-   "data": "2025-09-15",
-   "empresa": "OpenAI",
-   "modelo": "GPT-5-Codex",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N5, variante especializada ou modo de mais computação: variante de código."
+   "motivo": "Regra N7: o Qwen3-235B-A22B-Thinking-2507 (25/7) bateu o recorde dos abertos na ECI: 143,3 contra 141,2 do Kimi K2."
   },
   {
    "grupo": "D",
@@ -378,72 +39,7 @@ var REVISAO_REGUA = {
    "de": {
     "status": "publicado"
    },
-   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: (N1/N2 examinadas) nível superior que chegou depois, mas não superou o melhor da Alibaba no ECI (142,5 contra 143,3 do Qwen3-235B-Thinking-2507)."
-  },
-  {
-   "grupo": "D",
-   "data": "2025-09-29",
-   "empresa": "DeepSeek",
-   "modelo": "DeepSeek-V3.2-Exp",
-   "set": {
-    "status": "publicado"
-   },
-   "de": {
-    "status": "secundario"
-   },
-   "motivo": "Regra N1, primeira liberação de uma versão nova da linha principal: primeira liberação pública da versão 3.2 (chat, API e pesos); também recorde dos abertos na ECI (144,4 contra 143,3)."
-  },
-  {
-   "grupo": "D",
-   "data": "2025-10-15",
-   "empresa": "Anthropic",
-   "modelo": "Claude Haiku 4.5",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 4.5."
-  },
-  {
-   "grupo": "D",
-   "data": "2025-11-13",
-   "empresa": "OpenAI",
-   "modelo": "GPT-5.1-Codex",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N5, variante especializada ou modo de mais computação: variante de código."
-  },
-  {
-   "grupo": "D",
-   "data": "2025-11-19",
-   "empresa": "OpenAI",
-   "modelo": "GPT-5.1-Codex-Max",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N5, variante especializada ou modo de mais computação: variante de código."
-  },
-  {
-   "grupo": "D",
-   "data": "2025-12-18",
-   "empresa": "OpenAI",
-   "modelo": "GPT-5.2-Codex",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra N5, variante especializada ou modo de mais computação: variante de código."
+   "motivo": "Regra N3: (N1/N2 examinadas) nível superior que chegou depois, mas não superou o melhor da Alibaba no ECI (142,5 contra 143,3 do Qwen3-235B-Thinking-2507)."
   },
   {
    "grupo": "D",
@@ -456,7 +52,358 @@ var REVISAO_REGUA = {
    "de": {
     "status": "secundario"
    },
-   "motivo": "Regra N6, liberação aberta (a principal de cada versão é marco): primeira liberação aberta da versão 3.6 (o Plus e o Max são fechados)."
+   "motivo": "Regra N6: primeira liberação aberta da versão 3.6 (o Plus e o Max são fechados)."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-06-01",
+   "empresa": "Alibaba",
+   "modelo": "Qwen3.7-Plus",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3: nível menor da versão 3.7, chegou depois."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-08-14",
+   "empresa": "Alibaba",
+   "modelo": "Qwen3.8-27B",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N6: tamanho menor da mesma geração aberta 3.8."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-08-26",
+   "empresa": "Alibaba",
+   "modelo": "Qwen3.8-Flash-Next",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3: nível menor da versão 3.8."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-11-11",
+   "empresa": "Alibaba",
+   "modelo": "Qwen4-Max (Preview)",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N4: prévia do Qwen4-Max, que abriu 5 dias depois."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-10-15",
+   "empresa": "Anthropic",
+   "modelo": "Claude Haiku 4.5",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3: nível menor da versão 4.5."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-02-17",
+   "empresa": "Anthropic",
+   "modelo": "Claude Sonnet 4.6",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3: nível menor da versão 4.6."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-06-30",
+   "empresa": "Anthropic",
+   "modelo": "Claude Sonnet 5",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3: nível menor da versão 5."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-09-28",
+   "empresa": "Anthropic",
+   "modelo": "Claude Sonnet 5.5",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3: nível menor da versão 5.5."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-10-07",
+   "empresa": "Anthropic",
+   "modelo": "Claude Haiku 5.5",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3: nível menor da versão 5.5."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-08-20",
+   "empresa": "ByteDance",
+   "modelo": "Seed-OSS-36B",
+   "set": {
+    "status": "publicado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra N6: primeiro modelo de linguagem aberto da ByteDance Seed."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-05-28",
+   "empresa": "DeepSeek",
+   "modelo": "DeepSeek-R1-0528",
+   "set": {
+    "status": "publicado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra N7: recorde dos modelos abertos na ECI: 140,7 contra 138,6 do DeepSeek-R1."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-09-29",
+   "empresa": "DeepSeek",
+   "modelo": "DeepSeek-V3.2-Exp",
+   "set": {
+    "status": "publicado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra N1: primeira liberação pública da versão 3.2 (chat, API e pesos); também recorde dos abertos na ECI (144,4 contra 143,3)."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-07-31",
+   "empresa": "DeepSeek",
+   "modelo": "DeepSeek-V4-Flash-0731",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N4: atualização datada."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-08-13",
+   "empresa": "DeepSeek",
+   "modelo": "DeepSeek-V4-Pro-0813",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N4: atualização datada."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-05-20",
+   "empresa": "Google",
+   "modelo": "MedGemma",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N5: variante médica do Gemma 3 (N8 examinada: não é o primeiro modelo aberto de saúde no mercado)."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-12-17",
+   "empresa": "Google",
+   "modelo": "Gemini 3 Flash",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3: nível menor da versão 3 (152,3 contra 153,0 do 3 Pro)."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-06-10",
+   "empresa": "Google",
+   "modelo": "DiffusionGemma",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N5: variante de arquitetura (difusão) do Gemma (N8 examinada: o LLaDA, aberto e por difusão, saiu antes, em fev. 2025)."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-09-30",
+   "empresa": "Google",
+   "modelo": "Gemini 4 Argon",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3: (N1 examinada) a versão 4 abriu ao público com o Argon (13/10); o Carbon, acima dele, abriu 28 dias depois: o marco da versão é o Carbon."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-11-12",
+   "empresa": "Google",
+   "modelo": "Gemini 4 Hydrogen",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3: nível rápido da versão 4, sem ganho sobre o melhor do Google (166,3 contra 168,9)."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-08-10",
+   "empresa": "Meta",
+   "modelo": "Muse Glimmer",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N6: modelo aberto menor da família Muse (30B); o principal aberto é o Muse Spark Open."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-10-12",
+   "empresa": "Meta",
+   "modelo": "Muse Wonder Full",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N5: variante de maior esforço do mesmo anúncio, só para assinantes do Muse Code; sem medição própria."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-10-12",
+   "empresa": "Meta",
+   "modelo": "Muse Wonder",
+   "set": {
+    "status": "publicado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra N2: nível acima do Spark, acesso por API; superou o melhor da Meta por 3,6 pontos (161,7 contra 158,1)."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-11-09",
+   "empresa": "Meta",
+   "modelo": "Muse Ember",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3: sem ganho sobre o melhor da Meta (158,1 contra 161,7)."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-04-16",
+   "empresa": "OpenAI",
+   "modelo": "o4-mini",
+   "set": {
+    "status": "publicado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra N1: versão o4, que só saiu como mini; é versão diferente do o3, lançado no mesmo dia (N1 vale por versão, não por anúncio)."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-09-15",
+   "empresa": "OpenAI",
+   "modelo": "GPT-5-Codex",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N5: variante de código."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-11-13",
+   "empresa": "OpenAI",
+   "modelo": "GPT-5.1-Codex",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N5: variante de código."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-11-19",
+   "empresa": "OpenAI",
+   "modelo": "GPT-5.1-Codex-Max",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N5: variante de código."
   },
   {
    "grupo": "D",
@@ -469,7 +416,72 @@ var REVISAO_REGUA = {
    "de": {
     "status": "publicado"
    },
-   "motivo": "Regra N5, modo de mais computação do GPT-5.2. Sem exceções nominais (decisão do Victor, 04/12/2026); a exceção anterior deixa de valer."
+   "motivo": "Regra N5: modo de mais computação do GPT-5.2 (recorde geral da ECI, mas modo de mais computação não entra pela N7)."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-12-18",
+   "empresa": "OpenAI",
+   "modelo": "GPT-5.2-Codex",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N5: variante de código."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-09-22",
+   "empresa": "OpenAI",
+   "modelo": "GPT-6 Sol",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3: nível menor da versão 6 (163,5 contra 168,9 do Astra)."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-10-26",
+   "empresa": "OpenAI",
+   "modelo": "GPT-6.1 Terra",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3: nível da versão 6.1 sem ganho sobre o 6.1 Sol (167,1 contra 168,3)."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-07-06",
+   "empresa": "Tencent",
+   "modelo": "Hunyuan Hy3",
+   "set": {
+    "status": "publicado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra N1: versão Hy3."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-08-26",
+   "empresa": "Zhipu AI",
+   "modelo": "GLM-5.3-Flash",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3: nível menor da versão 5.3."
   },
   {
    "grupo": "E",
@@ -573,7 +585,7 @@ var REVISAO_REGUA = {
    "de": {
     "status": "secundario"
    },
-   "motivo": "Regra F1, produto ou recurso com 500+ pontos no Hacker News: 1063 pts no HN: 'Kiro: A new agentic IDE' (id 44560662), dentro da janela; F1."
+   "motivo": "Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 1063 pts no HN: 'Kiro: A new agentic IDE' (id 44560662), dentro da janela; F1."
   },
   {
    "grupo": "E",
@@ -768,20 +780,7 @@ var REVISAO_REGUA = {
    "de": {
     "status": "secundario"
    },
-   "motivo": "Regra F1, produto ou recurso com 500+ pontos no Hacker News: 564 pts no HN: 'Claude Science' (id 48735770), dentro da janela; F1."
-  },
-  {
-   "grupo": "E",
-   "data": "2026-01-12",
-   "empresa": "Anthropic",
-   "modelo": "Claude Cowork",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra F3, ferramenta sem sinal de marco: Agente de desktop novo; o post de 870 pts é sobre falha de segurança ('exfiltrates files', id 46622328), não sobre o lançamento; o de primeiras impressões tem 238 pts; F3."
+   "motivo": "Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 564 pts no HN: 'Claude Science' (id 48735770), dentro da janela; F1."
   },
   {
    "grupo": "E",
@@ -828,12 +827,25 @@ var REVISAO_REGUA = {
    "empresa": "Anthropic",
    "modelo": "Agent Skills",
    "set": {
-    "status": "rejeitado"
+    "status": "publicado"
    },
    "de": {
     "status": "secundario"
    },
-   "motivo": "Regra I2, não é lançamento pela regra de inclusão: Conjuntos de instruções e scripts instalados dentro do Claude, sem post de 500+ no HN; recurso, I2."
+   "motivo": "Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 816 pts no Hacker News ('Claude Skills', id 45607117); recurso com o sinal da F1 entra como marco. [revisão externa 2]"
+  },
+  {
+   "grupo": "E",
+   "data": "2025-10-20",
+   "empresa": "Anthropic",
+   "modelo": "Claude Code on the web",
+   "set": {
+    "status": "publicado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 578 pts no Hacker News ('Claude Code on the web', id 45647166); F1 vale também para cliente novo. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -859,7 +871,7 @@ var REVISAO_REGUA = {
    "de": {
     "status": "secundario"
    },
-   "motivo": "Regra F1, produto ou recurso com 500+ pontos no Hacker News: 1235 pts no HN: 'Claude Design' (id 47806725); produto novo do Anthropic Labs; F1."
+   "motivo": "Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 1235 pts no HN: 'Claude Design' (id 47806725); produto novo do Anthropic Labs; F1."
   },
   {
    "grupo": "E",
@@ -1002,7 +1014,7 @@ var REVISAO_REGUA = {
    "de": {
     "status": "secundario"
    },
-   "motivo": "Regra F1, produto ou recurso com 500+ pontos no Hacker News: 747 pts no HN: 'DeepSeek Harness developer preview' (id 49285244); F1."
+   "motivo": "Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 747 pts no HN: 'DeepSeek Harness developer preview' (id 49285244); F1."
   },
   {
    "grupo": "E",
@@ -1067,7 +1079,7 @@ var REVISAO_REGUA = {
    "de": {
     "status": "secundario"
    },
-   "motivo": "Regra F1, produto ou recurso com 500+ pontos no Hacker News: 534 pts no HN: 'Jules: An asynchronous coding agent' (id 44034918); F1."
+   "motivo": "Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 534 pts no HN: 'Jules: An asynchronous coding agent' (id 44034918); F1."
   },
   {
    "grupo": "E",
@@ -1357,6 +1369,19 @@ var REVISAO_REGUA = {
   },
   {
    "grupo": "E",
+   "data": "2026-08-11",
+   "empresa": "Luma",
+   "modelo": "Luma Scenes",
+   "set": {
+    "status": "rejeitado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra I2, não é lançamento pela regra de inclusão: Editor dentro do app do Luma, sem endereço, app ou API próprios e sem post de 500+ no HN; recurso. [revisão externa 2]"
+  },
+  {
+   "grupo": "E",
    "data": "2025-05-12",
    "empresa": "Manus",
    "modelo": "Manus",
@@ -1569,12 +1594,12 @@ var REVISAO_REGUA = {
    "empresa": "Mistral",
    "modelo": "Le Chat – Deep Research",
    "set": {
-    "status": "rejeitado"
+    "status": "publicado"
    },
    "de": {
     "status": "secundario"
    },
-   "motivo": "Regra I2, não é lançamento pela regra de inclusão: Modo de pesquisa dentro do Le Chat, sem post de 500+ no HN; I2."
+   "motivo": "Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 664 pts no Hacker News ('Mistral Releases Deep Research, Voice, Projects in Le Chat', id 44594156); recurso com o sinal da F1 entra como marco. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -1695,6 +1720,19 @@ var REVISAO_REGUA = {
   },
   {
    "grupo": "E",
+   "data": "2025-07-30",
+   "empresa": "Ollama",
+   "modelo": "Ollama app",
+   "set": {
+    "status": "publicado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 560 pts no Hacker News ('Ollama's new app', id 44739632); F1. [revisão externa 2]"
+  },
+  {
+   "grupo": "E",
    "data": "2026-01-23",
    "empresa": "Ollama",
    "modelo": "ollama launch",
@@ -1705,6 +1743,19 @@ var REVISAO_REGUA = {
     "status": "secundario"
    },
    "motivo": "Regra I2, não é lançamento pela regra de inclusão: Novo comando dentro do Ollama, sem post de 500+ no HN; I2."
+  },
+  {
+   "grupo": "E",
+   "data": "2026-02-02",
+   "empresa": "OpenAI",
+   "modelo": "Codex app",
+   "set": {
+    "status": "publicado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 805 pts no Hacker News ('The Codex App', id 46859054); F1 vale também para cliente novo. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -1725,12 +1776,12 @@ var REVISAO_REGUA = {
    "empresa": "OpenAI",
    "modelo": "Study mode no ChatGPT",
    "set": {
-    "status": "rejeitado"
+    "status": "publicado"
    },
    "de": {
     "status": "secundario"
    },
-   "motivo": "Regra I2, não é lançamento pela regra de inclusão: Modo de estudo dentro do ChatGPT, sem post de 500+ no HN; I2."
+   "motivo": "Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 1130 pts no Hacker News ('Study mode', id 44725764); recurso com o sinal da F1 entra como marco. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -1743,7 +1794,7 @@ var REVISAO_REGUA = {
    "de": {
     "status": "secundario"
    },
-   "motivo": "Regra F1, produto ou recurso com 500+ pontos no Hacker News: Recurso/feed dentro do ChatGPT com 627 pts no HN sobre o lançamento (id 45375477); exceção da I2; F1."
+   "motivo": "Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: Recurso/feed dentro do ChatGPT com 627 pts no HN sobre o lançamento (id 45375477); exceção da I2; F1."
   },
   {
    "grupo": "E",
@@ -1769,7 +1820,7 @@ var REVISAO_REGUA = {
    "de": {
     "status": "secundario"
    },
-   "motivo": "Regra F1, produto ou recurso com 500+ pontos no Hacker News: 781 pts no HN: 'Prism' (id 46783752); workspace novo; F1."
+   "motivo": "Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 781 pts no HN: 'Prism' (id 46783752); workspace novo; F1."
   },
   {
    "grupo": "E",
@@ -2137,16 +2188,16 @@ var REVISAO_REGUA = {
   },
   {
    "grupo": "E",
-   "data": "2025-05-07",
+   "data": "2026-04-29",
    "empresa": "Zed",
-   "modelo": "Zed Agent",
+   "modelo": "Zed 1.0",
    "set": {
-    "status": "secundario"
-   },
-   "de": {
     "status": "publicado"
    },
-   "motivo": "Regra F3, ferramenta sem sinal de marco: Agente novo integrado ao editor, sem post de 500+ no HN; Zed com 2 linhas (sem trilha); F3."
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra F2, versão inteira nova: Versão 1.0 do Zed, que teve versões 0.x públicas desde 2023 (fora da régua); 0.x → 1.0 é versão inteira nova; 2153 pts no Hacker News ('Zed 1.0', id 47949027); F2. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -2228,6 +2279,19 @@ var REVISAO_REGUA = {
   },
   {
    "grupo": "E",
+   "data": "2026-06-08",
+   "empresa": "Apple",
+   "modelo": "ADM 3 Cloud",
+   "set": {
+    "status": "publicado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra M1, versão inteira nova: Terceira geração do ADM pelo nome oficial; o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; M1. [revisão externa 2]"
+  },
+  {
+   "grupo": "E",
    "data": "2025-05-29",
    "empresa": "Black Forest Labs",
    "modelo": "FLUX.1 Kontext [max]",
@@ -2238,32 +2302,6 @@ var REVISAO_REGUA = {
     "status": "publicado"
    },
    "motivo": "Regra M2, mídia sem sinal de marco: série nova (Kontext); M2."
-  },
-  {
-   "grupo": "E",
-   "data": "2025-11-25",
-   "empresa": "Black Forest Labs",
-   "modelo": "FLUX.2 [pro]",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra M2, mídia sem sinal de marco: Nível Pro da versão 2.0; o nível de cima [max] chegou 21 dias depois (16/12), então o marco da 2.0 é o [max]."
-  },
-  {
-   "grupo": "E",
-   "data": "2025-12-16",
-   "empresa": "Black Forest Labs",
-   "modelo": "FLUX.2 [max]",
-   "set": {
-    "status": "publicado"
-   },
-   "de": {
-    "status": "secundario"
-   },
-   "motivo": "Regra M1, versão inteira nova: versão inteira nova pelo nome oficial (FLUX.2; o [max], nível de cima, chegou 21 dias depois do [pro]); o número ≥ 2 mostra que houve versão anterior; M1."
   },
   {
    "grupo": "E",
@@ -2342,6 +2380,19 @@ var REVISAO_REGUA = {
     "status": "publicado"
    },
    "motivo": "Regra M2, mídia sem sinal de marco: versão decimal (2.5) da linha de imagem do Gemini, depois do 2.0 Flash; M2."
+  },
+  {
+   "grupo": "E",
+   "data": "2026-02-26",
+   "empresa": "Google",
+   "modelo": "Nano Banana 2",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra M2, mídia sem sinal de marco: O nome técnico oficial é Gemini 3.1 Flash Image; a geração 3 de imagem abriu com o Gemini 3 Pro Image (Nano Banana Pro, 20/11/2025); decimal; M2. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -2433,6 +2484,19 @@ var REVISAO_REGUA = {
     "status": "secundario"
    },
    "motivo": "Regra M1, versão inteira nova: versão inteira nova pelo nome oficial (Kling Image 4.0); o número ≥ 2 mostra que houve versão anterior; M1."
+  },
+  {
+   "grupo": "E",
+   "data": "2025-12-01",
+   "empresa": "Kuaishou",
+   "modelo": "Kling O1",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra M2, mídia sem sinal de marco: M3 negada: o Wan2.1-VACE (maio de 2025) já unia geração e edição de vídeo com texto, imagem e vídeo; série nova é M2. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -2575,7 +2639,7 @@ var REVISAO_REGUA = {
    "de": {
     "status": "publicado"
    },
-   "motivo": "Regra M2, mídia sem sinal de marco: Gerador de vídeo aberto ao público, mas a Moonvalley tem só 1 linha em vídeo (sem trilha); M2."
+   "motivo": "Regra M2, mídia sem sinal de marco: Primeiro modelo da série Marey, sem número de versão; série nova é M2. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -2602,6 +2666,19 @@ var REVISAO_REGUA = {
     "status": "publicado"
    },
    "motivo": "Regra M2, mídia sem sinal de marco: versão decimal (1.5); M2."
+  },
+  {
+   "grupo": "E",
+   "data": "2026-02-17",
+   "empresa": "Recraft",
+   "modelo": "Recraft V4",
+   "set": {
+    "status": "publicado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra M1, versão inteira nova: Versão inteira 4 da série Recraft pelo nome oficial (V3 é de 2024); M1. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -2680,19 +2757,6 @@ var REVISAO_REGUA = {
     "status": "secundario"
    },
    "motivo": "Regra M1, versão inteira nova: versão inteira nova pelo nome oficial (Step Image Edit 2, depois do Step1X-Edit); o número ≥ 2 mostra que houve versão anterior; M1."
-  },
-  {
-   "grupo": "E",
-   "data": "2025-09-08",
-   "empresa": "Tencent",
-   "modelo": "HunyuanImage 2.1",
-   "set": {
-    "status": "publicado"
-   },
-   "de": {
-    "status": "secundario"
-   },
-   "motivo": "Regra M1, versão inteira nova: versão inteira nova pelo nome oficial (HunyuanImage 2, primeira liberação: 2.1); o número ≥ 2 mostra que houve versão anterior; M1."
   },
   {
    "grupo": "E",
@@ -2956,6 +3020,19 @@ var REVISAO_REGUA = {
   },
   {
    "grupo": "E",
+   "data": "2025-03-06",
+   "empresa": "Google",
+   "modelo": "Chirp 3: HD voices",
+   "set": {
+    "status": "publicado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra M1, versão inteira nova: Primeira liberação da geração Chirp 3 (o Chirp 2 é de 2024); M1. [revisão externa 2]"
+  },
+  {
+   "grupo": "E",
    "data": "2025-05-20",
    "empresa": "Google",
    "modelo": "Lyria 2",
@@ -3112,19 +3189,6 @@ var REVISAO_REGUA = {
   },
   {
    "grupo": "E",
-   "data": "2026-04-29",
-   "empresa": "IBM",
-   "modelo": "Granite Speech 4.1",
-   "set": {
-    "status": "publicado"
-   },
-   "de": {
-    "status": "secundario"
-   },
-   "motivo": "Regra M1, versão inteira nova: Versão 4.1 da série Granite Speech (3.3 → 4.1): inteiro novo (3 → 4) e 3.3 na régua; M1."
-  },
-  {
-   "grupo": "E",
    "data": "2026-10-21",
    "empresa": "IBM",
    "modelo": "Granite Speech 5.0",
@@ -3135,6 +3199,19 @@ var REVISAO_REGUA = {
     "status": "secundario"
    },
    "motivo": "Regra M1, versão inteira nova: Versão 5.0 da série Granite Speech (4.1 → 5.0): inteiro novo e 4.1 na régua; M1."
+  },
+  {
+   "grupo": "E",
+   "data": "2025-04-22",
+   "empresa": "IBM",
+   "modelo": "TerraMind",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra M2, mídia sem sinal de marco: M3 negada: a fonte é o artigo dos próprios autores e o recorte é de domínio (observação da Terra); série nova é M2. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -3161,6 +3238,19 @@ var REVISAO_REGUA = {
     "status": "publicado"
    },
    "motivo": "Regra M2, mídia sem sinal de marco: Variante da série Hibiki (treino sem dados alinhados, 4 idiomas), sem número de versão; M2."
+  },
+  {
+   "grupo": "E",
+   "data": "2026-07-06",
+   "empresa": "Kyutai",
+   "modelo": "MIRA",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra M2, mídia sem sinal de marco: M3 negada: o pioneirismo só vale num recorte que soma qualificadores (multijogador + jogável + aberto); série nova é M2. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -3229,19 +3319,6 @@ var REVISAO_REGUA = {
   },
   {
    "grupo": "E",
-   "data": "2025-12-16",
-   "empresa": "Microsoft",
-   "modelo": "TRELLIS.2",
-   "set": {
-    "status": "secundario"
-   },
-   "de": {
-    "status": "publicado"
-   },
-   "motivo": "Regra M2, mídia sem sinal de marco: Primeira versão da série TRELLIS na régua, sem TRELLIS 1 no bloco; série nova é M2."
-  },
-  {
-   "grupo": "E",
    "data": "2026-08-07",
    "empresa": "MiniMax",
    "modelo": "MiniMax Music 3",
@@ -3252,6 +3329,19 @@ var REVISAO_REGUA = {
     "status": "secundario"
    },
    "motivo": "Regra M1, versão inteira nova: Versão 3 da série Music (2.6 → 3.0): inteiro novo e Music-2.6 na régua; M1."
+  },
+  {
+   "grupo": "E",
+   "data": "2025-04-02",
+   "empresa": "MiniMax",
+   "modelo": "Speech-02",
+   "set": {
+    "status": "publicado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra M1, versão inteira nova: Versão 02 da série Speech da MiniMax; o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua (como o Hailuo 02); M1. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -3528,19 +3618,6 @@ var REVISAO_REGUA = {
   },
   {
    "grupo": "E",
-   "data": "2026-07-28",
-   "empresa": "OpenAI",
-   "modelo": "GPT-Transcribe",
-   "set": {
-    "status": "publicado"
-   },
-   "de": {
-    "status": "secundario"
-   },
-   "motivo": "Regra M1, versão inteira nova: Sucessora direta do gpt-4o-transcribe (descontinuado em 2027) com outro nome; a antecessora está na régua, então conta como versão inteira; M1."
-  },
-  {
-   "grupo": "E",
    "data": "2025-02-04",
    "empresa": "Physical Intelligence",
    "modelo": "π₀",
@@ -3671,16 +3748,16 @@ var REVISAO_REGUA = {
   },
   {
    "grupo": "E",
-   "data": "2026-11-27",
-   "empresa": "Tencent",
-   "modelo": "Hy3D 3.6",
+   "data": "2025-11-12",
+   "empresa": "World Labs",
+   "modelo": "Marble",
    "set": {
-    "status": "publicado"
-   },
-   "de": {
     "status": "secundario"
    },
-   "motivo": "Regra M1, versão inteira nova: Versão 3.6 da série Hunyuan3D/Hy3D (2.1 → 3.6): inteiro novo (2 → 3) e 2.1 na régua; M1."
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra M2, mídia sem sinal de marco: M3 negada: o HunyuanWorld 1.0 (26/07/2025, na régua) já gerava mundos 3D exploráveis com pesos abertos; série nova é M2. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -3749,16 +3826,29 @@ var REVISAO_REGUA = {
   },
   {
    "grupo": "E",
-   "data": "2025-03-13",
+   "data": "2025-11-18",
    "empresa": "Allen AI",
-   "modelo": "Olmo 2 32B",
+   "modelo": "DR Tulu-8B",
    "set": {
-    "status": "publicado"
+    "status": "rejeitado"
    },
    "de": {
     "status": "secundario"
    },
-   "motivo": "Regra L1, versão inteira nova: versão inteira nova pelo nome oficial (Olmo 2); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1."
+   "motivo": "Regra I2, não é lançamento pela regra de inclusão: Treinado sobre o Qwen3-8B da Alibaba; derivado de modelo de outra empresa. [revisão externa 2]"
+  },
+  {
+   "grupo": "E",
+   "data": "2026-03-24",
+   "empresa": "Allen AI",
+   "modelo": "MolmoWeb",
+   "set": {
+    "status": "rejeitado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra I2, não é lançamento pela regra de inclusão: Construído sobre o Molmo 2 de 8B, cuja base de linguagem é o Qwen3-8B (ficha do modelo); derivado de modelo de outra empresa. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -3766,12 +3856,12 @@ var REVISAO_REGUA = {
    "empresa": "Allen AI",
    "modelo": "DR Tulu 2",
    "set": {
-    "status": "publicado"
+    "status": "rejeitado"
    },
    "de": {
     "status": "secundario"
    },
-   "motivo": "Regra L1, versão inteira nova: Versão inteira 2 da série DR Tulu, após DR Tulu-8B na régua."
+   "motivo": "Regra I2, não é lançamento pela regra de inclusão: Treinado sobre o Qwen3.5-4B da Alibaba; derivado de modelo de outra empresa. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -3892,6 +3982,19 @@ var REVISAO_REGUA = {
   },
   {
    "grupo": "E",
+   "data": "2026-09-10",
+   "empresa": "Cognition",
+   "modelo": "SWE-2",
+   "set": {
+    "status": "rejeitado"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra I2, não é lançamento pela regra de inclusão: Pós-treinado a partir do Kimi K3 da Moonshot AI, como o SWE-2.1; derivado de modelo de outra empresa. [revisão externa 2]"
+  },
+  {
+   "grupo": "E",
    "data": "2026-11-04",
    "empresa": "Cognition",
    "modelo": "SWE-2 Flash",
@@ -3948,12 +4051,12 @@ var REVISAO_REGUA = {
    "empresa": "Cursor",
    "modelo": "Composer 2.5",
    "set": {
-    "status": "secundario"
+    "status": "rejeitado"
    },
    "de": {
     "status": "publicado"
    },
-   "motivo": "Regra L2, modelo de linguagem sem sinal de marco: Versão decimal 2.5, após Composer na régua."
+   "motivo": "Regra I2, não é lançamento pela regra de inclusão: Construído sobre o Kimi K2.5 da Moonshot AI, como o Composer 2 (Cursor); derivado de modelo de outra empresa. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -4126,16 +4229,16 @@ var REVISAO_REGUA = {
   },
   {
    "grupo": "E",
-   "data": "2025-09-18",
+   "data": "2025-09-10",
    "empresa": "InclusionAI",
-   "modelo": "Ling-flash-2.0",
+   "modelo": "Ling-mini-2.0",
    "set": {
     "status": "publicado"
    },
    "de": {
     "status": "secundario"
    },
-   "motivo": "Regra L1, versão inteira nova: versão inteira nova pelo nome oficial (Ling 2.0; o Flash, nível acima do mini, chegou 8 dias depois); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1."
+   "motivo": "Regra L1, versão inteira nova: Primeira liberação da versão Ling 2.0 (o Flash veio 8 dias depois); L1. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -4234,12 +4337,12 @@ var REVISAO_REGUA = {
    "empresa": "MBZUAI",
    "modelo": "K2 Think",
    "set": {
-    "status": "secundario"
+    "status": "rejeitado"
    },
    "de": {
     "status": "publicado"
    },
-   "motivo": "Regra L2, modelo de linguagem sem sinal de marco: Primeira versão da série K2 Think na régua."
+   "motivo": "Regra I2, não é lançamento pela regra de inclusão: Construído sobre o Qwen2.5-32B da Alibaba (artigo e ficha do modelo); derivado de modelo de outra empresa. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -4370,6 +4473,19 @@ var REVISAO_REGUA = {
     "status": "secundario"
    },
    "motivo": "Regra L1, versão inteira nova: versão inteira nova pelo nome oficial (MAI Cyber 2, que só saiu como Flash); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1."
+  },
+  {
+   "grupo": "E",
+   "data": "2025-04-14",
+   "empresa": "Microsoft",
+   "modelo": "BitNet b1.58 2B4T",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra L2, modelo de linguagem sem sinal de marco: N8 negada: o TriLM de 2,4B (Spectra, 2024) já era LLM aberto treinado com pesos ternários; variante de arquitetura; L2. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -4594,6 +4710,19 @@ var REVISAO_REGUA = {
   },
   {
    "grupo": "E",
+   "data": "2025-07-26",
+   "empresa": "Shanghai AI Laboratory",
+   "modelo": "Intern-S1",
+   "set": {
+    "status": "rejeitado"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra I2, não é lançamento pela regra de inclusão: Construído sobre o Qwen3-235B da Alibaba, com pré-treino continuado (ficha do modelo); derivado de modelo de outra empresa. [revisão externa 2]"
+  },
+  {
+   "grupo": "E",
    "data": "2026-09-20",
    "empresa": "StepFun",
    "modelo": "Step 5 Preview",
@@ -4643,6 +4772,19 @@ var REVISAO_REGUA = {
     "status": "publicado"
    },
    "motivo": "Regra L2, modelo de linguagem sem sinal de marco: Primeira versão da série Falcon-H1 na régua."
+  },
+  {
+   "grupo": "E",
+   "data": "2026-05-03",
+   "empresa": "Technology Innovation Institute",
+   "modelo": "Falcon Perception",
+   "set": {
+    "status": "rejeitado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra I2, não é lançamento pela regra de inclusão: Modelo de segmentação e percepção densa de imagens, como o WildDet3D; não generativo. [revisão externa 2]"
   },
   {
    "grupo": "E",
@@ -4724,19 +4866,6 @@ var REVISAO_REGUA = {
   },
   {
    "grupo": "E",
-   "data": "2025-11-19",
-   "empresa": "Xiaomi",
-   "modelo": "MiMo-Embodied",
-   "set": {
-    "status": "publicado"
-   },
-   "de": {
-    "status": "secundario"
-   },
-   "motivo": "Regra N8, primeiro de um tipo no mercado: Primeiro VLM aberto que integra direção autônoma e IA incorporada; fonte independente: SCMP, 22/11/2025."
-  },
-  {
-   "grupo": "E",
    "data": "2025-01-15",
    "empresa": "iFlytek",
    "modelo": "Spark X1",
@@ -4776,6 +4905,282 @@ var REVISAO_REGUA = {
   }
  ],
  "pendentes": [
+  {
+   "data": "2025-03-20",
+   "empresa": "Anthropic",
+   "modelo": "Pesquisa na web no Claude",
+   "categoria": "ferramenta",
+   "sugestao": "marco",
+   "referencia": "https://www.anthropic.com/news/web-search",
+   "impacto": "O Claude passou a buscar na web e a citar as fontes nas respostas, primeiro em prévia para assinantes pagos nos Estados Unidos.",
+   "motivo": "Faltava na régua. Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 1233 pts no Hacker News ('Claude can now search the web', id 43425655)",
+   "grupo": "ECOSSISTEMA NORTE-AMERICANO",
+   "pais": "Estados Unidos"
+  },
+  {
+   "data": "2025-05-01",
+   "empresa": "Anthropic",
+   "modelo": "Integrations no Claude",
+   "categoria": "ferramenta",
+   "sugestao": "marco",
+   "referencia": "https://www.anthropic.com/news/integrations",
+   "impacto": "O Claude passou a se conectar a servidores MCP remotos de outros serviços (Jira, Asana, Zapier e outros) e ampliou a pesquisa avançada.",
+   "motivo": "Faltava na régua. Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 734 pts no Hacker News ('Claude Integrations', id 43859536)",
+   "grupo": "ECOSSISTEMA NORTE-AMERICANO",
+   "pais": "Estados Unidos"
+  },
+  {
+   "data": "2025-09-09",
+   "empresa": "Anthropic",
+   "modelo": "Criação de arquivos no Claude",
+   "categoria": "ferramenta",
+   "sugestao": "marco",
+   "referencia": "https://www.anthropic.com/news/create-files",
+   "impacto": "O Claude passou a criar e editar planilhas, documentos, apresentações e PDFs num ambiente de execução próprio.",
+   "motivo": "Faltava na régua. Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 659 pts no Hacker News ('Claude now has access to a server-side container environment', id 45182381)",
+   "grupo": "ECOSSISTEMA NORTE-AMERICANO",
+   "pais": "Estados Unidos"
+  },
+  {
+   "data": "2025-09-10",
+   "empresa": "OpenAI",
+   "modelo": "Developer Mode no ChatGPT",
+   "categoria": "ferramenta",
+   "sugestao": "marco",
+   "referencia": "https://platform.openai.com/docs/guides/developer-mode",
+   "impacto": "Modo beta do ChatGPT que dá acesso completo a ferramentas MCP, inclusive de escrita, para usuários avançados.",
+   "motivo": "Faltava na régua. Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 517 pts no Hacker News ('ChatGPT Developer Mode: Full MCP client access', id 45199713)",
+   "grupo": "ECOSSISTEMA NORTE-AMERICANO",
+   "pais": "Estados Unidos"
+  },
+  {
+   "data": "2025-10-23",
+   "empresa": "Anthropic",
+   "modelo": "Memória no Claude",
+   "categoria": "ferramenta",
+   "sugestao": "marco",
+   "referencia": "https://www.anthropic.com/news/memory",
+   "impacto": "A memória entre conversas, antes restrita aos planos Team e Enterprise, chegou aos assinantes Pro e Max.",
+   "motivo": "Faltava na régua. Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 559 pts no Hacker News ('Claude Memory', id 45684134)",
+   "grupo": "ECOSSISTEMA NORTE-AMERICANO",
+   "pais": "Estados Unidos"
+  },
+  {
+   "data": "2025-02-14",
+   "empresa": "Zed",
+   "modelo": "Edit Prediction (Zeta) no Zed",
+   "categoria": "ferramenta",
+   "sugestao": "marco",
+   "referencia": "https://zed.dev/blog/edit-prediction",
+   "impacto": "O editor Zed passou a prever a próxima edição do código com o Zeta, um modelo aberto próprio.",
+   "motivo": "Faltava na régua. Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 516 pts no Hacker News ('Zed now predicts your next edit with Zeta, our new open model', id 43045606)",
+   "grupo": "",
+   "pais": ""
+  },
+  {
+   "data": "2025-05-07",
+   "empresa": "Mistral",
+   "modelo": "Le Chat Enterprise",
+   "categoria": "ferramenta",
+   "sugestao": "marco",
+   "referencia": "https://mistral.ai/news/le-chat-enterprise",
+   "impacto": "Versão corporativa do assistente da Mistral, com busca em dados da empresa, agentes e instalação na infraestrutura do cliente.",
+   "motivo": "Faltava na régua. Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 508 pts no Hacker News ('Mistral ships Le Chat – enterprise AI assistant that can run on prem', id 43916098)",
+   "grupo": "OUTROS PAÍSES",
+   "pais": "França"
+  },
+  {
+   "data": "2025-05-16",
+   "empresa": "Tencent",
+   "modelo": "HunyuanImage 2.0",
+   "categoria": "imagem",
+   "sugestao": "marco",
+   "referencia": "https://www.eyeshenzhen.com/content/2025-05/20/content_31573157.htm",
+   "impacto": "Modelo de imagem que gera em tempo real enquanto o usuário digita ou fala, com quadro de desenho que colore o esboço na hora.",
+   "motivo": "Faltava na régua. Regra M1, versão inteira nova: Versão inteira 2 da série HunyuanImage; faltava na régua (achada na conferência do HunyuanImage 2.1).",
+   "grupo": "ECOSSISTEMA CHINÊS",
+   "pais": "China"
+  },
+  {
+   "data": "2025-09-16",
+   "empresa": "Tencent",
+   "modelo": "Hunyuan3D 3.0",
+   "categoria": "outros",
+   "sugestao": "marco",
+   "referencia": "https://pandaily.com/tencent-unveils-hunyuan-3d-3-0-ai-model-tripling-modeling-accuracy-with-free-access",
+   "impacto": "Nova geração do modelo de 3D da Tencent, com modelagem mais precisa, no motor Hunyuan 3D e na API da Tencent Cloud.",
+   "motivo": "Faltava na régua. Regra M1, versão inteira nova: Versão inteira 3 da série Hunyuan3D, após a 2.1; faltava na régua (achada na conferência do Hy3D 3.6).",
+   "grupo": "ECOSSISTEMA CHINÊS",
+   "pais": "China"
+  },
+  {
+   "data": "2026-02-13",
+   "empresa": "ByteDance",
+   "modelo": "Seedream 5.0 Lite",
+   "categoria": "imagem",
+   "sugestao": "marco",
+   "referencia": "https://seed.bytedance.com/en/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite",
+   "impacto": "Primeira liberação do Seedream 5.0, em nível Lite, com raciocínio antes de gerar a imagem.",
+   "motivo": "Faltava na régua. Regra M1, versão inteira nova: Versão inteira 5 da série Seedream, aberta pela Lite; faltava na régua (apontada pela revisão do Astra).",
+   "grupo": "ECOSSISTEMA CHINÊS",
+   "pais": "China"
+  },
+  {
+   "data": "2026-03-05",
+   "empresa": "Lightricks",
+   "modelo": "LTX Desktop",
+   "categoria": "ferramenta",
+   "sugestao": "secundario",
+   "referencia": "https://github.com/Lightricks/LTX-Desktop",
+   "impacto": "Aplicativo de desktop aberto para gerar e editar vídeo com os modelos LTX no próprio computador, lançado junto com o LTX-2.3.",
+   "motivo": "Faltava na régua. Regra F3, ferramenta sem sinal de marco: Produto novo sem post de 500+ no HN; faltava na régua (apontado pela revisão do Astra).",
+   "grupo": "",
+   "pais": ""
+  },
+  {
+   "data": "2026-05-07",
+   "empresa": "Anthropic",
+   "modelo": "Claude for Outlook",
+   "categoria": "ferramenta",
+   "sugestao": "secundario",
+   "referencia": "https://claude.com/blog/collaborate-with-claude-across-excel-powerpoint-word-and-outlook",
+   "impacto": "Extensão do Claude para o Outlook, em beta aberta a todos os planos pagos, anunciada junto com a disponibilidade geral para Excel, PowerPoint e Word.",
+   "motivo": "Faltava na régua. Regra F3, ferramenta sem sinal de marco: Extensão nova sem post de 500+ no HN; faltava na régua (apontada pela revisão do Astra).",
+   "grupo": "ECOSSISTEMA NORTE-AMERICANO",
+   "pais": "Estados Unidos"
+  },
+  {
+   "data": "2026-02-15",
+   "empresa": "InclusionAI",
+   "modelo": "Ring-2.5-1T",
+   "categoria": "linguagem",
+   "sugestao": "marco",
+   "referencia": "https://www.businesswire.com/news/home/20260215551663/en/Ant-Group-Releases-Ling-2.5-1T-and-Ring-2.5-1T-Evolving-Its-Open-Source-AI-Model-Family",
+   "impacto": "Modelo de raciocínio aberto de 1 trilhão de parâmetros com arquitetura híbrida de atenção linear, sob licença MIT.",
+   "motivo": "Faltava na régua. Regra L1, versão inteira nova: Primeira liberação do inteiro 2 da série Ring, após o Ring-1T; faltava na régua (achado na conferência do Ring-2.6).",
+   "grupo": "ECOSSISTEMA CHINÊS",
+   "pais": "China"
+  },
+  {
+   "data": "2026-03-06",
+   "empresa": "IBM",
+   "modelo": "Granite 4.0 1B Speech",
+   "categoria": "audio",
+   "sugestao": "marco",
+   "referencia": "https://huggingface.co/blog/ibm-granite/granite-4-speech",
+   "impacto": "Modelo aberto de reconhecimento e tradução de fala com metade do tamanho do anterior, para uso em dispositivos.",
+   "motivo": "Faltava na régua. Regra M1, versão inteira nova: Versão inteira 4 da série Granite Speech, após a 3.3; faltava na régua (achado na conferência do Granite Speech 4.1).",
+   "grupo": "",
+   "pais": ""
+  },
+  {
+   "data": "2026-03-27",
+   "empresa": "IBM",
+   "modelo": "Granite 4.0 3B Vision",
+   "categoria": "linguagem",
+   "sugestao": "marco",
+   "referencia": "https://huggingface.co/ibm-granite/granite-4.0-3b-vision",
+   "impacto": "Modelo aberto de visão e linguagem para extrair dados de documentos, gráficos e tabelas.",
+   "motivo": "Faltava na régua. Regra L1, versão inteira nova: Versão inteira 4 da série Granite Vision, após a 3.2; faltava na régua (achado na conferência do Granite Vision 4.1).",
+   "grupo": "",
+   "pais": ""
+  },
+  {
+   "data": "2026-09-03",
+   "empresa": "Microsoft",
+   "modelo": "MAI-Transcribe-2",
+   "categoria": "audio",
+   "sugestao": "marco",
+   "referencia": "https://microsoft.ai/news/mai-transcribe-2",
+   "impacto": "Modelo de transcrição da Microsoft AI para 60 idiomas, com separação de falantes, em prévia pública no Foundry.",
+   "motivo": "Faltava na régua. Regra M1, versão inteira nova: Versão inteira 2 da série MAI-Transcribe, após a 1; faltava na régua (achado na conferência do MAI Transcribe 2 Streaming).",
+   "grupo": "",
+   "pais": ""
+  },
+  {
+   "data": "2026-02-25",
+   "empresa": "Anthropic",
+   "modelo": "Remote Control no Claude Code",
+   "categoria": "ferramenta",
+   "sugestao": "marco",
+   "referencia": "https://code.claude.com/docs/en/remote-control",
+   "impacto": "Permite continuar pelo celular ou pelo navegador uma sessão do Claude Code que roda no computador.",
+   "motivo": "Faltava na régua. Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 544 pts no Hacker News ('Claude Code Remote Control', id 47148454)",
+   "grupo": "ECOSSISTEMA NORTE-AMERICANO",
+   "pais": "Estados Unidos"
+  },
+  {
+   "data": "2026-03-01",
+   "empresa": "Anthropic",
+   "modelo": "Importação de memória no Claude",
+   "categoria": "ferramenta",
+   "sugestao": "marco",
+   "referencia": "https://claude.com/import-memory",
+   "impacto": "Permite trazer para o Claude a memória e o histórico guardados no ChatGPT, no Gemini e no Copilot.",
+   "motivo": "Faltava na régua. Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 592 pts no Hacker News ('Switch to Claude without starting over', id 47204571)",
+   "grupo": "ECOSSISTEMA NORTE-AMERICANO",
+   "pais": "Estados Unidos"
+  },
+  {
+   "data": "2026-03-17",
+   "empresa": "Mistral",
+   "modelo": "Mistral Forge",
+   "categoria": "ferramenta",
+   "sugestao": "marco",
+   "referencia": "https://mistral.ai/news/forge",
+   "impacto": "Plataforma para empresas treinarem modelos próprios sobre os modelos abertos da Mistral, do pré-treino ao reforço.",
+   "motivo": "Faltava na régua. Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 733 pts no Hacker News ('Mistral AI Releases Forge', id 47418295)",
+   "grupo": "OUTROS PAÍSES",
+   "pais": "França"
+  },
+  {
+   "data": "2026-03-31",
+   "empresa": "Ollama",
+   "modelo": "Ollama com MLX no Apple Silicon",
+   "categoria": "ferramenta",
+   "sugestao": "marco",
+   "referencia": "https://ollama.com/blog/mlx",
+   "impacto": "Prévia do Ollama rodando modelos sobre o MLX nos Macs com Apple Silicon.",
+   "motivo": "Faltava na régua. Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 648 pts no Hacker News ('Ollama is now powered by MLX on Apple Silicon in preview', id 47582482)",
+   "grupo": "",
+   "pais": ""
+  },
+  {
+   "data": "2026-04-14",
+   "empresa": "Anthropic",
+   "modelo": "Routines no Claude Code",
+   "categoria": "ferramenta",
+   "sugestao": "marco",
+   "referencia": "https://code.claude.com/docs/en/routines",
+   "impacto": "Tarefas recorrentes e agendadas do Claude Code, que rodam sozinhas a partir de gatilhos.",
+   "motivo": "Faltava na régua. Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 720 pts no Hacker News ('Claude Code Routines', id 47768133)",
+   "grupo": "ECOSSISTEMA NORTE-AMERICANO",
+   "pais": "Estados Unidos"
+  },
+  {
+   "data": "2026-04-16",
+   "empresa": "OpenAI",
+   "modelo": "Codex for (almost) everything",
+   "categoria": "ferramenta",
+   "sugestao": "marco",
+   "referencia": "https://openai.com/index/codex-for-almost-everything/",
+   "impacto": "O app do Codex passou a usar outros aplicativos do computador, ganhou automações, navegador próprio, mais de 90 plugins e prévia de memória.",
+   "motivo": "Faltava na régua. Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 1001 pts no Hacker News ('Codex for almost everything', id 47796469)",
+   "grupo": "ECOSSISTEMA NORTE-AMERICANO",
+   "pais": "Estados Unidos"
+  },
+  {
+   "data": "2026-05-13",
+   "empresa": "Anthropic",
+   "modelo": "Claude for Small Business",
+   "categoria": "ferramenta",
+   "sugestao": "marco",
+   "referencia": "https://www.anthropic.com/news/claude-for-small-business",
+   "impacto": "Pacote de conectores e fluxos prontos no Claude Cowork para pequenas empresas, ligado a QuickBooks, PayPal, HubSpot e outros.",
+   "motivo": "Faltava na régua. Regra F1, produto, cliente ou recurso com 500+ pontos no Hacker News: 541 pts no Hacker News ('Claude for Small Business', id 48130950)",
+   "grupo": "ECOSSISTEMA NORTE-AMERICANO",
+   "pais": "Estados Unidos"
+  },
   {
    "data": "2025-03-06",
    "empresa": "Alibaba",
