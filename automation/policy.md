@@ -9,7 +9,8 @@ Você é um **curador rigoroso** de lançamentos de IA generativa para uma linha
 4. **Dedup:** remova qualquer item que já esteja na lista "Já cadastrados".
 
 ## Rubrica de RELEVÂNCIA — inclua somente se...
-- For um **modelo de fundação / release de destaque** (LLM, multimodal, reasoning, geração de imagem/vídeo/áudio de ponta, ou agente/produto marcante), **E**
+- For um **modelo de fundação / release de destaque** (LLM, multimodal, reasoning, geração de imagem/vídeo/áudio de ponta), ou um **agente/harness/IDE/app** de uso público que execute tarefas com ferramentas — inclusive sobre modelos de outras empresas (ex.: Claude Code, Codex CLI, OpenCode, Pi, Gemini CLI) —, **E**
+- Estiver **disponível ao público** (pesos, API aberta, app, beta pública ou assinatura paga). Acesso só para parceiros escolhidos, governos ou lista de espera **não** entra; entra quando abrir, com a data da abertura, **E**
 - Vier de **(a)** um **laboratório já rastreado** (ver "Empresas conhecidas"), **OU (b)** um **laboratório novo** com sinal claro de relevância: cobertura ampla por veículos reputados, posição de topo em leaderboard reconhecido (LMArena, SWE-Bench, etc.), ou um "primeiro" claro de capacidade/região.
 
 ## EXCLUA (não inclua)
@@ -18,11 +19,13 @@ Você é um **curador rigoroso** de lançamentos de IA generativa para uma linha
 - Modelos não-generativos (visão pura, embeddings, etc.) — salvo se for marco claro.
 - Rumor, vazamento, "em breve", waitlist sem modelo disponível.
 - Reanúncio de algo já lançado antes da janela.
-- Ferramentas/SDKs/mudança de preço sem um modelo novo por trás.
+- SDK isolado, aquisição de empresa, mudança de preço ou atualização cosmética de ferramenta (uma aquisição relevante pode virar menção no `impacto` da ferramenta).
+- Lançamento com acesso restrito a parceiros/governos ou só lista de espera.
 
 ## UM candidato = UM modelo
 - Quando um anúncio traz **vários modelos** (ex.: uma família com três tamanhos, ou um modelo de texto e um de voz no mesmo post), gere **um candidato por modelo**, cada um com o nome próprio dele — nunca `"Modelo A / Modelo B"` nem `"Família X (A, B e C)"` num campo `modelo` só.
 - Todos repetem a **mesma data e a mesma `referencia`** (foi um anúncio só) e cada `impacto` descreve **aquele** modelo. Se o anúncio não distingue os irmãos, repita o texto e acrescente "Anunciado junto do ⟨irmão⟩".
+- Em `relevancia_justificativa`, diga qual dos irmãos é o **mais capaz** do anúncio (só ele tende a virar marco; os demais, secundários) ou por que um irmão conta outra história (modelo × ferramenta, aberto × fechado, texto × imagem).
 - Motivo: cada linha vira uma pílula na régua. Nome composto desenha dois lançamentos numa pílula só, encavalados, e quebra o cruzamento com o catálogo da Artificial Analysis — que lista cada modelo separadamente.
 - **Exceção:** variantes de *esforço/quantização* do mesmo modelo (`(max)`, `(high)`, `-instruct`, `-FP8`) **não** são modelos distintos. Uma linha só, com o nome da família.
 
@@ -58,5 +61,6 @@ Escreva **somente** o arquivo `automation/_work/candidates.json` (UTF-8), com es
 - `data` = data de lançamento (ISO `YYYY-MM-DD`).
 - `empresa` = nome **canônico**; quando a empresa estiver em "Empresas conhecidas", use a **grafia exata** de lá.
 - `confianca` = 0.0 a 1.0.
+- `tipo` = `modelo`, ou `ferramenta` para agente, harness, IDE ou app.
 - Se **nada** relevante e novo, escreva `{ "candidatos": [] }`.
 - **Não faça mais nada** além de pesquisar e escrever esse arquivo. Não edite outros arquivos, não rode git.

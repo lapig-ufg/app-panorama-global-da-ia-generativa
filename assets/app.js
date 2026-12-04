@@ -114,16 +114,17 @@ let SHEET_ROWS = [];
 let CATALOGO_ROWS = [];
 let catalogoEstado = 'ausente';   // 'ausente' | 'carregando' | 'ok' | 'erro'
 
-// Linhas visíveis no modo atual. A régua padrão mostra os marcos e as
-// ferramentas (mesmo as secundárias, em pílula compacta); a ampliada mostra
-// tudo. Ligar o modo ampliado nunca "some" com nada. O filtro de tipos vale
+// Linhas visíveis no modo atual. A régua padrão mostra os marcos de todos os
+// tipos, inclusive as ferramentas que são marco (desde 04/12/2026 as
+// ferramentas secundárias ficam só na ampliada); a ampliada mostra tudo.
+// Ligar o modo ampliado nunca "some" com nada. O filtro de tipos vale
 // nos dois modos.
 const tipoDe = r => r.tipo || 'linguagem';   // cache antigo não tem `tipo`
 
 function rowsDoModo() {
   const base = MODO === 'ampliada'
     ? SHEET_ROWS.concat(CATALOGO_ROWS)
-    : SHEET_ROWS.filter(r => r.nivel === 1 || tipoDe(r) === 'ferramenta');
+    : SHEET_ROWS.filter(r => r.nivel === 1);
   return TIPOS_OCULTOS.size ? base.filter(r => !TIPOS_OCULTOS.has(tipoDe(r))) : base;
 }
 
@@ -174,7 +175,7 @@ function preencherTiposPopover() {
   if (!lista) return;
   const base = MODO === 'ampliada'
     ? SHEET_ROWS.concat(CATALOGO_ROWS)
-    : SHEET_ROWS.filter(r => r.nivel === 1 || tipoDe(r) === 'ferramenta');
+    : SHEET_ROWS.filter(r => r.nivel === 1);
   const conta = {};
   base.forEach(r => { const t = tipoDe(r); conta[t] = (conta[t] || 0) + 1; });
   lista.innerHTML = '';
