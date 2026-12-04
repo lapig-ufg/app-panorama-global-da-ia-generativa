@@ -722,7 +722,11 @@ var REVISAO_REGUA = {
 };
 
 function revisaoReguaEnsaio() { return _revisaoRegua_(true); }
-function revisaoReguaAplicar() { return _revisaoRegua_(false); }
+function revisaoReguaAplicar() {
+  var r = _revisaoRegua_(false);
+  PropertiesService.getScriptProperties().setProperty('REVISAO_APLICADA', REVISAO_REGUA.id);
+  return r;
+}
 
 function revisaoNoRelogio_() {
   var props = PropertiesService.getScriptProperties();
