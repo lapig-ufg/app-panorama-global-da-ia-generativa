@@ -108,6 +108,7 @@ function _revisaoRegua_(ensaio) {
     // ── novos pendentes ──
     var existentes = _existingKeys(ss);
     var hp = _headers(destino);
+    var novas = []; // gravadas de uma vez no fim: linha a linha, centenas de linhas estouram o tempo do Apps Script
     R.pendentes.forEach(function (p) {
       var chave = _chave_(p.data, p.empresa, p.modelo);
       if (existentes[chave]) { rel.push([R.id, 'pendente', chave, '', '', '', 'pulado: ja existe', p.motivo]); return; }
@@ -121,11 +122,12 @@ function _revisaoRegua_(ensaio) {
         radar_id: R.id + ':' + _norm(p.empresa + '-' + p.modelo),
         radar: _lit_((R.direto ? 'NÍVEL ' + nivel.toUpperCase() : nivel) + ' · revisão da régua de ' + R.id + ' · ' + p.motivo + '\\nCritério: automation/radar/CRITERIO.md')
       };
-      if (!ensaio) destino.appendRow(_rowFromObj(hp, obj));
+      if (!ensaio) novas.push(_rowFromObj(hp, obj));
       existentes[chave] = true;
       rel.push([R.id, 'pendente', chave, 'novo', '', nivel.toLowerCase(), ensaio ? 'ensaio' : 'inserido', p.motivo]);
     });
 
+    if (!ensaio && novas.length) destino.getRange(destino.getLastRow() + 1, 1, novas.length, novas[0].length).setValues(novas);
     if (!ensaio) { SpreadsheetApp.flush(); _invalidarListar_(); }
     _relatorioRevisao_(ss, rel, ensaio);
     var resumo = (ensaio ? 'ENSAIO' : 'APLICADO') + ': ' + rel.length + ' itens. Detalhes na aba Revisao.';
