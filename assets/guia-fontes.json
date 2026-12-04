@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T12:21:01Z",
+  "generated_at": "2026-12-04T11:16:57Z",
   "sources": {
     "lmarena": {
       "name": "LMArena",
       "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
-      "collected_at": "2026-12-02T12:20:59.874284+00:00",
+      "collected_at": "2026-12-04T11:16:54.848478+00:00",
       "measures": "preferência humana em conversas às cegas (Arena Score, Bradley-Terry)",
       "license": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/ (dataset: https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset)",
       "attribution": "LMArena — Arena Leaderboard Dataset (Hugging Face)",
@@ -15,7 +15,7 @@
     "epoch": {
       "name": "Epoch AI",
       "url": "https://epoch.ai/benchmarks",
-      "collected_at": "2026-12-02T12:20:13.530346+00:00",
+      "collected_at": "2026-12-04T11:16:32.629117+00:00",
       "measures": "benchmarks de fronteira em matemática, ciência, código, agentes e conhecimento",
       "license": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/ (https://epoch.ai/benchmarks/use-this-data); benchmarks de terceiros no hub mantêm a licença original",
       "attribution": "Epoch AI — Capabilities & benchmarking (epoch.ai)",
@@ -25,7 +25,7 @@
     "vals": {
       "name": "Vals AI",
       "url": "https://vals.ai",
-      "collected_at": "2026-12-02T12:20:13.574584+00:00",
+      "collected_at": "2026-12-04T11:16:32.674806+00:00",
       "measures": "benchmarks de trabalho real em finanças, direito, saúde, código e agentes",
       "license": "Sem licença de republicação identificada (conferido em 17/11/2026): conteúdo © Vals AI, todos os direitos reservados (https://vals.ai; não encontrei termos de uso nem licença de dados publicados no site). Os números não foram incluídos.",
       "attribution": "Vals AI — vals.ai",
@@ -4002,7 +4002,36 @@
             }
           }
         }
-      ]
+      ],
+      "epoch": {
+        "effort": "xhigh",
+        "benchmarks": {
+          "gpqa_diamond": {
+            "score": 89.2,
+            "label": "GPQA Diamond"
+          },
+          "otis_mock_aime_2024_2025": {
+            "score": 88.3,
+            "label": "AIME 2024-2025"
+          },
+          "simpleqa_verified": {
+            "score": 9.7,
+            "label": "SimpleQA Verified"
+          },
+          "chess_puzzles": {
+            "score": 18.0,
+            "label": "Chess Puzzles"
+          },
+          "mystery_game_puzzles": {
+            "score": 17.0,
+            "label": "Mystery Game Puzzles"
+          },
+          "furniture_assembly": {
+            "score": 15.0,
+            "label": "Furniture Assembly"
+          }
+        }
+      }
     },
     "qwen3-8-max": {
       "lmarena": [
