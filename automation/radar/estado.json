@@ -2716,6 +2716,12 @@
    "hash": "7582e93aee23",
    "destino": "anotado"
   },
+  "rd-1a907642b7": {
+   "em": "2026-12-04T06:22:45.899Z",
+   "nivel": "destaque",
+   "hash": "494a9cc04745",
+   "destino": "inserido"
+  },
   "rd-1e2b0726ea": {
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "destaque",
@@ -3178,6 +3184,20 @@
    "fonte_oficial": "https://claude.com/product/claude-duet",
    "empresa_pais": "",
    "confianca": 0.6
+  },
+  "rd-1a907642b7": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "texto",
+    "codigo"
+   ],
+   "pesos_abertos": "sim",
+   "impacto": "O Qwen4-35B-A3B é um modelo de linguagem causal com encoder de visão, 35B de parâmetros totais, 3B ativados, embedding n-gram de 20B e MTP de 2B, com arquitetura híbrida de atenção linear e esparsa e contexto nativo de 1.000.000 tokens. O material afirma que ele melhora a eficiência de tokens e as capacidades agênticas de longo horizonte, incluindo codificação para entregáveis visuais e criativos, e está disponível como pesos no Hugging Face e via API Qwen Cloud.",
+   "fonte_oficial": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "empresa_pais": "",
+   "confianca": 0.9
   },
   "rd-1e2b0726ea": {
    "eh_lancamento_publico": false,
@@ -6496,6 +6516,10 @@
      "nome": "Prelude 9B"
     }
    ]
+  },
+  "50754860": {
+   "em": "2026-12-04T06:22:45.899Z",
+   "resultado": []
   }
  },
  "empresas": {
