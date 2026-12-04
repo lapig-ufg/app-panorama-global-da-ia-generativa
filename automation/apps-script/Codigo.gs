@@ -90,6 +90,11 @@ function setup() {
 var RADAR_RELOGIO_FN = 'radarRelogio';
 
 function radarRelogio() {
+  // Revisão da régua pendente (Revisao.gs): aplica uma única vez, sem abrir o editor.
+  // Falha aqui não impede o disparo do radar.
+  if (typeof revisaoNoRelogio_ === 'function') {
+    try { revisaoNoRelogio_(); } catch (err) { console.log('[revisao] erro: ' + err); }
+  }
   var ghToken = PropertiesService.getScriptProperties().getProperty('GH_TOKEN');
   if (!ghToken) { console.log('[relogio] sem GH_TOKEN'); return; }
   var url = 'https://api.github.com/repos/lapig-ufg/app-panorama-global-da-ia-generativa/actions/workflows/radar.yml/dispatches';

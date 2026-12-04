@@ -40,7 +40,8 @@ Lançamento que muda o panorama. Na prática, um destes casos:
   Codex, Antigravity, Dots e OpenCode. Vale também para harness que roda sobre modelos de
   outras empresas, quando muda o jeito de trabalhar do usuário (primeiro agente de terminal
   de um laboratório, agente para quem não programa) ou vira infraestrutura de outros
-  projetos (o Pi, base do OpenClaw).
+  projetos (o Pi, base do OpenClaw). Orquestradores vendidos como "modelo" (Sakana Fugu)
+  são ferramenta: o desempenho vem dos modelos que eles coordenam.
 
 Sinais que reforçam (nenhum decide sozinho): 500 pontos ou mais no Hacker News; nota
 perto da fronteira na Artificial Analysis; modelo aberto grande de laboratório relevante.
@@ -62,8 +63,9 @@ Lançamento real e confirmado, mas que não muda o panorama:
 - **Versão, variante ou modelo especializado** de uma família: Flash, Lite, Mini, Cyber,
   Turbo de primeira ordem. Exemplos: Nano Banana 2 Lite, Hunyuan Hy4 Flash, GPT-6 Cyber
   e MAI Code 2 Flash.
-- **Snapshot ou atualização** de um modelo que já está na régua. Exemplo:
-  DeepSeek-V4.1-Flash-1017, em que o lançamento original é o marco.
+- **Snapshot ou atualização** de um modelo que já está na régua, quando não muda o topo
+  de nenhuma comparação. Exceção: o DeepSeek-V4.1-Flash-1017 é marco porque bateu o
+  recorde dos modelos abertos na Epoch AI.
 - **Laboratório sem trilha própria, mas com sinal**: um modelo aberto relevante ou com
   repercussão no HN. Exemplos: Beam (Reflection AI), Bienenelfe (Aleph Alpha), Laguna
   S 2.1 (Poolside) e LFM3-1.7B (Liquid AI).

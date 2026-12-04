@@ -15,23 +15,32 @@ const dir = path.dirname(arquivo);
 const NOMES = { A: 'Fatos (nome, data, acesso)', 'A+B': 'Fatos e irmãos', B: 'Irmãos do mesmo anúncio', C: 'Acesso restrito (sai da régua até abrir)' };
 const camp = (s) => Object.entries(s).map(([k, v]) => `${k} → ${k === 'impacto' ? '(texto novo)' : v}`).join('; ');
 let md = `# ${R.titulo}\n\nCritério: ${R.criterio}.\n\n`;
-md += 'Aplicar: no editor do Apps Script, rodar `revisaoReguaEnsaio` (só escreve o relatório na aba `Revisao`) e depois `revisaoReguaAplicar`. Cada mudança confere o valor atual antes; se a linha já foi mexida, ela é pulada e aparece no relatório.\n\n';
+md += 'Aplicação: o relógio do radar (gatilho de 3 em 3 h do Apps Script) roda `revisaoNoRelogio_` uma única vez por revisão; à mão, `revisaoReguaEnsaio` (só escreve o relatório na aba `Revisao`) e `revisaoReguaAplicar`. Cada mudança confere o valor atual antes; se a linha já foi mexida, ela é pulada e aparece no relatório.\n\n';
 md += `## Mudanças em Lancamentos (${R.mudancas.length})\n\n| Grupo | Data | Empresa | Modelo | Mudança | Motivo |\n|---|---|---|---|---|---|\n`;
 for (const m of R.mudancas) md += `| ${NOMES[m.grupo] || m.grupo} | ${m.data} | ${m.empresa} | ${m.modelo} | ${camp(m.set)} | ${m.motivo} |\n`;
-md += `\n## Novos pendentes para a PWA (${R.pendentes.length})\n\nEntram em \`Pendentes\` com origem \`revisao\` e a sugestão de nível na coluna \`radar\`; a decisão é na PWA.\n\n| Data | Empresa | Modelo | Tipo | Sugestão | Fonte | Motivo |\n|---|---|---|---|---|---|---|\n`;
+md += R.direto
+  ? `\n## Lançamentos novos (${R.pendentes.length})\n\nEntram direto em \`Lancamentos\`, com origem \`revisao\` e o nível da coluna "Nível" (decisão do Victor de 04/12/2026: sem aprovação um a um na PWA).\n\n| Data | Empresa | Modelo | Tipo | Nível | Fonte | Motivo |\n|---|---|---|---|---|---|---|\n`
+  : `\n## Novos pendentes para a PWA (${R.pendentes.length})\n\nEntram em \`Pendentes\` com origem \`revisao\` e a sugestão de nível na coluna \`radar\`; a decisão é na PWA.\n\n| Data | Empresa | Modelo | Tipo | Sugestão | Fonte | Motivo |\n|---|---|---|---|---|---|---|\n`;
 for (const p of R.pendentes) md += `| ${p.data} | ${p.empresa} | ${p.modelo} | ${p.categoria} | ${p.sugestao} | ${p.referencia} | ${p.motivo} |\n`;
 md += `\n## Propostas que dependem do curador (não aplicadas pelo script)\n\n| Data | Empresa | Modelo | De | Para | Motivo |\n|---|---|---|---|---|---|\n`;
 for (const p of R.propostas) md += `| ${p.data} | ${p.empresa} | ${p.modelo} | ${p.de} | ${p.para} | ${p.motivo} |\n`;
+if (R.decididas && R.decididas.length) {
+  md += `\n## Propostas decididas pelo curador (já incluídas acima)\n\n| Modelo | De | Para | Decisão |\n|---|---|---|---|\n`;
+  for (const p of R.decididas) md += `| ${p.modelo} | ${p.de} | ${p.para} | ${p.decisao} |\n`;
+}
 fs.writeFileSync(path.join(dir, `${id}.md`), md);
 
 // ─── Script do Apps Script ───
-const dados = JSON.stringify({ id, mudancas: R.mudancas, pendentes: R.pendentes }, null, 1);
+const dados = JSON.stringify({ id, direto: !!R.direto, mudancas: R.mudancas, pendentes: R.pendentes }, null, 1);
 const gs = `/* Revisão da régua (${id}). GERADO por automation/revisao/gerar.mjs a partir de
    automation/revisao/${id}.json: edite o JSON e gere de novo, não este arquivo.
 
    Uso, no editor do Apps Script:
    1) revisaoReguaEnsaio(): não muda nada; escreve na aba "Revisao" o que seria feito.
-   2) revisaoReguaAplicar(): aplica as mudanças em Lancamentos e insere os pendentes.
+   2) revisaoReguaAplicar(): aplica as mudanças em Lancamentos e insere os novos
+      (direto em Lancamentos se "direto", senão em Pendentes para a PWA).
+   O relógio do radar chama revisaoNoRelogio_(), que aplica cada revisão uma única
+   vez (marca REVISAO_APLICADA nas Script Properties) sem ninguém abrir o editor.
    Cada mudança só vale se a linha (data|empresa|modelo) existir uma única vez e o valor
    de partida ("de") ainda for o esperado; senão é pulada e registrada. Pendente cuja
    chave já existe em Lancamentos ou Pendentes também é pulado. Rodar duas vezes é seguro. */
@@ -41,6 +50,14 @@ var REVISAO_REGUA = ${dados};
 function revisaoReguaEnsaio() { return _revisaoRegua_(true); }
 function revisaoReguaAplicar() { return _revisaoRegua_(false); }
 
+function revisaoNoRelogio_() {
+  var props = PropertiesService.getScriptProperties();
+  if (props.getProperty('REVISAO_APLICADA') === REVISAO_REGUA.id) return;
+  var r = _revisaoRegua_(false);
+  props.setProperty('REVISAO_APLICADA', REVISAO_REGUA.id);
+  console.log('[revisao] relogio: ' + r);
+}
+
 function _revisaoRegua_(ensaio) {
   var lock = LockService.getScriptLock();
   if (!lock.tryLock(30000)) throw new Error('planilha ocupada; tente de novo em instantes');
@@ -48,7 +65,8 @@ function _revisaoRegua_(ensaio) {
     var ss = SpreadsheetApp.getActiveSpreadsheet();
     var lanc = ss.getSheetByName(TAB_LANC), pend = ss.getSheetByName(TAB_PEND);
     if (!lanc || !pend) throw new Error('abas Lancamentos/Pendentes nao encontradas');
-    if (!ensaio) { _ensureExtraCols_(ss); _ensureCols_(pend, RADAR_COLS); }
+    var destino = REVISAO_REGUA.direto ? lanc : pend;
+    if (!ensaio) { _ensureExtraCols_(ss); _ensureCols_(destino, RADAR_COLS); }
     var agora = new Date(), rel = [];
     var R = REVISAO_REGUA;
 
@@ -85,19 +103,21 @@ function _revisaoRegua_(ensaio) {
 
     // ── novos pendentes ──
     var existentes = _existingKeys(ss);
-    var hp = _headers(pend);
+    var hp = _headers(destino);
     R.pendentes.forEach(function (p) {
       var chave = _chave_(p.data, p.empresa, p.modelo);
       if (existentes[chave]) { rel.push([R.id, 'pendente', chave, '', '', '', 'pulado: ja existe', p.motivo]); return; }
-      var nivel = p.sugestao === 'marco' ? 'MARCO SUGERIDO' : 'SECUNDÁRIO SUGERIDO';
+      var nivel = R.direto ? (p.sugestao === 'marco' ? 'publicado' : 'secundario')
+                           : (p.sugestao === 'marco' ? 'MARCO SUGERIDO' : 'SECUNDÁRIO SUGERIDO');
       var obj = {
-        data: p.data, empresa: _lit_(p.empresa), modelo: _lit_(p.modelo), impacto: _lit_(p.impacto),
+        data: REVISAO_REGUA.direto ? _dataRevisao_(p.data) : p.data, empresa: _lit_(p.empresa), modelo: _lit_(p.modelo), impacto: _lit_(p.impacto),
         referencia: _lit_(p.referencia), categoria: CATEGORIAS.indexOf(p.categoria) >= 0 ? p.categoria : 'linguagem',
-        status: 'pendente', dias: '', origem: 'revisao', data_criacao: agora, data_atualizacao: agora,
+        status: R.direto ? nivel : 'pendente', dias: '', origem: 'revisao', data_criacao: agora, data_atualizacao: agora,
+        grupo: p.grupo || '', pais: p.pais ? _lit_(p.pais) : '',
         radar_id: R.id + ':' + _norm(p.empresa + '-' + p.modelo),
-        radar: _lit_(nivel + ' · revisão da régua de ' + R.id + ' · ' + p.motivo + '\\nCritério: automation/radar/CRITERIO.md')
+        radar: _lit_((R.direto ? 'NÍVEL ' + nivel.toUpperCase() : nivel) + ' · revisão da régua de ' + R.id + ' · ' + p.motivo + '\\nCritério: automation/radar/CRITERIO.md')
       };
-      if (!ensaio) pend.appendRow(_rowFromObj(hp, obj));
+      if (!ensaio) destino.appendRow(_rowFromObj(hp, obj));
       existentes[chave] = true;
       rel.push([R.id, 'pendente', chave, 'novo', '', nivel.toLowerCase(), ensaio ? 'ensaio' : 'inserido', p.motivo]);
     });

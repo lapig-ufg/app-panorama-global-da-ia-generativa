@@ -3,13 +3,17 @@
 
    Uso, no editor do Apps Script:
    1) revisaoReguaEnsaio(): não muda nada; escreve na aba "Revisao" o que seria feito.
-   2) revisaoReguaAplicar(): aplica as mudanças em Lancamentos e insere os pendentes.
+   2) revisaoReguaAplicar(): aplica as mudanças em Lancamentos e insere os novos
+      (direto em Lancamentos se "direto", senão em Pendentes para a PWA).
+   O relógio do radar chama revisaoNoRelogio_(), que aplica cada revisão uma única
+   vez (marca REVISAO_APLICADA nas Script Properties) sem ninguém abrir o editor.
    Cada mudança só vale se a linha (data|empresa|modelo) existir uma única vez e o valor
    de partida ("de") ainda for o esperado; senão é pulada e registrada. Pendente cuja
    chave já existe em Lancamentos ou Pendentes também é pulado. Rodar duas vezes é seguro. */
 
 var REVISAO_REGUA = {
  "id": "2026-12-04",
+ "direto": true,
  "mudancas": [
   {
    "grupo": "A",
@@ -61,7 +65,8 @@ var REVISAO_REGUA = {
    "empresa": "OpenAI",
    "modelo": "ChatGPT 5.5",
    "set": {
-    "modelo": "GPT-5.5"
+    "modelo": "GPT-5.5",
+    "referencia": "https://openai.com/index/introducing-gpt-5-5/"
    },
    "motivo": "Nome oficial do modelo (ECI e AA usam GPT-5.5)."
   },
@@ -183,12 +188,15 @@ var REVISAO_REGUA = {
    "empresa": "Sakana AI",
    "modelo": "Sakana Fugu",
    "set": {
-    "status": "secundario"
+    "status": "secundario",
+    "categoria": "ferramenta",
+    "impacto": "Sistema de orquestração da Sakana AI vendido como um modelo único: um modelo de linguagem treinado para montar, a cada pedido, uma equipe de agentes a partir de um conjunto de outros modelos, por uma API compatível com a da OpenAI. Quais modelos ele chama é segredo da empresa."
    },
    "de": {
-    "status": "publicado"
+    "status": "publicado",
+    "categoria": "modelo"
    },
-   "motivo": "Irmão do Fugu Ultra, a versão de topo do anúncio."
+   "motivo": "Irmão do Fugu Ultra, a versão de topo do anúncio. Orquestrador: um modelo pequeno treinado para coordenar modelos de terceiros, não um modelo de fundação (sakana.ai/fugu, relatório técnico arXiv 2606.21228)."
   },
   {
    "grupo": "B",
@@ -209,12 +217,15 @@ var REVISAO_REGUA = {
    "empresa": "Sakana AI",
    "modelo": "Fugu Max",
    "set": {
-    "status": "secundario"
+    "status": "secundario",
+    "categoria": "ferramenta",
+    "impacto": "Versão de custo-benefício do orquestrador Fugu (US$ 2/US$ 6 por milhão de tokens), que coordena sobretudo modelos de pesos abertos e especializados, como a família Nemotron da NVIDIA. Anunciada junto do Fugu Ultra v2.0."
    },
    "de": {
-    "status": "publicado"
+    "status": "publicado",
+    "categoria": "modelo"
    },
-   "motivo": "Versão de custo-benefício; o Fugu Ultra v2.0 é o topo do anúncio."
+   "motivo": "Versão de custo-benefício; o Fugu Ultra v2.0 é o topo do anúncio. Orquestrador: um modelo pequeno treinado para coordenar modelos de terceiros, não um modelo de fundação (sakana.ai/fugu, relatório técnico arXiv 2606.21228)."
   },
   {
    "grupo": "B",
@@ -332,6 +343,98 @@ var REVISAO_REGUA = {
     "status": "publicado"
    },
    "motivo": "Só organizações verificadas (Life Sciences e Cyber Verification)."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-10-17",
+   "empresa": "DeepSeek",
+   "modelo": "DeepSeek-V4.1-Flash-1017",
+   "de": {
+    "status": "secundario"
+   },
+   "set": {
+    "status": "publicado"
+   },
+   "motivo": "Recorde entre os modelos abertos na Epoch AI em outubro (ECI 159,2): snapshot que mudou o topo dos abertos."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-11-17",
+   "empresa": "Microsoft",
+   "modelo": "MAI Image 2.7",
+   "de": {
+    "status": "secundario"
+   },
+   "set": {
+    "status": "publicado"
+   },
+   "motivo": "1º lugar em edição de imagens na Artificial Analysis em novembro."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-11-17",
+   "empresa": "Microsoft",
+   "modelo": "MAI Code 2",
+   "de": {
+    "status": "publicado"
+   },
+   "set": {
+    "status": "secundario"
+   },
+   "motivo": "Série de código sem avaliação independente (os 96% são da própria Microsoft)."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-04-02",
+   "empresa": "Microsoft",
+   "modelo": "MAI-Image-2",
+   "de": {
+    "status": "publicado"
+   },
+   "set": {
+    "status": "secundario"
+   },
+   "motivo": "Mídia que não é a principal da empresa; estava no Playground desde 19/03."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-04-02",
+   "empresa": "Microsoft",
+   "modelo": "MAI-Transcribe-1",
+   "de": {
+    "status": "publicado"
+   },
+   "set": {
+    "status": "secundario"
+   },
+   "motivo": "Mídia que não é a principal da empresa."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-06-22",
+   "empresa": "Sakana AI",
+   "modelo": "Fugu Ultra",
+   "set": {
+    "categoria": "ferramenta",
+    "impacto": "Versão de topo do orquestrador Fugu, ajustada para a qualidade máxima em problemas difíceis. Segundo a Sakana AI, coordenando outros modelos ela empata com Claude Fable 5 e Mythos Preview e supera GPT-5.5, Gemini 3.1 Pro e Opus 4.8 em 10 de 11 testes divulgados. O desempenho vem do conjunto de modelos que ele orquestra."
+   },
+   "motivo": "Orquestrador: um modelo pequeno treinado para coordenar modelos de terceiros, não um modelo de fundação (sakana.ai/fugu, relatório técnico arXiv 2606.21228).",
+   "de": {
+    "categoria": "modelo"
+   }
+  },
+  {
+   "grupo": "D",
+   "data": "2026-09-11",
+   "empresa": "Sakana AI",
+   "modelo": "Fugu Ultra v2.0",
+   "set": {
+    "categoria": "ferramenta"
+   },
+   "motivo": "Orquestrador: um modelo pequeno treinado para coordenar modelos de terceiros, não um modelo de fundação (sakana.ai/fugu, relatório técnico arXiv 2606.21228).",
+   "de": {
+    "categoria": "modelo"
+   }
   }
  ],
  "pendentes": [
@@ -353,7 +456,9 @@ var REVISAO_REGUA = {
    "sugestao": "secundario",
    "referencia": "https://cognition.com/blog/devin-2",
    "impacto": "Nova versão do agente de engenharia de software da Cognition, com ambiente de desenvolvimento próprio e vários Devins em paralelo, num plano de entrada bem mais barato que o anterior.",
-   "motivo": "Agente autônomo de referência; versão nova de produto já conhecido."
+   "motivo": "Agente autônomo de referência; versão nova de produto já conhecido.",
+   "pais": "Estados Unidos",
+   "grupo": "ECOSSISTEMA NORTE-AMERICANO"
   },
   {
    "data": "2025-05-12",
@@ -363,7 +468,9 @@ var REVISAO_REGUA = {
    "sugestao": "marco",
    "referencia": "https://x.com/ManusAI_HQ/status/1921943525261742203",
    "impacto": "Agente autônomo de uso geral que executa tarefas de várias etapas num computador na nuvem. Anunciado em março de 2025 só para convidados, abriu ao público em 12/05/2025.",
-   "motivo": "Primeiro agente geral de grande repercussão; data = abertura ao público."
+   "motivo": "Primeiro agente geral de grande repercussão; data = abertura ao público.",
+   "pais": "Singapura",
+   "grupo": "OUTROS PAÍSES"
   },
   {
    "data": "2025-05-14",
@@ -373,7 +480,9 @@ var REVISAO_REGUA = {
    "sugestao": "marco",
    "referencia": "https://news.ycombinator.com/item?id=43988566",
    "impacto": "Agente de programação de terminal de código aberto (MIT), do time do SST (hoje Anomaly), que funciona com modelos de vários provedores, inclusive locais. Virou um dos agentes abertos mais usados.",
-   "motivo": "Harness aberto e agnóstico de modelo, central na história dos agentes de código. Conferir no card a data (apresentação do autor em 14/05/2025)."
+   "motivo": "Harness aberto e agnóstico de modelo, central na história dos agentes de código. Conferir no card a data (apresentação do autor em 14/05/2025).",
+   "pais": "Estados Unidos",
+   "grupo": "ECOSSISTEMA NORTE-AMERICANO"
   },
   {
    "data": "2025-05-19",
@@ -453,7 +562,9 @@ var REVISAO_REGUA = {
    "sugestao": "marco",
    "referencia": "https://mariozechner.at/posts/2025-11-30-pi-coding-agent/",
    "impacto": "Agente de programação de terminal minimalista e de código aberto (MIT): quatro ferramentas (ler, escrever, editar e bash) e um prompt de sistema curto, extensível pelo usuário. Virou a base do OpenClaw. Criado por Mario Zechner, passou para a Earendil em abril de 2026.",
-   "motivo": "Harness mínimo que virou infraestrutura de outros agentes. Data = lançamento público no changelog (25/11/2025). Empresa: Earendil (dona atual); trocar por Mario Zechner no card se preferir."
+   "motivo": "Harness mínimo que virou infraestrutura de outros agentes. Data = lançamento público no changelog (25/11/2025). Empresa: Earendil (dona atual); trocar por Mario Zechner no card se preferir.",
+   "pais": "Áustria",
+   "grupo": "OUTROS PAÍSES"
   },
   {
    "data": "2025-12-17",
@@ -493,7 +604,7 @@ var REVISAO_REGUA = {
    "sugestao": "marco",
    "referencia": "https://www.eweek.com/news/grok-4-20-multi-agent-ai-debate-architecture/",
    "impacto": "Modelo da xAI com arquitetura de vários agentes que debatem a resposta, lançado em beta para assinantes. Na Epoch AI, 152,2 pontos.",
-   "motivo": "Ausente da planilha; ECI 152,2. Data e fonte primária a conferir no card (só uma fonte dá 17/02)."
+   "motivo": "Ausente da planilha; ECI 152,2. Beta pago aberto em 17/02/2026 no grok.com e nos apps para assinantes SuperGrok e X Premium+ (conta como lançamento pela regra de acesso); API estável em março."
   },
   {
    "data": "2026-02-25",
@@ -543,7 +654,9 @@ var REVISAO_REGUA = {
    "sugestao": "secundario",
    "referencia": "https://thenewstack.io/opencode-2-shared-service/",
    "impacto": "Nova geração do OpenCode, em beta pública desde julho e apresentada formalmente em 12/10/2026: terminal, desktop e web passam a usar um mesmo serviço, com subagentes em segundo plano.",
-   "motivo": "Versão nova de ferramenta que entra como marco (OpenCode)."
+   "motivo": "Versão nova de ferramenta que entra como marco (OpenCode).",
+   "pais": "Estados Unidos",
+   "grupo": "ECOSSISTEMA NORTE-AMERICANO"
   },
   {
    "data": "2026-07-30",
@@ -574,12 +687,50 @@ var REVISAO_REGUA = {
    "referencia": "https://x.com/deepseek_ai/status/2087887408440164663",
    "impacto": "Primeira versão (0.1, prévia aberta) do harness de agentes da DeepSeek, lançada com o DeepSeek-V4-Pro-0813. A versão de desktop veio em 02/10.",
    "motivo": "Agente de laboratório chinês em prévia; o Desktop de 02/10 já está na régua."
+  },
+  {
+   "data": "2025-12-11",
+   "empresa": "OpenAI",
+   "modelo": "GPT-5.2 Pro",
+   "categoria": "modelo",
+   "sugestao": "marco",
+   "referencia": "https://openai.com/index/introducing-gpt-5-2/",
+   "impacto": "Versão de mais raciocínio do GPT-5.2, para assinantes Pro e pela API. Retomou a liderança da Epoch AI com o maior salto do período (ECI 157,3, contra 153,0 do Gemini 3 Pro). Em janeiro de 2026 foi o modelo usado para resolver, quase sozinho, problemas de Erdős que estavam abertos (#728 e #281), segundo Terence Tao: problemas acessíveis, mas a primeira vez que a IA resolveu questões abertas de matemática de forma inequívoca.",
+   "motivo": "História própria, além do irmão: liderou a Epoch AI e marcou a entrada da IA na matemática de pesquisa."
+  },
+  {
+   "data": "2026-03-05",
+   "empresa": "OpenAI",
+   "modelo": "GPT-5.4 Pro",
+   "categoria": "modelo",
+   "sugestao": "secundario",
+   "referencia": "https://openai.com/index/introducing-gpt-5-4/",
+   "impacto": "Versão de mais raciocínio do GPT-5.4, para assinantes Pro e pela API. Liderou a Epoch AI (ECI 160,2) até o GPT-5.5 Pro, em abril.",
+   "motivo": "Irmão do GPT-5.4; liderou a Epoch AI por sete semanas."
+  },
+  {
+   "data": "2026-04-23",
+   "empresa": "OpenAI",
+   "modelo": "GPT-5.5 Pro",
+   "categoria": "modelo",
+   "sugestao": "secundario",
+   "referencia": "https://openai.com/index/introducing-gpt-5-5/",
+   "impacto": "Versão de mais raciocínio do GPT-5.5, para assinantes Pro, Business e Enterprise e, desde 24/04, pela API. Liderou a Epoch AI (ECI 162,7) até o Claude Fable 5, em junho.",
+   "motivo": "Irmão do GPT-5.5; liderou a Epoch AI por sete semanas."
   }
  ]
 };
 
 function revisaoReguaEnsaio() { return _revisaoRegua_(true); }
 function revisaoReguaAplicar() { return _revisaoRegua_(false); }
+
+function revisaoNoRelogio_() {
+  var props = PropertiesService.getScriptProperties();
+  if (props.getProperty('REVISAO_APLICADA') === REVISAO_REGUA.id) return;
+  var r = _revisaoRegua_(false);
+  props.setProperty('REVISAO_APLICADA', REVISAO_REGUA.id);
+  console.log('[revisao] relogio: ' + r);
+}
 
 function _revisaoRegua_(ensaio) {
   var lock = LockService.getScriptLock();
@@ -588,7 +739,8 @@ function _revisaoRegua_(ensaio) {
     var ss = SpreadsheetApp.getActiveSpreadsheet();
     var lanc = ss.getSheetByName(TAB_LANC), pend = ss.getSheetByName(TAB_PEND);
     if (!lanc || !pend) throw new Error('abas Lancamentos/Pendentes nao encontradas');
-    if (!ensaio) { _ensureExtraCols_(ss); _ensureCols_(pend, RADAR_COLS); }
+    var destino = REVISAO_REGUA.direto ? lanc : pend;
+    if (!ensaio) { _ensureExtraCols_(ss); _ensureCols_(destino, RADAR_COLS); }
     var agora = new Date(), rel = [];
     var R = REVISAO_REGUA;
 
@@ -625,19 +777,21 @@ function _revisaoRegua_(ensaio) {
 
     // ── novos pendentes ──
     var existentes = _existingKeys(ss);
-    var hp = _headers(pend);
+    var hp = _headers(destino);
     R.pendentes.forEach(function (p) {
       var chave = _chave_(p.data, p.empresa, p.modelo);
       if (existentes[chave]) { rel.push([R.id, 'pendente', chave, '', '', '', 'pulado: ja existe', p.motivo]); return; }
-      var nivel = p.sugestao === 'marco' ? 'MARCO SUGERIDO' : 'SECUNDÁRIO SUGERIDO';
+      var nivel = R.direto ? (p.sugestao === 'marco' ? 'publicado' : 'secundario')
+                           : (p.sugestao === 'marco' ? 'MARCO SUGERIDO' : 'SECUNDÁRIO SUGERIDO');
       var obj = {
-        data: p.data, empresa: _lit_(p.empresa), modelo: _lit_(p.modelo), impacto: _lit_(p.impacto),
+        data: REVISAO_REGUA.direto ? _dataRevisao_(p.data) : p.data, empresa: _lit_(p.empresa), modelo: _lit_(p.modelo), impacto: _lit_(p.impacto),
         referencia: _lit_(p.referencia), categoria: CATEGORIAS.indexOf(p.categoria) >= 0 ? p.categoria : 'linguagem',
-        status: 'pendente', dias: '', origem: 'revisao', data_criacao: agora, data_atualizacao: agora,
+        status: R.direto ? nivel : 'pendente', dias: '', origem: 'revisao', data_criacao: agora, data_atualizacao: agora,
+        grupo: p.grupo || '', pais: p.pais ? _lit_(p.pais) : '',
         radar_id: R.id + ':' + _norm(p.empresa + '-' + p.modelo),
-        radar: _lit_(nivel + ' · revisão da régua de ' + R.id + ' · ' + p.motivo + '\nCritério: automation/radar/CRITERIO.md')
+        radar: _lit_((R.direto ? 'NÍVEL ' + nivel.toUpperCase() : nivel) + ' · revisão da régua de ' + R.id + ' · ' + p.motivo + '\nCritério: automation/radar/CRITERIO.md')
       };
-      if (!ensaio) pend.appendRow(_rowFromObj(hp, obj));
+      if (!ensaio) destino.appendRow(_rowFromObj(hp, obj));
       existentes[chave] = true;
       rel.push([R.id, 'pendente', chave, 'novo', '', nivel.toLowerCase(), ensaio ? 'ensaio' : 'inserido', p.motivo]);
     });
