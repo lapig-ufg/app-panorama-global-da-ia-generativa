@@ -2,7 +2,8 @@
 
 Documento de arquitetura e operação do sistema completo: o site, a planilha (banco de
 dados), a automação semanal de pesquisa, o Apps Script e a PWA de curadoria.
-Última atualização: **02/dez/2026** (radar de lançamentos, seção 16).
+Última atualização: **04/dez/2026** (critério de nível, status `restrito`, revisões em lote
+pelo relógio — seções 3, 6 e 17).
 
 > Este documento é sobre o **sistema de lançamentos** (timeline + curadoria). O
 > subsistema de **benchmarks** (cron da Artificial Analysis → `benchmarks.json` → página
@@ -116,13 +117,23 @@ a isso na seção 5.
 Cabeçalho (mesmo nas duas abas; `Pendentes` tem `Aprovar?` a mais):
 
 ```
-data | empresa | modelo | impacto | referencia | status | tipo | dias | origem | timestamp | data_atualizacao   [ | Aprovar? ]
+data | empresa | modelo | impacto | referencia | status | categoria | dias | origem | data_criacao | data_atualizacao | grupo | pais   [ | Aprovar? | radar_id | radar ]
 ```
 
+(`tipo` e `timestamp` são os nomes antigos de `categoria` e `data_criacao`; o Apps Script ainda
+converte linhas antigas. `grupo` e `pais` decidem o ecossistema de empresa sem país cadastrado
+no `data.js`.)
+
 - **`Lancamentos`** — o que o site lê. Dois status entram na régua:
-  - `publicado` → **nível 1 (marco)**: aparece sempre, nos dois modos de leitura.
+  - `publicado` → **nível 1 (marco)**: aparece sempre, nos dois modos de leitura. Desde 04/12/2026
+    isso vale também para ferramentas: só as ferramentas que são marco ficam na régua padrão.
   - `secundario` → **nível 2**: lançamento real, curado e aprovado, mas que não é marco.
     Só aparece quando o leitor liga a **régua ampliada** (ver seção 15).
+  - `restrito` → **fora das duas réguas**: modelo real, mas com acesso só para parceiros,
+    governos ou lista de espera (ex.: GPT-6 Cyber, Claude Mythos 5.2). A linha fica guardada para
+    o radar não sugeri-la de novo; quando o acesso abrir, ela volta com a data da abertura.
+  - Qualquer outro status é ignorado pelos dois sites. O critério de cada nível está em
+    [`automation/radar/CRITERIO.md`](automation/radar/CRITERIO.md).
 - **`Lancamentos_EN`** — **camada de tradução, não uma segunda lista.** Colunas
   `empresa | modelo | impacto` (aceita também `company | model | impact`). O site em
   inglês lê a aba `Lancamentos` normal — esta aqui só substitui o texto de `impacto`,
@@ -384,6 +395,8 @@ título "Panorama LLMs"). Gerenciado por **clasp** a partir de `automation/apps-
 | `_handleRadar_` | Ação `radar`: insere, atualiza e anota linhas de `Pendentes` pelo `radar_id`, com um recibo por linha. Valida cada campo e grava texto literal (`_lit_`). A op `publicar` (secundario direto) só vale com a Script Property `RADAR_PUBLICAR=true`. |
 | `_migrarBase_` | Ação `migrar_base` (dez/2026, uma vez só): operações fixas no código, ensaio por padrão, backup das três abas antes de gravar. |
 | `setup()` | **Rodar 1x:** cria a aba `Pendentes`+checkbox e o gatilho instalável `onEdit`. |
+| `radarRelogio()` | Gatilho de tempo (3 em 3 h): dispara o `radar.yml` no GitHub e, antes, aplica uma revisão em lote ainda não aplicada (`revisaoNoRelogio_`, seção 17). |
+| `Revisao.gs` | Arquivo gerado por `automation/revisao/gerar.mjs`: `revisaoReguaEnsaio`, `revisaoReguaAplicar` e `revisaoNoRelogio_`. Relatório na aba `Revisao`. |
 
 Detalhes importantes:
 - O **token** (`SECRET`) **não** fica no código — vem de **Script Properties** (Project Settings).
@@ -394,7 +407,10 @@ Detalhes importantes:
   `appsscript.json` — por isso o `clasp create-deployment` já sai com o acesso certo. As
   respostas do `doGet`/`doPost` trazem `Access-Control-Allow-Origin: *` (inclusive no `302` que
   redireciona p/ `script.googleusercontent.com`), o que permite à PWA ler via `fetch` CORS.
-- Web app atual: implantação **@7** (mesma URL desde @2), URL
+- `clasp push` muda o código que os **gatilhos** rodam na hora (eles usam sempre a versão salva);
+  o web app só muda com uma nova implantação. `clasp run` não funciona neste projeto (a execução
+  pela API não está habilitada; testado em 04/12/2026).
+- Web app atual: implantação **@19** em 04/12/2026 (mesma URL desde @2), URL
   `https://script.google.com/macros/s/AKfycbyKKRVZ38ThBgdtSqpjz0aJiBHAAsipP3M7KWumZw9aOm7eaRmsInt06fld92VN7Too/exec`.
   Mudar o `Codigo.gs` → `clasp push --force` + `clasp create-deployment -i <deploymentId>` (mantém a URL).
 
@@ -711,3 +727,20 @@ ficha de um lançamento forte ou triar postagens novas do HN.
 - Só escreve com a variável `RADAR_ESCREVER=true` no repositório; sem ela, é ensaio (relatório no
   resumo e no artefato do run).
 - O agente semanal antigo (`auto-update.yml`) continua disponível pelo botão da PWA.
+
+---
+
+## 17. Revisões da régua em lote (desde dez/2026)
+
+Correções em bloco da aba `Lancamentos` (nomes, datas, níveis, lançamentos que faltavam) não
+passam pela PWA. Cada revisão é um JSON datado em `automation/revisao/`, com o motivo de cada
+mudança; `gerar.mjs` transforma o JSON em `apps-script/Revisao.gs` e numa lista legível. Depois
+do `clasp push`, o gatilho `radarRelogio` aplica a revisão na volta seguinte, uma única vez
+(Script Property `REVISAO_APLICADA`), e escreve o relatório na aba `Revisao`. Cada mudança confere
+o valor atual antes de gravar, e lançamento cuja chave já existe não é inserido de novo.
+
+Passo a passo, formato e histórico: [`automation/revisao/LEIA-ME.md`](automation/revisao/LEIA-ME.md).
+
+A primeira revisão (04/12/2026) aplicou o critério novo do `CRITERIO.md`: acesso público, um marco
+por anúncio (o irmão mais capaz), ferramentas secundárias só na ampliada, agentes e harnesses na
+régua, orquestradores como ferramenta e o status `restrito`.

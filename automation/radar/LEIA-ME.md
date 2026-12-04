@@ -46,6 +46,7 @@ Saída em `automation/radar/_saida/`: `relatorio.md`, `relatorio.html` (pílulas
 - **IA**: no máximo 8 chamadas por rodada, pelo Ollama Cloud (modelo na variável do repositório `RADAR_IA_MODELO`, padrão `deepseek-v4.1-flash`; o material de cada ficha tem teto em `RADAR_IA_MAX_CHARS`, padrão 60 mil caracteres). Rodada sem novidade não chama IA. O que não coube no orçamento fica para a rodada seguinte, e o mesmo vale quando o serviço recusa (HTTP 429, 401/403 ou 5xx): a rodada para de chamar a IA sem gastar as tentativas da ficha.
 - **Falha fechada**: se a planilha não puder ser lida, a rodada para antes de escrever. Triagem que falhou não conta como triada.
 - **Empresa nova**: quando uma linha dela entra em Pendentes, cor, logo vetorial (só `<path d>` com caracteres de desenho), país e apelidos vão para o bloco `// <radar-empresas>` no fim de `assets/data.js`, e o `?v=` sobe. O bloco só completa o que o `data.js` não define à mão.
+- **Revisões em lote**: o mesmo `radarRelogio` aplica, uma vez, a revisão da régua que estiver em `apps-script/Revisao.gs` (ver `automation/revisao/LEIA-ME.md`). O radar trata linha `restrito` como já registrada e não volta a sugeri-la.
 - **Publicação direta como `secundario`**: implementada e **desligada** (`RADAR_PUBLICAR` no workflow e Script Property `RADAR_PUBLICAR` no Apps Script). Antes de ligar: os dois sites precisam rotular a origem "radar" e é preciso medir a precisão dos destaques na fila.
 
 ## Ensaio de 01/06 a 02/12/2026
