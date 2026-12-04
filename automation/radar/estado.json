@@ -776,6 +776,7 @@
   "Microsoft|scfmdataselection": "rd-d697ca59fb",
   "Microsoft|schgen": "rd-96a3aa8bd2",
   "Microsoft|sentimentanalysis7b": "rd-87b17dd268",
+  "Microsoft|sicogui9b": "rd-8a3abbb87e",
   "Microsoft|skala10": "rd-a2da79fbd0",
   "Microsoft|skala11": "rd-43e39ac41c",
   "Microsoft|skalabaselines": "rd-071f123da8",
@@ -1076,6 +1077,7 @@
   "OpenAI|whisperlarge3": "rd-3d7f011bce",
   "OpenAI|whisperlarge3turbo": "rd-8904ff2f45",
   "OpenBMB|minicpm4613b": "rd-58b44d724e",
+  "OpenBMB|minicpm515ba25b": "rd-bb0588725c",
   "OpenBMB|minicpm51b": "rd-aeb4c0bda5",
   "OpenBMB|minicpm52b": "rd-098928f3bb",
   "OpenChat|35": "rd-90ac823d3f",
@@ -2103,6 +2105,7 @@
   "rd-89b116e362": "2026-12-02T22:14:29.862Z",
   "rd-89e6074ea5": "2026-12-02T22:14:29.862Z",
   "rd-8a1bb61aa5": "2026-10-14T00:00:00.000Z",
+  "rd-8a3abbb87e": "2026-12-04T12:22:41.016Z",
   "rd-8adddc9a7e": "2026-12-02T22:14:29.862Z",
   "rd-8ae197c5d4": "2026-12-02T22:14:29.862Z",
   "rd-8b09c4e5c3": "2026-12-02T22:14:29.862Z",
@@ -2345,6 +2348,7 @@
   "rd-ba5148b26d": "2026-12-02T22:14:29.862Z",
   "rd-babbcecceb": "2026-11-09T00:00:00.000Z",
   "rd-bae3eecc67": "2026-12-02T22:14:29.862Z",
+  "rd-bb0588725c": "2026-12-04T12:22:41.016Z",
   "rd-bb4596ba24": "2026-11-09T00:00:00.000Z",
   "rd-bbb752cbcb": "2026-12-02T22:14:29.862Z",
   "rd-bbd10aec81": "2026-09-05T00:00:00.000Z",
@@ -6485,6 +6489,10 @@
   },
   "50732864": {
    "em": "2026-12-03T11:59:04.645Z",
+   "resultado": []
+  },
+  "50733083": {
+   "em": "2026-12-04T12:22:41.016Z",
    "resultado": []
   },
   "50735572": {
