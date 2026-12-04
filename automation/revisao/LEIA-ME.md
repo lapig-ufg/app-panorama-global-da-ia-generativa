@@ -73,7 +73,8 @@ independente do GPT-6.2 Astra). Decisões do Victor no mesmo dia:
   entram na régua;
 - orquestradores vendidos como modelo (Sakana Fugu) contam como ferramenta;
 - GPT-5.2 Pro é marco (liderou a Epoch AI e resolveu problemas de Erdős em aberto);
-  GPT-5.4 Pro e GPT-5.5 Pro são secundários.
+  GPT-5.4 Pro e GPT-5.5 Pro são secundários. (Substituída na revisão `2026-12-04-niveis-2`: sem exceções
+  nominais; o GPT-5.2 Pro segue a regra N5 e é secundário, como os outros Pro.)
 
 Resultado: 33 mudanças e 27 lançamentos novos, aplicados direto em `Lancamentos`. Na simulação
 com os dados do dia, 2026 passou de 111 marcos para 98, com 58 secundários e 5 restritos, sem

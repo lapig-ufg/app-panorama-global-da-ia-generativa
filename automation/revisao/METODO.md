@@ -30,7 +30,7 @@ saíram como Flash).
    tamanho ou velocidade contam uma vez.
 3. **Nível por regra escrita** (revisões `2026-12-04-niveis` e `2026-12-04-niveis-2`). Cada linha
    pública de modelo de linguagem dos 12 laboratórios com trilha própria, de dez. 2024 a dez.
-   2026, recebeu uma regra (N1 a N8 ou C1, em `../radar/CRITERIO.md`). A tabela linha a linha
+   2026, recebeu uma regra (N1 a N8, em `../radar/CRITERIO.md`). A tabela linha a linha
    está em [`2026-12-04-niveis-decisoes.tsv`](2026-12-04-niveis-decisoes.tsv), colunas:
    - `empresa`, `modelo`: a chave da linha na aba `Lancamentos` (com a data);
    - `tipo`: o papel da linha — `versao` (versão nova da linha principal, N1; é o que se conta
@@ -78,7 +78,7 @@ laboratório e por categoria, em [`analise/metricas-2026-12-04.md`](analise/metr
 | Lançamentos de modelos de linguagem / ferramentas | 198 / 130 | 218 / 110 |
 | Versões novas da linha principal, 9 labs (EUA / China) | 24 (16 / 8) | 46 (29 / 17) |
 | Versões novas da linha principal, 12 labs | 30 | 55 |
-| Marcos de modelos de linguagem, 9 labs (com e sem C1: igual nesta janela) | 35 | 56 |
+| Marcos de modelos de linguagem, 9 labs | 35 | 56 |
 
 Versões novas por laboratório, 2025 → 2026: OpenAI 6 → 7, Anthropic 4 → 7, Google 2 → 6,
 xAI 3 → 5, Meta 1 → 4, DeepSeek 3 → 2, Alibaba 1 → 5, Moonshot 2 → 5, Zhipu 2 → 5. Subiu em
@@ -149,7 +149,7 @@ Distância entre o melhor fechado e o melhor aberto: 9,5 pontos em 31/12/2024; 6
   empata os totais.
 - **Regras com julgamento.** N1 a N8 reduzem, mas não eliminam, a escolha do curador: o que é
   "nível de cima" (N1), o que é "família" (N6) e o que é "primeiro" (N8). As decisões
-  discutíveis estão anotadas no TSV. A regra C1 (GPT-5.2 Pro) não muda a janela 1º jan.–4 dez.
+  discutíveis estão anotadas no TSV.
 - **Granularidade.** Ainda há anúncios em duas linhas (Jamba Large 1.6 e Jamba Mini 1.6) e em
   uma (GPT-5.4 mini e nano). Contando uma vez por empresa e dia, o total vai de 423 para 443:
   a direção não muda.
@@ -177,7 +177,7 @@ Distância entre o melhor fechado e o melhor aberto: 9,5 pontos em 31/12/2024; 6
 1. Baixar a aba `Lancamentos` (gviz: `https://docs.google.com/spreadsheets/d/<planilha>/gviz/tq?sheet=Lancamentos&tqx=responseHandler:cb`)
    e o `https://epoch.ai/data/eci_scores.csv`, e guardar os dois com a data.
 2. Para cada linha pública nova de modelo de linguagem dos 12 laboratórios, acrescentar uma linha
-   na tabela de decisões com a regra (N1 a N8, ou C1 com data, motivo e fonte). Linha sem
+   na tabela de decisões com a regra (N1 a N8). Não há exceção nominal: caso mal resolvido muda a regra. Linha sem
    decisão não entra nas contagens de versão e de marco de linguagem.
 3. Rodar `python automation/revisao/analise/metricas.py <dump.js> <decisoes.tsv> <eci.csv> [--corte MM-DD]`.
    Para ver o efeito de uma revisão antes de aplicá-la, `--ensaio <revisao.json>`.
@@ -209,12 +209,14 @@ conversa. Os dois reproduziram o script. O que mudou por causa deles:
   frequência; os grandes saltos não aumentaram"; a reação entre empresas passou de "não se
   sustenta" para "inconclusivo, com um padrão direcional a observar"; a janela de 12 meses saiu
   da régua.
+- **Sem exceções nominais** (decisão do Victor depois das revisões): a regra C1 saiu; o GPT-5.2 Pro
+  segue a N5 e é secundário, como os outros Pro.
 - **Não acatado**: o Neon propôs atualizar o máximo do recorde próprio só quando o limiar é
   superado. Mantivemos o máximo real (um modelo melhor é o novo melhor, mesmo por pouco), que é
   o mais conservador; a decisão está escrita na seção 4.
 
 ## Histórico
 
-- **04/12/2026**: curadoria simétrica (`2026-12-04-contagem`); regras N1 a N8 e C1;
+- **04/12/2026**: curadoria simétrica (`2026-12-04-contagem`); regras N1 a N8;
   renivelamento (`2026-12-04-niveis`, substituída antes de aplicar por `2026-12-04-niveis-2`,
   depois das revisões externas).

@@ -163,7 +163,7 @@ OpenAI	GPT-5.1-Codex	especializada	secundario	N5	variante de código
 OpenAI	GPT-5.1-Codex-Max	especializada	secundario	N5	variante de código
 OpenAI	GPT-5.1 Pro	modo	secundario	N5	modo de mais computação
 OpenAI	GPT-5.2	versao	publicado	N1	versão 5.2
-OpenAI	GPT-5.2 Pro	modo	publicado	C1	decisão do curador de 04/12/2026: liderou a ECI e resolveu problemas de Erdős em aberto
+OpenAI	GPT-5.2 Pro	modo	secundario	N5	modo de mais computação do GPT-5.2 (recorde geral da ECI, mas modo de mais computação não entra pela N7)
 OpenAI	GPT-5.2-Codex	especializada	secundario	N5	variante de código
 OpenAI	GPT-5.3-Codex	versao	publicado	N1	primeira liberação da versão 5.3
 OpenAI	GPT-5.3-Codex-Spark	especializada	secundario	N5	variante de código

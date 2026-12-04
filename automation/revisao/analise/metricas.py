@@ -48,12 +48,12 @@ p('# Métricas'); p()
 p(f'Corte: {CORTE[3:]}/{CORTE[:2]} de cada ano. Ensaios aplicados em memória: {", ".join(ENSAIOS) or "nenhum"}.'); p()
 p('## Régua'); p()
 p('Só janelas de 1º de janeiro ao corte: dezembro de 2024 não passou pela curadoria simétrica, então a janela de 12 meses não serve para a régua.'); p()
-p('| janela | lançamentos (marcos + secundários) | empresas | versões novas, 9 labs (EUA / China) | versões novas, 12 labs | marcos de linguagem, 9 labs | marcos de linguagem, 9 labs, sem C1 |'); p('|---|---|---|---|---|---|---|')
+p('| janela | lançamentos (marcos + secundários) | empresas | versões novas, 9 labs (EUA / China) | versões novas, 12 labs | marcos de linguagem, 9 labs |'); p('|---|---|---|---|---|---|')
 for nome, a, z in JAN:
     sel = [x for x in L if a <= x['data'] <= z and status(x) in ('publicado', 'secundario')]
     v9 = [x for x in sel if eh_versao(x) and x['empresa'] in G9]; v12 = [x for x in sel if eh_versao(x) and x['empresa'] in G12]
     ml = [x for x in sel if dec(x) and dec(x)['nivel'] == 'publicado' and x['empresa'] in G9]
-    p(f"| {nome} | {len(sel)} | {len({x['empresa'] for x in sel})} | {len(v9)} ({sum(x['empresa'] in EUA for x in v9)} / {sum(x['empresa'] in CN for x in v9)}) | {len(v12)} | {len(ml)} | {sum(dec(x)['regra'] != 'C1' for x in ml)} |")
+    p(f"| {nome} | {len(sel)} | {len({x['empresa'] for x in sel})} | {len(v9)} ({sum(x['empresa'] in EUA for x in v9)} / {sum(x['empresa'] in CN for x in v9)}) | {len(v12)} | {len(ml)} |")
 p(); p('Por categoria:'); p()
 ANTIGA = {'modelo': 'linguagem', 'open-weight': 'linguagem', 'reasoning': 'linguagem', '': 'linguagem'}  # valores antigos (CRITERIO.md, "Tipo")
 cat = lambda x: ANTIGA.get(x.get('categoria') or '', x.get('categoria'))

@@ -62,6 +62,7 @@ de um modelo aberto e um fechado, ou de tipos diferentes (texto e imagem).
 
 ### Nível dos modelos de linguagem (regras N1 a N8)
 
+Não há exceções nominais: um caso que as regras resolvem mal muda a regra, para os dois anos.
 Valem para os modelos de linguagem de qualquer empresa e foram aplicadas linha a linha aos
 12 laboratórios com trilha própria (OpenAI, Anthropic, Google, xAI, Meta, DeepSeek, Alibaba,
 Moonshot AI, Zhipu AI, MiniMax, ByteDance e Tencent) em 2025 e 2026. A decisão de cada linha,
@@ -81,7 +82,6 @@ A data de cada linha é a da abertura ao público, também para decidir as janel
 | **N6** | marco | A liberação **aberta** principal (o maior modelo com pesos para baixar) de cada versão nova, quando a versão não saiu aberta já pela N1. Tamanhos menores e liberações abertas menores da mesma família são secundários, mesmo que saiam antes (Muse Glimmer, 30B, antes do Muse Spark Open). |
 | **N7** | marco | Modelo que bate o recorde geral da nota ou o recorde dos modelos abertos, inclusive atualização ou prévia (DeepSeek-R1-0528, Qwen3-2507, DeepSeek-V4.1-Flash-1017). Modo de mais computação não entra por esta regra. |
 | **N8** | marco | Um "primeiro" claro: primeiro modelo de uma empresa, primeiro aberto de um laboratório de fronteira ou primeiro de um tipo no mercado (ver acima). É a regra de mais julgamento: a nota da decisão diz o primeiro de quê. |
-| **C1** | conforme a nota | Decisão nominal do curador, com data, motivo e fonte. As contagens são publicadas com e sem C1. Hoje só uma: GPT-5.2 Pro é marco (decisão de 04/12/2026: liderou a nota no lançamento, em 11/12/2025; os problemas de Erdős em aberto que ele resolveu vieram em janeiro de 2026 e reforçam a decisão, mas não a sustentam sozinhos). |
 
 Quando duas regras de marco se aplicam, a coluna `regra` registra a que define o `tipo` (N1 antes
 de N7: uma versão nova que também é recorde conta como versão). Quando uma regra de marco é
@@ -106,8 +106,8 @@ Lançamento real e confirmado, mas que não muda o panorama:
   Turbo de primeira ordem. Exemplos: Nano Banana 2 Lite, Hunyuan Hy4 Flash, GPT-6 Cyber
   e MAI Code 2 Flash.
 - **Snapshot ou atualização** de um modelo que já está na régua, quando não muda o topo
-  de nenhuma comparação. Exceção: o DeepSeek-V4.1-Flash-1017 é marco porque bateu o
-  recorde dos modelos abertos na Epoch AI.
+  de nenhuma comparação. Exceção: atualização que bate o recorde geral ou o dos abertos é marco (N7), como o
+  DeepSeek-V4.1-Flash-1017.
 - **Laboratório sem trilha própria, mas com sinal**: um modelo aberto relevante ou com
   repercussão no HN. Exemplos: Beam (Reflection AI), Bienenelfe (Aleph Alpha), Laguna
   S 2.1 (Poolside) e LFM3-1.7B (Liquid AI).

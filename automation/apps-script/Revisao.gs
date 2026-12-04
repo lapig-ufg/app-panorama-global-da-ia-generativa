@@ -457,6 +457,19 @@ var REVISAO_REGUA = {
     "status": "secundario"
    },
    "motivo": "Regra N6, liberação aberta (a principal de cada versão é marco): primeira liberação aberta da versão 3.6 (o Plus e o Max são fechados)."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-12-11",
+   "empresa": "OpenAI",
+   "modelo": "GPT-5.2 Pro",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N5, modo de mais computação do GPT-5.2. Sem exceções nominais (decisão do Victor, 04/12/2026); a exceção anterior deixa de valer."
   }
  ],
  "pendentes": [
