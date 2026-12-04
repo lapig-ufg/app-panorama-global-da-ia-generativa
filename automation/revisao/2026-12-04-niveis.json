@@ -1,0 +1,361 @@
+{
+ "titulo": "Revisão da régua de 04/12/2026 (3): nível dos modelos de linguagem por regra escrita",
+ "criterio": "automation/radar/CRITERIO.md, regras de nível N1 a N8 (seção \"Nível dos modelos de linguagem\"); decisões linha a linha em automation/revisao/2026-12-04-niveis-decisoes.tsv",
+ "mudancas": [
+  {
+   "grupo": "D",
+   "data": "2025-09-24",
+   "empresa": "Alibaba",
+   "modelo": "Qwen3-Max",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N2, nível acima que superou o melhor do próprio laboratório na ECI por 1 ponto ou mais: nível superior que chegou depois, mas não superou o melhor da Alibaba no ECI (142,5 contra 143,3 do Qwen3-235B-Thinking-2507)."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-06-01",
+   "empresa": "Alibaba",
+   "modelo": "Qwen3.7-Plus",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 3.7, chegou depois."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-08-14",
+   "empresa": "Alibaba",
+   "modelo": "Qwen3.8-27B",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N6, geração aberta (só a primeira liberação aberta da geração é marco): tamanho menor da mesma geração aberta 3.8."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-08-26",
+   "empresa": "Alibaba",
+   "modelo": "Qwen3.8-Flash-Next",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 3.8."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-11-11",
+   "empresa": "Alibaba",
+   "modelo": "Qwen4-Max (Preview)",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N4, atualização, snapshot ou prévia: prévia do Qwen4-Max, que abriu 5 dias depois."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-10-15",
+   "empresa": "Anthropic",
+   "modelo": "Claude Haiku 4.5",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 4.5."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-02-17",
+   "empresa": "Anthropic",
+   "modelo": "Claude Sonnet 4.6",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 4.6."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-06-30",
+   "empresa": "Anthropic",
+   "modelo": "Claude Sonnet 5",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 5."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-09-28",
+   "empresa": "Anthropic",
+   "modelo": "Claude Sonnet 5.5",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 5.5."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-10-07",
+   "empresa": "Anthropic",
+   "modelo": "Claude Haiku 5.5",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 5.5."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-08-20",
+   "empresa": "ByteDance",
+   "modelo": "Seed-OSS-36B",
+   "set": {
+    "status": "publicado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra N6, geração aberta (só a primeira liberação aberta da geração é marco): primeiro modelo de linguagem aberto da ByteDance Seed."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-07-31",
+   "empresa": "DeepSeek",
+   "modelo": "DeepSeek-V4-Flash-0731",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N4, atualização, snapshot ou prévia: atualização datada."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-08-13",
+   "empresa": "DeepSeek",
+   "modelo": "DeepSeek-V4-Pro-0813",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N4, atualização, snapshot ou prévia: atualização datada."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-12-17",
+   "empresa": "Google",
+   "modelo": "Gemini 3 Flash",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 3 (152,3 contra 153,0 do 3 Pro)."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-11-12",
+   "empresa": "Google",
+   "modelo": "Gemini 4 Hydrogen",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível da versão 4 sem ganho sobre o melhor do Google (166,3)."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-10-12",
+   "empresa": "Meta",
+   "modelo": "Muse Wonder Full",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N5, variante especializada ou modo de mais computação: variante de maior esforço do mesmo anúncio, só para assinantes do Muse Code; sem medição própria."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-10-12",
+   "empresa": "Meta",
+   "modelo": "Muse Wonder",
+   "set": {
+    "status": "publicado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra N2, nível acima que superou o melhor do próprio laboratório na ECI por 1 ponto ou mais: nível acima do Spark, acesso por API; superou o melhor da Meta por 3,6 pontos (161,7 contra 158,1)."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-10-15",
+   "empresa": "Meta",
+   "modelo": "Muse Spark Open",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N6, geração aberta (só a primeira liberação aberta da geração é marco): segunda liberação aberta da família Muse (o Glimmer abriu antes)."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-11-09",
+   "empresa": "Meta",
+   "modelo": "Muse Ember",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: sem ganho sobre o melhor da Meta (158,1 contra 161,7)."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-09-15",
+   "empresa": "OpenAI",
+   "modelo": "GPT-5-Codex",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N5, variante especializada ou modo de mais computação: variante de código."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-11-13",
+   "empresa": "OpenAI",
+   "modelo": "GPT-5.1-Codex",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N5, variante especializada ou modo de mais computação: variante de código."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-11-19",
+   "empresa": "OpenAI",
+   "modelo": "GPT-5.1-Codex-Max",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N5, variante especializada ou modo de mais computação: variante de código."
+  },
+  {
+   "grupo": "D",
+   "data": "2025-12-18",
+   "empresa": "OpenAI",
+   "modelo": "GPT-5.2-Codex",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N5, variante especializada ou modo de mais computação: variante de código."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-09-22",
+   "empresa": "OpenAI",
+   "modelo": "GPT-6 Sol",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 6 (163,5 contra 168,9 do Astra)."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-10-26",
+   "empresa": "OpenAI",
+   "modelo": "GPT-6.1 Terra",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível da versão 6.1 sem ganho sobre o 6.1 Sol (167,1 contra 168,3)."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-07-06",
+   "empresa": "Tencent",
+   "modelo": "Hunyuan Hy3",
+   "set": {
+    "status": "publicado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra N1, primeira liberação de uma versão nova da linha principal: versão Hy3."
+  },
+  {
+   "grupo": "D",
+   "data": "2026-08-26",
+   "empresa": "Zhipu AI",
+   "modelo": "GLM-5.3-Flash",
+   "set": {
+    "status": "secundario"
+   },
+   "de": {
+    "status": "publicado"
+   },
+   "motivo": "Regra N3, nível menor ou irmão menor da mesma versão: nível menor da versão 5.3."
+  }
+ ],
+ "pendentes": [],
+ "propostas": [],
+ "decididas": [],
+ "direto": true
+}

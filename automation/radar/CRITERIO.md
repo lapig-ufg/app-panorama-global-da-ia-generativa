@@ -5,7 +5,9 @@ escrito em dezembro de 2026, quando a fila de 75 pendentes foi revisada, e segue
 padrão do que já estava publicado. O radar sugere um nível; quem decide é o curador,
 na PWA (`admin/`). Em 04/12/2026 entraram três regras: o que conta como acesso
 público, como tratar irmãos do mesmo anúncio e quais ferramentas aparecem na régua
-padrão.
+padrão. No mesmo dia entraram a regra de granularidade e as regras de nível dos modelos
+de linguagem (N1 a N8, abaixo), aplicadas a 2025 e 2026 inteiros. O método da revisão
+e como refazê-la estão em [`../revisao/METODO.md`](../revisao/METODO.md).
 
 ## O que conta como lançamento
 
@@ -28,7 +30,8 @@ público, entra com a **data da abertura**, e a data do anúncio fica no impacto
 Lançamento que muda o panorama. Na prática, um destes casos:
 
 - **Modelo principal de um laboratório acompanhado**, seja uma geração nova ou uma versão
-  principal nova. Exemplos: Gemini 4 Argon, GPT-6.1 Terra, Claude Fable 5.1, Grok 4.7.
+  principal nova. Exemplos: Gemini 4 Argon, GPT-6.1 Sol, Claude Fable 5.1, Grok 4.7. Para
+  os modelos de linguagem, o que é "principal" está nas regras N1 a N8.
 - **Continuidade de uma série que já é marco.** Se a versão anterior é marco, a nova
   também é. Exemplos: Muse Spark 1.2 (o 1.3 é marco) e MAI Code 2 (o MAI-Code-1 é marco).
 - **Um "primeiro" claro**: primeiro modelo de uma empresa ou primeiro de um tipo.
@@ -55,6 +58,38 @@ Claude Fable 5.2 (marco) e Mythos 5.2.
 Exceção: irmãos que contam **histórias diferentes** são julgados cada um pelo próprio
 critério. São os casos de um modelo e uma ferramenta (Claude 3.7 Sonnet e Claude Code),
 de um modelo aberto e um fechado, ou de tipos diferentes (texto e imagem).
+
+### Nível dos modelos de linguagem (regras N1 a N8)
+
+Valem para os modelos de linguagem de qualquer empresa e foram aplicadas linha a linha aos
+12 laboratórios com trilha própria (OpenAI, Anthropic, Google, xAI, Meta, DeepSeek, Alibaba,
+Moonshot AI, Zhipu AI, MiniMax, ByteDance e Tencent) em 2025 e 2026. A decisão de cada linha,
+com a regra usada, está em [`../revisao/2026-12-04-niveis-decisoes.tsv`](../revisao/2026-12-04-niveis-decisoes.tsv).
+"Nota" é o Epoch Capabilities Index (ECI) da Epoch AI.
+
+| Regra | Nível | Quando |
+|---|---|---|
+| **N1** | marco | Primeira liberação de uma **versão nova da linha principal** (o número muda: 5 → 5.1, 3.7 → 3.8; ou uma linha nova, como Muse). Se a versão abre com um nível menor ou uma prévia e o nível de cima chega até 30 dias depois, o marco é o de cima. Irmãos do mesmo dia contam como um lançamento. |
+| **N2** | marco | Nível **de cima** da mesma versão que chega depois e supera o melhor modelo anterior do próprio laboratório por **1 ponto ou mais** na nota. Exemplos: Gemini 4 Carbon e Gemini 4 Neon. |
+| **N3** | secundário | Nível menor (Flash, Mini, Lite, Sonnet, Haiku, Sol abaixo do Astra) ou irmão menor da mesma versão. Uma versão que **só** saiu como Flash é N1 (Gemini 3.5 a 3.8 Flash). |
+| **N4** | secundário | Atualização, snapshot datado (-0731) ou prévia de um modelo que já está na régua. |
+| **N5** | secundário | Variante especializada (Codex, Coder, VL, Omni, busca, deep research, Computer Use, variante de arquitetura) e modo de mais computação (Pro, Heavy, Deep Think, "Full" para assinantes). Exceção: a variante que **abre** uma versão é N1 (GPT-5.3-Codex). |
+| **N6** | marco | Primeira liberação **aberta** de uma geração nova (pesos para baixar). Tamanhos menores da mesma geração e a segunda liberação aberta da família são secundários. |
+| **N7** | marco | Modelo que bate o recorde geral da nota ou o recorde dos modelos abertos. Modo de mais computação não entra por esta regra. |
+| **N8** | marco | Um "primeiro" claro (ver acima). |
+| **C1** | conforme a nota | Decisão nominal do curador, com motivo escrito. Hoje só uma: GPT-5.2 Pro é marco (liderou a ECI e resolveu problemas de Erdős em aberto; decisão de 04/12/2026). |
+
+Quando duas regras se aplicam, vale a de marco. A regra N2 usa a nota só para decidir entre
+níveis da mesma versão; ela não reabre versões novas (N1 independe da nota).
+
+### Granularidade
+
+- Tamanhos e variantes técnicas do **mesmo lançamento** ficam numa linha só (Qwen3.8 com
+  vários tamanhos no mesmo dia = uma linha; as diferenças vão no impacto).
+- Irmãos do mesmo dia que só diferem por sufixo de tamanho ou velocidade contam uma vez.
+- Cada série do Qwen-Audio é uma linha.
+- Modelos com nome próprio no mesmo anúncio (GPT-6.2 Astra e GPT-6.2 Sol) seguem com uma
+  linha cada, como em "Irmãos do mesmo anúncio".
 
 ### Secundário
 
