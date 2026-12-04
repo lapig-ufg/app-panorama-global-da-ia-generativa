@@ -30,7 +30,7 @@ público, entra com a **data da abertura**, e a data do anúncio fica no impacto
 Lançamento que muda o panorama. Na prática, um destes casos:
 
 - **Modelo principal de um laboratório acompanhado**, seja uma geração nova ou uma versão
-  principal nova. Exemplos: Gemini 4 Argon, GPT-6.1 Sol, Claude Fable 5.1, Grok 4.7. Para
+  principal nova. Exemplos: Gemini 4 Carbon, GPT-6.1 Sol, Claude Fable 5.1, Grok 4.7. Para
   os modelos de linguagem, o que é "principal" está nas regras N1 a N8.
 - **Continuidade de uma série que já é marco.** Se a versão anterior é marco, a nova
   também é. Exemplos: Muse Spark 1.2 (o 1.3 é marco) e MAI Code 2 (o MAI-Code-1 é marco).
@@ -53,7 +53,8 @@ perto da fronteira na Artificial Analysis; modelo aberto grande de laboratório 
 
 Anúncio com vários modelos continua com **uma linha por modelo**, mas só o **mais capaz**
 é marco; os outros são secundários. Exemplos: GPT-6.2 Astra (marco) e GPT-6.2 Sol;
-Claude Fable 5.2 (marco) e Mythos 5.2.
+GPT-6 Astra (marco) e GPT-6 Luna. Modelos de **versões diferentes** no mesmo anúncio são
+julgados cada um pela regra N1 (o3 e o4-mini, abaixo).
 
 Exceção: irmãos que contam **histórias diferentes** são julgados cada um pelo próprio
 critério. São os casos de um modelo e uma ferramenta (Claude 3.7 Sonnet e Claude Code),
@@ -67,20 +68,26 @@ Moonshot AI, Zhipu AI, MiniMax, ByteDance e Tencent) em 2025 e 2026. A decisão 
 com a regra usada, está em [`../revisao/2026-12-04-niveis-decisoes.tsv`](../revisao/2026-12-04-niveis-decisoes.tsv).
 "Nota" é o Epoch Capabilities Index (ECI) da Epoch AI.
 
+Antes do nível vem o acesso: linha `restrito` não recebe nível (ver "O que conta como lançamento").
+A data de cada linha é a da abertura ao público, também para decidir as janelas abaixo.
+
 | Regra | Nível | Quando |
 |---|---|---|
-| **N1** | marco | Primeira liberação de uma **versão nova da linha principal** (o número muda: 5 → 5.1, 3.7 → 3.8; ou uma linha nova, como Muse). Se a versão abre com um nível menor ou uma prévia e o nível de cima chega até 30 dias depois, o marco é o de cima. Irmãos do mesmo dia contam como um lançamento. |
-| **N2** | marco | Nível **de cima** da mesma versão que chega depois e supera o melhor modelo anterior do próprio laboratório por **1 ponto ou mais** na nota. Exemplos: Gemini 4 Carbon e Gemini 4 Neon. |
-| **N3** | secundário | Nível menor (Flash, Mini, Lite, Sonnet, Haiku, Sol abaixo do Astra) ou irmão menor da mesma versão. Uma versão que **só** saiu como Flash é N1 (Gemini 3.5 a 3.8 Flash). |
+| **N1** | marco | Primeira liberação de uma **versão nova da linha principal** (o número muda: 5 → 5.1, o3 → o4; ou uma linha nova, como Muse). A versão é o número, não o anúncio: o o4-mini é N1 mesmo tendo saído no dia do o3. Se a versão abre com um nível menor ou uma prévia e o nível de cima chega até **30 dias** depois, o marco é o de cima (Qwen 3.6: Plus em 31/03, Max 19 dias depois; Gemini 4: Argon em 13/10, Carbon 28 dias depois). Prévia que já é pública por chat, API ou pesos abre a versão (DeepSeek-V3.2-Exp). Irmãos do mesmo dia contam como um lançamento. Uma N1 cuja janela de 30 dias ainda está aberta no corte da contagem é provisória. |
+| **N2** | marco | **Modelo posterior da mesma versão**, de qualquer nível ou nome, que supera o melhor modelo anterior do próprio laboratório por **1 ponto ou mais** na nota (diferença calculada antes de arredondar). Exemplos: o3 (depois do o3-mini), Gemini 4 Neon. |
+| **N3** | secundário | Nível menor (Flash, Mini, Lite, Sonnet, Haiku, Sol abaixo do Astra) ou irmão menor da mesma versão; e modelo posterior da mesma versão que não atende N2 (Qwen3-Max, GPT-6.1 Terra). Uma versão que **só** saiu como Flash ou mini é N1 (Gemini 3.5 a 3.8 Flash, o4-mini). |
 | **N4** | secundário | Atualização, snapshot datado (-0731) ou prévia de um modelo que já está na régua. |
-| **N5** | secundário | Variante especializada (Codex, Coder, VL, Omni, busca, deep research, Computer Use, variante de arquitetura) e modo de mais computação (Pro, Heavy, Deep Think, "Full" para assinantes). Exceção: a variante que **abre** uma versão é N1 (GPT-5.3-Codex). |
-| **N6** | marco | Primeira liberação **aberta** de uma geração nova (pesos para baixar). Tamanhos menores da mesma geração e a segunda liberação aberta da família são secundários. |
-| **N7** | marco | Modelo que bate o recorde geral da nota ou o recorde dos modelos abertos. Modo de mais computação não entra por esta regra. |
-| **N8** | marco | Um "primeiro" claro (ver acima). |
-| **C1** | conforme a nota | Decisão nominal do curador, com motivo escrito. Hoje só uma: GPT-5.2 Pro é marco (liderou a ECI e resolveu problemas de Erdős em aberto; decisão de 04/12/2026). |
+| **N5** | secundário | Variante especializada (Codex, Coder, VL, Omni, busca, deep research, Computer Use, variante de arquitetura) e modo de mais computação ou de raciocínio (Pro, Heavy, Deep Think, Thinking, "Full" para assinantes). Exceção: a variante que **abre** uma versão é N1 (GPT-5.3-Codex). |
+| **N6** | marco | A liberação **aberta** principal (o maior modelo com pesos para baixar) de cada versão nova, quando a versão não saiu aberta já pela N1. Tamanhos menores e liberações abertas menores da mesma família são secundários, mesmo que saiam antes (Muse Glimmer, 30B, antes do Muse Spark Open). |
+| **N7** | marco | Modelo que bate o recorde geral da nota ou o recorde dos modelos abertos, inclusive atualização ou prévia (DeepSeek-R1-0528, Qwen3-2507, DeepSeek-V4.1-Flash-1017). Modo de mais computação não entra por esta regra. |
+| **N8** | marco | Um "primeiro" claro: primeiro modelo de uma empresa, primeiro aberto de um laboratório de fronteira ou primeiro de um tipo no mercado (ver acima). É a regra de mais julgamento: a nota da decisão diz o primeiro de quê. |
+| **C1** | conforme a nota | Decisão nominal do curador, com data, motivo e fonte. As contagens são publicadas com e sem C1. Hoje só uma: GPT-5.2 Pro é marco (decisão de 04/12/2026: liderou a nota no lançamento, em 11/12/2025; os problemas de Erdős em aberto que ele resolveu vieram em janeiro de 2026 e reforçam a decisão, mas não a sustentam sozinhos). |
 
-Quando duas regras se aplicam, vale a de marco. A regra N2 usa a nota só para decidir entre
-níveis da mesma versão; ela não reabre versões novas (N1 independe da nota).
+Quando duas regras de marco se aplicam, a coluna `regra` registra a que define o `tipo` (N1 antes
+de N7: uma versão nova que também é recorde conta como versão). Quando uma regra de marco é
+examinada e não atendida, a nota começa com "(N1/N2 examinadas)" e a regra registrada é a que
+decidiu (N3). A regra N2 usa a nota só para decidir entre modelos da mesma versão; ela não reabre
+versões novas (N1 independe da nota).
 
 ### Granularidade
 

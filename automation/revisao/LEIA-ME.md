@@ -78,3 +78,11 @@ independente do GPT-6.2 Astra). Decisões do Victor no mesmo dia:
 Resultado: 33 mudanças e 27 lançamentos novos, aplicados direto em `Lancamentos`. Na simulação
 com os dados do dia, 2026 passou de 111 marcos para 98, com 58 secundários e 5 restritos, sem
 nenhuma mudança pulada. Lista completa em [`2026-12-04.md`](2026-12-04.md).
+
+### 2026-12-04 (2 a 4)
+
+- `2026-12-04-contagem`: curadoria simétrica de 2025 e 2026 (832 lançamentos novos), aplicada.
+- `2026-12-04-niveis`: nível dos modelos de linguagem por regra (N1 a N8). Substituída antes de
+  ser aplicada por `2026-12-04-niveis-2`, que incorpora as revisões do GPT-6.2 Astra e do
+  Gemini 4 Neon (34 mudanças e 2 lançamentos novos).
+- Método, métricas e limites da comparação 2025 × 2026: [`METODO.md`](METODO.md).

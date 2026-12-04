@@ -3,142 +3,218 @@
 Revisão feita em 04/12/2026 para a Retrospectiva 2026 do Observatório. Ela responde a duas
 perguntas: **2026 teve mais lançamentos de IA que 2025?** e **os grandes laboratórios
 aceleraram?** Este arquivo diz o que foi feito, com quais dados, o que se pode afirmar, o que
-não se pode e como refazer a conta mais tarde.
+não se pode e como refazer a conta mais tarde. Ele foi revisado pelo GPT-6.2 Astra e pelo
+Gemini 4 Neon (seção 9).
 
 ## 1. Por que foi preciso revisar
 
 A régua foi montada de jeitos diferentes em cada ano. 2025 veio de uma curadoria exaustiva
 feita de uma vez; 2026 veio do radar, lançamento a lançamento, com outro olhar sobre o que é
 marco. Comparar os dois anos assim media a diferença de régua, não a diferença de ritmo. Dois
-exemplos que apareceram na primeira conta: o Gemini 2.5 Flash era secundário em 2025, e o
-radar marcou como marco os Gemini 3.5 a 3.8 Flash em 2026 (que, conferido, estavam certos: essas
-versões só saíram como Flash).
+exemplos da primeira conta: o Gemini 2.5 Flash era secundário em 2025, e o radar marcou como
+marco os Gemini 3.5 a 3.8 Flash em 2026 (que, conferido, estavam certos: essas versões só
+saíram como Flash).
 
 ## 2. O que foi feito
 
 1. **Curadoria simétrica** (revisão `2026-12-04-contagem`). 2025 e 2026 foram levantados com o
    mesmo pedido e as mesmas fontes, em duas rodadas: **direta** (a IA curadora lista o que saiu
-   em cada mês) e **inversa** (parte de catálogos externos, como Artificial Analysis, Epoch AI,
-   Hugging Face e blogs dos laboratórios, e procura o que faltou na régua). Entraram 832 linhas;
-   6 linhas existentes mudaram de data ou nome. Curadores: GPT-6.2 Astra e Sol (Codex) e
-   DeepSeek V4.1 Flash (opencode); conferência por amostragem do Claude.
+   em cada mês, por lote de empresas) e **inversa** (parte de catálogos externos, como Artificial
+   Analysis, Epoch AI, Hugging Face e blogs dos laboratórios, e procura o que faltou na régua).
+   Entraram 832 linhas; 6 linhas existentes mudaram de data ou nome. Curadores: GPT-6.2 Astra e
+   Sol (Codex) e DeepSeek V4.1 Flash (opencode); conferência por amostragem do Claude. Os pedidos
+   e as listas intermediárias ficaram na pasta de trabalho da sessão e **não foram arquivados**
+   (ver seção 7).
 2. **Granularidade única** (`../radar/CRITERIO.md`, "Granularidade"): tamanhos e variantes
    técnicas do mesmo lançamento numa linha; irmãos do mesmo dia que só diferem por sufixo de
    tamanho ou velocidade contam uma vez.
-3. **Nível por regra escrita** (revisão `2026-12-04-niveis`). Cada linha de modelo de linguagem
-   dos 12 laboratórios com trilha própria, de dez. 2024 a dez. 2026, recebeu uma regra (N1 a N8
-   ou C1, em `../radar/CRITERIO.md`). A tabela linha a linha está em
-   [`2026-12-04-niveis-decisoes.tsv`](2026-12-04-niveis-decisoes.tsv) (colunas `empresa`,
-   `modelo`, `tipo`, `nivel`, `regra`, `nota`). A coluna `tipo` diz o papel da linha:
-   `versao` (versão nova da linha principal, N1), `superior`, `nivel`, `atualizacao`,
-   `especializada`, `modo`, `aberto`, `recorde`. 27 linhas mudaram de nível; a lista com o
-   motivo de cada uma está em [`2026-12-04-niveis.md`](2026-12-04-niveis.md).
-4. **Conferência independente da régua**: o catálogo da Artificial Analysis, que ninguém da
-   revisão curou, também cresceu de um ano para o outro (192 → 227 modelos; 34 → 47 empresas,
-   1º jan. a 4 dez.). Ele serve só como sinal de direção: o índice da AA mudou de versão no
-   meio do período, então as notas dele não foram usadas.
+3. **Nível por regra escrita** (revisões `2026-12-04-niveis` e `2026-12-04-niveis-2`). Cada linha
+   pública de modelo de linguagem dos 12 laboratórios com trilha própria, de dez. 2024 a dez.
+   2026, recebeu uma regra (N1 a N8 ou C1, em `../radar/CRITERIO.md`). A tabela linha a linha
+   está em [`2026-12-04-niveis-decisoes.tsv`](2026-12-04-niveis-decisoes.tsv), colunas:
+   - `empresa`, `modelo`: a chave da linha na aba `Lancamentos` (com a data);
+   - `tipo`: o papel da linha — `versao` (versão nova da linha principal, N1; é o que se conta
+     como "versão nova"), `superior` (N2), `nivel` (N3), `atualizacao` (N4), `especializada` e
+     `modo` (N5), `aberto` (N6), `recorde` (N7), `primeiro` (N8);
+   - `nivel`: `publicado` (marco) ou `secundario`;
+   - `regra` e `nota`: a regra que decidiu e o porquê, com as notas da ECI quando usadas.
+   A primeira revisão (27 mudanças) foi substituída antes de ser aplicada pela segunda, que
+   incorpora as correções das revisões externas: 34 mudanças de nível ou data e 2 lançamentos
+   que faltavam (QwQ-32B e GPT-5 Pro, achados ao cruzar com a ECI). Lista com o motivo de cada
+   uma em [`2026-12-04-niveis-2.md`](2026-12-04-niveis-2.md).
+4. **Conferência independente da direção**: o catálogo de modelos da Artificial Analysis também
+   cresceu de um ano para o outro (192 → 227 modelos; 34 → 47 empresas, 1º jan. a 4 dez.). Ele
+   não é independente da régua (serviu de fonte na rodada inversa) e cobre só modelos, não
+   ferramentas nem mídia; as notas dele não foram usadas porque o índice mudou de versão no
+   meio do período.
 
 ## 3. Grupos e janelas
 
-- **9 laboratórios de fronteira**: os que tiveram, em algum momento de 2025 ou 2026, um modelo
-  a até 10 pontos do melhor modelo do mundo na ECI naquela data. EUA: OpenAI, Anthropic, Google,
-  xAI, Meta. China: DeepSeek, Alibaba, Moonshot AI, Zhipu AI.
+- **9 laboratórios de fronteira**: os que tiveram, em 2025 ou 2026, um modelo a até 10 pontos
+  do melhor modelo do mundo na ECI no dia do lançamento. EUA: OpenAI, Anthropic, Google, xAI,
+  Meta. China: DeepSeek, Alibaba, Moonshot AI, Zhipu AI. O script confere o corte: os 9 ficam
+  entre 0 e 7,5 pontos; o 10º (ByteDance) fica a 11,8. A escolha olha os dois anos de uma vez, e
+  Meta, Moonshot e Zhipu se aproximaram ou passaram a ser medidas só no fim de 2025 ou em 2026;
+  por isso a seção 4 mostra também o recorte dos laboratórios já medidos antes de 2025.
 - **12 laboratórios**: os 9 mais MiniMax, ByteDance e Tencent (trilha própria na régua, mas
-  sem chegar a 10 pontos da fronteira).
-- **Janelas**: 1º de janeiro a 4 de dezembro de cada ano (a revisão foi feita em 4/12/2026) e,
-  para conferir que o corte não distorce, os 12 meses até 4 de dezembro.
+  longe da fronteira).
+- **Janelas**: 1º de janeiro a 4 de dezembro de cada ano (a revisão foi feita em 4/12/2026).
+  A janela de 12 meses até 4 de dezembro só serve para a ECI: dezembro de 2024 não passou pela
+  curadoria simétrica (4 linhas na régua, contra 47 em dezembro de 2025).
 
 ## 4. Métricas
 
-Geradas por [`analise/metricas.py`](analise/metricas.py) a partir da planilha (aba
-`Lancamentos`, pelo gviz), da tabela de decisões e do `eci_scores.csv` da Epoch AI baixado em
-04/12/2026. Resultado de 04/12/2026, já com o renivelamento:
+Geradas por [`analise/metricas.py`](analise/metricas.py) a partir da aba `Lancamentos` (gviz),
+da tabela de decisões e do `eci_scores.csv` da Epoch AI, ambos de 04/12/2026, com a revisão
+`2026-12-04-niveis-2` aplicada em ensaio (`--ensaio`). Saída completa, com as tabelas por
+laboratório e por categoria, em [`analise/metricas-2026-12-04.md`](analise/metricas-2026-12-04.md).
+
+**Régua (1º jan. a 4 dez.)**
+
+| Medida | 2025 | 2026 |
+|---|---|---|
+| Lançamentos na régua (marcos + secundários, acesso público) | 505 | 509 |
+| Empresas com lançamento | 91 | 90 |
+| Lançamentos de modelos de linguagem / ferramentas | 198 / 130 | 218 / 110 |
+| Versões novas da linha principal, 9 labs (EUA / China) | 24 (16 / 8) | 46 (29 / 17) |
+| Versões novas da linha principal, 12 labs | 30 | 55 |
+| Marcos de modelos de linguagem, 9 labs (com e sem C1: igual nesta janela) | 35 | 56 |
+
+Versões novas por laboratório, 2025 → 2026: OpenAI 6 → 7, Anthropic 4 → 7, Google 2 → 6,
+xAI 3 → 5, Meta 1 → 4, DeepSeek 3 → 2, Alibaba 1 → 5, Moonshot 2 → 5, Zhipu 2 → 5. Subiu em
+8 dos 9; só a DeepSeek caiu.
+
+**ECI (Epoch AI)**
 
 | Medida | 2025 (1º jan.–4 dez.) | 2026 (1º jan.–4 dez.) | 12 meses até dez. 2025 | 12 meses até dez. 2026 |
 |---|---|---|---|---|
-| Lançamentos na régua (marcos + secundários, acesso público) | 503 | 509 | 507 | 556 |
-| Empresas com lançamento | 91 | 90 | 91 | 91 |
-| Versões novas da linha principal, 9 labs (EUA / China) | 23 (15 / 8) | 46 (29 / 17) | 25 (16 / 9) | 48 (30 / 18) |
-| Versões novas da linha principal, 12 labs | 29 | 55 | 31 | 59 |
-| Marcos de modelos de linguagem, 9 labs | 31 | 56 | 33 | 58 |
-| Recordes próprios na ECI, 9 labs (+1 ponto) | 26 | 41 | 29 | 43 |
-| Recordes próprios na ECI, 9 labs (+2 pontos) | 20 | 35 | 23 | 37 |
-| Modelos dos 9 labs medidos pela ECI | 61 | 85 | 65 | 89 |
-| Melhor nota da ECI, início → fim | 141,2 → 153,0 | 157,3 → 172,9 | 135,3 → 153,0 | 153,0 → 172,9 |
+| Melhor nota, início → fim | 141,2 → 153,0 | 157,3 → 172,9 | 135,3 → 153,0 | 153,0 → 172,9 |
 | Avanço da fronteira (pontos) | +11,8 | +15,5 | +17,7 | +19,9 |
-| Recordes gerais da ECI | 6 | 7 | 7 | 8 |
-| Distância melhor fechado – melhor aberto, início → fim | 9,5 → 6,8 | 11,1 → 12,0 | 7,4 → 6,8 | 6,8 → 12,0 |
+| Avanço sem modos de mais computação (Pro, Heavy) | +11,8 | +18,4 | +17,7 | +19,9 |
+| Recordes gerais | 6 | 7 | 7 | 8 |
+| Recordes próprios, 9 labs, ganho > 1 ponto | 25 | 41 | 27 | 42 |
+| Idem, ganho > 2 / > 3 / > 4 / > 5 pontos | 19 / 15 / 12 / 8 | 35 / 20 / 12 / 5 | 21 / 17 / 14 / 10 | 36 / 21 / 13 / 6 |
+| Laboratório-dias com modelo medido, 9 labs | 48 | 74 | 52 | 77 |
+| Recordes próprios (> 1 ponto) dos 7 labs medidos antes de 2025 | 24 | 33 | — | — |
 
-**Recorde próprio** é um modelo que supera o melhor modelo anterior do próprio laboratório na
-ECI. Ele não depende de nome nem do nível na régua, por isso é a medida mais robusta de
-"lançamento que importa".
+**Recorde próprio**: dia em que o melhor modelo medido de um laboratório supera o melhor
+anterior do próprio laboratório por mais que o limiar. A estreia de um laboratório na ECI não
+conta. Não depende de nome nem do nível na régua.
+
+Distância entre o melhor fechado e o melhor aberto: 9,5 pontos em 31/12/2024; 6,8 em 4/12/2025;
+11,1 em 31/12/2025 (o GPT-5.2 Pro, de 11/12, abriu a distância); 12,0 em 4/12/2026.
 
 ## 5. O que se pode afirmar
 
-1. **O total de lançamentos ficou estável.** 503 em 2025 e 509 em 2026, de 1º de janeiro a
-   4 de dezembro (+1%), com o mesmo número de empresas. Nos 12 meses até dezembro, +10%, porque
-   dezembro de 2025 foi movimentado. Dá para dizer "mais de um lançamento por dia nos dois anos".
-2. **Os grandes laboratórios aceleraram.** As versões novas da linha principal dobraram
-   (23 → 46 nos 9 laboratórios; 29 → 55 nos 12), nos EUA (15 → 29) e na China (8 → 17). A
-   medida que não depende de nome aponta na mesma direção: os recordes próprios na ECI subiram
-   de 26 para 41 (+58%), e de 20 para 35 com a exigência de 2 pontos.
-3. **A fronteira andou no mesmo ritmo ou pouco mais rápido.** +11,8 pontos em 2025 e +15,5 em
-   2026 até 4 de dezembro; nos 12 meses, +17,7 e +19,9. Não há salto de ritmo na nota do
-   melhor modelo; o que mudou foi a frequência com que cada laboratório lança.
-4. **Os modelos abertos subiram junto, mas a distância parou de cair.** Ela caiu de 9,5 para
-   6,8 pontos em 2025 e voltou a 12,0 em 2026.
+1. **O total de lançamentos ficou estável.** A régua registrou 505 lançamentos em 2025 e 509 em
+   2026, de 1º de janeiro a 4 de dezembro: mais de um por dia nos dois anos. A composição mudou:
+   mais modelos de linguagem (198 → 218) e menos ferramentas (130 → 110).
+2. **Os laboratórios acompanhados lançaram versões principais com mais frequência.** As versões
+   novas da linha principal quase dobraram (24 → 46 nos 9 de fronteira; 30 → 55 nos 12), nos EUA
+   (16 → 29) e na China (8 → 17), e subiram em 8 dos 9 laboratórios. A medida que não depende de
+   nome vai na mesma direção: os recordes próprios na ECI passaram de 25 para 41; nos 7
+   laboratórios já medidos antes de 2025, de 24 para 33 (+38%).
+3. **O que aumentou foi a cadência, não o tamanho dos saltos.** Os recordes próprios com ganho
+   de mais de 4 pontos ficaram iguais (12 e 12) e os de mais de 5 pontos caíram (8 → 5). Os
+   laboratórios passaram a lançar com mais frequência passos menores.
+4. **A fronteira avançou pelo menos no mesmo ritmo.** +11,8 pontos em 2025 e +15,5 em 2026 até
+   4 de dezembro (+18,4 sem contar modos de mais computação); +17,7 e +19,9 nos 12 meses. Nenhuma
+   medida indica desaceleração; a diferença entre os anos é menor que a incerteza de cada nota
+   da ECI (cerca de ±2 pontos), por isso não afirmamos aceleração da fronteira.
+5. **Os modelos abertos subiram junto, mas a distância parou de cair.** Ela caiu de 9,5 para
+   6,8 pontos ao longo de 2025, abriu para 11,1 em dezembro de 2025 e terminou 2026 em 12,0.
 
 ## 6. O que não se pode afirmar
 
-- **"As empresas reagiram umas às outras."** As datas não mostram isso além do acaso. Entre as
-  versões novas de 2026, OpenAI e Anthropic tiveram 4 pares a até 7 dias um do outro, contra
-  2,2 esperados se as datas fossem sorteadas (p ≈ 0,15, 5.000 sorteios); OpenAI × Google e
-  Anthropic × Google ficaram no esperado. Pode haver reação, mas estes dados não a provam.
-- **"Os americanos reagiram aos chineses."** Nenhum modelo chinês chegou a 3 pontos da
-  fronteira em 2026; não há lançamento chinês que tenha ameaçado o topo para provocar resposta.
-- **"2026 teve mais lançamentos de IA" (no total).** Só +1% na mesma janela.
+- **"As empresas reagiram umas às outras."** O teste exploratório foi inconclusivo. Entre as
+  versões novas de 2026, OpenAI e Anthropic tiveram 4 pares a até 7 dias um do outro, contra 2,2
+  esperados num sorteio das datas (p ≈ 0,14; com 8 dias, 5 contra 2,4, p ≈ 0,07). Os 4 pares têm
+  a OpenAI saindo de 0 a 7 dias depois da Anthropic (p ≈ 0,02 nesse recorte), mas essa direção
+  foi escolhida depois de ver os dados, a amostra é de 7 versões de cada lado e os dois
+  laboratórios lançaram todas as versões de 2026 às terças e quintas (uma segunda-feira). É um padrão a observar, não uma prova.
+  OpenAI × Google e Anthropic × Google ficaram no esperado. O teste não diz quem respondeu a
+  quem, nem cobre reação por preço ou por produto.
+- **"Os americanos reagiram aos chineses."** Os dados não testam isso. O modelo chinês mais
+  perto da fronteira em 2026 ficou a 5,6 pontos (Kimi K3, 16/07); pressão por preço ou por
+  pesos abertos não aparece na ECI.
+- **"2026 teve mais lançamentos de IA" (no total).** Foram 509 contra 505 na mesma janela.
+- **"Os saltos de capacidade ficaram maiores."** Os grandes saltos não aumentaram (item 3).
 
 ## 7. Limites
 
 - **Exaustividade da curadoria.** As rodadas direta e inversa reduzem, mas não zeram, o que
-  falta. Os dois anos tiveram o mesmo processo, então a falta deve ser parecida.
-- **A ECI mede mais modelos em 2026** (85 contra 61 dos 9 laboratórios). Parte do aumento de
-  recordes próprios pode vir disso; a proporção de recordes entre os medidos também subiu
-  (43% → 48%), o que sugere que o efeito não é só de medição.
-- **Cobertura da ECI sobre as versões novas.** Com o nome exato, 15 de 23 versões de 2025 e 40
-  de 46 de 2026 têm nota. Várias das que faltam estão na Epoch com tamanho ou data no nome
-  (Gemini 2.5 Pro (Mar 2025), Qwen3-235B-A22B, Kimi K2 (Jul 2025), Qwen3.5 397B-A17B, Qwen 3.8
-  Max, Grok 4.3 Beta); Grok-3, Grok 4.1, GLM-4.5, GLM-4.6, GLM-5.4 e GPT-5.3-Codex não têm nota.
-  A cobertura menor de 2025 pesa contra 2025 só nos recordes próprios, que contam apenas o que
-  a Epoch mediu.
-- **Datas.** A régua usa a data do lançamento público; a Epoch às vezes usa outra (Gemini 4
-  Argon: 30/09 na régua, 13/10 na Epoch). Para recordes, vale a data da Epoch.
-- **Nomes.** "Versão nova" depende de como cada empresa numera. Por isso as afirmações sobre
-  aceleração se apoiam também nos recordes próprios, que não dependem de nome.
+  falta, e não há como provar que a chance de achar um lançamento foi igual nos dois anos: em
+  2025, 464 das 505 linhas vieram da revisão; em 2026, 353 de 509 (o resto veio do radar). Os
+  curadores são IAs de 2026, que podem lembrar melhor de 2026. Uma diferença de poucas linhas
+  empata os totais.
+- **Regras com julgamento.** N1 a N8 reduzem, mas não eliminam, a escolha do curador: o que é
+  "nível de cima" (N1), o que é "família" (N6) e o que é "primeiro" (N8). As decisões
+  discutíveis estão anotadas no TSV. A regra C1 (GPT-5.2 Pro) não muda a janela 1º jan.–4 dez.
+- **Granularidade.** Ainda há anúncios em duas linhas (Jamba Large 1.6 e Jamba Mini 1.6) e em
+  uma (GPT-5.4 mini e nano). Contando uma vez por empresa e dia, o total vai de 423 para 443:
+  a direção não muda.
+- **Cobertura e incerteza da ECI.** A Epoch mediu mais modelos em 2026 (74 laboratório-dias
+  contra 48). A proporção de recordes entre os medidos ficou parecida (52% e 55%), então o
+  aumento de recordes acompanha o aumento de lançamentos medidos. Das versões novas, 20 de 24
+  (2025) e 44 de 46 (2026) têm nota, contando nomes equivalentes (Gemini 2.5 Pro (Mar 2025),
+  Grok 3, Kimi K2 (Jul 2025), Qwen3.5 397B-A17B...); sem nota: Kimi K1.5, GLM-4.5, GLM-4.6,
+  Grok 4.1, GPT-5.3-Codex e GLM-5.4. Cada nota tem intervalo de cerca de ±2 pontos; os limiares
+  de 1 e 2 pontos usam só a estimativa central.
+- **Seleção do grupo de fronteira** olhando os dois anos (seção 3).
+- **Datas.** A régua usa a data da abertura ao público; a Epoch às vezes usa outra. Os recordes
+  usam a data da Epoch; versões e marcos, a da régua.
+- **Nomes.** "Versão nova" depende de como cada empresa numera (a Meta passou de 1 para 4 versões e a
+  Alibaba de 1 para 5; a Anthropic manteve duas linhas em paralelo, Opus e Fable). Por isso a cadência
+  também é medida pelos recordes próprios, que não dependem de nome.
 - **Corte em 4 de dezembro.** Os números de 2026 vão mudar até 31/12; a comparação justa é com
-  a mesma janela de 2025.
+  a mesma janela de 2025. N1 aberta há menos de 30 dias no corte é provisória.
+- **Material da curadoria.** Os pedidos e as listas intermediárias das rodadas direta e inversa
+  não foram arquivados. A conta (seção 4) se refaz com os arquivos deste repositório; a busca de
+  lançamentos, não.
 
 ## 8. Como refazer
 
-1. Baixar a aba `Lancamentos` (gviz, ver `scripts/retro-lancamentos.mjs` do Observatório) e o
-   `https://epoch.ai/data/eci_scores.csv`.
-2. Para cada linha nova de modelo de linguagem dos 12 laboratórios, acrescentar uma linha em
-   `2026-12-04-niveis-decisoes.tsv` (ou num arquivo novo datado) com a regra N1 a N8.
-   Linha sem decisão não entra nas contagens de versão e de marco de linguagem.
-3. Rodar `python automation/revisao/analise/metricas.py <dump.js> <decisoes.tsv> <eci.csv>`.
+1. Baixar a aba `Lancamentos` (gviz: `https://docs.google.com/spreadsheets/d/<planilha>/gviz/tq?sheet=Lancamentos&tqx=responseHandler:cb`)
+   e o `https://epoch.ai/data/eci_scores.csv`, e guardar os dois com a data.
+2. Para cada linha pública nova de modelo de linguagem dos 12 laboratórios, acrescentar uma linha
+   na tabela de decisões com a regra (N1 a N8, ou C1 com data, motivo e fonte). Linha sem
+   decisão não entra nas contagens de versão e de marco de linguagem.
+3. Rodar `python automation/revisao/analise/metricas.py <dump.js> <decisoes.tsv> <eci.csv> [--corte MM-DD]`.
+   Para ver o efeito de uma revisão antes de aplicá-la, `--ensaio <revisao.json>`.
 4. Se algum nível da planilha divergir da tabela, criar uma revisão (`AAAA-MM-DD.json`) com
    `set: {status}`, `de: {status}` e a regra no motivo, e aplicar como diz o `LEIA-ME.md`.
 5. Ao mudar uma regra, mudar primeiro o `../radar/CRITERIO.md`, reaplicar a regra a todas as
    linhas dos dois anos e só então recalcular. Mudar regra só para um ano recria o problema
    da seção 1.
+6. Para comparar 12 meses, curar antes dezembro do ano anterior com o mesmo processo.
 
 ## 9. Revisões externas
 
-Depois de escrito, este método foi revisado pelo GPT-6.2 Astra (esforço alto) e pelo Gemini 4
-Neon (esforço médio), em pasta separada, sem acesso ao histórico da conversa. O que mudou por
-causa deles está em "Histórico", abaixo.
+O método, as regras, a tabela e o script foram revisados em 04/12/2026 pelo GPT-6.2 Astra
+(esforço alto) e pelo Gemini 4 Neon (esforço médio), em pasta separada, sem o histórico da
+conversa. Os dois reproduziram o script. O que mudou por causa deles:
+
+- **Níveis** (apontados pelos dois): DeepSeek-R1-0528, Qwen3-2507 e DeepSeek-V3.2-Exp bateram o
+  recorde dos abertos e viraram marco (N7, que agora diz valer para atualizações); o o4-mini
+  virou versão nova (N1 vale por versão, não por anúncio); o Gemini 4 Argon e o Carbon ganharam
+  a data da abertura ao público (13/10 e 10/11) e o marco da versão 4 passou
+  para o Carbon; N2 passou a valer para qualquer modelo posterior da mesma versão; N6 ganhou
+  definição (a liberação aberta principal de cada versão), o que fez do Qwen3.6 aberto e do Muse
+  Spark Open marcos e do Muse Glimmer secundário.
+- **Script**: estreia na ECI não conta como recorde próprio; unidade laboratório-dia; limiares
+  de 1 a 5 pontos; distância fechado–aberto calculada com o melhor fechado; sorteio sem
+  reposição em 338 dias (o anterior usava 337) e em dias úteis; janelas de 7 e 8 dias e
+  direcional; checagem do grupo de fronteira; nomes equivalentes na cobertura.
+- **Conclusões**: "os grandes laboratórios aceleraram" virou "lançaram versões com mais
+  frequência; os grandes saltos não aumentaram"; a reação entre empresas passou de "não se
+  sustenta" para "inconclusivo, com um padrão direcional a observar"; a janela de 12 meses saiu
+  da régua.
+- **Não acatado**: o Neon propôs atualizar o máximo do recorde próprio só quando o limiar é
+  superado. Mantivemos o máximo real (um modelo melhor é o novo melhor, mesmo por pouco), que é
+  o mais conservador; a decisão está escrita na seção 4.
 
 ## Histórico
 
-- **04/12/2026**: curadoria simétrica (`2026-12-04-contagem`), regras N1 a N8 e renivelamento
-  (`2026-12-04-niveis`).
+- **04/12/2026**: curadoria simétrica (`2026-12-04-contagem`); regras N1 a N8 e C1;
+  renivelamento (`2026-12-04-niveis`, substituída antes de aplicar por `2026-12-04-niveis-2`,
+  depois das revisões externas).
