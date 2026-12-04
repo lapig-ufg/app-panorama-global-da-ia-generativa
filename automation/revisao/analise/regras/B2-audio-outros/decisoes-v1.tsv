@@ -1,0 +1,208 @@
+chave	decisao	regra	tipo	nota
+2025-10-28|Adobe|Firefly Audio Model	publicado	M1	novo	Série nova de áudio do Firefly (modelo musical para trilhas); a Adobe soma 6 linhas de mídia na régua (trilha), então a primeira liberação da série é M1.
+2025-10-28|Adobe|Firefly Speech Model	publicado	M1	novo	Série nova de síntese de fala do Firefly; a Adobe tem 6 linhas de mídia (trilha), então a primeira liberação da série é M1.
+2026-08-20|Adobe|Firefly Music Model	publicado	M1	versao	Nova geração do modelo de música do Firefly, sucedendo o Firefly Audio Model de 2025; a Adobe tem 6 linhas de mídia (trilha), então a versão nova é M1.
+2025-09-08|Alibaba|Qwen3-ASR-Flash	publicado	M1	versao	Abre a série Qwen3-ASR na versão 3, só no nível Flash; a Alibaba tem 29 linhas de mídia (trilha), e a versão que só sai como Flash conta pela M1.
+2025-09-22|Alibaba|Qwen3-TTS-Flash	publicado	M1	versao	Abre a série Qwen3-TTS na versão 3, só no nível Flash; a Alibaba tem 29 linhas de mídia (trilha), e a versão que só sai como Flash conta pela M1.
+2025-09-23|Alibaba|Qwen3-LiveTranslate-Flash	publicado	M1	versao	Abre a série Qwen3-LiveTranslate na versão 3, só no nível Flash; a Alibaba tem 29 linhas de mídia (trilha), então a versão nova é M1.
+2026-01-22|Alibaba|Qwen3-TTS	secundario	M2	atualizacao	Liberação dos pesos da mesma versão 3 do Qwen3-TTS-Flash (set/2025), fora da janela de 30 dias; é atualização da versão já aberta, não versão nova.
+2026-01-29|Alibaba|Qwen3-ASR	secundario	M2	atualizacao	Liberação dos pesos da mesma versão 3 do Qwen3-ASR-Flash (set/2025), fora da janela de 30 dias; é atualização da versão já aberta, não versão nova.
+2026-05-06|Alibaba|Fun-Music v1	publicado	M1	novo	Série nova Fun-Music (v1) de geração de canções; a Alibaba tem 29 linhas de mídia (trilha), então série nova é M1.
+2026-05-19|Alibaba|Qwen3.5-LiveTranslate-Flash-Realtime	publicado	M1	versao	Versão 3.5 da série LiveTranslate (3.0 → 3.5), aberta no nível Flash/Realtime; a Alibaba tem 29 linhas de mídia (trilha), e a versão que só sai como Flash conta pela M1.
+2026-07-14|Alibaba|Qwen-Audio-3.0	publicado	M1	versao	Versão 3.0 da série Qwen-Audio, aberta nos níveis Flash e Plus no mesmo dia (Tongyi Lab); a linha é o Plus e a Alibaba tem 29 linhas de mídia (trilha), então a versão nova é M1.
+2026-09-20|Alibaba|Qwen-Audio-3.1	publicado	M1	versao	Versão 3.1 da série Qwen-Audio (3.0 → 3.1; decimal conta pela M1); a Alibaba tem 29 linhas de mídia (trilha).
+2026-09-17|Alibaba|HappyOyster 1.0	secundario	M2	sem-trilha	Primeira linha de world models da Alibaba, mas a empresa tem só 1 linha em outros (sem trilha); M2.
+2025-08-28|Allen AI|OLMoASR	secundario	M2	sem-trilha	Família aberta de ASR, mas a Allen AI tem só 1 linha em áudio (sem trilha); M2.
+2025-08-12|Allen AI|MolmoAct	publicado	M1	novo	Série nova MolmoAct de ação e raciocínio para robótica; a Allen AI tem 4 linhas em outros (trilha), então série nova é M1.
+2026-04-07|Allen AI|WildDet3D	descartado	I2	nao-generativo	Modelo de detecção 3D; detecção é explicitamente não generativa na I2.
+2026-05-05|Allen AI|MolmoAct 2	publicado	M1	versao	Versão 2 da série MolmoAct (1 → 2); a Allen AI tem 4 linhas em outros (trilha), então a versão nova é M1.
+2026-06-17|Allen AI|MolmoMotion	publicado	M1	novo	Série nova MolmoMotion de previsão de trajetórias 3D; a Allen AI tem 4 linhas em outros (trilha), então série nova é M1.
+2025-04-08|Amazon|Amazon Nova Sonic	publicado	M1	novo	Série nova Nova Sonic de fala para fala; a Amazon tem 5 linhas de mídia (trilha), então série nova é M1.
+2025-12-02|Amazon|Amazon Nova 2 Sonic	publicado	M1	versao	Versão 2 da série Nova Sonic (1 → 2); a Amazon tem 5 linhas de mídia (trilha), então a versão nova é M1.
+2026-10-05|Amazon|Amazon Nova 2.5 Sonic	publicado	M1	versao	Versão 2.5 da série Nova Sonic (2 → 2.5; decimal conta pela M1); a Amazon tem 5 linhas de mídia (trilha).
+2026-09-23|Black Forest Labs|FLUX 3 Action	secundario	M2	sem-trilha	Modelo de ação para robôs derivado do FLUX 3; a Black Forest Labs tem só 1 linha em outros (sem trilha); M2.
+2025-10-15|ByteDance|Seed-TTS 2.0	publicado	M1	novo	Série nova Seed-TTS, na versão 2.0; a ByteDance tem 11 linhas de mídia na régua (trilha), então série nova é M1.
+2026-11-30|ByteDance|Seed Audio 1.5	publicado	M1	novo	Série nova Seed Audio, na versão 1.5; a ByteDance tem 11 linhas de mídia (trilha), então série nova é M1.
+2025-10-23|ByteDance|Seed3D 1.0	secundario	M2	sem-trilha	Gerador 3D aberto, mas a ByteDance tem só 1 linha em outros (sem trilha); M2.
+2025-03-07|Cartesia|Sonic-2	publicado	M1	versao	Versão 2 da série Sonic (1 → 2); a Cartesia tem 8 linhas de mídia (trilha), então a versão nova é M1.
+2025-03-07|Cartesia|Sonic Turbo	secundario	M2	nivel	Nível Turbo da Sonic-2, lançado no mesmo dia; nível menor de versão que já saiu com o nível de cima; M2.
+2025-06-10|Cartesia|Ink-Whisper	descartado	I2	derivado	Variante do whisper-large-v3-turbo da OpenAI rearquitetada pela Cartesia (blog da Cartesia, 10/06/2025); derivado de modelo de outra empresa feito por terceiro, I2.
+2025-10-27|Cartesia|Sonic-3	publicado	M1	versao	Versão 3 da série Sonic (2 → 3); a Cartesia tem 8 linhas de mídia (trilha), então a versão nova é M1.
+2026-05-04|Cartesia|Sonic 3.5	publicado	M1	versao	Versão 3.5 da série Sonic (3 → 3.5; decimal conta pela M1); a Cartesia tem 8 linhas de mídia (trilha).
+2026-07-09|Cartesia|Ink-2	publicado	M1	versao	Versão 2 da série Ink (o Ink-Whisper era derivado do Whisper); a Cartesia tem 8 linhas de mídia (trilha), então a versão nova é M1.
+2026-08-27|Cartesia|Sonic 3.6	publicado	M1	versao	Versão 3.6 da série Sonic (3.5 → 3.6; decimal conta pela M1, mesmo que o impacto chame de atualização); a Cartesia tem 8 linhas de mídia (trilha).
+2026-11-17|Cartesia|ink-preview	secundario	M2	atualizacao	Prévia de um novo modelo da série Ink já aberta (Ink-2), sem número de versão novo; é atualização/prévia, não versão nova; M2.
+2026-03-26|Cohere|Cohere Transcribe	secundario	M2	sem-trilha	Primeiro ASR da Cohere, mas a empresa tem só 2 linhas em áudio (sem trilha); M2, apesar dos 221 pts no HN (id 47589818).
+2026-07-07|Cohere|Cohere Transcribe Arabic	secundario	M2	sem-trilha	Variante árabe do Transcribe, com 2 linhas em áudio na Cohere (sem trilha); M2.
+2026-11-13|DeepSeek|DeepSeek ASR	secundario	M2	sem-trilha	API de transcrição da DeepSeek, mas a empresa tem só 1 linha em áudio (sem trilha); M2.
+2025-02-12|Deepgram|Nova-3	publicado	M1	versao	Versão 3 da série Nova (2 → 3); a Deepgram tem 6 linhas de mídia (trilha), então a versão nova é M1.
+2025-04-15|Deepgram|Aura-2	publicado	M1	versao	Versão 2 da série Aura de TTS (1 → 2); a Deepgram tem 6 linhas de mídia (trilha), então a versão nova é M1.
+2025-10-02|Deepgram|Flux	publicado	M1	novo	Série nova Flux de ASR conversacional; a Deepgram tem 6 linhas de mídia (trilha), então série nova é M1.
+2026-04-29|Deepgram|Flux Multilingual	secundario	M2	variante	Expansão do Flux para 10 idiomas no mesmo modelo, sem número de versão novo; é variante/atualização da série Flux; M2.
+2026-08-12|Deepgram|Flux TTS	publicado	M1	novo	Série nova Flux TTS, primeiro modelo de síntese de fala da Deepgram; a empresa tem 6 linhas de mídia (trilha), então série nova é M1.
+2026-10-23|Deepgram|Nova-3 Multilingual	secundario	M2	atualizacao	Expansão do Nova-3 para 55 idiomas, sem número de versão novo; é atualização da versão 3 já aberta; M2.
+2026-09-28|ElevenLabs|Eleven v4	publicado	M1	versao	Versão 4 da série Eleven (3 → 4); a ElevenLabs tem 10 linhas de mídia (trilha), então a versão nova é M1.
+2025-02-26|ElevenLabs|Scribe v1	publicado	M1	novo	Série nova Scribe de transcrição, na versão 1; a ElevenLabs tem 10 linhas de mídia (trilha), então série nova é M1.
+2025-06-03|ElevenLabs|Eleven v3 (alpha)	publicado	M1	versao	Versão 3 da série Eleven (2 → 3), aberta em alfa pública no site; a ElevenLabs tem 10 linhas de mídia (trilha), então a versão nova é M1.
+2025-06-25|ElevenLabs|Voice Design v3	publicado	M1	versao	Versão 3 da série Voice Design, que gera vozes a partir de descrições; a ElevenLabs tem 10 linhas de mídia (trilha), então a versão nova é M1.
+2025-08-05|ElevenLabs|Eleven Music	publicado	M1	novo	Série nova Eleven Music, primeiro modelo musical da ElevenLabs; a empresa tem 10 linhas de mídia (trilha), então série nova é M1.
+2025-11-11|ElevenLabs|Scribe v2 Realtime	secundario	M2	variante	Variante em tempo real da Scribe v2, cujo modelo batch saiu na mesma geração (blog da ElevenLabs); a ElevenLabs tem trilha, mas é variante da mesma versão; M2.
+2026-05-26|ElevenLabs|Music v2	publicado	M1	versao	Versão 2 da série Music (1 → 2); a ElevenLabs tem 10 linhas de mídia (trilha), então a versão nova é M1.
+2026-05-28|ElevenLabs|Dubbing v2	publicado	M1	versao	Versão 2 da série Dubbing (1 → 2); a ElevenLabs tem 10 linhas de mídia (trilha), então a versão nova é M1.
+2026-10-20|ElevenLabs|Eleven Realtime v1	publicado	M1	novo	Série nova Eleven Realtime (fala para fala), na versão 1; a ElevenLabs tem 10 linhas de mídia (trilha), então série nova é M1.
+2026-11-10|ElevenLabs|Scribe v3	publicado	M1	versao	Versão 3 da série Scribe (2 → 3); a ElevenLabs tem 10 linhas de mídia (trilha), então a versão nova é M1.
+2026-09-15|Google|Gemini 3.8 Live	publicado	M1	versao	Versão 3.8 da série Gemini Live (3.1 → 3.8; decimal conta pela M1); o Google tem 32 linhas de mídia (trilha); HN 493 pts (id 49715947).
+2026-09-15|Google|Gemini 3.8 Live Extended Thinking	secundario	M2	modo	Modo de raciocínio estendido da Gemini 3.8 Live, lançado no mesmo dia; é variante/modo de mais computação, não versão nova; M2.
+2026-07-29|Google|Lyria 3.5	publicado	M1	versao	Versão 3.5 da série Lyria (3 → 3.5; decimal conta pela M1); o Google tem 32 linhas de mídia (trilha); HN 13 pts (id 49115787).
+2025-03-06|Google|Chirp 3: HD voices	secundario	M2	atualizacao	Expansão de vozes da geração Chirp 3 no TTS do Google Cloud, com 8 vozes em 31 locales (release notes do Google Cloud TTS), sem modelo novo; é atualização da série Chirp 3; M2.
+2025-05-20|Google|Gemini 2.5 Flash Native Audio	secundario	M2	nivel	Nível Flash com áudio nativo, em prévia na Live API, dentro da versão 2.5 do Gemini; nível menor da mesma versão; M2.
+2025-05-20|Google|Gemini 2.5 Flash Preview TTS	secundario	M2	nivel	Prévia do nível Flash de TTS da versão 2.5 do Gemini; nível menor da mesma versão; M2.
+2025-05-20|Google|Lyria 2	publicado	M1	versao	Versão 2 da série Lyria (1 → 2), com abertura pública na API do Vertex; o Google tem 32 linhas de mídia (trilha); M1.
+2025-06-20|Google|Magenta RealTime	publicado	M1	novo	Série nova Magenta RealTime, modelo aberto de música ao vivo; o Google tem 32 linhas de mídia (trilha), então série nova é M1.
+2025-08-29|Google|Chirp 3: Transcription	publicado	M1	versao	Versão 3 da série Chirp de ASR, em prévia pública; o Google tem 32 linhas de mídia (trilha), então a versão nova é M1.
+2025-12-19|Google|MedASR	publicado	M1	novo	Série nova MedASR, modelo aberto de transcrição clínica; o Google tem 32 linhas de mídia (trilha), então série nova é M1.
+2026-02-18|Google|Lyria 3	publicado	M1	versao	Versão 3 da série Lyria (2 → 3), em beta público no app Gemini; o Google tem 32 linhas de mídia (trilha); M1.
+2026-03-26|Google|Gemini 3.1 Flash Live	publicado	M1	versao	Versão 3.1 da série Gemini Live (3.0 → 3.1), aberta só no nível Flash em prévia pública; o Google tem 32 linhas de mídia (trilha); M1.
+2026-04-15|Google|Gemini 3.1 Flash TTS	publicado	M1	versao	Versão 3.1 da série Gemini TTS (2.5 → 3.1), aberta só no nível Flash em prévia; o Google tem 32 linhas de mídia (trilha); M1.
+2026-08-26|Google|Gemini 3.5 Transcribe	publicado	M1	novo	Série nova Gemini Transcribe, na versão 3.5, em prévia pública na API; o Google tem 32 linhas de mídia (trilha), então série nova é M1.
+2026-09-22|Google|Gemini 3.8 Flash TTS	publicado	M1	versao	Versão 3.8 da série Gemini TTS (3.5 → 3.8; decimal conta pela M1); o Google tem 32 linhas de mídia (trilha); M1.
+2026-12-02|Google|Gemini 4 Live	publicado	M1	versao	Versão 4 da série Gemini Live (3.8 → 4.0); o Google tem 32 linhas de mídia (trilha); HN 132 pts (id 50732125); M1.
+2026-12-02|Google|Gemini 4 Live Translate	secundario	M2	variante	Variante de tradução em tempo real da Gemini 4 Live, lançada no mesmo dia; é recorte de outra série (tradução), não versão nova; M2.
+2026-12-02|Google|CellGemma	publicado	M1	novo	Série nova CellGemma, modelo de biologia celular do Google; a empresa tem 7 linhas em outros (trilha), então série nova é M1.
+2026-07-30|Google|Gemini Robotics 2	publicado	M1	versao	Versão 2 da série Gemini Robotics (1 → 2), com VLA principal, raciocínio corporificado e VLA leve; o Google tem 7 linhas em outros (trilha); HN 620 pts (id 49111237); M1.
+2025-03-25|Google|TxGemma	publicado	M1	novo	Série nova TxGemma, modelos abertos para pesquisa de terapias; o Google tem 7 linhas em outros (trilha), então série nova é M1.
+2025-09-25|Google|Gemini Robotics-ER 1.5	publicado	M1	novo	Série nova Gemini Robotics-ER, na versão 1.5, em prévia pública; o Google tem 7 linhas em outros (trilha), então série nova é M1.
+2026-04-14|Google|Gemini Robotics-ER 1.6	publicado	M1	versao	Versão 1.6 da série Gemini Robotics-ER (1.5 → 1.6; decimal conta pela M1); o Google tem 7 linhas em outros (trilha); HN 219 pts (id 47779094).
+2026-11-19|Google|Genie 4	publicado	M1	versao	Versão 4 da série Genie (3 → 4); o Google tem 7 linhas em outros (trilha); disponível na API paga; HN 294 pts (id 50550415); M1.
+2026-12-03|Google|MedGemma 2	publicado	M1	versao	Versão 2 da série MedGemma (1 → 2), em 26B MoE e E4B; o Google tem 7 linhas em outros (trilha), então a versão nova é M1.
+2025-06-03|Hugging Face|SmolVLA	secundario	M2	sem-trilha	VLA aberto de 450M, mas a Hugging Face tem só 1 linha em outros (sem trilha); M2.
+2025-02-26|Hume AI|Octave	publicado	M1	novo	Série nova Octave de TTS expressivo; a Hume AI tem 4 linhas de mídia (trilha), então série nova é M1.
+2025-10-01|Hume AI|Octave 2	publicado	M1	versao	Versão 2 da série Octave (1 → 2); a Hume AI tem 4 linhas de mídia (trilha), então a versão nova é M1.
+2025-10-01|Hume AI|EVI 4 mini	publicado	M1	versao	Versão 4 da série EVI, lançada só no nível mini (não há EVI 4 não-mini no changelog da Hume); a Hume AI tem 4 linhas de mídia (trilha), e a versão que só sai como mini conta pela M1.
+2026-03-10|Hume AI|TADA	publicado	M1	novo	Série nova TADA, primeiro modelo de fala aberto da Hume; a empresa tem 4 linhas de mídia (trilha), então série nova é M1.
+2025-04-16|IBM|Granite Speech 3.3	publicado	M1	versao	Versão 3.3 da série Granite Speech (3.x), com pesos abertos; a IBM tem 3 linhas de mídia (trilha), então a versão nova é M1.
+2026-04-29|IBM|Granite Speech 4.1	publicado	M1	versao	Versão 4.1 da série Granite Speech (3.3 → 4.1; decimal conta pela M1); a IBM tem 3 linhas de mídia (trilha).
+2026-10-21|IBM|Granite Speech 5.0	publicado	M1	versao	Versão 5.0 da série Granite Speech (4.1 → 5.0); a IBM tem 3 linhas de mídia (trilha), então a versão nova é M1.
+2025-04-22|IBM|TerraMind	publicado	M3	primeiro	Primeiro modelo foundation generativo multimodal any-to-any para observação da Terra (paper do ICCV 2025, IBM/ESA); a IBM tem só 1 linha em outros, mas M3 dispensa trilha.
+2025-02-06|Kyutai|Hibiki	publicado	M1	novo	Série nova Hibiki de tradução simultânea de fala; a Kyutai tem 8 linhas de mídia (trilha), então série nova é M1.
+2025-03-21|Kyutai|MoshiVis	secundario	M2	variante	Variante do Moshi que interpreta imagens durante a conversa, sem número de versão novo; M2 por variante; a Kyutai tem trilha de mídia.
+2025-06-19|Kyutai|Kyutai STT	publicado	M1	novo	Série nova Kyutai STT de transcrição contínua; a Kyutai tem 8 linhas de mídia (trilha), então série nova é M1.
+2025-07-03|Kyutai|Kyutai TTS	publicado	M1	novo	Série nova Kyutai TTS de síntese em fluxo contínuo; a Kyutai tem 8 linhas de mídia (trilha), então série nova é M1.
+2026-01-13|Kyutai|Pocket TTS	publicado	M1	novo	Série nova Pocket TTS, TTS de ~100M que roda em CPU; a Kyutai tem 8 linhas de mídia (trilha), então série nova é M1; HN 635 pts (id 46628329).
+2026-02-12|Kyutai|Hibiki-Zero	publicado	M1	versao	Nova geração da série Hibiki (Hibiki → Hibiki-Zero), com quatro idiomas e treino sem dados alinhados; a Kyutai tem 8 linhas de mídia (trilha); M1.
+2026-07-10|Kyutai|MuScriptor	publicado	M1	novo	Série nova MuScriptor de transcrição de múltiplos instrumentos; a Kyutai tem 8 linhas de mídia (trilha), então série nova é M1.
+2026-07-06|Kyutai|MIRA	publicado	M3	primeiro	Primeiro world model multijogador jogável e aberto (2v2 de Rocket League a 20 fps), com cobertura independente da Cinevva/Neurohive; a Kyutai tem só 2 linhas em outros, mas M3 dispensa trilha.
+2026-10-16|Kyutai|REKI	secundario	M2	sem-trilha	VLA de 2,4B com pesos abertos, mas a Kyutai tem só 2 linhas em outros (sem trilha); M2.
+2025-10-01|Liquid AI|LFM2-Audio	secundario	M2	sem-trilha	Modelo de áudio de 1,5B, mas a Liquid AI tem só 2 linhas em áudio (sem trilha); M2.
+2026-10-27|Liquid AI|LFM3-Audio-2B	secundario	M2	sem-trilha	Versão 3 da linha LFM, mas a Liquid AI tem só 2 linhas em áudio (sem trilha); M2.
+2026-03-30|Meituan|LongCat-AudioDiT	publicado	M1	novo	Série nova LongCat-AudioDiT de TTS por difusão; a Meituan tem 5 linhas de mídia na régua (trilha, somando imagem/vídeo/áudio), então série nova é M1.
+2025-11-10|Meta|Omnilingual ASR	publicado	M1	novo	Série nova Omnilingual ASR, com mais de 1.600 idiomas; a Meta tem 6 linhas de mídia (trilha), então série nova é M1; HN 162 pts (id 45878826).
+2025-12-16|Meta|SAM Audio	publicado	M1	novo	Série nova SAM Audio, modelo de difusão para edição e separação de áudio; a Meta tem 6 linhas de mídia (trilha), então série nova é M1; HN 168 pts (id 46293932).
+2026-09-01|Meta|Muse Voice Transcribe	publicado	M1	novo	Série nova Muse Voice Transcribe, primeiro modelo de percepção de áudio em tempo real da Meta Superintelligence Labs; a Meta tem 6 linhas de mídia (trilha); M1.
+2026-11-05|Meta|Muse Realtime Voice	descartado	I2	recurso	Modo de voz em tempo real dentro do aplicativo Muse, recebido sem instalar ou acessar nada à parte; I2 (recurso).
+2025-11-19|Meta|SAM 3D Objects	secundario	M2	sem-trilha	Reconstrução 3D de objetos a partir de uma foto, mas a Meta tem só 1 linha em outros (sem trilha); M2.
+2025-08-28|Microsoft|MAI-Voice-1	publicado	M1	novo	Série nova MAI-Voice de TTS; a Microsoft tem 15 linhas de mídia (trilha), então série nova é M1.
+2026-04-02|Microsoft|MAI-Transcribe-1	publicado	M1	novo	Série nova MAI-Transcribe de ASR; a Microsoft tem 15 linhas de mídia (trilha), então série nova é M1.
+2026-07-23|Microsoft|MAI-Voice-2-Flash	secundario	M2	nivel	Nível Flash da MAI-Voice-2 já lançada; nível menor da mesma versão, mais rápido e mais barato; M2.
+2026-11-17|Microsoft|MAI Realtime 1	publicado	M1	novo	Série nova MAI Realtime de fala para fala; a Microsoft tem 15 linhas de mídia (trilha), então série nova é M1.
+2025-08-25|Microsoft|VibeVoice	publicado	M1	novo	Série nova VibeVoice de TTS; a Microsoft tem 15 linhas de mídia (trilha), então série nova é M1; HN 448 pts (id 45114245).
+2025-12-03|Microsoft|VibeVoice-Realtime	secundario	M2	variante	Variante em tempo real do VibeVoice, com pesos de 0,5B; mesmo modelo, sem versão nova; M2.
+2026-01-21|Microsoft|VibeVoice-ASR	publicado	M1	novo	Série nova VibeVoice-ASR de transcrição longa, primeiro ASR da família VibeVoice; a Microsoft tem 15 linhas de mídia (trilha), então série nova é M1.
+2026-06-02|Microsoft|MAI-Voice-2	publicado	M1	versao	Versão 2 da série MAI-Voice (1 → 2); a Microsoft tem 15 linhas de mídia (trilha), então a versão nova é M1.
+2026-10-01|Microsoft|MAI Transcribe 2 Streaming	secundario	M2	variante	Variante em streaming da MAI-Transcribe-2 batch, lançada em setembro (Microsoft AI); mesmo número de versão, M2 por variante.
+2026-12-03|Microsoft|MAI Transcribe 2.5	publicado	M1	versao	Versão 2.5 da série MAI-Transcribe (2.0 → 2.5; decimal conta pela M1); a Microsoft tem 15 linhas de mídia (trilha).
+2025-02-19|Microsoft|Muse	secundario	M2	sem-trilha	Primeiro modelo generativo da Microsoft para ideação de gameplay, mas a Microsoft tem só 2 linhas em outros (sem trilha) e não há fonte independente de primeiro de mercado; M2.
+2025-12-16|Microsoft|TRELLIS.2	secundario	M2	sem-trilha	Nova geração do TRELLIS (1 → 2) de geração 3D, mas a Microsoft tem só 2 linhas em outros (sem trilha); M2.
+2026-08-07|MiniMax|MiniMax Music 3	publicado	M1	versao	Versão 3 da série Music (2.6 → 3.0); a MiniMax tem 15 linhas de mídia (trilha), então a versão nova é M1.
+2025-04-02|MiniMax|Speech-02	publicado	M1	versao	Versão 2 da série Speech (02), em variantes HD e Turbo; a MiniMax tem 15 linhas de mídia (trilha), então a versão nova é M1.
+2025-06-20|MiniMax|Music-1.5	publicado	M1	versao	Versão 1.5 da série Music (1.0 → 1.5; decimal conta pela M1); a MiniMax tem 15 linhas de mídia (trilha).
+2025-10-29|MiniMax|Music-2.0	publicado	M1	versao	Versão 2.0 da série Music (1.5 → 2.0); a MiniMax tem 15 linhas de mídia (trilha), então a versão nova é M1.
+2025-10-29|MiniMax|MiniMax Speech-2.6	publicado	M1	versao	Versão 2.6 da série Speech (02 → 2.6); a MiniMax tem 15 linhas de mídia (trilha), então a versão nova é M1.
+2026-01-16|MiniMax|Music-2.5	publicado	M1	versao	Versão 2.5 da série Music (2.0 → 2.5; decimal conta pela M1); a MiniMax tem 15 linhas de mídia (trilha).
+2026-01-23|MiniMax|Speech-2.8	publicado	M1	versao	Versão 2.8 da série Speech (2.6 → 2.8; decimal conta pela M1); a MiniMax tem 15 linhas de mídia (trilha).
+2026-03-04|MiniMax|MiniMax Music 2.5+	secundario	M2	nivel	Nível Plus da versão 2.5 já lançada (2.5 → 2.5+), sem número de versão novo; M2 por nível.
+2026-04-10|MiniMax|Music-2.6	publicado	M1	versao	Versão 2.6 da série Music (2.5 → 2.6; decimal conta pela M1); a MiniMax tem 15 linhas de mídia (trilha).
+2026-10-20|Mistral|Voxtral 3	publicado	M1	versao	Versão 3 da série Voxtral (2 → 3); a Mistral tem 5 linhas de mídia (trilha), então a versão nova é M1; HN 770 pts (id 50168396).
+2025-07-15|Mistral|Voxtral	publicado	M1	novo	Série nova Voxtral de compreensão de fala, na versão 1; a Mistral tem 5 linhas de mídia (trilha), então série nova é M1; HN 156 pts (id 44571692).
+2026-02-04|Mistral|Voxtral Transcribe 2	publicado	M1	versao	Versão 2 da série Voxtral Transcribe (1 → 2), com variantes Mini e Realtime; a Mistral tem 5 linhas de mídia (trilha); HN 1012 pts (id 46886735); M1.
+2026-03-23|Mistral|Voxtral TTS	publicado	M1	novo	Série nova Voxtral TTS, primeiro modelo de síntese de fala da Mistral; a empresa tem 5 linhas de mídia (trilha), então série nova é M1.
+2026-12-01|Mistral|Voxtral Transcribe 3	publicado	M1	versao	Versão 3 da série Voxtral Transcribe (2 → 3); a Mistral tem 5 linhas de mídia (trilha), então a versão nova é M1.
+2025-04-25|Moonshot AI|Kimi-Audio	secundario	M2	sem-trilha	Família aberta de 7B, mas a Moonshot AI tem só 1 linha em áudio (sem trilha); M2.
+2025-05-01|NVIDIA|Parakeet TDT v2	publicado	M1	versao	Versão 2 da série Parakeet TDT (v1 → v2); a NVIDIA tem 8 linhas de mídia (trilha), então a versão nova é M1.
+2025-08-14|NVIDIA|Canary-1B-v2	publicado	M1	versao	Versão 2 da série Canary (v1 → v2), com 25 idiomas e tradução; a NVIDIA tem 8 linhas de mídia (trilha); M1.
+2025-08-14|NVIDIA|Parakeet TDT v3	publicado	M1	versao	Versão 3 da série Parakeet TDT (v2 → v3); a NVIDIA tem 8 linhas de mídia (trilha), então a versão nova é M1.
+2026-01-15|NVIDIA|PersonaPlex 7B	publicado	M1	novo	Série nova PersonaPlex de fala para fala em tempo real; a NVIDIA tem 8 linhas de mídia (trilha), então série nova é M1.
+2026-06-04|NVIDIA|Nemotron 3.5 ASR	publicado	M1	versao	Versão 3.5 da série Nemotron ASR (3.0 → 3.5; decimal conta pela M1); a NVIDIA tem 8 linhas de mídia (trilha).
+2026-08-03|NVIDIA|NemotronLabs VoiceChat 11B	publicado	M1	novo	Série nova NemotronLabs VoiceChat de conversa em tempo real com ferramentas; a NVIDIA tem 8 linhas de mídia (trilha); M1.
+2026-07-15|NVIDIA|Cosmos 3 Edge	secundario	M2	nivel	Nível Edge (4B, para dispositivos) da versão Cosmos 3 já lançada; nível menor da mesma versão; M2.
+2025-01-06|NVIDIA|NVIDIA Cosmos	publicado	M1	novo	Série nova Cosmos, primeiros pesos de modelos de mundo da NVIDIA; a empresa tem 16 linhas em outros (trilha), então série nova é M1.
+2025-03-18|NVIDIA|Isaac GR00T N1	publicado	M1	novo	Série nova Isaac GR00T, primeiro modelo aberto de fundação para humanoides; a NVIDIA tem 16 linhas em outros (trilha), então série nova é M1.
+2025-03-18|NVIDIA|Cosmos Transfer1	publicado	M1	novo	Série nova Cosmos Transfer de geração controlada; a NVIDIA tem 16 linhas em outros (trilha), então série nova é M1.
+2025-05-17|NVIDIA|Cosmos-Reason1-7B	publicado	M1	novo	Série nova Cosmos Reason de raciocínio físico; a NVIDIA tem 16 linhas em outros (trilha), então série nova é M1.
+2025-05-28|NVIDIA|Isaac GR00T N1.5	publicado	M1	versao	Versão 1.5 da série Isaac GR00T (1.0 → 1.5; decimal conta pela M1); a NVIDIA tem 16 linhas em outros (trilha).
+2025-06-11|NVIDIA|Cosmos Predict2	publicado	M1	versao	Versão 2 da série Cosmos Predict (1 → 2); a NVIDIA tem 16 linhas em outros (trilha), então a versão nova é M1.
+2025-09-24|NVIDIA|Audio2Face-3D	publicado	M1	novo	Série nova Audio2Face-3D de animação facial a partir de fala; a NVIDIA tem 16 linhas em outros (trilha), então série nova é M1.
+2025-10-06|NVIDIA|Cosmos Predict2.5	publicado	M1	versao	Versão 2.5 da série Cosmos Predict (2.0 → 2.5; decimal conta pela M1); a NVIDIA tem 16 linhas em outros (trilha).
+2025-10-06|NVIDIA|Cosmos Transfer2.5	publicado	M1	versao	Versão 2.5 da série Cosmos Transfer (1 → 2.5; decimal conta pela M1); a NVIDIA tem 16 linhas em outros (trilha).
+2025-12-01|NVIDIA|NVIDIA DRIVE Alpamayo-R1	publicado	M1	novo	Série nova Alpamayo, VLA aberto para direção autônoma; a NVIDIA tem 16 linhas em outros (trilha), então série nova é M1.
+2025-12-15|NVIDIA|Isaac GR00T N1.6	publicado	M1	versao	Versão 1.6 da série Isaac GR00T (1.5 → 1.6; decimal conta pela M1); a NVIDIA tem 16 linhas em outros (trilha).
+2026-01-05|NVIDIA|Alpamayo 1	descartado	I2	duplicata	Mesmo lançamento do DRIVE Alpamayo-R1 (01/12/2025), renomeado no CES 2026; duplicata de outra linha pela I2.
+2026-01-05|NVIDIA|Cosmos Reason 2	publicado	M1	versao	Versão 2 da série Cosmos Reason (1 → 2); a NVIDIA tem 16 linhas em outros (trilha), então a versão nova é M1.
+2026-03-16|NVIDIA|Isaac GR00T N1.7	publicado	M1	versao	Versão 1.7 da série Isaac GR00T (1.6 → 1.7; decimal conta pela M1); a NVIDIA tem 16 linhas em outros (trilha).
+2026-06-01|NVIDIA|Cosmos 3	publicado	M1	versao	Versão 3 da série Cosmos (2.5 → 3.0); a NVIDIA tem 16 linhas em outros (trilha); HN 150 pts (id 48356654); M1.
+2026-07-08|OpenAI|GPT-Live-1	publicado	M1	novo	Série nova GPT-Live de voz full-duplex; a OpenAI tem 18 linhas de mídia (trilha), então série nova é M1.
+2025-03-20|OpenAI|gpt-4o-mini-transcribe	secundario	M2	nivel	Nível mini do gpt-4o-transcribe lançado no mesmo anúncio; nível menor da mesma versão; M2.
+2025-03-20|OpenAI|gpt-4o-mini-tts	secundario	M2	nivel	Nível mini do TTS da família 4o; nível menor da mesma versão; M2.
+2025-03-20|OpenAI|gpt-4o-transcribe	publicado	M1	novo	Série nova de transcrição gpt-4o, no nível principal; a OpenAI tem 18 linhas de mídia (trilha), então série nova é M1.
+2025-08-28|OpenAI|gpt-realtime	publicado	M1	novo	Série nova gpt-realtime de voz em tempo real; a OpenAI tem 18 linhas de mídia (trilha), então série nova é M1.
+2025-10-06|OpenAI|gpt-audio-mini	secundario	M2	nivel	Nível mini do gpt-audio na API de chat; nível menor da mesma versão; M2.
+2025-10-06|OpenAI|gpt-realtime-mini	secundario	M2	nivel	Nível mini do gpt-realtime; nível menor da mesma versão; M2.
+2026-05-07|OpenAI|GPT-Realtime-2	publicado	M1	versao	Versão 2 da série GPT-Realtime (1 → 2); a OpenAI tem 18 linhas de mídia (trilha), então a versão nova é M1.
+2026-07-28|OpenAI|GPT-Transcribe	publicado	M1	novo	Série nova GPT-Transcribe, que substitui o gpt-4o-transcribe; a OpenAI tem 18 linhas de mídia (trilha), então série nova é M1.
+2025-02-04|Physical Intelligence|π₀	publicado	M1	novo	Série nova π₀ de visão-linguagem-ação; a Physical Intelligence tem 3 linhas em outros (trilha), então série nova é M1.
+2025-09-08|Physical Intelligence|π0.5	publicado	M1	versao	Versão 0.5 da série π (0 → 0.5; decimal conta pela M1); a Physical Intelligence tem 3 linhas em outros (trilha).
+2026-04-16|Physical Intelligence|π0.7	publicado	M1	versao	Versão 0.7 da série π (0.5 → 0.7; decimal conta pela M1); a Physical Intelligence tem 3 linhas em outros (trilha).
+2026-11-11|Runway|Praxis-1	secundario	M2	sem-trilha	World-action model aberto, mas não é o primeiro: o FLUX 3 Action, de 23/09/2026, veio antes (cobertura do lançamento); a Runway tem só 1 linha em outros (sem trilha); M2.
+2025-02-27|Sesame|Conversational Speech Model	publicado	M1	novo	Série nova Conversational Speech Model de conversa por voz; a Sesame tem 3 linhas de mídia (trilha), então série nova é M1.
+2025-03-13|Sesame|CSM-1B	secundario	M2	nivel	Variante de 1B com pesos da CSM; nível/tamanho menor da mesma versão, sem versão nova; M2.
+2026-10-06|Sesame|Conversational Speech Model (2026)	secundario	M2	atualizacao	Atualização do mesmo modelo de voz da Sesame (fala mais expressiva), sem número de versão novo; M2.
+2026-11-16|Shanghai AI Laboratory|Sage S2.1 Flash	secundario	M2	sem-trilha	Modelo científico multimodal de 321B, mas o Shanghai AI Laboratory tem só 2 linhas em outros (sem trilha); M2.
+2025-05-26|Shanghai AI Laboratory|VeBrain	secundario	M2	sem-trilha	Framework multimodal de robótica, mas o Shanghai AI Laboratory tem só 2 linhas em outros (sem trilha); M2.
+2025-05-14|Stability AI|Stable Audio Open Small	secundario	M2	nivel	Nível pequeno/aberto do Stable Audio para dispositivos; nível menor da mesma série, sem versão nova; M2.
+2025-09-10|Stability AI|Stable Audio 2.5	publicado	M1	versao	Versão 2.5 da série Stable Audio (2.0 → 2.5; decimal conta pela M1); a Stability AI tem 4 linhas de mídia (trilha).
+2026-05-20|Stability AI|Stable Audio 3.0	publicado	M1	versao	Versão 3.0 da série Stable Audio (2.5 → 3.0); a Stability AI tem 4 linhas de mídia (trilha), então a versão nova é M1.
+2025-01-08|Stability AI|Stable Point Aware 3D	secundario	M2	sem-trilha	Gerador/editor 3D a partir de imagem, mas a Stability AI tem só 1 linha em outros (sem trilha); M2.
+2025-02-17|StepFun|Step-Audio	publicado	M1	novo	Série nova Step-Audio de diálogo falado e TTS; a StepFun tem 9 linhas de mídia (trilha), então série nova é M1.
+2025-08-29|StepFun|Step-Audio 2 mini	secundario	M2	nivel	Nível mini da versão 2 do Step-Audio, cuja versão completa existe (GitHub da StepFun); nível menor da mesma versão; M2.
+2025-11-27|StepFun|Step-Audio-R1	publicado	M1	novo	Série nova Step-Audio-R1 de raciocínio em áudio; a StepFun tem 9 linhas de mídia (trilha), então série nova é M1.
+2026-01-14|StepFun|Step-Audio-R1.1	publicado	M1	versao	Versão 1.1 da série Step-Audio-R1 (1.0 → 1.1; decimal conta pela M1); a StepFun tem 9 linhas de mídia (trilha).
+2026-09-15|StepFun|StepAudio 3	publicado	M1	versao	Versão 3 da série Step-Audio (2 → 3); a StepFun tem 9 linhas de mídia (trilha), então a versão nova é M1.
+2025-05-13|StepFun|Step1X-3D	secundario	M2	sem-trilha	Geração 3D aberta, mas a StepFun tem só 1 linha em outros (sem trilha); M2.
+2025-05-01|Suno|v4.5	publicado	M1	versao	Versão 4.5 da série Suno (4.0 → 4.5; decimal conta pela M1); a Suno tem 7 linhas de mídia (trilha); HN 390 pts (id 43869353).
+2025-09-23|Suno|v5	publicado	M1	versao	Versão 5 da série Suno (4.5 → 5.0); a Suno tem 7 linhas de mídia (trilha), então a versão nova é M1.
+2025-10-21|Suno|v4.5-all	secundario	M2	nivel	Variante gratuita da versão 4.5 (v4.5 → v4.5-all), sem número de versão novo; M2 por nível/plano.
+2026-03-26|Suno|v5.5	publicado	M1	versao	Versão 5.5 da série Suno (5.0 → 5.5; decimal conta pela M1); a Suno tem 7 linhas de mídia (trilha).
+2026-09-09|Suno|v6	publicado	M1	versao	Versão 6 da série Suno (5.5 → 6.0); a Suno tem 7 linhas de mídia (trilha); HN 13 pts (id 49662427).
+2026-09-09|Suno|v6-wild	secundario	M2	variante	Variante experimental da versão 6 para combinar gêneros, no mesmo dia; variante da mesma versão; M2.
+2026-10-01|Suno|Speech	publicado	M1	novo	Série nova Speech, primeiro modelo da Suno que gera voz e música juntos; a Suno tem 7 linhas de mídia (trilha); beta pública; M1.
+2026-10-06|Technology Innovation Institute|Falcon-ASR	secundario	M2	sem-trilha	ASR compacto de 1,6B, mas a TII tem só 1 linha em áudio (sem trilha); M2.
+2025-08-28|Tencent|HunyuanVideo-Foley	publicado	M1	novo	Série nova HunyuanVideo-Foley de efeitos sonoros para vídeo; a Tencent tem 9 linhas de mídia (trilha), então série nova é M1.
+2026-11-13|Tencent|Hy Realtime	publicado	M1	novo	Série nova Hy Realtime de voz em tempo real; a Tencent tem 9 linhas de mídia (trilha), então série nova é M1.
+2025-01-21|Tencent|Hunyuan3D 2.0	publicado	M1	versao	Versão 2.0 da série Hunyuan3D (1.x → 2.0); a Tencent tem 6 linhas em outros (trilha), então a versão nova é M1.
+2025-06-13|Tencent|Hunyuan3D 2.1	publicado	M1	versao	Versão 2.1 da série Hunyuan3D (2.0 → 2.1; decimal conta pela M1); a Tencent tem 6 linhas em outros (trilha).
+2025-07-26|Tencent|HunyuanWorld 1.0	publicado	M1	novo	Série nova HunyuanWorld de mundos 3D exploráveis; a Tencent tem 6 linhas em outros (trilha), então série nova é M1.
+2025-09-26|Tencent|Hunyuan3D-Omni	secundario	M2	variante	Variante de controle (nuvem de pontos, voxel, esqueleto) que herda a estrutura do Hunyuan3D 2.1; variante, não versão nova; M2.
+2025-12-30|Tencent|HY-Motion 1.0	publicado	M1	novo	Série nova HY-Motion de geração de movimento humano 3D; a Tencent tem 6 linhas em outros (trilha), então série nova é M1.
+2026-11-27|Tencent|Hy3D 3.6	publicado	M1	versao	Versão 3.6 da série Hunyuan3D/Hy3D (3.x → 3.6; decimal conta pela M1); a Tencent tem 6 linhas em outros (trilha).
+2025-03-18|Udio|Allegro v1.5	secundario	M2	sem-trilha	Versão da família v1.5, mas a Udio tem só 1 linha em áudio (sem trilha); M2.
+2025-11-12|World Labs|Marble	publicado	M3	primeiro	Primeiro world model 3D comercial aberto ao público (mundos 3D exploráveis e editáveis), com cobertura independente da SiliconANGLE/DeepLearning.AI; a World Labs tem só 1 linha em outros, mas M3 dispensa trilha.
+2025-09-19|Xiaomi|MiMo-Audio	publicado	M1	novo	Série nova MiMo-Audio, modelo de linguagem de áudio aberto; a Xiaomi tem 3 linhas de mídia (trilha), então série nova é M1.
+2026-03-18|Xiaomi|MiMo-V2-TTS	publicado	M1	versao	Versão 2 da série MiMo TTS (1 → 2); a Xiaomi tem 3 linhas de mídia (trilha), então a versão nova é M1.
+2026-04-23|Xiaomi|MiMo-V2.5-TTS	publicado	M1	versao	Versão 2.5 da série MiMo TTS (2.0 → 2.5; decimal conta pela M1); a Xiaomi tem 3 linhas de mídia (trilha).
+2025-04-23|Zhipu AI|GLM-ASR	publicado	M1	novo	Série nova GLM-ASR de transcrição; a Zhipu AI tem 7 linhas de mídia (trilha), então série nova é M1.
+2025-12-11|Zhipu AI|GLM-TTS	publicado	M1	novo	Série nova GLM-TTS de síntese de fala; a Zhipu AI tem 7 linhas de mídia (trilha), então série nova é M1.
+2025-01-15|iFlytek|Spark Voice Simultaneous Interpretation	secundario	M2	sem-trilha	Interpretação simultânea de fala, mas a iFlytek tem só 1 linha em áudio (sem trilha); M2.
+2026-07-29|xAI|Grok Voice Think Fast 2.0	publicado	M1	versao	Versão 2.0 da linha Grok Voice Think Fast, que sucede a 1.0 (xAI); a xAI tem 4 linhas de mídia (trilha), então a versão nova é M1.
+2026-10-14|xAI|Grok Voice 3.0	publicado	M1	versao	Versão 3.0 da série Grok Voice (2.0 → 3.0); a xAI tem 4 linhas de mídia (trilha), então a versão nova é M1.
+2025-12-17|xAI|Grok Voice Agent API	secundario	F3	novo	API/plataforma para agentes de voz, não modelo de áudio; produto novo sem post de 500+ no HN; F3 (categoria parece errada, ver DUVIDAS).
+2026-04-23|xAI|Grok Voice 1.0	publicado	M1	novo	Série nova Grok Voice, na versão 1.0; a xAI tem 4 linhas de mídia (trilha), então série nova é M1.

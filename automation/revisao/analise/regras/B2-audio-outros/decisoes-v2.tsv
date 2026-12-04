@@ -1,0 +1,208 @@
+chave	decisao	regra	tipo	nota
+2025-10-28|Adobe|Firefly Audio Model	secundario	M2	serie-secundaria	Primeira versão da série Firefly Audio na régua, sem versão anterior; série nova é M2.
+2025-10-28|Adobe|Firefly Speech Model	secundario	M2	serie-secundaria	Primeira versão da série Firefly Speech na régua, sem versão anterior; série nova é M2.
+2026-08-20|Adobe|Firefly Music Model	secundario	M2	serie-secundaria	Primeira versão da série Firefly Music na régua; a linha não apresenta o modelo como sucessora direta do Firefly Audio Model, então série nova é M2.
+2025-09-08|Alibaba|Qwen3-ASR-Flash	secundario	M2	serie-secundaria	Primeira versão da série Qwen3-ASR na régua, sem versão anterior; série nova é M2.
+2025-09-22|Alibaba|Qwen3-TTS-Flash	secundario	M2	serie-secundaria	Primeira versão da série Qwen3-TTS na régua, sem versão anterior; série nova é M2.
+2025-09-23|Alibaba|Qwen3-LiveTranslate-Flash	secundario	M2	serie-secundaria	Primeira versão da série Qwen3-LiveTranslate na régua, sem versão anterior; série nova é M2.
+2026-01-22|Alibaba|Qwen3-TTS	secundario	M2	atualizacao	Liberação dos pesos da mesma versão 3 do Qwen3-TTS-Flash (set/2025), sem número novo; atualização da versão já aberta, M2.
+2026-01-29|Alibaba|Qwen3-ASR	secundario	M2	atualizacao	Liberação dos pesos da mesma versão 3 do Qwen3-ASR-Flash (set/2025), sem número novo; atualização da versão já aberta, M2.
+2026-05-06|Alibaba|Fun-Music v1	secundario	M2	serie-secundaria	Primeira versão da série Fun-Music na régua; série nova é M2.
+2026-05-19|Alibaba|Qwen3.5-LiveTranslate-Flash-Realtime	secundario	M2	versao-menor	Versão 3.5 da série Qwen3-LiveTranslate (3.0 → 3.5): decimal, sem mudança do número inteiro; M2.
+2026-07-14|Alibaba|Qwen-Audio-3.0	secundario	M2	serie-secundaria	Primeira versão da série Qwen-Audio na régua, sem versão anterior; série nova é M2.
+2026-09-20|Alibaba|Qwen-Audio-3.1	secundario	M2	versao-menor	Versão 3.1 da série Qwen-Audio (3.0 → 3.1): decimal, sem mudança do número inteiro; M2.
+2026-09-17|Alibaba|HappyOyster 1.0	secundario	M2	serie-secundaria	Primeira versão da série HappyOyster na régua; série nova é M2.
+2025-08-28|Allen AI|OLMoASR	secundario	M2	serie-secundaria	Primeira versão da série OLMoASR na régua; série nova é M2.
+2025-08-12|Allen AI|MolmoAct	secundario	M2	serie-secundaria	Primeira versão da série MolmoAct na régua; série nova é M2.
+2026-04-07|Allen AI|WildDet3D	descartado	I2	nao-generativo	Modelo de detecção 3D; detecção é explicitamente não generativa na I2.
+2026-05-05|Allen AI|MolmoAct 2	publicado	M1	versao	Versão 2 da série MolmoAct (1 → 2): número inteiro novo e MolmoAct (1) na régua; M1.
+2026-06-17|Allen AI|MolmoMotion	secundario	M2	serie-secundaria	Primeira versão da série MolmoMotion na régua; série nova é M2.
+2025-04-08|Amazon|Amazon Nova Sonic	secundario	M2	serie-secundaria	Primeira versão da série Nova Sonic na régua; série nova é M2.
+2025-12-02|Amazon|Amazon Nova 2 Sonic	publicado	M1	versao	Versão 2 da série Nova Sonic (1 → 2): inteiro novo e Nova Sonic na régua; M1.
+2026-10-05|Amazon|Amazon Nova 2.5 Sonic	secundario	M2	versao-menor	Versão 2.5 da série Nova Sonic (2.0 → 2.5): decimal; M2.
+2026-09-23|Black Forest Labs|FLUX 3 Action	secundario	M2	variante	Variante de ação do FLUX 3 para robôs, derivada da série FLUX 3; variante é M2.
+2025-10-15|ByteDance|Seed-TTS 2.0	secundario	M2	serie-secundaria	Primeira versão da série Seed-TTS na régua, sem versão anterior; série nova é M2.
+2026-11-30|ByteDance|Seed Audio 1.5	secundario	M2	serie-secundaria	Primeira versão da série Seed Audio na régua; série nova é M2.
+2025-10-23|ByteDance|Seed3D 1.0	secundario	M2	serie-secundaria	Primeira versão da série Seed3D na régua; série nova é M2.
+2025-03-07|Cartesia|Sonic-2	secundario	M2	serie-secundaria	Primeira versão da série Sonic na régua, sem versão anterior; série nova é M2.
+2025-03-07|Cartesia|Sonic Turbo	secundario	M2	nivel	Nível Turbo da Sonic-2, lançado no mesmo dia; nível menor, sem versão nova; M2.
+2025-06-10|Cartesia|Ink-Whisper	descartado	I2	derivado	Versão do Whisper da OpenAI rearquitetada pela Cartesia; derivado de modelo de outra empresa por terceiro, I2.
+2025-10-27|Cartesia|Sonic-3	publicado	M1	versao	Versão 3 da série Sonic (2 → 3): inteiro novo e Sonic-2 na régua; M1.
+2026-05-04|Cartesia|Sonic 3.5	secundario	M2	versao-menor	Versão 3.5 da série Sonic (3.0 → 3.5): decimal; M2.
+2026-07-09|Cartesia|Ink-2	publicado	M1	versao	Versão 2 da série Ink (Ink-Whisper → Ink-2): inteiro novo e o Ink-Whisper está no histórico do bloco; M1.
+2026-08-27|Cartesia|Sonic 3.6	secundario	M2	versao-menor	Versão 3.6 da série Sonic (3.5 → 3.6): decimal; M2.
+2026-11-17|Cartesia|ink-preview	secundario	M2	atualizacao	Prévia de novo modelo da série Ink já aberta (Ink-2), sem número de versão novo; atualização, M2.
+2026-03-26|Cohere|Cohere Transcribe	secundario	M2	serie-secundaria	Primeira versão da série Cohere Transcribe na régua; série nova é M2.
+2026-07-07|Cohere|Cohere Transcribe Arabic	secundario	M2	variante	Variante árabe do Cohere Transcribe, sem número de versão novo; M2.
+2026-11-13|DeepSeek|DeepSeek ASR	secundario	M2	serie-secundaria	Primeira versão da série DeepSeek ASR na régua; série nova é M2.
+2025-02-12|Deepgram|Nova-3	secundario	M2	serie-secundaria	Primeira versão da série Nova na régua, sem versão anterior; série nova é M2.
+2025-04-15|Deepgram|Aura-2	secundario	M2	serie-secundaria	Primeira versão da série Aura na régua; série nova é M2.
+2025-10-02|Deepgram|Flux	secundario	M2	serie-secundaria	Primeira versão da série Flux na régua; série nova é M2.
+2026-04-29|Deepgram|Flux Multilingual	secundario	M2	variante	Variante multilíngue do Flux, sem número de versão novo; M2.
+2026-08-12|Deepgram|Flux TTS	secundario	M2	serie-secundaria	Primeira versão da série Flux TTS, primeiro modelo de síntese da Deepgram; série nova é M2.
+2026-10-23|Deepgram|Nova-3 Multilingual	secundario	M2	variante	Variante multilíngue do Nova-3, sem número de versão novo; M2.
+2026-09-28|ElevenLabs|Eleven v4	publicado	M1	versao	Versão 4 da série Eleven (3 → 4): inteiro novo e Eleven v3 na régua; M1.
+2025-02-26|ElevenLabs|Scribe v1	secundario	M2	serie-secundaria	Primeira versão da série Scribe na régua; série nova é M2.
+2025-06-03|ElevenLabs|Eleven v3 (alpha)	secundario	M2	serie-secundaria	Primeira versão da série Eleven na régua (v3 alfa), sem v2 no bloco; série nova é M2.
+2025-06-25|ElevenLabs|Voice Design v3	secundario	M2	serie-secundaria	Primeira versão da série Voice Design na régua; série nova é M2.
+2025-08-05|ElevenLabs|Eleven Music	secundario	M2	serie-secundaria	Primeira versão da série Eleven Music na régua; série nova é M2.
+2025-11-11|ElevenLabs|Scribe v2 Realtime	secundario	M2	variante	Variante em tempo real da Scribe v2, cujo modelo batch saiu na mesma geração; variante, M2.
+2026-05-26|ElevenLabs|Music v2	publicado	M1	versao	Versão 2 da série Music (Eleven Music → Music v2): inteiro novo e Eleven Music na régua; M1.
+2026-05-28|ElevenLabs|Dubbing v2	secundario	M2	serie-secundaria	Primeira versão da série Dubbing na régua, sem v1 no bloco; série nova é M2.
+2026-10-20|ElevenLabs|Eleven Realtime v1	secundario	M2	serie-secundaria	Primeira versão da série Eleven Realtime na régua; série nova é M2.
+2026-11-10|ElevenLabs|Scribe v3	publicado	M1	versao	Versão 3 da série Scribe (v1 → v3, com a v2 Realtime na régua): inteiro novo; M1.
+2026-09-15|Google|Gemini 3.8 Live	secundario	M2	versao-menor	Versão 3.8 da série Gemini Live (3.1 → 3.8): decimal; M2.
+2026-09-15|Google|Gemini 3.8 Live Extended Thinking	secundario	M2	modo	Modo de raciocínio estendido da Gemini 3.8 Live, lançado no mesmo dia; modo/variante, M2.
+2026-07-29|Google|Lyria 3.5	secundario	M2	versao-menor	Versão 3.5 da série Lyria (3.0 → 3.5): decimal; M2.
+2025-03-06|Google|Chirp 3: HD voices	secundario	M2	atualizacao	Expansão de vozes da geração Chirp 3 no TTS do Google Cloud (8 vozes em 31 locales), sem número novo; atualização, M2.
+2025-05-20|Google|Gemini 2.5 Flash Native Audio	secundario	M2	serie-secundaria	Primeira versão da série Gemini Live na régua (2.5 Flash Native Audio); série nova é M2.
+2025-05-20|Google|Gemini 2.5 Flash Preview TTS	secundario	M2	serie-secundaria	Primeira versão da série Gemini TTS na régua (2.5 Flash Preview TTS); série nova é M2.
+2025-05-20|Google|Lyria 2	secundario	M2	serie-secundaria	Primeira versão da série Lyria na régua; série nova é M2.
+2025-06-20|Google|Magenta RealTime	secundario	M2	serie-secundaria	Primeira versão da série Magenta RealTime na régua; série nova é M2.
+2025-08-29|Google|Chirp 3: Transcription	secundario	M2	variante	Variante de transcrição da geração Chirp 3, sem número de versão novo; M2.
+2025-12-19|Google|MedASR	secundario	M2	serie-secundaria	Primeira versão da série MedASR na régua; série nova é M2.
+2026-02-18|Google|Lyria 3	publicado	M1	versao	Versão 3 da série Lyria (2 → 3): inteiro novo e Lyria 2 na régua; M1.
+2026-03-26|Google|Gemini 3.1 Flash Live	publicado	M1	versao	Versão 3.1 da série Gemini Live (2.5 → 3.1): inteiro novo (2 → 3) e Gemini 2.5 Flash Native Audio na régua; M1.
+2026-04-15|Google|Gemini 3.1 Flash TTS	publicado	M1	versao	Versão 3.1 da série Gemini TTS (2.5 → 3.1): inteiro novo (2 → 3) e Gemini 2.5 Flash Preview TTS na régua; M1.
+2026-08-26|Google|Gemini 3.5 Transcribe	secundario	M2	serie-secundaria	Primeira versão da série Gemini Transcribe na régua; série nova é M2.
+2026-09-22|Google|Gemini 3.8 Flash TTS	secundario	M2	versao-menor	Versão 3.8 da série Gemini TTS (3.1 → 3.8): decimal; M2.
+2026-12-02|Google|Gemini 4 Live	publicado	M1	versao	Versão 4 da série Gemini Live (3.8 → 4.0): inteiro novo e Gemini 3.8 Live na régua; M1.
+2026-12-02|Google|Gemini 4 Live Translate	secundario	M2	variante	Variante de tradução em tempo real da Gemini 4 Live, lançada no mesmo dia; M2.
+2026-12-02|Google|CellGemma	secundario	M2	serie-secundaria	Primeira versão da série CellGemma na régua; série nova é M2.
+2026-07-30|Google|Gemini Robotics 2	publicado	M1	versao	Versão 2 da família Gemini Robotics (1.6 → 2.0): inteiro novo e Gemini Robotics-ER 1.5/1.6 na régua; M1.
+2025-03-25|Google|TxGemma	secundario	M2	serie-secundaria	Primeira versão da série TxGemma na régua; série nova é M2.
+2025-09-25|Google|Gemini Robotics-ER 1.5	secundario	M2	serie-secundaria	Primeira versão da série Gemini Robotics-ER na régua; série nova é M2.
+2026-04-14|Google|Gemini Robotics-ER 1.6	secundario	M2	versao-menor	Versão 1.6 da série Gemini Robotics-ER (1.5 → 1.6): decimal; M2.
+2026-11-19|Google|Genie 4	secundario	M2	serie-secundaria	Primeira versão da série Genie na régua, sem geração anterior no bloco; série nova é M2.
+2026-12-03|Google|MedGemma 2	secundario	M2	serie-secundaria	Primeira versão da série MedGemma na régua, sem MedGemma 1 no bloco; série nova é M2.
+2025-06-03|Hugging Face|SmolVLA	secundario	M2	serie-secundaria	Primeira versão da série SmolVLA na régua; série nova é M2.
+2025-02-26|Hume AI|Octave	secundario	M2	serie-secundaria	Primeira versão da série Octave na régua; série nova é M2.
+2025-10-01|Hume AI|Octave 2	publicado	M1	versao	Versão 2 da série Octave (1 → 2): inteiro novo e Octave na régua; M1.
+2025-10-01|Hume AI|EVI 4 mini	secundario	M2	serie-secundaria	Primeira versão da série EVI na régua (4 mini), sem EVI anterior no bloco; série nova é M2.
+2026-03-10|Hume AI|TADA	secundario	M2	serie-secundaria	Primeira versão da série TADA na régua; série nova é M2.
+2025-04-16|IBM|Granite Speech 3.3	secundario	M2	serie-secundaria	Primeira versão da série Granite Speech na régua; série nova é M2.
+2026-04-29|IBM|Granite Speech 4.1	publicado	M1	versao	Versão 4.1 da série Granite Speech (3.3 → 4.1): inteiro novo (3 → 4) e 3.3 na régua; M1.
+2026-10-21|IBM|Granite Speech 5.0	publicado	M1	versao	Versão 5.0 da série Granite Speech (4.1 → 5.0): inteiro novo e 4.1 na régua; M1.
+2025-04-22|IBM|TerraMind	publicado	M3	primeiro	Primeiro modelo foundation generativo multimodal any-to-any para observação da Terra; fonte: paper do ICCV 2025 (IBM/ESA).
+2025-02-06|Kyutai|Hibiki	secundario	M2	serie-secundaria	Primeira versão da série Hibiki na régua; série nova é M2.
+2025-03-21|Kyutai|MoshiVis	secundario	M2	variante	Variante do Moshi que interpreta imagens durante a conversa; variante, M2.
+2025-06-19|Kyutai|Kyutai STT	secundario	M2	serie-secundaria	Primeira versão da série Kyutai STT na régua; série nova é M2.
+2025-07-03|Kyutai|Kyutai TTS	secundario	M2	serie-secundaria	Primeira versão da série Kyutai TTS na régua; série nova é M2.
+2026-01-13|Kyutai|Pocket TTS	secundario	M2	serie-secundaria	Primeira versão da série Pocket TTS na régua; série nova é M2.
+2026-02-12|Kyutai|Hibiki-Zero	secundario	M2	variante	Variante da série Hibiki (treino sem dados alinhados, 4 idiomas), sem número de versão; M2.
+2026-07-10|Kyutai|MuScriptor	secundario	M2	serie-secundaria	Primeira versão da série MuScriptor na régua; série nova é M2.
+2026-07-06|Kyutai|MIRA	publicado	M3	primeiro	Primeiro world model multijogador jogável e aberto (2v2 de Rocket League a 20 fps); fonte independente: Cinevva/Neurohive.
+2026-10-16|Kyutai|REKI	secundario	M2	serie-secundaria	Primeira versão da série REKI na régua; série nova é M2.
+2025-10-01|Liquid AI|LFM2-Audio	secundario	M2	serie-secundaria	Primeira versão da série LFM-Audio na régua; série nova é M2.
+2026-10-27|Liquid AI|LFM3-Audio-2B	publicado	M1	versao	Versão 3 da série LFM-Audio (LFM2 → LFM3): inteiro novo e LFM2-Audio na régua; M1.
+2026-03-30|Meituan|LongCat-AudioDiT	secundario	M2	serie-secundaria	Primeira versão da série LongCat-AudioDiT na régua; série nova é M2.
+2025-11-10|Meta|Omnilingual ASR	secundario	M2	serie-secundaria	Primeira versão da série Omnilingual ASR na régua; série nova é M2.
+2025-12-16|Meta|SAM Audio	secundario	M2	serie-secundaria	Primeira versão da série SAM Audio na régua; série nova é M2.
+2026-09-01|Meta|Muse Voice Transcribe	secundario	M2	serie-secundaria	Primeira versão da série Muse Voice Transcribe na régua; série nova é M2.
+2026-11-05|Meta|Muse Realtime Voice	descartado	I2	recurso	Modo de voz em tempo real dentro do app Muse, sem modelo ou API à parte; recurso, I2.
+2025-11-19|Meta|SAM 3D Objects	secundario	M2	serie-secundaria	Primeira versão da série SAM 3D na régua; série nova é M2.
+2025-08-28|Microsoft|MAI-Voice-1	secundario	M2	serie-secundaria	Primeira versão da série MAI-Voice na régua; série nova é M2.
+2026-04-02|Microsoft|MAI-Transcribe-1	secundario	M2	serie-secundaria	Primeira versão da série MAI-Transcribe na régua; série nova é M2.
+2026-07-23|Microsoft|MAI-Voice-2-Flash	secundario	M2	nivel	Nível Flash da MAI-Voice-2 já na régua; nível menor, sem versão nova; M2.
+2026-11-17|Microsoft|MAI Realtime 1	secundario	M2	serie-secundaria	Primeira versão da série MAI Realtime na régua; série nova é M2.
+2025-08-25|Microsoft|VibeVoice	secundario	M2	serie-secundaria	Primeira versão da série VibeVoice na régua; série nova é M2.
+2025-12-03|Microsoft|VibeVoice-Realtime	secundario	M2	variante	Variante em tempo real do VibeVoice (0,5B), sem número de versão novo; M2.
+2026-01-21|Microsoft|VibeVoice-ASR	secundario	M2	serie-secundaria	Primeira versão da série VibeVoice-ASR (transcrição) na régua; série nova é M2.
+2026-06-02|Microsoft|MAI-Voice-2	publicado	M1	versao	Versão 2 da série MAI-Voice (1 → 2): inteiro novo e MAI-Voice-1 na régua; M1.
+2026-10-01|Microsoft|MAI Transcribe 2 Streaming	secundario	M2	variante	Variante em streaming da MAI-Transcribe-2, sem número de versão novo; M2.
+2026-12-03|Microsoft|MAI Transcribe 2.5	secundario	M2	versao-menor	Versão 2.5 da série MAI-Transcribe (2.0 → 2.5): decimal, com a versão 2 (Streaming) na régua; M2.
+2025-02-19|Microsoft|Muse	secundario	M2	serie-secundaria	Primeira versão da série Muse na régua; série nova é M2 (o primeiro de mercado é alegação da própria Microsoft).
+2025-12-16|Microsoft|TRELLIS.2	secundario	M2	serie-secundaria	Primeira versão da série TRELLIS na régua, sem TRELLIS 1 no bloco; série nova é M2.
+2026-08-07|MiniMax|MiniMax Music 3	publicado	M1	versao	Versão 3 da série Music (2.6 → 3.0): inteiro novo e Music-2.6 na régua; M1.
+2025-04-02|MiniMax|Speech-02	secundario	M2	serie-secundaria	Primeira versão da série Speech na régua (02), sem versão anterior; série nova é M2.
+2025-06-20|MiniMax|Music-1.5	secundario	M2	serie-secundaria	Primeira versão da série Music na régua (1.5), sem versão anterior; série nova é M2.
+2025-10-29|MiniMax|Music-2.0	publicado	M1	versao	Versão 2.0 da série Music (1.5 → 2.0): inteiro novo (1 → 2) e Music-1.5 na régua; M1.
+2025-10-29|MiniMax|MiniMax Speech-2.6	secundario	M2	versao-menor	Versão 2.6 da série Speech (02 = 2.0 → 2.6): decimal; M2.
+2026-01-16|MiniMax|Music-2.5	secundario	M2	versao-menor	Versão 2.5 da série Music (2.0 → 2.5): decimal; M2.
+2026-01-23|MiniMax|Speech-2.8	secundario	M2	versao-menor	Versão 2.8 da série Speech (2.6 → 2.8): decimal; M2.
+2026-03-04|MiniMax|MiniMax Music 2.5+	secundario	M2	nivel	Nível Plus da versão 2.5 já na régua; nível menor, sem versão nova; M2.
+2026-04-10|MiniMax|Music-2.6	secundario	M2	versao-menor	Versão 2.6 da série Music (2.5 → 2.6): decimal; M2.
+2026-10-20|Mistral|Voxtral 3	publicado	M1	versao	Versão 3 da série Voxtral (1 → 3): inteiro novo e Voxtral (1) na régua; M1.
+2025-07-15|Mistral|Voxtral	secundario	M2	serie-secundaria	Primeira versão da série Voxtral na régua; série nova é M2.
+2026-02-04|Mistral|Voxtral Transcribe 2	publicado	M1	versao	Versão 2 da série de transcrição Voxtral (Voxtral → Voxtral Transcribe 2): inteiro novo e a antecessora Voxtral está na régua; M1.
+2026-03-23|Mistral|Voxtral TTS	secundario	M2	serie-secundaria	Primeira versão da série Voxtral TTS na régua; série nova é M2.
+2026-12-01|Mistral|Voxtral Transcribe 3	publicado	M1	versao	Versão 3 da série Voxtral Transcribe (2 → 3): inteiro novo e a 2 na régua; M1.
+2025-04-25|Moonshot AI|Kimi-Audio	secundario	M2	serie-secundaria	Primeira versão da série Kimi-Audio na régua; série nova é M2.
+2025-05-01|NVIDIA|Parakeet TDT v2	secundario	M2	serie-secundaria	Primeira versão da série Parakeet TDT na régua, sem v1 no bloco; série nova é M2.
+2025-08-14|NVIDIA|Canary-1B-v2	secundario	M2	serie-secundaria	Primeira versão da série Canary na régua; série nova é M2.
+2025-08-14|NVIDIA|Parakeet TDT v3	publicado	M1	versao	Versão 3 da série Parakeet TDT (v2 → v3): inteiro novo e v2 na régua; M1.
+2026-01-15|NVIDIA|PersonaPlex 7B	secundario	M2	serie-secundaria	Primeira versão da série PersonaPlex na régua; série nova é M2.
+2026-06-04|NVIDIA|Nemotron 3.5 ASR	secundario	M2	serie-secundaria	Primeira versão da série Nemotron ASR na régua, sem 3.0 no bloco; série nova é M2.
+2026-08-03|NVIDIA|NemotronLabs VoiceChat 11B	secundario	M2	serie-secundaria	Primeira versão da série NemotronLabs VoiceChat na régua; série nova é M2.
+2026-07-15|NVIDIA|Cosmos 3 Edge	secundario	M2	nivel	Variante edge (4B) da família Cosmos 3 já na régua; nível menor, M2.
+2025-01-06|NVIDIA|NVIDIA Cosmos	secundario	M2	serie-secundaria	Primeira versão da série Cosmos na régua; série nova é M2.
+2025-03-18|NVIDIA|Isaac GR00T N1	secundario	M2	serie-secundaria	Primeira versão da série Isaac GR00T na régua; série nova é M2 (o primeiro de mercado é alegação da própria NVIDIA).
+2025-03-18|NVIDIA|Cosmos Transfer1	secundario	M2	serie-secundaria	Primeira versão da série Cosmos Transfer na régua; série nova é M2.
+2025-05-17|NVIDIA|Cosmos-Reason1-7B	secundario	M2	serie-secundaria	Primeira versão da série Cosmos Reason na régua; série nova é M2.
+2025-05-28|NVIDIA|Isaac GR00T N1.5	secundario	M2	versao-menor	Versão 1.5 da série Isaac GR00T (1.0 → 1.5): decimal; M2.
+2025-06-11|NVIDIA|Cosmos Predict2	secundario	M2	serie-secundaria	Primeira versão da série Cosmos Predict na régua; série nova é M2.
+2025-09-24|NVIDIA|Audio2Face-3D	secundario	M2	serie-secundaria	Primeira versão da série Audio2Face-3D na régua; série nova é M2.
+2025-10-06|NVIDIA|Cosmos Predict2.5	secundario	M2	versao-menor	Versão 2.5 da série Cosmos Predict (2.0 → 2.5): decimal; M2.
+2025-10-06|NVIDIA|Cosmos Transfer2.5	publicado	M1	versao	Versão 2.5 da série Cosmos Transfer (Transfer1 → Transfer2.5): inteiro novo (1 → 2) e Transfer1 na régua; M1.
+2025-12-01|NVIDIA|NVIDIA DRIVE Alpamayo-R1	secundario	M2	serie-secundaria	Primeira versão da série Alpamayo na régua; série nova é M2.
+2025-12-15|NVIDIA|Isaac GR00T N1.6	secundario	M2	versao-menor	Versão 1.6 da série Isaac GR00T (1.5 → 1.6): decimal; M2.
+2026-01-05|NVIDIA|Alpamayo 1	descartado	I2	duplicata	Mesmo lançamento do DRIVE Alpamayo-R1 (01/12/2025), renomeado no CES 2026; duplicata, I2.
+2026-01-05|NVIDIA|Cosmos Reason 2	publicado	M1	versao	Versão 2 da série Cosmos Reason (1 → 2): inteiro novo e Cosmos-Reason1 na régua; M1.
+2026-03-16|NVIDIA|Isaac GR00T N1.7	secundario	M2	versao-menor	Versão 1.7 da série Isaac GR00T (1.6 → 1.7): decimal; M2.
+2026-06-01|NVIDIA|Cosmos 3	publicado	M1	versao	Versão 3 da série Cosmos (1 → 3): inteiro novo e NVIDIA Cosmos (1) na régua; M1.
+2026-07-08|OpenAI|GPT-Live-1	secundario	M2	serie-secundaria	Primeira versão da série GPT-Live na régua; série nova é M2.
+2025-03-20|OpenAI|gpt-4o-mini-transcribe	secundario	M2	nivel	Nível mini do gpt-4o-transcribe lançado no mesmo anúncio; nível menor, M2.
+2025-03-20|OpenAI|gpt-4o-mini-tts	secundario	M2	nivel	Nível mini do TTS da família 4o; nível menor, M2.
+2025-03-20|OpenAI|gpt-4o-transcribe	secundario	M2	serie-secundaria	Primeira versão da série gpt-4o de transcrição na régua; série nova é M2.
+2025-08-28|OpenAI|gpt-realtime	secundario	M2	serie-secundaria	Primeira versão da série gpt-realtime na régua; série nova é M2.
+2025-10-06|OpenAI|gpt-audio-mini	secundario	M2	nivel	Nível mini da série gpt-audio na API de chat; nível menor, M2.
+2025-10-06|OpenAI|gpt-realtime-mini	secundario	M2	nivel	Nível mini do gpt-realtime; nível menor, M2.
+2026-05-07|OpenAI|GPT-Realtime-2	publicado	M1	versao	Versão 2 da série GPT-Realtime (1 → 2): inteiro novo e gpt-realtime na régua; M1.
+2026-07-28|OpenAI|GPT-Transcribe	publicado	M1	versao	Sucessora direta do gpt-4o-transcribe (descontinuado em 2027) com outro nome; a antecessora está na régua, então conta como versão inteira; M1.
+2025-02-04|Physical Intelligence|π₀	secundario	M2	serie-secundaria	Primeira versão da série π na régua; série nova é M2.
+2025-09-08|Physical Intelligence|π0.5	secundario	M2	versao-menor	Versão 0.5 da série π (0 → 0.5): decimal; M2.
+2026-04-16|Physical Intelligence|π0.7	secundario	M2	versao-menor	Versão 0.7 da série π (0.5 → 0.7): decimal; M2.
+2026-11-11|Runway|Praxis-1	secundario	M2	serie-secundaria	Primeira versão da série Praxis na régua; série nova é M2 (o FLUX 3 Action veio antes, então não é M3).
+2025-02-27|Sesame|Conversational Speech Model	secundario	M2	serie-secundaria	Primeira versão da série Conversational Speech Model na régua; série nova é M2.
+2025-03-13|Sesame|CSM-1B	secundario	M2	nivel	Variante de 1B da CSM; nível/tamanho menor, M2.
+2026-10-06|Sesame|Conversational Speech Model (2026)	secundario	M2	atualizacao	Atualização do mesmo modelo de voz da Sesame, sem número de versão novo; M2.
+2026-11-16|Shanghai AI Laboratory|Sage S2.1 Flash	secundario	M2	serie-secundaria	Primeira versão da série Sage na régua, sem S2 no bloco; série nova é M2.
+2025-05-26|Shanghai AI Laboratory|VeBrain	secundario	M2	serie-secundaria	Primeira versão da série VeBrain na régua; série nova é M2.
+2025-05-14|Stability AI|Stable Audio Open Small	secundario	M2	nivel	Nível pequeno/aberto do Stable Audio para dispositivos; nível menor, M2.
+2025-09-10|Stability AI|Stable Audio 2.5	secundario	M2	serie-secundaria	Primeira versão numerada da série Stable Audio na régua (2.5), sem versão anterior; série nova é M2.
+2026-05-20|Stability AI|Stable Audio 3.0	publicado	M1	versao	Versão 3.0 da série Stable Audio (2.5 → 3.0): inteiro novo e 2.5 na régua; M1.
+2025-01-08|Stability AI|Stable Point Aware 3D	secundario	M2	serie-secundaria	Primeira versão da série Stable Point Aware 3D na régua; série nova é M2.
+2025-02-17|StepFun|Step-Audio	secundario	M2	serie-secundaria	Primeira versão da série Step-Audio na régua; série nova é M2.
+2025-08-29|StepFun|Step-Audio 2 mini	secundario	M2	nivel	Nível mini da versão 2 do Step-Audio, cuja versão completa existe; nível menor, M2.
+2025-11-27|StepFun|Step-Audio-R1	secundario	M2	serie-secundaria	Primeira versão da série Step-Audio-R1 na régua; série nova é M2.
+2026-01-14|StepFun|Step-Audio-R1.1	secundario	M2	versao-menor	Versão 1.1 da série Step-Audio-R1 (1.0 → 1.1): decimal; M2.
+2026-09-15|StepFun|StepAudio 3	publicado	M1	versao	Versão 3 da série Step-Audio (2 → 3): inteiro novo e Step-Audio 2 (mini) na régua; M1.
+2025-05-13|StepFun|Step1X-3D	secundario	M2	serie-secundaria	Primeira versão da série Step1X-3D na régua; série nova é M2.
+2025-05-01|Suno|v4.5	secundario	M2	serie-secundaria	Primeira versão da série Suno na régua (4.5), sem versão anterior; série nova é M2.
+2025-09-23|Suno|v5	publicado	M1	versao	Versão 5 da série Suno (4.5 → 5.0): inteiro novo e v4.5 na régua; M1.
+2025-10-21|Suno|v4.5-all	descartado	I2	recurso	Versão gratuita da 4.5 já na régua, oferecida no plano gratuito; ampliação de acesso/plano dentro do app, I2.
+2026-03-26|Suno|v5.5	secundario	M2	versao-menor	Versão 5.5 da série Suno (5.0 → 5.5): decimal; M2.
+2026-09-09|Suno|v6	publicado	M1	versao	Versão 6 da série Suno (5.5 → 6.0): inteiro novo e v5.5 na régua; M1.
+2026-09-09|Suno|v6-wild	secundario	M2	variante	Variante experimental da versão 6, no mesmo dia; M2.
+2026-10-01|Suno|Speech	secundario	M2	serie-secundaria	Primeira versão da série Speech na régua; série nova é M2.
+2026-10-06|Technology Innovation Institute|Falcon-ASR	secundario	M2	serie-secundaria	Primeira versão da série Falcon-ASR na régua; série nova é M2.
+2025-08-28|Tencent|HunyuanVideo-Foley	secundario	M2	serie-secundaria	Primeira versão da série HunyuanVideo-Foley na régua; série nova é M2.
+2026-11-13|Tencent|Hy Realtime	secundario	M2	serie-secundaria	Primeira versão da série Hy Realtime na régua; série nova é M2.
+2025-01-21|Tencent|Hunyuan3D 2.0	secundario	M2	serie-secundaria	Primeira versão da série Hunyuan3D na régua, sem 1.x no bloco; série nova é M2.
+2025-06-13|Tencent|Hunyuan3D 2.1	secundario	M2	versao-menor	Versão 2.1 da série Hunyuan3D (2.0 → 2.1): decimal; M2.
+2025-07-26|Tencent|HunyuanWorld 1.0	secundario	M2	serie-secundaria	Primeira versão da série HunyuanWorld na régua; série nova é M2.
+2025-09-26|Tencent|Hunyuan3D-Omni	secundario	M2	variante	Variante de controle do Hunyuan3D 2.1; variante, M2.
+2025-12-30|Tencent|HY-Motion 1.0	secundario	M2	serie-secundaria	Primeira versão da série HY-Motion na régua; série nova é M2.
+2026-11-27|Tencent|Hy3D 3.6	publicado	M1	versao	Versão 3.6 da série Hunyuan3D/Hy3D (2.1 → 3.6): inteiro novo (2 → 3) e 2.1 na régua; M1.
+2025-03-18|Udio|Allegro v1.5	secundario	M2	serie-secundaria	Primeira versão da série Allegro na régua (1.5), sem versão anterior; série nova é M2.
+2025-11-12|World Labs|Marble	publicado	M3	primeiro	Primeiro world model 3D comercial aberto ao público; fonte independente: SiliconANGLE/DeepLearning.AI/AIBase.
+2025-09-19|Xiaomi|MiMo-Audio	secundario	M2	serie-secundaria	Primeira versão da série MiMo-Audio na régua; série nova é M2.
+2026-03-18|Xiaomi|MiMo-V2-TTS	secundario	M2	serie-secundaria	Primeira versão da série MiMo TTS na régua; série nova é M2.
+2026-04-23|Xiaomi|MiMo-V2.5-TTS	secundario	M2	versao-menor	Versão 2.5 da série MiMo TTS (2.0 → 2.5): decimal; M2.
+2025-04-23|Zhipu AI|GLM-ASR	secundario	M2	serie-secundaria	Primeira versão da série GLM-ASR na régua; série nova é M2.
+2025-12-11|Zhipu AI|GLM-TTS	secundario	M2	serie-secundaria	Primeira versão da série GLM-TTS na régua; série nova é M2.
+2025-01-15|iFlytek|Spark Voice Simultaneous Interpretation	secundario	M2	serie-secundaria	Primeira versão da série Spark Voice na régua; série nova é M2.
+2026-07-29|xAI|Grok Voice Think Fast 2.0	secundario	M2	serie-secundaria	Primeira versão da série Grok Voice Think Fast na régua, sem 1.0 no bloco; série nova é M2.
+2026-10-14|xAI|Grok Voice 3.0	publicado	M1	versao	Versão 3.0 da série Grok Voice (1.0 → 3.0): inteiro novo e Grok Voice 1.0 na régua; M1.
+2025-12-17|xAI|Grok Voice Agent API	secundario	F3	novo	API/plataforma para agentes de voz, não modelo de áudio; produto novo sem sinal de F1; F3.
+2026-04-23|xAI|Grok Voice 1.0	secundario	M2	serie-secundaria	Primeira versão da série Grok Voice na régua; série nova é M2.

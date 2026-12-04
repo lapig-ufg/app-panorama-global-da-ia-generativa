@@ -42,7 +42,30 @@ saíram como Flash).
    incorpora as correções das revisões externas: 34 mudanças de nível ou data e 2 lançamentos
    que faltavam (QwQ-32B e GPT-5 Pro, achados ao cruzar com a ECI). Lista com o motivo de cada
    uma em [`2026-12-04-niveis-2.md`](2026-12-04-niveis-2.md).
-4. **Conferência independente da direção**: o catálogo de modelos da Artificial Analysis também
+4. **Inclusão e nível por regra para todo o resto** (revisão `2026-12-04-regras`, que substitui
+   as duas anteriores e foi a única aplicada). As 841 linhas públicas de 2025 e 2026 fora da
+   tabela anterior (245 ferramentas, 169 de vídeo e imagem, 207 de áudio, ciência e robótica, 220
+   modelos de linguagem de outras empresas) receberam uma regra (I, F, M ou L, em
+   `../radar/CRITERIO.md`). Como foi feito:
+   - quatro lotes, um por tipo, com o histórico completo de cada empresa na régua e, para
+     ferramentas, os posts do Hacker News com o nome no título de 3 dias antes a 14 dias depois do
+     lançamento (busca no hn.algolia.com, `analise/hn.py`); o DeepSeek V4.1 Flash aplicou as regras
+     linha a linha e listou as ambiguidades;
+   - as ambiguidades mudaram as regras três vezes, sempre para os dois anos: a "série principal"
+     saiu (escolha frágil); a "trilha de 3 linhas" saiu (deixava o Sora 2 de fora); o "primeiro da
+     empresa" saiu (favorecia 2025, quando a régua começou a acompanhar ferramentas); e "versão
+     inteira nova" passou a ser lida no nome oficial, porque exigir a versão anterior na régua
+     punia 2025 (a régua quase não tem mídia, ferramentas e modelos de outras empresas antes de 2025:
+     Veo 2, Kling 2.0, Gen-4, Midjourney V7, Mistral Small 3 e Olmo 2 ficavam secundários só por isso);
+   - a última aplicação das regras foi conferida e, onde a regra é mecânica (número da versão),
+     feita pelo Claude com scripts (`analise/regras/`), com a lista de diferenças para a rodada do
+     DeepSeek; as notas de cada linha dizem o fato que decidiu.
+   A tabela linha a linha está em [`2026-12-04-regras-decisoes.tsv`](2026-12-04-regras-decisoes.tsv)
+   (colunas `chave`, `decisao`, `regra`, `tipo`, `nota`, `lote`; `descartado` = status `rejeitado`
+   na planilha). A revisão tem 366 mudanças e 2 lançamentos novos; lista em
+   [`2026-12-04-regras.md`](2026-12-04-regras.md). Os lotes, as ambiguidades de cada rodada e os
+   scripts estão em `analise/regras/`.
+5. **Conferência independente da direção**: o catálogo de modelos da Artificial Analysis também
    cresceu de um ano para o outro (192 → 227 modelos; 34 → 47 empresas, 1º jan. a 4 dez.). Ele
    não é independente da régua (serviu de fonte na rodada inversa) e cobre só modelos, não
    ferramentas nem mídia; as notas dele não foram usadas porque o índice mudou de versão no
@@ -66,19 +89,32 @@ saíram como Flash).
 
 Geradas por [`analise/metricas.py`](analise/metricas.py) a partir da aba `Lancamentos` (gviz),
 da tabela de decisões e do `eci_scores.csv` da Epoch AI, ambos de 04/12/2026, com a revisão
-`2026-12-04-niveis-2` aplicada em ensaio (`--ensaio`). Saída completa, com as tabelas por
+`2026-12-04-regras` aplicada em ensaio (`--ensaio`). Saída completa, com as tabelas por
 laboratório e por categoria, em [`analise/metricas-2026-12-04.md`](analise/metricas-2026-12-04.md).
 
 **Régua (1º jan. a 4 dez.)**
 
 | Medida | 2025 | 2026 |
 |---|---|---|
-| Lançamentos na régua (marcos + secundários, acesso público) | 505 | 509 |
-| Empresas com lançamento | 91 | 90 |
-| Lançamentos de modelos de linguagem / ferramentas | 198 / 130 | 218 / 110 |
+| Lançamentos na régua (marcos + secundários, acesso público) | 463 | 473 |
+| Empresas com lançamento | 89 | 89 |
 | Versões novas da linha principal, 9 labs (EUA / China) | 24 (16 / 8) | 46 (29 / 17) |
 | Versões novas da linha principal, 12 labs | 30 | 55 |
-| Marcos de modelos de linguagem, 9 labs | 35 | 56 |
+| Marcos de modelos de linguagem, 9 labs | 34 | 55 |
+
+Por tipo, total e marcos (proporção de marcos):
+
+| Tipo | 2025 | 2026 |
+|---|---|---|
+| Linguagem | 194 (65; 34%) | 216 (91; 42%) |
+| Ferramentas | 96 (24; 25%) | 80 (19; 24%) |
+| Áudio | 68 (16; 24%) | 80 (25; 31%) |
+| Imagem | 36 (12; 33%) | 44 (12; 27%) |
+| Vídeo | 41 (14; 34%) | 34 (12; 35%) |
+| Ciência e robótica | 28 (5; 18%) | 19 (7; 37%) |
+
+Com as mesmas regras, a proporção de marcos fica parecida nos dois anos em cada tipo; a alta na
+linguagem vem da cadência dos grandes laboratórios (item 2 da seção 5).
 
 Versões novas por laboratório, 2025 → 2026: OpenAI 6 → 7, Anthropic 4 → 7, Google 2 → 6,
 xAI 3 → 5, Meta 1 → 4, DeepSeek 3 → 2, Alibaba 1 → 5, Moonshot 2 → 5, Zhipu 2 → 5. Subiu em
@@ -106,9 +142,9 @@ Distância entre o melhor fechado e o melhor aberto: 9,5 pontos em 31/12/2024; 6
 
 ## 5. O que se pode afirmar
 
-1. **O total de lançamentos ficou estável.** A régua registrou 505 lançamentos em 2025 e 509 em
-   2026, de 1º de janeiro a 4 de dezembro: mais de um por dia nos dois anos. A composição mudou:
-   mais modelos de linguagem (198 → 218) e menos ferramentas (130 → 110).
+1. **O total de lançamentos ficou estável.** A régua registrou 463 lançamentos em 2025 e 473 em
+   2026, de 1º de janeiro a 4 de dezembro (+2%): mais de um por dia nos dois anos. A composição
+   mudou: mais modelos de linguagem (194 → 216) e áudio (68 → 80), menos ferramentas (96 → 80).
 2. **Os laboratórios acompanhados lançaram versões principais com mais frequência.** As versões
    novas da linha principal quase dobraram (24 → 46 nos 9 de fronteira; 30 → 55 nos 12), nos EUA
    (16 → 29) e na China (8 → 17), e subiram em 8 dos 9 laboratórios. A medida que não depende de
@@ -137,21 +173,26 @@ Distância entre o melhor fechado e o melhor aberto: 9,5 pontos em 31/12/2024; 6
 - **"Os americanos reagiram aos chineses."** Os dados não testam isso. O modelo chinês mais
   perto da fronteira em 2026 ficou a 5,6 pontos (Kimi K3, 16/07); pressão por preço ou por
   pesos abertos não aparece na ECI.
-- **"2026 teve mais lançamentos de IA" (no total).** Foram 509 contra 505 na mesma janela.
+- **"2026 teve mais lançamentos de IA" (no total).** Foram 473 contra 463 na mesma janela.
 - **"Os saltos de capacidade ficaram maiores."** Os grandes saltos não aumentaram (item 3).
 
 ## 7. Limites
 
 - **Exaustividade da curadoria.** As rodadas direta e inversa reduzem, mas não zeram, o que
   falta, e não há como provar que a chance de achar um lançamento foi igual nos dois anos: em
-  2025, 464 das 505 linhas vieram da revisão; em 2026, 353 de 509 (o resto veio do radar). Os
+  2025, a maioria das linhas veio da revisão simétrica; em 2026, uma parte maior veio do radar. Os
   curadores são IAs de 2026, que podem lembrar melhor de 2026. Uma diferença de poucas linhas
   empata os totais.
+- **Sinais externos.** O Hacker News mede repercussão entre desenvolvedores: favorece ferramentas
+  de programação e quase não registra mídia (por isso a regra de mídia não usa o HN). O limiar de
+  500 pontos é uma escolha; a busca casa o nome no título e pode perder posts com outro título.
+- **Versão pelo nome.** "Versão inteira nova" depende de como cada empresa numera. O efeito é o
+  mesmo nos dois anos, mas uma empresa que pula números ganha mais marcos.
 - **Regras com julgamento.** N1 a N8 reduzem, mas não eliminam, a escolha do curador: o que é
   "nível de cima" (N1), o que é "família" (N6) e o que é "primeiro" (N8). As decisões
   discutíveis estão anotadas no TSV.
 - **Granularidade.** Ainda há anúncios em duas linhas (Jamba Large 1.6 e Jamba Mini 1.6) e em
-  uma (GPT-5.4 mini e nano). Contando uma vez por empresa e dia, o total vai de 423 para 443:
+  uma (GPT-5.4 mini e nano). Contando uma vez por empresa e dia, o total vai de 386 para 417:
   a direção não muda.
 - **Cobertura e incerteza da ECI.** A Epoch mediu mais modelos em 2026 (74 laboratório-dias
   contra 48). A proporção de recordes entre os medidos ficou parecida (52% e 55%), então o
@@ -176,9 +217,12 @@ Distância entre o melhor fechado e o melhor aberto: 9,5 pontos em 31/12/2024; 6
 
 1. Baixar a aba `Lancamentos` (gviz: `https://docs.google.com/spreadsheets/d/<planilha>/gviz/tq?sheet=Lancamentos&tqx=responseHandler:cb`)
    e o `https://epoch.ai/data/eci_scores.csv`, e guardar os dois com a data.
-2. Para cada linha pública nova de modelo de linguagem dos 12 laboratórios, acrescentar uma linha
-   na tabela de decisões com a regra (N1 a N8). Não há exceção nominal: caso mal resolvido muda a regra. Linha sem
-   decisão não entra nas contagens de versão e de marco de linguagem.
+2. Decidir cada linha pública nova pela regra do `../radar/CRITERIO.md`: modelos de linguagem dos
+   12 laboratórios na tabela `*-niveis-decisoes.tsv` (N1 a N8); o resto na tabela
+   `*-regras-decisoes.tsv` (I, F, M, L). Para ferramentas, buscar o post do HN
+   (`analise/regras/hn.py`). Para lotes grandes, o modelo de pedido está em
+   `analise/regras/*/PEDIDO.md`; conferir sempre a proporção de marcos por tipo e por ano, que deve
+   ficar parecida quando a regra é a mesma.
 3. Rodar `python automation/revisao/analise/metricas.py <dump.js> <decisoes.tsv> <eci.csv> [--corte MM-DD]`.
    Para ver o efeito de uma revisão antes de aplicá-la, `--ensaio <revisao.json>`.
 4. Se algum nível da planilha divergir da tabela, criar uma revisão (`AAAA-MM-DD.json`) com
@@ -218,5 +262,5 @@ conversa. Os dois reproduziram o script. O que mudou por causa deles:
 ## Histórico
 
 - **04/12/2026**: curadoria simétrica (`2026-12-04-contagem`); regras N1 a N8;
-  renivelamento (`2026-12-04-niveis`, substituída antes de aplicar por `2026-12-04-niveis-2`,
-  depois das revisões externas).
+  renivelamento (`2026-12-04-niveis` e `2026-12-04-niveis-2`, não aplicadas); regras I, F, M e L
+  para todo o resto e revisão única `2026-12-04-regras`.

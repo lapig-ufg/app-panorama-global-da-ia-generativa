@@ -82,7 +82,7 @@ Google	Gemma 3	aberto	publicado	N6	geração aberta nova
 Google	Gemini 2.5 Pro	versao	publicado	N1	versão 2.5
 Google	Gemini 2.5 Flash	nivel	secundario	N3	nível menor da versão 2.5
 Google	Gemini 2.5 Pro Preview (I/O edition)	atualizacao	secundario	N4	atualização
-Google	MedGemma	primeiro	publicado	N8	primeiro modelo aberto do Google para saúde
+Google	MedGemma	especializada	secundario	N5	variante médica do Gemma 3 (N8 examinada: não é o primeiro modelo aberto de saúde no mercado)
 Google	Gemma 3n	aberto	secundario	N6	variante para dispositivos da geração Gemma 3
 Google	Gemini 2.5 Flash-Lite	nivel	secundario	N3	nível menor da versão 2.5
 Google	T5Gemma	especializada	secundario	N5	variante de arquitetura
@@ -98,7 +98,7 @@ Google	Gemini 3.1 Deep Think	modo	secundario	N5	modo de raciocínio
 Google	Gemini 3.1 Flash-Lite	nivel	secundario	N3	nível menor da versão 3.1
 Google	Gemma 4	aberto	publicado	N6	geração aberta nova
 Google	Gemini 3.5 Flash	versao	publicado	N1	versão 3.5 (só saiu como Flash)
-Google	DiffusionGemma	primeiro	publicado	N8	primeiro modelo de linguagem por difusão do Google com pesos abertos
+Google	DiffusionGemma	especializada	secundario	N5	variante de arquitetura (difusão) do Gemma (N8 examinada: o LLaDA, aberto e por difusão, saiu antes, em fev. 2025)
 Google	Gemini 3.6 Flash	versao	publicado	N1	versão 3.6 (só saiu como Flash)
 Google	Gemini 3.5 Flash-Lite	nivel	secundario	N3	nível menor da versão 3.5
 Google	Gemini 3.7 Flash	versao	publicado	N1	versão 3.7 (só saiu como Flash)

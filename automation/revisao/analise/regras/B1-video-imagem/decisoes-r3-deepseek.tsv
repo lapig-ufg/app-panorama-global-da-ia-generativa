@@ -1,0 +1,170 @@
+chave	decisao	regra	tipo	nota
+2025-04-24|Adobe|Firefly Image Model 4 Ultra	secundario	M2	serie-secundaria	Primeira versão da série Firefly Image Model na régua (4 Ultra); sem versão anterior no bloco, M2.
+2025-10-28|Adobe|Firefly Image Model 5	publicado	M1	versao	Versão 5.0 da série Firefly Image Model (4 → 5), com a 4 Ultra na régua; beta pública abre a versão.
+2025-02-12|Adobe|Firefly Video Model	secundario	M2	serie-secundaria	Primeiro modelo de vídeo da Adobe e primeira versão da série Firefly Video na régua; M2.
+2026-07-21|Alibaba|Qwen-Image-3.0	publicado	M1	versao	Versão 3.0 da série Qwen-Image (2.0 → 3.0), com a 2.0 na régua; HN 571 pts (id 48989701).
+2026-09-14|Alibaba|Qwen-Image-2.1	secundario	M2	versao-menor	Versão decimal 2.1 da série Qwen-Image (2.0 → 2.1); HN 740 pts (id 49775499).
+2025-08-04|Alibaba|Qwen-Image	secundario	M2	serie-secundaria	Primeira versão da série Qwen-Image na régua (1.0); pesos abertos; M2.
+2025-08-27|Alibaba|Qwen-MT-Image	secundario	M2	variante	Tradução de texto dentro da imagem é variante pela M2; primeira versão da linha na régua.
+2025-12-19|Alibaba|Qwen-Image-Layered	secundario	M2	variante	Variante de decomposição em camadas da Qwen-Image; sem versão nova; HN 130 pts (id 46321972).
+2025-12-23|Alibaba|Qwen-Image-Edit-2511	secundario	M2	atualizacao	Snapshot 2511 da variante de edição da Qwen-Image; atualização, não versão nova.
+2025-12-31|Alibaba|Qwen-Image-2512	secundario	M2	atualizacao	Snapshot 2512 da Qwen-Image; atualização da mesma versão, não versão nova.
+2026-01-15|Alibaba|Qwen-Image-Edit-Max	secundario	M2	nivel	Nível Max da variante de edição Qwen-Image-Edit; sem mudança de versão.
+2026-03-03|Alibaba|Qwen-Image-2.0-Pro	publicado	M1	versao	Versão 2.0 da série Qwen-Image (1.0 → 2.0), aberta no nível Pro; não houve nível superior em 30 dias.
+2026-04-01|Alibaba|Wan2.7-Image	secundario	M2	serie-secundaria	Primeira versão da linha Wan-Image na régua; o histórico do bloco de imagem não tem versão anterior; M2.
+2026-08-28|Alibaba|Qwen-MT-Image-2.0	secundario	M2	variante	Versão 2.0 do serviço de tradução de texto em imagem; tradução de imagem é variante pela M2.
+2025-02-25|Alibaba|Wan2.1	secundario	M2	serie-secundaria	Primeira versão da série Wan na régua (2.1); pesos abertos; M2.
+2025-07-28|Alibaba|Wan2.2	secundario	M2	versao-menor	Versão decimal 2.2 da série Wan (2.1 → 2.2); HN 2 pts (id 44731317).
+2025-09-24|Alibaba|Wan2.5 Preview	secundario	M2	versao-menor	Versão decimal 2.5 da série Wan (2.2 → 2.5), em prévia pública; M2.
+2026-01-15|Alibaba|Wan2.6 Flash	secundario	M2	nivel	Nível Flash da versão 2.6, que já abriu antes com os modelos t2v/i2v; M2.
+2026-04-03|Alibaba|Wan2.7	secundario	M2	versao-menor	Versão decimal 2.7 da série Wan (2.6 → 2.7); descrita como nova geração, mas o número antes do ponto não muda.
+2026-04-28|Alibaba|HappyHorse 1.0	secundario	M2	serie-secundaria	Série nova HappyHorse em vídeo; primeira versão na régua; M2.
+2026-06-16|Alibaba|HappyHorse 1.1	secundario	M2	versao-menor	Versão decimal 1.1 da série HappyHorse (1.0 → 1.1); M2.
+2026-08-06|Alibaba|Wan3.0	publicado	M1	versao	Versão 3.0 da série Wan (2.7 → 3.0), descrita como a nova geração da família; M1.
+2026-08-20|Alibaba|Wan3.0-Video-Prime	secundario	M2	nivel	Nível Prime de referências da versão 3.0 já lançada; variante, não versão nova.
+2025-07-02|Amazon|Amazon Nova Canvas (virtual try-on)	descartado	I2	recurso	Virtual try-on é modo/recurso dentro do Nova Canvas, acessado no mesmo modelo; I2.
+2025-04-07|Amazon|Amazon Nova Reel 1.1	secundario	M2	versao-menor	Versão decimal 1.1 do Nova Reel (1.0 → 1.1); atualização, M2.
+2026-06-08|Apple|ADM 3 Cloud	secundario	M2	serie-secundaria	Terceira geração do ADM, mas primeira linha da série na régua; M2.
+2026-04-15|Baidu|ERNIE-Image	secundario	M2	serie-secundaria	Novo modelo de imagem da linha ERNIE; primeira versão da série na régua; M2.
+2026-07-23|Black Forest Labs|FLUX 3	publicado	M1	versao	Versão 3.0 da série FLUX (2.0 → 3.0), com FLUX.2 na régua; HN 571 pts (id 49031796).
+2025-05-29|Black Forest Labs|FLUX.1 Kontext [max]	secundario	M2	serie-secundaria	Primeira versão da linha Kontext na régua, aberta no nível [max]; série nova, M2.
+2025-05-29|Black Forest Labs|FLUX.1 Kontext [pro]	secundario	M2	nivel	Nível [pro] abaixo do [max] lançado no mesmo dia; M2.
+2025-06-26|Black Forest Labs|FLUX.1 Kontext [dev]	secundario	M2	nivel	Nível [dev] com pesos abertos, abaixo do [max]; HN 137 pts (id 44388387).
+2025-11-25|Black Forest Labs|FLUX.2 [pro]	secundario	M2	nivel	Nível Pro da versão 2.0; o nível de cima [max] chegou 21 dias depois; M2.
+2025-11-25|Black Forest Labs|FLUX.2 [dev]	secundario	M2	nivel	Nível [dev] com pesos, abaixo do [max]; M2.
+2025-11-25|Black Forest Labs|FLUX.2 [flex]	secundario	M2	nivel	Nível [flex] de controle de geração, abaixo do [max]; M2.
+2025-12-16|Black Forest Labs|FLUX.2 [max]	publicado	M1	superior	Nível de cima da versão 2.0, lançado 21 dias após o [pro] (dentro dos 30 dias); M1.
+2026-01-15|Black Forest Labs|FLUX.2 [klein]	secundario	M2	nivel	Família compacta 4B/9B da versão 2.0; nível menor; M2.
+2026-10-15|Black Forest Labs|FLUX 3 Image Klein	secundario	M2	nivel	Versão compacta de 5,6B do FLUX 3 Image; nível menor; M2.
+2026-12-03|Black Forest Labs|FLUX 3.1 Image	secundario	M2	versao-menor	Versão decimal 3.1 da série FLUX (3.0 → 3.1); HN 179 pts (id 50750293).
+2026-08-04|Black Forest Labs|FLUX 3 Video	secundario	M2	serie-secundaria	Primeira liberação de vídeo do FLUX 3; série nova FLUX 3 Video na régua; M2.
+2025-04-16|ByteDance|Seedream 3.0	secundario	M2	serie-secundaria	Primeira versão da série Seedream na régua (3.0); M2.
+2025-09-09|ByteDance|Seedream 4.0	publicado	M1	versao	Versão 4.0 da série Seedream (3.0 → 4.0); HN 21 pts (id 45317678).
+2025-12-03|ByteDance|Seedream 4.5	secundario	M2	versao-menor	Versão decimal 4.5 da série Seedream (4.0 → 4.5); M2.
+2026-07-08|ByteDance|Seedream 5.0	secundario	M2	nivel	Nível Pro da versão 5.0, que abriu com a Lite em fevereiro; a Pro veio fora dos 30 dias; M2.
+2026-11-09|ByteDance|Seedream 5.5	secundario	M2	versao-menor	Versão decimal 5.5 da série Seedream (5.0 → 5.5); M2.
+2026-07-31|ByteDance|Seedance 2.5	secundario	M2	versao-menor	Versão decimal 2.5 da série Seedance (2.0 → 2.5); HN 442 pts (id 49138302).
+2025-06-11|ByteDance|Seedance 1.0	secundario	M2	serie-secundaria	Primeira versão da série Seedance na régua (1.0); HN 219 pts (id 44258213).
+2025-12-16|ByteDance|Seedance 1.5 pro	secundario	M2	versao-menor	Versão decimal 1.5 da série Seedance (1.0 → 1.5), aberta no nível Pro; M2.
+2026-02-12|ByteDance|Seedance 2.0	publicado	M1	versao	Versão 2.0 da série Seedance (1.5 → 2.0), com áudio e vídeo na mesma passada; M1.
+2026-06-30|Google|Nano Banana 2 Lite	secundario	M2	nivel	Nível Lite da versão 2.0 já lançada em fevereiro; M2; HN 435 pts (id 48735444).
+2025-03-12|Google|Gemini 2.0 Flash Experimental Image Generation	secundario	M2	serie-secundaria	Primeira liberação de imagem do Gemini 2.0 Flash na régua, precursora do Nano Banana; M2.
+2025-05-20|Google|Imagen 4	secundario	M2	serie-secundaria	Primeira versão da série Imagen na régua (4.0), sem versão anterior no bloco; M2; HN 832 pts (id 44044043).
+2025-08-14|Google|Imagen 4 Fast	secundario	M2	nivel	Nível Fast do Imagen 4 (versão 4.0 já lançada); M2.
+2025-08-26|Google|Gemini 2.5 Flash Image (Nano Banana)	secundario	M2	serie-secundaria	Primeira versão da série Nano Banana na régua (1.0); M2; HN 1093 pts (id 45026719).
+2025-11-20|Google|Nano Banana Pro (Gemini 3 Pro Image)	publicado	M1	versao	Sucessor direto do Nano Banana com outro nome (Gemini 3 Pro Image); M1; HN 1275 pts (id 45993296).
+2026-02-26|Google|Nano Banana 2	publicado	M1	versao	Versão 2.0 da série Nano Banana (1.0 → 2.0), sucessora do Nano Banana Pro; HN 605 pts (id 47167858).
+2026-10-06|Google|Nano Banana 2.1	secundario	M2	versao-menor	Versão decimal 2.1 da série Nano Banana (2.0 → 2.1); M2.
+2026-08-27|Google|Gemini Omni 1.1 Flash	secundario	M2	versao-menor	Versão decimal 1.1 da família Omni (1.0 → 1.1); M2; HN 297 pts (id 49467922).
+2026-11-05|Google|Gemini Omni 1.2 Flash	secundario	M2	versao-menor	Versão decimal 1.2 da família Omni (1.1 → 1.2); M2; HN 369 pts (id 50392118).
+2025-02-13|Google|Veo 2	secundario	M2	serie-secundaria	Primeira versão da série Veo na régua (2.0), sem versão anterior no bloco; M2.
+2025-05-20|Google|Veo 3	publicado	M1	versao	Versão 3.0 da série Veo (2.0 → 3.0), com áudio sincronizado; HN 832 pts (id 44044043).
+2025-10-15|Google|Veo 3.1	secundario	M2	versao-menor	Versão decimal 3.1 da série Veo (3.0 → 3.1); M2.
+2026-03-31|Google|Veo 3.1 Lite	secundario	M2	nivel	Nível Lite da versão 3.1 já lançada; M2.
+2026-05-19|Google|Gemini Omni Flash	secundario	M2	serie-secundaria	Primeira versão (1.0) da família Omni; série nova, M2.
+2025-02-27|Ideogram|Ideogram 2a	secundario	M2	nivel	Variante rápida e de menor custo (2a) da geração 2, primeira linha da série na régua; M2.
+2025-03-26|Ideogram|Ideogram 3.0	publicado	M1	versao	Versão 3.0 da série Ideogram (2a → 3.0), com a 2a na régua; M1; HN 5 pts (id 43483683).
+2026-06-03|Ideogram|Ideogram 4.0	publicado	M1	versao	Versão 4.0 da série Ideogram (3.0 → 4.0), com pesos abertos; HN 46 pts (id 48385829).
+2026-11-19|Ideogram|Ideogram 4.6	secundario	M2	versao-menor	Versão decimal 4.6 da série Ideogram (4.0 → 4.6); M2.
+2026-06-23|Krea|Krea 2	publicado	M1	versao	Versão 2.0 da série Krea, sucessora do Krea 1 (FLUX.1 Krea [dev], na régua); M1; HN 415 pts (id 48646659).
+2026-10-15|Krea|Krea 3	publicado	M1	versao	Versão 3.0 da série Krea (2.0 → 3.0); M1; HN 353 pts (id 50105648).
+2025-07-31|Krea|FLUX.1 Krea [dev]	secundario	M2	serie-secundaria	Primeira versão da série Krea na régua (Krea 1, como FLUX.1 Krea [dev]); M2.
+2025-08-27|Krea|Realtime Video	descartado	I2	recurso	Geração em tempo real é modo/recurso dentro da ferramenta de vídeo da Krea; I2.
+2025-04-15|Kuaishou|Kolors 2.0	secundario	M2	serie-secundaria	Primeira versão da série Kolors na régua (2.0), sem versão anterior no bloco; M2.
+2026-01-31|Kuaishou|Kling Image 3.0	secundario	M2	serie-secundaria	Primeira versão da série Kling Image na régua (3.0), sem versão anterior no bloco de imagem; M2.
+2026-11-17|Kuaishou|Kling Image 4.0	publicado	M1	versao	Versão 4.0 da série Kling Image (3.0 → 4.0); M1.
+2025-04-15|Kuaishou|Kling AI 2.0 Master Edition	secundario	M2	serie-secundaria	Primeira versão da série Kling na régua (2.0), na edição Master; M2.
+2025-05-29|Kuaishou|Kling 2.1	secundario	M2	versao-menor	Versão decimal 2.1 da série Kling (2.0 → 2.1); M2.
+2025-09-23|Kuaishou|Kling AI 2.5 Turbo	secundario	M2	versao-menor	Versão decimal 2.5 da série Kling (2.1 → 2.5), lançada só como Turbo; M2.
+2025-12-01|Kuaishou|Kling O1	publicado	M3	primeiro	Primeiro modelo de vídeo multimodal unificado do mercado; fonte independente The Decoder (01/12/2025); HN 3 pts (id 46108361).
+2025-12-03|Kuaishou|Kling Video 2.6	secundario	M2	versao-menor	Versão decimal 2.6 da série Kling (2.5 → 2.6), com áudio sincronizado; M2.
+2026-01-31|Kuaishou|Kling Video 3.0	publicado	M1	versao	Versão 3.0 da série Kling (2.6 → 3.0), com áudio nativo e 15 s; M1.
+2026-06-17|Kuaishou|Kling 3.0 Turbo	secundario	M2	nivel	Nível Turbo da versão 3.0 já lançada; M2.
+2026-10-15|Kuaishou|Kling 4.0	publicado	M1	versao	Versão 4.0 da série Kling (3.0 → 4.0), com 30 s e HDR; M1.
+2026-11-20|Kyutai|AURA	secundario	M2	serie-secundaria	Primeira versão da série AURA na régua; modelo de fala para vídeo; M2.
+2025-03-05|Lightricks|LTX-Video 0.9.5	secundario	M2	atualizacao	Patch 0.9.5 da série 0.9 do LTX-Video; atualização; M2.
+2025-04-15|Lightricks|LTX-Video 0.9.6	secundario	M2	atualizacao	Patch 0.9.6 da série 0.9; atualização; M2.
+2025-05-05|Lightricks|LTX-Video 0.9.7	secundario	M2	atualizacao	Patch 0.9.7 da série 0.9; atualização; M2.
+2025-07-16|Lightricks|LTX-Video 0.9.8	secundario	M2	atualizacao	Patch 0.9.8 da série 0.9; atualização; M2.
+2026-01-06|Lightricks|LTX-2	publicado	M1	versao	Versão 2.0 da série LTX (0.9.8 → 2.0), com a 0.9.8 na régua; M1.
+2026-03-05|Lightricks|LTX-2.3	secundario	M2	versao-menor	Versão decimal 2.3 da série LTX (2.0 → 2.3); M2.
+2026-08-11|Lightricks|LTX-2.5	secundario	M2	versao-menor	Versão decimal 2.5 da série LTX (2.3 → 2.5); M2.
+2026-03-23|Luma|Uni-1	secundario	M2	serie-secundaria	Primeiro modelo de imagem da Luma; primeira versão da série Uni-1 na régua; M2.
+2025-01-15|Luma|Ray2	secundario	M2	serie-secundaria	Primeira versão da série Ray na régua (2.0); M2.
+2025-09-18|Luma|Ray3	publicado	M1	versao	Versão 3.0 da série Ray (2.0 → 3.0); M1; HN 8 pts (id 45290102).
+2025-12-18|Luma|Ray3 Modify	secundario	M2	variante	Variante Modify (edição com quadros-chave e referências) da Ray3; M2.
+2026-01-26|Luma|Ray3.14	secundario	M2	versao-menor	Versão decimal 3.14 da série Ray (3.0 → 3.14); M2.
+2026-06-09|Luma|Ray3.2	secundario	M2	versao-menor	Versão decimal 3.2 da série Ray (3.14 → 3.2); M2.
+2025-12-05|Meituan|LongCat-Image	secundario	M2	serie-secundaria	Primeiro modelo de imagem da Meituan; primeira versão da série LongCat-Image na régua; M2.
+2025-10-25|Meituan|LongCat-Video	secundario	M2	serie-secundaria	Primeira versão da série LongCat-Video na régua; M2.
+2026-05-21|Meituan|LongCat-Video-Avatar 1.5	secundario	M2	variante	Variante Avatar (avatar falante) do LongCat-Video; M2.
+2026-11-15|Meituan|LongCat-Video-Avatar 1.6	secundario	M2	variante	Atualização 1.6 da variante Avatar do LongCat-Video; M2.
+2026-07-07|Meta|Muse Image	secundario	M2	serie-secundaria	Primeiro modelo de imagem do Meta Superintelligence Labs; primeira versão da série Muse Image na régua; M2.
+2026-11-05|Meta|Muse Realtime Avatar	descartado	I2	recurso	Avatar que reage à fala é modo/recurso dentro do aplicativo Muse; I2.
+2026-04-02|Microsoft|MAI-Image-2	publicado	M1	versao	Versão 2.0 da série MAI-Image (1.0 → 2.0), com a MAI-Image-1 na régua; M1.
+2026-07-23|Microsoft|MAI-Image-2.5-Pro	secundario	M2	nivel	Nível Pro da versão 2.5, que abriu em 02/06 (51 dias antes, fora dos 30 dias); M2.
+2026-11-17|Microsoft|MAI Image 2.7	secundario	M2	versao-menor	Versão decimal 2.7 da série MAI-Image (2.5 → 2.7); M2.
+2025-11-04|Microsoft|MAI-Image-1	secundario	M2	serie-secundaria	Primeira versão da série MAI-Image na régua (1.0); primeiro gerador de imagens da Microsoft; M2.
+2026-06-02|Microsoft|MAI-Image-2.5	secundario	M2	versao-menor	Versão decimal 2.5 da série MAI-Image (2.0 → 2.5); M2.
+2025-04-03|Midjourney|Midjourney V7	secundario	M2	serie-secundaria	Primeira versão da série Midjourney V na régua (7.0); M2; HN 3 pts (id 43578328).
+2026-03-17|Midjourney|Midjourney V8	publicado	M1	versao	Versão 8.0 da série Midjourney V (7.0 → 8.0); M1.
+2026-04-14|Midjourney|Midjourney V8.1	secundario	M2	versao-menor	Versão decimal 8.1 da série Midjourney V (8.0 → 8.1); M2.
+2026-07-24|Midjourney|Midjourney V8.2	secundario	M2	versao-menor	Versão decimal 8.2 da série Midjourney V (8.1 → 8.2); M2.
+2025-06-18|Midjourney|V1 Video Model	secundario	M2	serie-secundaria	Primeiro modelo de vídeo do Midjourney; primeira versão da série V1 Video na régua; M2.
+2026-11-10|MiniMax|H3-Image	secundario	M2	serie-secundaria	Série nova H3 em imagem; primeira versão na régua; M2; HN 4 pts (id 50441764).
+2025-02-15|MiniMax|Image-01	secundario	M2	serie-secundaria	Primeiro modelo de imagem da MiniMax; primeira versão da série Image-01 na régua; M2.
+2026-07-31|MiniMax|MiniMax H3	secundario	M2	serie-secundaria	Série nova H3 em vídeo; primeira versão na régua; M2; HN 440 pts (id 49252179).
+2025-02-11|MiniMax|Hailuo 01 Director	secundario	M2	variante	Variantes Director (controle de câmera) do Hailuo 01; primeira versão na régua; M2.
+2025-06-18|MiniMax|MiniMax Hailuo 02	publicado	M1	versao	Versão 2.0 da série Hailuo (01 → 02), com o Hailuo 01 Director na régua; M1.
+2025-10-28|MiniMax|MiniMax Hailuo 2.3	secundario	M2	versao-menor	Versão decimal 2.3 da série Hailuo (2.0 → 2.3); M2.
+2025-07-08|Moonvalley|Marey	secundario	M2	serie-secundaria	Primeira versão da série Marey na régua; M2.
+2025-07-21|Motif Technologies|Motif Vision 6B Preview	secundario	M2	serie-secundaria	Primeira versão da série Motif Vision na régua; prévia; M2.
+2025-03-16|NVIDIA|SANA-1.5	secundario	M2	serie-secundaria	Primeira versão da série SANA na régua (1.5); M2.
+2026-11-24|NVIDIA|Nemotron-Labs-Image-30B-A3B	secundario	M2	serie-secundaria	Série nova Nemotron-Labs-Image; primeira versão na régua; M2.
+2026-04-21|OpenAI|GPT Image 2.0	publicado	M1	versao	Versão 2.0 da série GPT Image (1.5 → 2.0), com a 1.5 na régua; M1.
+2026-11-04|OpenAI|GPT Image 2.6 Flare	secundario	M2	nivel	Nível Flare (velocidade) da versão 2.6; a versão 2.6 é decimal (2.5 → 2.6); M2.
+2026-11-04|OpenAI|GPT Image 2.6 Sunburst	secundario	M2	nivel	Nível Sunburst da versão 2.6; mesmo sendo o nível de cima, 2.6 é decimal (2.5 → 2.6); M2.
+2025-03-25|OpenAI|4o Image Generation	secundario	M2	serie-secundaria	Primeira versão da série GPT Image na régua (1.0, como 4o Image Generation); M2; HN 1072 pts (id 43474112).
+2025-10-06|OpenAI|gpt-image-1-mini	secundario	M2	nivel	Nível Mini da versão 1.0 já lançada; M2.
+2025-12-16|OpenAI|GPT Image 1.5	secundario	M2	versao-menor	Versão decimal 1.5 da série GPT Image (1.0 → 1.5); M2; HN 522 pts (id 46291941).
+2026-09-08|OpenAI|ChatGPT Images 2.5	secundario	M2	versao-menor	Versão decimal 2.5 da série GPT Image (2.0 → 2.5); M2; HN 384 pts (id 49614720).
+2025-10-06|OpenAI|Sora 2	publicado	M1	versao	Versão 2.0 do Sora (1.0 → 2.0), com o Sora na régua desde 2024-12-09; M1.
+2025-01-27|Pika|Pika 2.1	secundario	M2	serie-secundaria	Primeira versão da série Pika na régua (2.1); M2.
+2025-02-27|Pika|Pika 2.2	secundario	M2	versao-menor	Versão decimal 2.2 da série Pika (2.1 → 2.2); M2.
+2026-07-09|Pika|Pika 2.5	secundario	M2	versao-menor	Versão decimal 2.5 da série Pika (2.2 → 2.5); M2.
+2026-02-17|Recraft|Recraft V4	secundario	M2	serie-secundaria	Primeira versão da série Recraft na régua (V4); M2.
+2026-09-23|Recraft|Recraft V4.1 Flash	secundario	M2	nivel	Nível Flash da versão V4.1 (decimal 4.0 → 4.1); M2.
+2025-04-30|Runway|Gen-4 References	secundario	M2	variante	Variante de referências do Gen-4 para imagem; M2.
+2025-04-01|Runway|Gen-4	secundario	M2	serie-secundaria	Primeira versão da série Gen na régua (4.0); M2; HN 79 pts (id 43536085).
+2025-04-07|Runway|Gen-4 Turbo	secundario	M2	nivel	Nível Turbo da versão 4.0 já lançada; M2.
+2025-07-17|Runway|Act-Two	secundario	M2	serie-secundaria	Segunda geração da série Act, mas o Act 1 não está na régua; primeira versão no bloco; M2.
+2025-07-31|Runway|Aleph	secundario	M2	serie-secundaria	Primeira versão da série Aleph na régua; M2.
+2025-12-11|Runway|Gen-4.5	secundario	M2	versao-menor	Versão decimal 4.5 da série Gen (4.0 → 4.5); M2.
+2026-05-21|Runway|Aleph 2.0	publicado	M1	versao	Versão 2.0 da série Aleph (1.0 → 2.0); M1.
+2025-12-01|Shengshu|Vidu Q2 Image	secundario	M2	variante	Imagem da versão Q2 do Vidu, que já existe em vídeo; variante; M2.
+2026-09-14|Shengshu|Vidu Image	secundario	M2	serie-secundaria	Série nova Vidu Image em imagem; primeira versão na régua; M2.
+2025-01-15|Shengshu|Vidu 2.0	secundario	M2	serie-secundaria	Primeira versão da série Vidu na régua (2.0); M2.
+2025-04-21|Shengshu|Vidu Q1	secundario	M2	serie-secundaria	Nova linha Q do Vidu; primeira versão na régua; M2; HN 1 pt (id 43760674).
+2025-09-30|Shengshu|Vidu Q2	publicado	M1	versao	Versão Q2 da linha Q do Vidu (Q1 → Q2); M1.
+2026-01-30|Shengshu|Vidu Q3	publicado	M1	versao	Versão Q3 da linha Q do Vidu (Q2 → Q3), com áudio nativo em 16 s; M1.
+2026-02-11|Shengshu|Vidu Q3 Turbo	secundario	M2	nivel	Nível Turbo da versão Q3 já lançada; M2.
+2026-04-13|Shengshu|Vidu Q3 Reference-to-Video	secundario	M2	variante	Variante Reference-to-Video da Q3; M2.
+2026-09-15|Shengshu|Vidu S2	secundario	M2	serie-secundaria	Série nova S2 em vídeo em tempo real; primeira versão na régua; M2.
+2026-10-07|Shengshu|Vidu Q4 Preview	publicado	M1	versao	Prévia pública da versão Q4 da linha Q do Vidu (Q3 → Q4); a prévia abre a versão; M1.
+2025-03-18|Stability AI|Stable Virtual Camera	secundario	M2	serie-secundaria	Primeira versão da série Stable Virtual Camera na régua; M2.
+2025-04-25|StepFun|Step1X-Edit	secundario	M2	serie-secundaria	Primeira versão da série Step1X-Edit na régua (1.0); pesos abertos; M2.
+2025-09-08|StepFun|Step1X-Edit v1.2	secundario	M2	versao-menor	Versão decimal 1.2 da série Step1X-Edit (1.0 → 1.2); M2.
+2026-04-29|StepFun|Step Image Edit 2	secundario	M2	serie-secundaria	Série nova Step Image Edit; primeira versão na régua (2.0); M2.
+2025-02-17|StepFun|Step-Video	secundario	M2	serie-secundaria	Primeiro modelo de vídeo da StepFun; primeira versão da série Step-Video na régua; M2.
+2025-09-08|Tencent|HunyuanImage 2.1	secundario	M2	serie-secundaria	Primeira versão da série HunyuanImage na régua (2.1); M2.
+2025-09-28|Tencent|HunyuanImage 3.0	publicado	M1	versao	Versão 3.0 da série HunyuanImage (2.1 → 3.0); M1.
+2026-01-26|Tencent|HunyuanImage 3.0-Instruct	secundario	M2	variante	Variante Instruct (edição) da HunyuanImage 3.0; M2.
+2025-03-06|Tencent|HunyuanVideo-I2V	secundario	M2	variante	Variante imagem-para-vídeo do HunyuanVideo; primeira versão na régua; M2.
+2025-11-20|Tencent|HunyuanVideo 1.5	secundario	M2	versao-menor	Versão decimal 1.5 da série HunyuanVideo (1.0 → 1.5, com a variante I2V na régua); M2.
+2025-12-17|Tencent|HY-World 1.5 (WorldPlay)	secundario	M2	serie-secundaria	Primeira versão da série HY-World na régua (1.5); M2.
+2026-11-02|Tencent|HunyuanVideo 2.0	publicado	M1	versao	Versão 2.0 da série HunyuanVideo (1.5 → 2.0); M1.
+2025-03-04|Zhipu AI|CogView-4	secundario	M2	serie-secundaria	Primeira versão da série CogView na régua (4.0); M2.
+2026-01-14|Zhipu AI|GLM-Image	secundario	M2	serie-secundaria	Série nova GLM-Image; primeira versão na régua; M2.
+2025-07-15|Zhipu AI|CogVideoX-3	secundario	M2	serie-secundaria	Primeira versão da série CogVideoX na régua (3.0); M2.
+2025-12-11|Zhipu AI|SCAIL-Preview	secundario	M2	serie-secundaria	Primeira versão da série SCAIL na régua, em prévia; M2.
+2026-06-09|Zhipu AI|SCAIL-2	publicado	M1	versao	Versão 2.0 da série SCAIL (SCAIL-Preview → SCAIL-2); M1.

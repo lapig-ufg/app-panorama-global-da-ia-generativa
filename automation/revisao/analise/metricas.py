@@ -58,10 +58,12 @@ p(); p('Por categoria:'); p()
 ANTIGA = {'modelo': 'linguagem', 'open-weight': 'linguagem', 'reasoning': 'linguagem', '': 'linguagem'}  # valores antigos (CRITERIO.md, "Tipo")
 cat = lambda x: ANTIGA.get(x.get('categoria') or '', x.get('categoria'))
 cats = sorted({cat(x) for x in L})
+p('Total e, entre parênteses, marcos (régua padrão) e a proporção de marcos.'); p()
 p('| categoria | ' + ' | '.join(n for n, _, _ in JAN) + ' |'); p('|---|---|---|')
 for c in cats:
     v = [sum(1 for x in L if a <= x['data'] <= z and status(x) in ('publicado', 'secundario') and cat(x) == c) for _, a, z in JAN]
-    if any(v): p(f"| {c} | {v[0]} | {v[1]} |")
+    mk = [sum(1 for x in L if a <= x['data'] <= z and status(x) == 'publicado' and cat(x) == c) for _, a, z in JAN]
+    if any(v): p(f"| {c} | {v[0]} ({mk[0]}; {round(100*mk[0]/max(1,v[0]))}%) | {v[1]} ({mk[1]}; {round(100*mk[1]/max(1,v[1]))}%) |")
 p(); p('Versões novas e marcos de linguagem por laboratório (1º jan. ao corte):'); p()
 p(f'| laboratório | versões {A1} | versões {A2} | marcos {A1} | marcos {A2} |'); p('|---|---|---|---|---|')
 for lab in G12:

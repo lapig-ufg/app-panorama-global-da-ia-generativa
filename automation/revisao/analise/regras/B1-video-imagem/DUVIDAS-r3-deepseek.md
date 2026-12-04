@@ -1,0 +1,116 @@
+# Dúvidas da terceira rodada
+
+## Ambiguidades que restam
+
+- **Wan3.0 e Wan3.0-Video-Prime**: o lote chama o Prime de "nível" e diz que ele aceita quatro modalidades de referência. Tratei-o como variante de referências (M2) e mantive a base Wan3.0 como marco (M1). Se o Prime for lido como o nível de cima da versão 3.0, o marco passa a ser ele (M1) e a base vira nível menor (M2).
+- **Kling Image 3.0**: usei o histórico do bloco de imagem, onde não há Kling Image 2.x; por isso é a primeira versão da série Kling Image (M2). Se a série for lida como a mesma família Kling do vídeo, a versão 3.0 já teria aberto com o Kling Video 3.0 no mesmo dia, e a linha de imagem poderia ser o marco (M1) ou uma variante de nível (M2). As demais linhas de imagem de séries que também existem em vídeo (Wan2.7-Image, Vidu Q2 Image, H3-Image, FLUX 3 Video) ficam em M2 nas duas leituras.
+- **Krea 2**: tratei FLUX.1 Krea [dev] como o Krea 1 da régua e, portanto, Krea 2 como versão inteira nova (M1). Se aquele lançamento for só uma variante do FLUX.1, Krea 2 passa a ser a primeira versão da série Krea (M2).
+- **Step Image Edit 2**: o lote não diz que ele sucede o Step1X-Edit. Mantive como série nova (M2). Se a empresa o apresentar como sucessor direto, seria M1.
+- **Gemini Omni Flash**: tratei a família Omni como série nova (M2), apesar de o texto da versão 1.2 dizer que ela substitui o Veo 3.1 nos produtos do Google. Se isso for lido como sucessão direta ao Veo, o Omni Flash de estreia seria M1.
+- **Vidu Q1**: o lote o chama de "nova linha", então mantive M2. Se for lido como sucessor direto do Vidu 2.0 com outro nome, seria M1 (e Q2, Q3 e Q4 continuariam M1).
+- **Qwen-MT-Image-2.0**: é a versão 2.0 de uma linha que já tem a 1.0 na régua, mas tradução de imagem está listada como variante na M2. Mantive M2. Se a regra de versão inteira prevalecer sobre a lista de variantes, seria M1.
+- **Seedream 5.0**: o lote diz que a versão abriu com a Lite em fevereiro, fora da régua, e que a Pro chegou em julho. Mantive a Pro como nível (M2). Se a Lite não contar como abertura, a Pro seria a primeira liberação da 5.0 (M1).
+- **Hailuo 01 → 02**: li 01 e 02 como versões inteiras 1.0 e 2.0 (como V7 → V8), então Hailuo 02 é M1. Se 01/02 forem lidos como 0.1/0.2, o 02 seria uma versão decimal (M2).
+- **GPT Image 2.6 Sunburst**: mantive M2 porque 2.6 é versão decimal (2.5 → 2.6), mesmo sendo o nível de cima. A cláusula do nível de cima só promove o marco dentro de uma versão inteira.
+- **Tipo serie-secundaria**: usei esse tipo para a primeira versão de uma série nova; "novo" também caberia no vocabulário, mas "serie-secundaria" deixa explícito o M2.
+
+## Mudanças da v2
+
+Mudanças de decisão, regra ou tipo:
+
+- 2025-04-24|Adobe|Firefly Image Model 4 Ultra: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-02-12|Adobe|Firefly Video Model: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2026-09-14|Alibaba|Qwen-Image-2.1: publicado/M1/versao → secundario/M2/versao-menor
+- 2025-08-04|Alibaba|Qwen-Image: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2026-04-01|Alibaba|Wan2.7-Image: publicado/M1/versao → secundario/M2/serie-secundaria
+- 2025-02-25|Alibaba|Wan2.1: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-07-28|Alibaba|Wan2.2: publicado/M1/versao → secundario/M2/versao-menor
+- 2025-09-24|Alibaba|Wan2.5 Preview: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-04-03|Alibaba|Wan2.7: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-04-28|Alibaba|HappyHorse 1.0: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2026-06-16|Alibaba|HappyHorse 1.1: publicado/M1/versao → secundario/M2/versao-menor
+- 2025-04-07|Amazon|Amazon Nova Reel 1.1: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-06-08|Apple|ADM 3 Cloud: secundario/M2/sem-trilha → secundario/M2/serie-secundaria
+- 2026-04-15|Baidu|ERNIE-Image: secundario/M2/sem-trilha → secundario/M2/serie-secundaria
+- 2025-05-29|Black Forest Labs|FLUX.1 Kontext [max]: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2026-12-03|Black Forest Labs|FLUX 3.1 Image: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-08-04|Black Forest Labs|FLUX 3 Video: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-04-16|ByteDance|Seedream 3.0: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-12-03|ByteDance|Seedream 4.5: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-11-09|ByteDance|Seedream 5.5: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-07-31|ByteDance|Seedance 2.5: publicado/M1/versao → secundario/M2/versao-menor
+- 2025-06-11|ByteDance|Seedance 1.0: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-12-16|ByteDance|Seedance 1.5 pro: publicado/M1/versao → secundario/M2/versao-menor
+- 2025-03-12|Google|Gemini 2.0 Flash Experimental Image Generation: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-05-20|Google|Imagen 4: publicado/M1/versao → secundario/M2/serie-secundaria
+- 2025-08-26|Google|Gemini 2.5 Flash Image (Nano Banana): publicado/M1/novo → secundario/M2/serie-secundaria
+- 2026-10-06|Google|Nano Banana 2.1: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-08-27|Google|Gemini Omni 1.1 Flash: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-11-05|Google|Gemini Omni 1.2 Flash: publicado/M1/versao → secundario/M2/versao-menor
+- 2025-02-13|Google|Veo 2: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-10-15|Google|Veo 3.1: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-05-19|Google|Gemini Omni Flash: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2026-11-19|Ideogram|Ideogram 4.6: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-06-23|Krea|Krea 2: publicado/M1/novo → publicado/M1/versao
+- 2025-07-31|Krea|FLUX.1 Krea [dev]: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-04-15|Kuaishou|Kolors 2.0: publicado/M1/versao → secundario/M2/serie-secundaria
+- 2026-01-31|Kuaishou|Kling Image 3.0: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-04-15|Kuaishou|Kling AI 2.0 Master Edition: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-05-29|Kuaishou|Kling 2.1: publicado/M1/versao → secundario/M2/versao-menor
+- 2025-09-23|Kuaishou|Kling AI 2.5 Turbo: publicado/M1/versao → secundario/M2/versao-menor
+- 2025-12-03|Kuaishou|Kling Video 2.6: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-11-20|Kyutai|AURA: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2026-01-06|Lightricks|LTX-2: publicado/M1/novo → publicado/M1/versao
+- 2026-03-05|Lightricks|LTX-2.3: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-08-11|Lightricks|LTX-2.5: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-03-23|Luma|Uni-1: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-01-15|Luma|Ray2: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2026-01-26|Luma|Ray3.14: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-06-09|Luma|Ray3.2: publicado/M1/versao → secundario/M2/versao-menor
+- 2025-12-05|Meituan|LongCat-Image: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-10-25|Meituan|LongCat-Video: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2026-07-07|Meta|Muse Image: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2026-11-17|Microsoft|MAI Image 2.7: publicado/M1/versao → secundario/M2/versao-menor
+- 2025-11-04|Microsoft|MAI-Image-1: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2026-06-02|Microsoft|MAI-Image-2.5: publicado/M1/versao → secundario/M2/versao-menor
+- 2025-04-03|Midjourney|Midjourney V7: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2026-04-14|Midjourney|Midjourney V8.1: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-07-24|Midjourney|Midjourney V8.2: publicado/M1/versao → secundario/M2/versao-menor
+- 2025-06-18|Midjourney|V1 Video Model: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2026-11-10|MiniMax|H3-Image: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-02-15|MiniMax|Image-01: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2026-07-31|MiniMax|MiniMax H3: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-10-28|MiniMax|MiniMax Hailuo 2.3: publicado/M1/versao → secundario/M2/versao-menor
+- 2025-07-08|Moonvalley|Marey: secundario/M2/sem-trilha → secundario/M2/serie-secundaria
+- 2025-07-21|Motif Technologies|Motif Vision 6B Preview: secundario/M2/sem-trilha → secundario/M2/serie-secundaria
+- 2025-03-16|NVIDIA|SANA-1.5: publicado/M1/versao → secundario/M2/serie-secundaria
+- 2026-11-24|NVIDIA|Nemotron-Labs-Image-30B-A3B: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2026-11-04|OpenAI|GPT Image 2.6 Sunburst: publicado/M1/superior → secundario/M2/nivel
+- 2025-03-25|OpenAI|4o Image Generation: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-12-16|OpenAI|GPT Image 1.5: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-09-08|OpenAI|ChatGPT Images 2.5: publicado/M1/versao → secundario/M2/versao-menor
+- 2025-01-27|Pika|Pika 2.1: publicado/M1/versao → secundario/M2/serie-secundaria
+- 2025-02-27|Pika|Pika 2.2: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-07-09|Pika|Pika 2.5: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-02-17|Recraft|Recraft V4: secundario/M2/sem-trilha → secundario/M2/serie-secundaria
+- 2025-04-01|Runway|Gen-4: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-07-17|Runway|Act-Two: publicado/M1/versao → secundario/M2/serie-secundaria
+- 2025-07-31|Runway|Aleph: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-12-11|Runway|Gen-4.5: publicado/M1/versao → secundario/M2/versao-menor
+- 2025-12-01|Shengshu|Vidu Q2 Image: publicado/M1/versao → secundario/M2/variante
+- 2026-09-14|Shengshu|Vidu Image: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-01-15|Shengshu|Vidu 2.0: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-04-21|Shengshu|Vidu Q1: publicado/M1/versao → secundario/M2/serie-secundaria
+- 2026-09-15|Shengshu|Vidu S2: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-03-18|Stability AI|Stable Virtual Camera: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-04-25|StepFun|Step1X-Edit: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-09-08|StepFun|Step1X-Edit v1.2: publicado/M1/versao → secundario/M2/versao-menor
+- 2026-04-29|StepFun|Step Image Edit 2: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-02-17|StepFun|Step-Video: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-09-08|Tencent|HunyuanImage 2.1: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-11-20|Tencent|HunyuanVideo 1.5: publicado/M1/versao → secundario/M2/versao-menor
+- 2025-12-17|Tencent|HY-World 1.5 (WorldPlay): publicado/M1/versao → secundario/M2/serie-secundaria
+- 2025-03-04|Zhipu AI|CogView-4: publicado/M1/versao → secundario/M2/serie-secundaria
+- 2026-01-14|Zhipu AI|GLM-Image: publicado/M1/novo → secundario/M2/serie-secundaria
+- 2025-07-15|Zhipu AI|CogVideoX-3: publicado/M1/versao → secundario/M2/serie-secundaria
+- 2025-12-11|Zhipu AI|SCAIL-Preview: publicado/M1/novo → secundario/M2/serie-secundaria

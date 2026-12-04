@@ -1,0 +1,221 @@
+chave	decisao	regra	tipo	nota
+2025-03-06|AI21|Jamba Large 1.6	publicado	N1	versao	Versão 1.6 da linha principal Jamba (1.5 → 1.6), com pesos e API.
+2025-03-06|AI21|Jamba Mini 1.6	secundario	N3	nivel	Nível menor Mini da versão Jamba 1.6; o marco é o Large.
+2025-10-08|AI21|Jamba Reasoning 3B	secundario	N5	modo	Variante de raciocínio compacta (3B) da família Jamba, não é versão da linha principal.
+2026-01-08|AI21|Jamba2	publicado	N1	versao	Nova geração da linha Jamba (Jamba2), com pesos Apache 2.0 e API.
+2025-03-05|AMD|Instella	secundario	N3	sem-trilha	AMD tem 2 linhas, sem trilha; a primeira família aberta da empresa não é N7 nem primeiro de um tipo no mercado.
+2026-07-24|AMD|Instella-MoE	secundario	N3	sem-trilha	AMD tem 2 linhas, sem trilha; o MoE de 16B não é recorde ECI nem primeiro de um tipo no mercado.
+2026-10-03|Aleph Alpha|Bienenelfe	publicado	N1	versao	Nova linha principal Bienenelfe (78B MoE, Apache 2.0), primeira liberação da versão.
+2025-08-20|Aleph Alpha|TFree-HAT 7B	secundario	N5	especializada	Variante de arquitetura (HAT sem tokenizer) de 7B; não é a linha principal.
+2026-11-23|Aleph Alpha|Bienenelfe 1.1	secundario	N4	atualizacao	Atualização da Bienenelfe 1.0 para 1.1, com 75B totais e pesos Apache 2.0 (N4).
+2025-03-13|Allen AI|Olmo 2 32B	secundario	N6	aberto	Tamanho 32B da geração Olmo 2, que já tinha o 7B aberto; liberação aberta secundária (N6).
+2025-11-18|Allen AI|DR Tulu-8B	secundario	N5	especializada	Variante especializada em pesquisa profunda (DR Tulu-8B), não é a linha principal.
+2025-11-20|Allen AI|Olmo 3	publicado	N1	versao	Nova geração da linha principal Olmo (3), com pesos, dados e etapas de treinamento.
+2025-12-11|Allen AI|Molmo 2	publicado	N1	versao	Nova geração da série principal Molmo (visão e linguagem), com pesos abertos.
+2025-12-12|Allen AI|Olmo 3.1	secundario	N4	atualizacao	Atualização da linha Olmo 3 (3.1), com raciocínio e novos checkpoints de 7B (N4).
+2026-03-05|Allen AI|OLMo Hybrid	secundario	N5	especializada	Variante de arquitetura híbrida transformer/RNN (OLMo Hybrid), não é a linha principal.
+2026-03-24|Allen AI|MolmoWeb	secundario	N5	especializada	Agente especializado para tarefas na web, construído sobre o Molmo (N5).
+2026-10-02|Allen AI|AstaBrief 8B	secundario	N5	especializada	Modelo especializado em relatórios de pesquisa com citações (N5).
+2026-11-30|Allen AI|Olmicro	secundario	N6	aberto	Suíte de modelos abertos pequenos (275M–2,7B), liberação aberta secundária (N6).
+2026-12-01|Allen AI|DR Tulu 2	secundario	N5	especializada	Segunda geração da linha especializada de pesquisa profunda DR Tulu (N5).
+2026-12-02|Allen AI|MolmoWeb 2	secundario	N5	especializada	Segunda geração do agente especializado MolmoWeb (N5).
+2026-12-03|Allen AI|Molmo 3	publicado	N1	versao	Nova geração da série principal Molmo (3), multimodal com pesos abertos.
+2026-12-01|Amazon|Amazon Ergo	publicado	N8	primeiro	Primeiro modelo aberto de fronteira da Amazon (1,1T MoE), exemplo de N8 no critério.
+2025-03-31|Amazon|Amazon Nova Act	secundario	N5	especializada	Modelo especializado em operar navegador (browser-use), não é a linha principal Nova.
+2025-04-30|Amazon|Amazon Nova Premier	secundario	N3	nivel	(N1/N2 examinadas) nível Premier da mesma versão Nova, lançado meses depois; sem nota ECI que comprove 1 ponto.
+2025-12-02|Amazon|Amazon Nova 2 Lite	publicado	N1	versao	Primeira liberação da geração Nova 2, que só saiu como Lite (exceção da N3).
+2025-06-09|Apple|Apple Foundation Model – On-device	secundario	N3	sem-trilha	Apple tem 2 linhas, sem trilha; o modelo on-device não é N7 nem primeiro de um tipo no mercado.
+2026-06-08|Apple|Apple Foundation Models 3	secundario	N3	sem-trilha	Apple tem 2 linhas, sem trilha; a terceira geração AFM não é N7 nem primeiro de um tipo no mercado.
+2025-12-01|Arcee AI|Trinity Mini	publicado	N1	versao	Primeira liberação da linha Trinity, só no nível Mini; a Large veio 57 dias depois, fora da janela de 30 dias.
+2026-01-27|Arcee AI|Trinity Large	secundario	N3	nivel	(N2 examinada) nível Large da mesma versão Trinity, 57 dias depois do Mini; sem nota ECI que comprove 1 ponto.
+2026-04-01|Arcee AI|Trinity-Large-Thinking	secundario	N5	modo	Variante de raciocínio da Trinity Large (N5).
+2026-11-11|Baidu|ERNIE 5.5 Flash Preview	secundario	N4	atualizacao	Prévia do ERNIE 5.5 Flash por API, antes dos pesos prometidos para 25/11; a base já abriu em 5/11 (N4).
+2025-03-16|Baidu|ERNIE 4.5	publicado	N1	versao	Versão 4.5 da linha principal ERNIE, multimodal e gratuita no ERNIE Bot.
+2025-03-16|Baidu|ERNIE X1	secundario	N5	modo	Variante de raciocínio da geração ERNIE 4.5 (N5).
+2025-04-25|Baidu|ERNIE 4.5 Turbo	secundario	N3	nivel	Nível Turbo, mais rápido e barato, da versão ERNIE 4.5.
+2025-04-25|Baidu|ERNIE X1 Turbo	secundario	N3	nivel	Nível Turbo do ERNIE X1, que já é variante de raciocínio (N3).
+2026-02-06|Baidu|ERNIE 5.0	publicado	N1	versao	Nova geração da linha principal ERNIE (5.0), unificada e multimodal.
+2026-05-09|Baidu|ERNIE 5.1	publicado	N1	versao	Versão 5.1 da linha principal ERNIE, derivada do 5.0.
+2026-11-05|Baidu|ERNIE 5.5 Flash Base	secundario	N6	aberto	Modelo-base aberto da versão 5.5 Flash; liberação aberta secundária (N6).
+2025-10-29|Cognition|SWE-1.5	publicado	N1	versao	Versão 1.5 da linha principal SWE, servida em infraestrutura da Cerebras.
+2026-04-07|Cognition|SWE-1.6	secundario	N4	atualizacao	Abertura pública da versão 1.6 após prévia restrita de março; atualização da linha SWE (N4).
+2026-09-10|Cognition|SWE-2	descartado	I2	derivado	Pós-treinamento do Kimi K3 da Moonshot (blog da Cognition/CellCog), derivado de modelo de outra empresa (I2).
+2026-11-04|Cognition|SWE-2 Flash	descartado	I2	derivado	Construído sobre o Inkling-Small da Thinking Machines, derivado de modelo de outra empresa (I2).
+2026-11-24|Cognition|SWE-2.1	descartado	I2	derivado	Treinado com RL sobre o Kimi K3 da Moonshot (blog da Cognition), derivado de modelo de outra empresa (I2).
+2025-02-27|Cohere|Command R7B Arabic	secundario	N5	especializada	Variante compacta (7B) especializada em árabe (N5).
+2025-03-04|Cohere|Aya Vision	secundario	N5	especializada	Família multilíngue de visão e linguagem (Aya Vision), variante especializada (N5).
+2025-03-13|Cohere|Command A	publicado	N1	versao	Nova linha principal Command A (111B), com pesos abertos.
+2025-07-31|Cohere|Command A Vision	secundario	N5	especializada	Variante multimodal do Command A (N5).
+2025-08-21|Cohere|Command A Reasoning	secundario	N5	modo	Variante de raciocínio do Command A (N5).
+2025-08-28|Cohere|Command A Translate	secundario	N5	especializada	Variante especializada em tradução do Command A (N5).
+2026-05-20|Cohere|Command A+	publicado	N1	versao	Nova geração da linha Command A (A+), MoE de 218B com pesos Apache 2.0.
+2026-06-09|Cohere|North Mini Code	secundario	N5	especializada	Primeiro modelo de código da Cohere, linha especializada de 30B (N5).
+2026-09-10|Cohere|North Small Translate	secundario	N5	especializada	Modelo especializado em tradução, com pesos não comerciais (N5).
+2026-05-18|Cursor|Composer 2.5	secundario	N3	sem-trilha	Cursor tem 2 linhas, sem trilha; Composer 2.5 não é recorde ECI nem primeiro de um tipo no mercado.
+2025-10-29|Cursor|Composer	secundario	N3	sem-trilha	Cursor tem 2 linhas, sem trilha; é o primeiro modelo próprio da empresa, mas não é primeiro de um tipo no mercado.
+2025-12-05|Essential AI|Rnj-1	secundario	N3	sem-trilha	Essential AI tem 2 linhas, sem trilha; a família Rnj-1 não é N7 nem primeiro de um tipo no mercado.
+2026-04-22|Essential AI|Rnj-1.5	secundario	N4	sem-trilha	Essential AI tem 2 linhas, sem trilha; o Rnj-1.5 é atualização do Rnj-1 (N4).
+2025-02-20|Hugging Face|SmolVLM2	secundario	N3	sem-trilha	Hugging Face tem 2 linhas, sem trilha; SmolVLM2 não é N7 nem primeiro de um tipo no mercado.
+2025-07-08|Hugging Face|SmolLM3	secundario	N3	sem-trilha	Hugging Face tem 2 linhas, sem trilha; SmolLM3 não é N7 nem primeiro de um tipo no mercado, apesar dos 388 pontos no HN.
+2025-02-26|IBM|Granite 3.2	publicado	N1	versao	Versão 3.2 da linha principal Granite, com raciocínio condicional.
+2025-10-02|IBM|Granite 4.0	publicado	N1	versao	Nova geração da linha principal Granite (4.0), híbrida Mamba/Transformer.
+2026-04-29|IBM|Granite 4.1	publicado	N1	versao	Versão 4.1 da linha Granite (3B, 8B e 30B), com pesos Apache 2.0.
+2025-02-26|IBM|Granite Vision 3.2	secundario	N5	especializada	Variante de visão do Granite 3.2 (N5).
+2025-04-16|IBM|Granite 3.3	publicado	N1	versao	Versão 3.3 da linha Granite, com modelos de 2B e 8B e raciocínio revisado.
+2025-05-02|IBM|Granite 4.0 Tiny Preview	secundario	N4	atualizacao	Prévia Tiny da arquitetura Granite 4.0, meses antes da família completa (N4).
+2025-09-17|IBM|Granite Docling 258M	descartado	I2	nao-generativo	Modelo de conversão de documento/OCR para DocTags, não generativo (I2).
+2025-10-28|IBM|Granite 4.0 Nano	secundario	N3	nivel	Nível Nano da versão Granite 4.0, para execução local (350M e 1B).
+2026-04-29|IBM|Granite Vision 4.1	secundario	N5	especializada	Variante de visão do Granite 4.1 (N5).
+2026-08-25|IBM|Granite 4.2	publicado	N1	versao	Nova versão da linha principal Granite (4.2), com raciocínio nativo e pesos Apache 2.0.
+2026-11-30|IBM|Granite Vision 5.0	secundario	N5	especializada	Variante de visão especializada em extrair dados de documentos (N5).
+2026-11-30|IBM|Granite Docling V2	descartado	I2	nao-generativo	Conversão de documento/OCR para DocLang, não generativa (I2).
+2025-12-09|Inception (G42)|Jais 2	secundario	N3	sem-trilha	Inception (G42) tem 2 linhas, sem trilha; Jais 2 não é N7 nem primeiro de um tipo no mercado.
+2026-10-15|Inception (G42)|Jais 3	secundario	N3	sem-trilha	Inception (G42) tem 2 linhas, sem trilha; Jais 3 é adaptação do K2 Horizon do mesmo grupo IFM, sem N7/N8.
+2026-10-19|Inception Labs|Mercury 3	publicado	N1	versao	Versão 3 da linha principal Mercury, difusão a mais de 1.000 tokens/s.
+2025-02-26|Inception Labs|Mercury Coder Small	publicado	N8	primeiro	Primeiro modelo da Inception Labs (Mercury Coder Small), marco pela N8.
+2025-06-26|Inception Labs|Mercury	publicado	N1	versao	Primeira liberação da linha principal Mercury (difusão de uso geral), por API.
+2026-02-24|Inception Labs|Mercury 2	publicado	N1	versao	Nova geração da linha Mercury (2), primeiro modelo de raciocínio por difusão da empresa.
+2026-11-18|Inception Labs|Mercury 2.5	secundario	N4	atualizacao	Atualização do Mercury 2 (2.5), com 40% mais inteligência e 260K de contexto (N4).
+2026-07-23|InclusionAI|Ling-3.0-flash	publicado	N1	versao	Versão 3.0 da linha Ling, que só saiu como Flash (exceção da N3).
+2025-05-28|InclusionAI|Ming-Lite-Omni	secundario	N5	especializada	Modelo omni especializado (Ming-Lite-Omni), não é a linha principal Ling.
+2025-09-10|InclusionAI|Ling-mini-2.0	secundario	N3	nivel	Nível menor Mini da versão 2.0; o marco é o Ling-flash-2.0, que chegou 8 dias depois.
+2025-09-18|InclusionAI|Ling-flash-2.0	publicado	N1	versao	Nível de cima da versão 2.0, que só saiu como Mini e Flash; o Flash chegou 8 dias depois do Mini, dentro da janela de 30 dias.
+2025-10-11|InclusionAI|Ling-1T	publicado	N1	versao	Nova linha flagship Ling-1T (1 trilhão de parâmetros, MIT).
+2025-10-14|InclusionAI|Ring-1T	secundario	N5	modo	Variante de raciocínio construída sobre o Ling-1T (N5).
+2026-04-23|InclusionAI|Ling-2.6	publicado	N1	versao	Versão 2.6 da linha principal Ling (1T e Flash), com pesos MIT.
+2026-05-08|InclusionAI|Ring-2.6	secundario	N5	modo	Linha de raciocínio Ring 2.6, variante de modo da família Ling (N5).
+2026-10-22|InclusionAI|Ling-3.1-flash	publicado	N1	versao	Versão 3.1 da linha Ling, que só saiu como Flash (exceção da N3).
+2026-11-13|InclusionAI|Ling-3.2-flash	publicado	N1	versao	Versão 3.2 da linha Ling, que só saiu como Flash e é nativa multimodal (exceção da N3).
+2025-01-13|Kyutai|Helium-1 Preview	secundario	N3	sem-trilha	Kyutai tem 2 linhas, sem trilha; a prévia do Helium-1 não é N7 nem primeiro de um tipo no mercado.
+2025-04-30|Kyutai|Helium 1	secundario	N4	sem-trilha	Kyutai tem 2 linhas, sem trilha; o Helium 1 é a versão aberta do preview (N4).
+2025-03-18|LG AI Research|EXAONE Deep	secundario	N5	modo	Família de raciocínio EXAONE Deep, variante de modo da linha EXAONE (N5).
+2025-07-15|LG AI Research|EXAONE 4.0	publicado	N1	versao	Nova geração da linha principal EXAONE (4.0), com raciocínio híbrido.
+2025-12-31|LG AI Research|K-EXAONE	publicado	N1	versao	Nova linha K-EXAONE (MoE de 236B), primeira liberação da versão.
+2026-04-09|LG AI Research|EXAONE 4.5	publicado	N1	versao	Versão 4.5 da linha EXAONE, primeiro modelo visão-linguagem aberto da LG.
+2026-07-31|LG AI Research|K-EXAONE 2.0	publicado	N1	versao	Nova geração da linha K-EXAONE (2.0), com 750B e pesos Apache 2.0.
+2026-11-09|LG AI Research|K-EXAONE 2.5	secundario	N4	atualizacao	Atualização do K-EXAONE 2.0 por pós-treinamento (2.5), com API gratuita (N4).
+2026-10-27|Liquid AI|LFM3-1.7B	publicado	N1	versao	Primeira liberação da geração LFM3 (1,7B), nova versão da linha principal.
+2025-07-10|Liquid AI|LFM2	publicado	N1	versao	Nova geração da linha principal on-device LFM2 (350M–1,2B).
+2025-08-12|Liquid AI|LFM2-VL	secundario	N5	especializada	Variante visão-linguagem da família LFM2 (N5).
+2026-01-05|Liquid AI|LFM2.5	publicado	N1	versao	Nova geração da linha principal LFM (2.5), com modelos on-device e pesos abertos.
+2026-10-27|Liquid AI|LFM3-VL-2B	secundario	N5	especializada	Variante visão-linguagem da geração LFM3 (N5).
+2026-10-27|Liquid AI|LFM3-Omni-2B	secundario	N5	especializada	Variante omni da geração LFM3 (N5).
+2025-09-09|MBZUAI|K2 Think	descartado	I2	derivado	Pós-treinamento do Qwen2.5-32B da Alibaba (MarkTechPost, 9/9/2025), derivado de modelo de outra empresa (I2).
+2026-01-27|MBZUAI|K2 Think V2	secundario	N3	sem-trilha	MBZUAI tem 2 linhas, sem trilha; o K2 Think V2 é baseado no K2-V2 do próprio IFM, mas não é N7 nem primeiro de um tipo no mercado.
+2025-05-19|Marin|Marin 8B	secundario	N3	sem-trilha	Marin tem 2 linhas, sem trilha; o Marin 8B não é N7 nem primeiro de um tipo no mercado.
+2026-10-29|Marin|Snowball 67B-A2B v0.1	secundario	N3	sem-trilha	Marin tem 2 linhas, sem trilha; o Snowball não é N7 nem primeiro de um tipo no mercado.
+2025-09-01|Meituan|LongCat-Flash-Chat	publicado	N1	versao	Primeira liberação da linha principal LongCat-Flash (560B MoE).
+2025-09-22|Meituan|LongCat-Flash-Thinking	secundario	N5	modo	Variante de raciocínio da linha LongCat-Flash (N5).
+2025-11-03|Meituan|LongCat-Flash-Omni	secundario	N5	especializada	Variante omni da linha LongCat-Flash (N5).
+2026-01-14|Meituan|LongCat-Flash-Thinking-2601	secundario	N4	atualizacao	Revisão datada do LongCat-Flash-Thinking, com modo Heavy Thinking (N4).
+2026-02-05|Meituan|LongCat-Flash-Lite	secundario	N3	nivel	Nível Lite (68,5B totais, 3B ativos) da linha LongCat-Flash.
+2026-03-11|Meituan|LongCat-Flash-Omni-2603	secundario	N4	atualizacao	Revisão datada do LongCat-Flash-Omni, com voz e vídeo em tempo real (N4).
+2026-03-25|Meituan|LongCat-Next	secundario	N5	especializada	Modelo nativo multimodal especializado (LongCat-Next), não é a linha principal.
+2026-04-20|Meituan|LongCat-2.0-Preview	secundario	N4	atualizacao	Prévia da segunda geração LongCat antes da versão estável de junho (N4).
+2026-06-30|Meituan|LongCat-2.0	publicado	N1	versao	Nova geração da linha principal LongCat (2.0), 1,6T/48B com pesos MIT.
+2026-09-25|Meituan|LongCat-2.5-Preview	secundario	N4	atualizacao	Prévia da versão 2.5 antes da estável de novembro (N4).
+2026-11-02|Meituan|LongCat-2.5	publicado	N1	versao	Versão 2.5 da linha principal LongCat, sucessora do 2.0.
+2025-04-30|Microsoft|Phi-4-reasoning	secundario	N5	modo	Variante de raciocínio do Phi-4 (reasoning e reasoning-plus), não é versão nova (N5).
+2025-02-26|Microsoft|Phi-4-multimodal	secundario	N5	especializada	Variante multimodal do Phi-4 (fala, visão e texto), especializada (N5).
+2025-02-26|Microsoft|Phi-4-mini	secundario	N3	nivel	Nível menor Mini do Phi-4, com 3,8B e 128K de contexto.
+2025-08-28|Microsoft|MAI-1-preview	publicado	N8	primeiro	Primeiro modelo de fundação próprio da Microsoft AI, fora da OpenAI (N8).
+2026-06-02|Microsoft|MAI-Thinking-1	publicado	N1	versao	Primeira liberação da linha MAI-Thinking, flagship de raciocínio da Microsoft.
+2026-06-02|Microsoft|MAI-Code-1-Flash	secundario	N5	especializada	Variante de código Flash do MAI, integrada ao GitHub Copilot (N5).
+2026-11-17|Microsoft|MAI Code 2	secundario	N5	especializada	Modelo de código da Microsoft (MAI Code 2), linha especializada (N5).
+2026-11-17|Microsoft|MAI Code 2 Flash	secundario	N3	nivel	Nível Flash do MAI Code 2, mais rápido e econômico.
+2026-11-17|Microsoft|MAI Cyber 2 Flash	secundario	N5	especializada	Modelo especializado em segurança cibernética defensiva (N5).
+2025-04-14|Microsoft|BitNet b1.58 2B4T	publicado	N8	primeiro	Primeiro LLM aberto nativo de 1 bit em escala de 2B, treinado do zero (Microsoft Foundry Labs; N8).
+2025-04-30|Microsoft|Phi-4-mini-reasoning	secundario	N3	nivel	Nível mini de raciocínio do Phi-4, com 3,8B (N3).
+2025-06-13|Microsoft|Mu	descartado	I2	recurso	Modelo local usado dentro do agente de Configurações do Windows; recurso de produto existente, não lançamento de modelo (I2).
+2026-03-04|Microsoft|Phi-4-Reasoning-Vision-15B	secundario	N5	especializada	Variante multimodal de raciocínio do Phi-4, com 15B e pesos MIT (N5).
+2025-06-10|Mistral|Magistral Medium	publicado	N1	versao	Primeira liberação da linha Magistral (raciocínio), nível Medium.
+2026-03-16|Mistral|Mistral Small 4	publicado	N1	versao	Versão 4 da linha Small, lançada sem nível acima no mesmo anúncio (exceção da N3).
+2025-12-02|Mistral|Mistral Large 3	publicado	N1	versao	Nova geração da linha principal Large (3), MoE de 675B/41B ativos.
+2025-12-02|Mistral|Ministral 3	secundario	N3	nivel	Nível menor Ministral da geração Mistral 3, anunciado junto do Large 3.
+2026-10-06|Mistral|Mistral Large 4	publicado	N1	versao	Versão 4 da linha principal Large (1T/52B), com prévia pública por API.
+2026-07-02|Mistral|Leanstral 1.5	secundario	N5	especializada	Variante especializada para Lean 4 (Leanstral 1.5), não é a linha principal.
+2025-01-13|Mistral|Codestral 25.01	secundario	N4	atualizacao	Atualização datada do Codestral (25.01) (N4).
+2025-01-30|Mistral|Mistral Small 3	publicado	N1	versao	Versão 3 da linha Small, com 24B e pesos Apache 2.0.
+2025-02-17|Mistral|Mistral Saba	secundario	N5	especializada	Modelo especializado em árabe e idiomas do sul da Ásia (N5).
+2025-03-17|Mistral|Mistral Small 3.1	secundario	N4	atualizacao	Atualização da Small 3 (3.1), com visão e 128K de contexto (N4).
+2025-05-07|Mistral|Mistral Medium 3	publicado	N1	versao	Versão 3 da linha Medium, multimodal e por API.
+2025-05-21|Mistral|Devstral	secundario	N5	especializada	Linha especializada de código para agentes (Devstral), não é a linha principal.
+2025-06-20|Mistral|Mistral Small 3.2	secundario	N4	atualizacao	Revisão dos pesos da Small 3.1 (3.2), com melhor seguimento de instruções (N4).
+2025-07-10|Mistral|Devstral Medium	secundario	N3	nivel	Nível Medium da linha Devstral, mais capaz que o Small.
+2025-07-10|Mistral|Devstral Small 1.1	secundario	N4	atualizacao	Atualização do Devstral Small (1.1), com pesos Apache 2.0 (N4).
+2025-07-30|Mistral|Codestral 25.08	secundario	N4	atualizacao	Atualização datada do Codestral (25.08) (N4).
+2025-08-12|Mistral|Mistral Medium 3.1	secundario	N4	atualizacao	Revisão 3.1 do Medium 3 na API (N4).
+2025-09-17|Mistral|Magistral Medium 1.2	secundario	N4	atualizacao	Atualização do Magistral Medium (1.2), com entrada de imagens (N4).
+2025-09-17|Mistral|Magistral Small 1.2	secundario	N4	atualizacao	Revisão aberta do Magistral Small (1.2), com entrada visual (N4).
+2025-12-09|Mistral|Devstral 2	secundario	N5	especializada	Nova geração da linha especializada de código Devstral (2), com 123B (N5).
+2025-12-09|Mistral|Devstral Small 2	secundario	N3	nivel	Nível Small da linha Devstral 2, com 24B e Apache 2.0.
+2025-12-16|Mistral|Mistral Small Creative	secundario	N5	especializada	Modelo experimental especializado em escrita criativa (N5).
+2026-03-16|Mistral|Leanstral	secundario	N5	especializada	Primeira linha Leanstral, especializada em Lean 4 (N5).
+2026-04-28|Mistral|Mistral Medium 3.5	publicado	N2	superior	ECI 141,58 contra 132,83 do Medium 3: +8,75, superou o melhor da Mistral (N2).
+2026-07-14|Motif Technologies|Motif 3 (Beta)	publicado	N1	versao	Versão 3 da linha Motif (314B MoE), Beta público com pesos abertos.
+2025-06-09|Motif Technologies|Motif 2.6B	publicado	N8	primeiro	Primeiro modelo da Motif Technologies (2,6B, treinado do zero) (N8).
+2025-11-05|Motif Technologies|Motif-2-12.7B	publicado	N1	versao	Geração 2 da linha Motif (12,7B), com pesos Apache 2.0.
+2025-04-24|NAVER Cloud|HyperCLOVA X SEED	publicado	N1	versao	Nova família principal HyperCLOVA X SEED (0,5B–3B), com uso comercial.
+2025-07-22|NAVER Cloud|HyperCLOVA X SEED 14B Think	secundario	N5	modo	Variante de raciocínio da família SEED (N5).
+2025-12-29|NAVER Cloud|HyperCLOVA X SEED 8B Omni	secundario	N5	especializada	Variante omni da família SEED, primeira nativamente omnimodal da NAVER (N5).
+2025-12-29|NAVER Cloud|HyperCLOVA X SEED 32B Think	secundario	N5	modo	Variante de raciocínio da família SEED, com visão e voz (N5).
+2026-04-28|NVIDIA|Nemotron 3 Nano Omni	secundario	N5	especializada	Variante omni do Nemotron 3 Nano (N5).
+2026-06-04|NVIDIA|Nemotron 3 Ultra	publicado	N2	superior	ECI 146,97 contra 99,63 do melhor anterior medido da NVIDIA (Nemotron-4 15B): +47,3, N2.
+2026-08-11|NVIDIA|Nemotron 3.5 Lightning	publicado	N1	versao	Primeira liberação da versão 3.5, só no nível Lightning (exceção da N3).
+2026-10-15|NVIDIA|Nemotron 3.5 Super VL	secundario	N3	nivel	(N2 examinada) nível Super VL da versão 3.5, 65 dias depois do Lightning; sem nota ECI que comprove 1 ponto.
+2025-04-14|NVIDIA|Nemotron-H	publicado	N1	versao	Nova linha Nemotron-H (híbrida Mamba-Transformer), primeira liberação de 8B.
+2025-08-18|NVIDIA|NVIDIA Nemotron Nano 2	publicado	N1	versao	Versão 2 da linha Nano (9B híbrido), com 128K de contexto.
+2025-10-28|NVIDIA|NVIDIA Nemotron Nano 2 VL	secundario	N5	especializada	Variante visão-linguagem do Nemotron Nano 2 (N5).
+2025-12-15|NVIDIA|NVIDIA Nemotron 3 Nano	publicado	N1	versao	Primeiro nível público da geração Nemotron 3 (30B/3B), nova versão.
+2026-03-11|NVIDIA|Nemotron 3 Super	secundario	N3	nivel	(N1/N2 examinadas) nível Super da versão Nemotron 3, 86 dias depois do Nano; sem nota ECI que comprove 1 ponto.
+2026-03-16|NVIDIA|Nemotron 3 Nano 4B	secundario	N3	nivel	Nível compacto de 4B da geração Nemotron 3.
+2026-10-15|NVIDIA|Nemotron 3.5 Bolt	secundario	N6	serie-secundaria	Nova família de borda Bolt (74B-A9B e E4B), série secundária da NVIDIA (N6).
+2025-02-14|Nous Research|DeepHermes 3	descartado	I2	derivado	Prévia baseada no Llama 3.1 da Meta, ajustada pela Nous; derivado de modelo de outra empresa (I2).
+2025-08-26|Nous Research|Hermes 4	descartado	I2	derivado	Baseado no Qwen3-14B da Alibaba e no Llama 3.1 da Meta; derivado de modelos de outras empresas (I2).
+2025-12-03|Nous Research|Hermes 4.3	descartado	I2	derivado	Baseado no Seed-OSS-36B da ByteDance; derivado de modelo de outra empresa (I2).
+2025-12-09|Nous Research|Nomos 1	descartado	I2	derivado	Especialização do Qwen3-30B-A3B-Thinking da Alibaba; derivado de modelo de outra empresa (I2).
+2026-07-21|Poolside|Laguna S 2.1	secundario	N3	sem-trilha	Poolside tem 2 linhas, sem trilha; Laguna S 2.1 não é recorde ECI nem primeiro de um tipo no mercado.
+2026-04-28|Poolside|Laguna M.1	secundario	N3	sem-trilha	Poolside tem 2 linhas, sem trilha; Laguna M.1 não é recorde ECI nem primeiro de um tipo no mercado.
+2026-10-16|Reflection AI|Beam 1.0	secundario	N3	sem-trilha	Reflection tem 1 linha, sem trilha; ECI 150,8 não bate o recorde aberto (Kimi K3, 158,4) e não há N8.
+2025-03-10|Reka|Reka Flash 3	publicado	N1	versao	Versão 3 da linha principal Reka Flash, com 21B e Apache 2.0.
+2025-07-10|Reka|Reka Flash 3.1	secundario	N4	atualizacao	Atualização do Reka Flash 3 (3.1), treinada com RL e pesos abertos (N4).
+2026-03-11|Reka|Reka Edge	secundario	N5	especializada	Variante visão-linguagem de borda (7B), não é a linha principal (N5).
+2026-11-04|Ricursive|Ripple 65B Preview	secundario	N3	sem-trilha	Ricursive tem 1 linha, sem trilha; a prévia Ripple 65B não é recorde ECI nem primeiro de um tipo no mercado.
+2025-01-15|Shanghai AI Laboratory|InternLM3-8B-Instruct	publicado	N1	versao	Versão 3 da linha principal InternLM (8B, Apache 2.0).
+2025-04-16|Shanghai AI Laboratory|InternVL3	publicado	N1	versao	Nova geração da série InternVL (3), multimodal de 1B a 78B.
+2025-07-26|Shanghai AI Laboratory|Intern-S1	secundario	N5	especializada	Modelo científico especializado (Intern-S1), não é a linha principal (N5).
+2025-09-03|Shanghai AI Laboratory|InternVL3.5	secundario	N4	atualizacao	Atualização da família InternVL (3.5), com nove tamanhos (N4).
+2025-07-31|StepFun|Step3	publicado	N1	versao	Novo modelo principal da StepFun (Step3), com arquitetura esparsa.
+2026-02-02|StepFun|Step 3.5 Flash	publicado	N1	versao	Versão 3.5 da linha Step, que só saiu como Flash (exceção da N3).
+2026-05-29|StepFun|Step 3.7 Flash	publicado	N1	versao	Versão 3.7 da linha Step, que só saiu como Flash, com visão nativa (exceção da N3).
+2026-09-20|StepFun|Step 5 Preview	secundario	N4	atualizacao	Prévia do Step 5, antes da versão final de 1/12 (N4).
+2026-12-01|StepFun|Step 5	publicado	N1	versao	Versão 5 da linha principal Step, com API paga.
+2025-09-02|Swiss AI Initiative|Apertus	secundario	N3	sem-trilha	Swiss AI Initiative tem 2 linhas, sem trilha; Apertus não é N7 nem primeiro de um tipo no mercado.
+2026-07-24|Swiss AI Initiative|Apertus 1.5	secundario	N4	sem-trilha	Swiss AI Initiative tem 2 linhas, sem trilha; Apertus 1.5 é atualização do Apertus (N4).
+2025-05-21|Technology Innovation Institute|Falcon-H1	publicado	N1	versao	Nova geração híbrida da linha principal Falcon (H1), de 0,5B a 34B.
+2026-01-05|Technology Innovation Institute|Falcon-H1 Arabic	secundario	N5	especializada	Variante especializada em árabe da família Falcon-H1 (N5).
+2026-01-05|Technology Innovation Institute|Falcon H1R 7B	secundario	N5	modo	Variante de raciocínio da família Falcon-H1 (N5).
+2026-05-03|Technology Innovation Institute|Falcon Perception	descartado	I2	nao-generativo	Modelo de percepção/segmentação de imagens, não generativo (I2).
+2026-07-15|Thinking Machines|Inkling	publicado	N1	versao	Primeira liberação da linha principal Inkling (975B MoE, Apache 2.0).
+2026-11-20|Thinking Machines|Inkling 2 Mini	publicado	N1	versao	Versão 2 da linha Inkling, que só saiu como Mini (exceção da N3); ECI 151,67 não chega a 1 ponto sobre o Inkling-Small.
+2026-07-30|Thinking Machines|Inkling Small	publicado	N2	superior	ECI 150,72 contra 148,35 do Inkling: +2,37, modelo posterior da mesma versão que superou o melhor da Thinking Machines (N2).
+2025-07-10|Upstage|Solar Pro 2	publicado	N1	versao	Versão 2 da linha principal Solar Pro (31B).
+2026-01-26|Upstage|Solar Pro 3	publicado	N1	versao	Versão 3 da linha Solar Pro (MoE de 102B/12B ativos).
+2026-08-06|Upstage|Solar Pro 4	publicado	N1	versao	Versão 4 da linha principal Solar Pro, com 512K de contexto.
+2025-05-15|Windsurf|SWE-1	secundario	N3	sem-trilha	Windsurf tem 1 linha, sem trilha; SWE-1 não é recorde ECI nem primeiro de um tipo no mercado.
+2025-12-20|Xiaomi|MiMo-V2-Flash	publicado	N1	versao	Primeira liberação da geração MiMo-V2, só no nível Flash (exceção da N3).
+2026-03-19|Xiaomi|MiMo-V2-Pro	secundario	N3	nivel	(N2 examinada) nível Pro da versão V2, 89 dias depois do Flash; sem nota ECI que comprove 1 ponto.
+2026-04-22|Xiaomi|MiMo-V2.5-Pro	publicado	N1	versao	Versão 2.5 da linha MiMo (Pro, MIT, 1,02T/42B).
+2026-09-22|Xiaomi|MiMo-V2.6-Flash	secundario	N3	nivel	Irmão menor do mesmo anúncio da versão 2.6; o marco é o MiMo-V2.6-Pro.
+2026-09-22|Xiaomi|MiMo-V2.6-Pro	publicado	N1	versao	Versão 2.6 da linha MiMo, o mais capaz do anúncio (Pro, 1,02T, MIT).
+2025-04-30|Xiaomi|MiMo-7B	publicado	N1	versao	Primeira liberação da linha MiMo (7B, matemática e código).
+2025-05-30|Xiaomi|MiMo-VL-7B	secundario	N5	especializada	Variante visão-linguagem da linha MiMo (N5).
+2025-11-19|Xiaomi|MiMo-Embodied	secundario	N5	especializada	Variante visão-linguagem para IA incorporada (N5); o 'primeiro' é alegação da própria Xiaomi, sem fonte independente.
+2026-03-18|Xiaomi|MiMo-V2-Omni	secundario	N5	especializada	Variante omni da geração MiMo-V2 (N5).
+2025-01-15|iFlytek|Spark X1	publicado	N1	versao	Nova linha Spark X1 (raciocínio), primeira liberação da versão.
+2025-04-21|iFlytek|Spark X1 (upgrade 0420)	secundario	N4	atualizacao	Atualização do Spark X1 que unificou pensamento rápido e lento (N4).
+2025-11-06|iFlytek|Spark X1.5	publicado	N1	versao	Versão 1.5 da linha Spark X1 (MoE de 293B/30B ativos).
+2026-02-11|iFlytek|Spark X2	publicado	N1	versao	Nova geração da linha Spark (X2), com 293B/30B ativos.
+2026-06-11|iFlytek|Spark X2-VL	secundario	N5	especializada	Variante visual da linha Spark X2 (N5).
+2026-09-07|iFlytek|Spark X2.5	publicado	N1	versao	Versão 2.5 da linha Spark, com 293B e foco em coding e agentes.
+2026-10-22|iFlytek|Spark X2.6	secundario	N4	atualizacao	Atualização da Spark X2.5 (2.6), com MoE 293B-A30B e 1M de contexto (N4).

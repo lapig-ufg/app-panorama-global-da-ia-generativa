@@ -1,0 +1,221 @@
+chave	decisao	regra	tipo	nota
+2025-03-06|AI21|Jamba Large 1.6	secundario	L2	serie-secundaria	Versão 1.6 é decimal e não há Jamba Large anterior na régua; primeira versão da série fica em L2.
+2025-03-06|AI21|Jamba Mini 1.6	secundario	L2	nivel	Nível Mini da mesma versão 1.6, sem versão anterior na régua.
+2025-10-08|AI21|Jamba Reasoning 3B	secundario	L2	serie-secundaria	Primeira versão da série Jamba Reasoning, sem versão anterior na régua.
+2026-01-08|AI21|Jamba2	publicado	L1	versao	Versão inteira 2 da série Jamba, após Jamba Large/Mini 1.6 na régua.
+2025-03-05|AMD|Instella	secundario	L2	serie-secundaria	Primeira versão da série Instella na régua, sem versão anterior.
+2026-07-24|AMD|Instella-MoE	secundario	L2	serie-secundaria	Variante MoE com nome próprio, sem mudança do número inteiro da série Instella.
+2026-10-03|Aleph Alpha|Bienenelfe	secundario	L2	serie-secundaria	Primeira versão da série Bienenelfe na régua.
+2025-08-20|Aleph Alpha|TFree-HAT 7B	secundario	L2	serie-secundaria	Primeira versão da série TFree-HAT na régua.
+2026-11-23|Aleph Alpha|Bienenelfe 1.1	secundario	L2	versao-menor	Versão decimal 1.1 de Bienenelfe, após a 1.0 na régua.
+2025-03-13|Allen AI|Olmo 2 32B	publicado	L1	versao	versão inteira nova pelo nome oficial (Olmo 2); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.
+2025-11-18|Allen AI|DR Tulu-8B	secundario	L2	serie-secundaria	Primeira versão da série DR Tulu na régua.
+2025-11-20|Allen AI|Olmo 3	publicado	L1	versao	Versão inteira 3 de Olmo, após Olmo 2 32B na régua.
+2025-12-11|Allen AI|Molmo 2	publicado	L1	versao	versão inteira nova pelo nome oficial (Molmo 2); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.
+2025-12-12|Allen AI|Olmo 3.1	secundario	L2	versao-menor	Versão decimal 3.1 de Olmo 3, que já está na régua.
+2026-03-05|Allen AI|OLMo Hybrid	secundario	L2	serie-secundaria	Primeira versão da série OLMo Hybrid, sem versão anterior.
+2026-03-24|Allen AI|MolmoWeb	secundario	L2	serie-secundaria	Primeira versão da série MolmoWeb, sem versão anterior.
+2026-10-02|Allen AI|AstaBrief 8B	secundario	L2	serie-secundaria	Primeira versão da série AstaBrief, sem versão anterior.
+2026-11-30|Allen AI|Olmicro	secundario	L2	serie-secundaria	Primeira versão da série Olmicro, sem versão anterior.
+2026-12-01|Allen AI|DR Tulu 2	publicado	L1	versao	Versão inteira 2 da série DR Tulu, após DR Tulu-8B na régua.
+2026-12-02|Allen AI|MolmoWeb 2	publicado	L1	versao	Versão inteira 2 da série MolmoWeb, após MolmoWeb na régua.
+2026-12-03|Allen AI|Molmo 3	publicado	L1	versao	Versão inteira 3 da série Molmo, após Molmo 2 na régua.
+2026-12-01|Amazon|Amazon Ergo	secundario	L2	serie-secundaria	Primeira versão da série Ergo; primeiro modelo aberto da Amazon não é primeiro de um tipo no mercado pela L/N8.
+2025-03-31|Amazon|Amazon Nova Act	secundario	L2	serie-secundaria	Primeira versão da linha Nova Act, sem versão anterior na régua.
+2025-04-30|Amazon|Amazon Nova Premier	secundario	L2	serie-secundaria	Primeira versão do nível Premier na régua; não há Nova anterior na régua.
+2025-12-02|Amazon|Amazon Nova 2 Lite	publicado	L1	versao	Versão inteira 2 da série Nova, após Nova Premier na régua; saiu só como Lite, o que a L1 admite.
+2025-06-09|Apple|Apple Foundation Model – On-device	secundario	L2	cliente	Primeira versão AFM na régua; o lançamento é o acesso por apps, sem versão anterior.
+2026-06-08|Apple|Apple Foundation Models 3	publicado	L1	versao	Versão inteira 3 da família AFM, após AFM On-device na régua.
+2025-12-01|Arcee AI|Trinity Mini	secundario	L2	serie-secundaria	Primeira versão da série Trinity na régua; nível Mini.
+2026-01-27|Arcee AI|Trinity Large	secundario	L2	nivel	Nível Large da mesma geração Trinity, sem mudança do número inteiro.
+2026-04-01|Arcee AI|Trinity-Large-Thinking	secundario	L2	modo	Variante de raciocínio do Trinity Large, sem nova versão.
+2026-11-11|Baidu|ERNIE 5.5 Flash Preview	secundario	L2	versao-menor	Versão decimal 5.5, após ERNIE 5.1 na régua; prévia não abre versão inteira.
+2025-03-16|Baidu|ERNIE 4.5	secundario	L2	serie-secundaria	Versão decimal 4.5, sem ERNIE 4 anterior na régua.
+2025-03-16|Baidu|ERNIE X1	secundario	L2	serie-secundaria	Primeira versão da série X1 na régua.
+2025-04-25|Baidu|ERNIE 4.5 Turbo	secundario	L2	nivel	Nível Turbo da ERNIE 4.5, sem mudança de versão.
+2025-04-25|Baidu|ERNIE X1 Turbo	secundario	L2	nivel	Nível Turbo da X1, sem mudança de versão.
+2026-02-06|Baidu|ERNIE 5.0	publicado	L1	versao	Versão inteira 5 da série ERNIE, após ERNIE 4.5 na régua.
+2026-05-09|Baidu|ERNIE 5.1	secundario	L2	versao-menor	Versão decimal 5.1 derivada da ERNIE 5.0, que já está na régua.
+2026-11-05|Baidu|ERNIE 5.5 Flash Base	secundario	L2	versao-menor	Versão decimal 5.5, após ERNIE 5.1 na régua; nível Base.
+2025-10-29|Cognition|SWE-1.5	secundario	L2	serie-secundaria	Versão decimal 1.5, sem SWE-1 da Cognition na régua.
+2026-04-07|Cognition|SWE-1.6	secundario	L2	versao-menor	Versão decimal 1.6, após SWE-1.5 na régua.
+2026-09-10|Cognition|SWE-2	publicado	L1	versao	Versão inteira 2 da série SWE, após SWE-1.5/1.6 na régua.
+2026-11-04|Cognition|SWE-2 Flash	descartado	I2	derivado	Variante do SWE-2 construída sobre o Inkling-Small da Thinking Machines, derivada de modelo de outra empresa.
+2026-11-24|Cognition|SWE-2.1	descartado	I2	derivado	Atualização do SWE-2 treinada com reforço sobre o Kimi K3, derivada de modelo de outra empresa.
+2025-02-27|Cohere|Command R7B Arabic	secundario	L2	serie-secundaria	Primeira versão da linha Command R7B na régua; especialização em árabe.
+2025-03-04|Cohere|Aya Vision	secundario	L2	serie-secundaria	Primeira versão da série Aya na régua.
+2025-03-13|Cohere|Command A	secundario	L2	serie-secundaria	Primeira versão da linha Command A; letra não conta como número de versão.
+2025-07-31|Cohere|Command A Vision	secundario	L2	variante	Variante multimodal do Command A, mesma versão.
+2025-08-21|Cohere|Command A Reasoning	secundario	L2	modo	Variante de raciocínio do Command A, mesma versão.
+2025-08-28|Cohere|Command A Translate	secundario	L2	especializada	Especialização em tradução do Command A, mesma versão.
+2026-05-20|Cohere|Command A+	secundario	L2	serie-secundaria	O + não muda o número da versão; nova linha Command A+ sem versão anterior.
+2026-06-09|Cohere|North Mini Code	secundario	L2	serie-secundaria	Primeira versão da série North na régua.
+2026-09-10|Cohere|North Small Translate	secundario	L2	especializada	Especialização em tradução da linha North, sem nova versão.
+2026-05-18|Cursor|Composer 2.5	secundario	L2	versao-menor	Versão decimal 2.5, após Composer na régua.
+2025-10-29|Cursor|Composer	secundario	L2	serie-secundaria	Primeira versão da série Composer na régua.
+2025-12-05|Essential AI|Rnj-1	secundario	L2	serie-secundaria	Primeira versão da série Rnj na régua.
+2026-04-22|Essential AI|Rnj-1.5	secundario	L2	versao-menor	Versão decimal 1.5, após Rnj-1 na régua.
+2025-02-20|Hugging Face|SmolVLM2	publicado	L1	versao	versão inteira nova pelo nome oficial (SmolVLM 2); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.
+2025-07-08|Hugging Face|SmolLM3	publicado	L1	versao	versão inteira nova pelo nome oficial (SmolLM 3); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.
+2025-02-26|IBM|Granite 3.2	secundario	L2	serie-secundaria	Versão decimal 3.2, sem Granite 3 anterior na régua.
+2025-10-02|IBM|Granite 4.0	secundario	L2	nivel	Versão 4.0 já aberta pela prévia pública Granite 4.0 Tiny Preview em 2025-05-02; esta é a liberação do nível superior, mais de 30 dias depois.
+2026-04-29|IBM|Granite 4.1	secundario	L2	versao-menor	Versão decimal 4.1, após Granite 4.0 na régua.
+2025-02-26|IBM|Granite Vision 3.2	secundario	L2	serie-secundaria	Primeira versão da série Granite Vision na régua.
+2025-04-16|IBM|Granite 3.3	secundario	L2	versao-menor	Versão decimal 3.3, após Granite 3.2 na régua.
+2025-05-02|IBM|Granite 4.0 Tiny Preview	publicado	L1	versao	Prévia pública com pesos da versão inteira 4.0 de Granite, após Granite 3.3 na régua; abre a versão.
+2025-09-17|IBM|Granite Docling 258M	secundario	L2	serie-secundaria	Primeira versão da série Granite Docling na régua; modelo generativo de conversão de documentos.
+2025-10-28|IBM|Granite 4.0 Nano	secundario	L2	nivel	Nível Nano da Granite 4.0, mesma versão.
+2026-04-29|IBM|Granite Vision 4.1	secundario	L2	versao-menor	Versão decimal 4.1 da Granite Vision, após 3.2 na régua.
+2026-08-25|IBM|Granite 4.2	secundario	L2	versao-menor	Versão decimal 4.2, após Granite 4.1 na régua.
+2026-11-30|IBM|Granite Vision 5.0	publicado	L1	versao	Versão inteira 5.0 da série Granite Vision, após Granite Vision 4.1 na régua.
+2026-11-30|IBM|Granite Docling V2	publicado	L1	versao	Versão V2 da série Granite Docling, após Granite Docling 258M na régua.
+2025-12-09|Inception (G42)|Jais 2	publicado	L1	versao	versão inteira nova pelo nome oficial (Jais 2); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.
+2026-10-15|Inception (G42)|Jais 3	publicado	L1	versao	Versão inteira 3 da série Jais, após Jais 2 na régua.
+2026-10-19|Inception Labs|Mercury 3	publicado	L1	versao	Versão inteira 3 da série Mercury, após Mercury 2 na régua.
+2025-02-26|Inception Labs|Mercury Coder Small	publicado	N8	primeiro	Primeiro LLM comercial de difusão lançado ao público (Mercury Coder); fonte independente: TechCrunch, 26/02/2025.
+2025-06-26|Inception Labs|Mercury	secundario	L2	serie-secundaria	Primeira versão da série Mercury de uso geral; não há versão anterior na régua.
+2026-02-24|Inception Labs|Mercury 2	publicado	L1	versao	Versão inteira 2 da série Mercury, após Mercury na régua.
+2026-11-18|Inception Labs|Mercury 2.5	secundario	L2	versao-menor	Versão decimal 2.5, após Mercury 2 na régua.
+2026-07-23|InclusionAI|Ling-3.0-flash	publicado	L1	versao	Versão inteira 3.0 da série Ling, após Ling-2.6 na régua; o nível Flash não impede a L1.
+2025-05-28|InclusionAI|Ming-Lite-Omni	secundario	L2	serie-secundaria	Primeira versão da série Ming na régua.
+2025-09-10|InclusionAI|Ling-mini-2.0	secundario	L2	nivel	Nível mini da Ling 2.0; o Flash, acima, chegou 8 dias depois e é o marco; L2.
+2025-09-18|InclusionAI|Ling-flash-2.0	publicado	L1	versao	versão inteira nova pelo nome oficial (Ling 2.0; o Flash, nível acima do mini, chegou 8 dias depois); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.
+2025-10-11|InclusionAI|Ling-1T	secundario	L2	nivel	1T é tamanho (1 trilhão), não número de versão; nível da série Ling 2.x.
+2025-10-14|InclusionAI|Ring-1T	secundario	L2	serie-secundaria	Primeira versão da série Ring na régua.
+2026-04-23|InclusionAI|Ling-2.6	secundario	L2	versao-menor	Versão decimal 2.6, após Ling 2.0 na régua.
+2026-05-08|InclusionAI|Ring-2.6	secundario	L2	versao-menor	Versão decimal 2.6 da série Ring, após Ring-1T na régua.
+2026-10-22|InclusionAI|Ling-3.1-flash	secundario	L2	versao-menor	Versão decimal 3.1, após Ling-3.0-flash na régua.
+2026-11-13|InclusionAI|Ling-3.2-flash	secundario	L2	versao-menor	Versão decimal 3.2, após Ling-3.1-flash na régua.
+2025-01-13|Kyutai|Helium-1 Preview	secundario	L2	serie-secundaria	Primeira versão da série Helium na régua.
+2025-04-30|Kyutai|Helium 1	secundario	L2	atualizacao	Liberação estável da mesma versão 1 já aberta pela prévia, sem nova versão.
+2025-03-18|LG AI Research|EXAONE Deep	secundario	L2	serie-secundaria	Primeira versão da série EXAONE Deep na régua.
+2025-07-15|LG AI Research|EXAONE 4.0	publicado	L1	versao	versão inteira nova pelo nome oficial (EXAONE 4.0); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.
+2025-12-31|LG AI Research|K-EXAONE	secundario	L2	serie-secundaria	Primeira versão da série K-EXAONE na régua.
+2026-04-09|LG AI Research|EXAONE 4.5	secundario	L2	versao-menor	Versão decimal 4.5, após EXAONE 4.0 na régua.
+2026-07-31|LG AI Research|K-EXAONE 2.0	publicado	L1	versao	Versão inteira 2.0 da série K-EXAONE, após K-EXAONE na régua.
+2026-11-09|LG AI Research|K-EXAONE 2.5	secundario	L2	versao-menor	Versão decimal 2.5, após K-EXAONE 2.0 na régua.
+2026-10-27|Liquid AI|LFM3-1.7B	publicado	L1	versao	Versão inteira 3 da série LFM, após LFM2.5 na régua.
+2025-07-10|Liquid AI|LFM2	publicado	L1	versao	versão inteira nova pelo nome oficial (LFM 2); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.
+2025-08-12|Liquid AI|LFM2-VL	secundario	L2	variante	Variante visual da LFM2, mesma versão.
+2026-01-05|Liquid AI|LFM2.5	secundario	L2	versao-menor	Versão decimal 2.5, após LFM2 na régua.
+2026-10-27|Liquid AI|LFM3-VL-2B	secundario	L2	variante	Variante visão-linguagem da LFM3, mesma versão.
+2026-10-27|Liquid AI|LFM3-Omni-2B	secundario	L2	variante	Variante omni da LFM3, mesma versão.
+2025-09-09|MBZUAI|K2 Think	secundario	L2	serie-secundaria	Primeira versão da série K2 Think na régua.
+2026-01-27|MBZUAI|K2 Think V2	publicado	L1	versao	Versão inteira 2 da série K2 Think, após K2 Think na régua.
+2025-05-19|Marin|Marin 8B	secundario	L2	serie-secundaria	Primeira versão da série Marin na régua.
+2026-10-29|Marin|Snowball 67B-A2B v0.1	secundario	L2	serie-secundaria	Primeira versão (0.1) da série Snowball na régua.
+2025-09-01|Meituan|LongCat-Flash-Chat	secundario	L2	serie-secundaria	Primeira versão da série LongCat na régua.
+2025-09-22|Meituan|LongCat-Flash-Thinking	secundario	L2	modo	Variante de raciocínio da LongCat Flash, mesma versão.
+2025-11-03|Meituan|LongCat-Flash-Omni	secundario	L2	variante	Variante omni da LongCat Flash, mesma versão.
+2026-01-14|Meituan|LongCat-Flash-Thinking-2601	secundario	L2	atualizacao	Snapshot 2601 da LongCat Flash Thinking, mesma versão.
+2026-02-05|Meituan|LongCat-Flash-Lite	secundario	L2	nivel	Nível Lite da LongCat Flash, mesma versão.
+2026-03-11|Meituan|LongCat-Flash-Omni-2603	secundario	L2	atualizacao	Snapshot 2603 da LongCat Flash Omni, mesma versão.
+2026-03-25|Meituan|LongCat-Next	secundario	L2	serie-secundaria	Primeira versão da linha LongCat-Next na régua.
+2026-04-20|Meituan|LongCat-2.0-Preview	publicado	L1	versao	Prévia pública da versão inteira 2.0 da LongCat, após a geração Flash na régua; abre a versão.
+2026-06-30|Meituan|LongCat-2.0	secundario	L2	nivel	Liberação estável da mesma versão 2.0 já aberta pela prévia, mais de 30 dias depois; nível superior da versão.
+2026-09-25|Meituan|LongCat-2.5-Preview	secundario	L2	versao-menor	Versão decimal 2.5, após LongCat 2.0 na régua.
+2026-11-02|Meituan|LongCat-2.5	secundario	L2	versao-menor	Versão decimal 2.5, após LongCat 2.0 na régua; a prévia de 2.5 não muda o número inteiro.
+2025-04-30|Microsoft|Phi-4-reasoning	secundario	L2	modo	Variante de raciocínio da Phi-4, mesma versão.
+2025-02-26|Microsoft|Phi-4-multimodal	secundario	L2	variante	Variante multimodal da Phi-4, mesma versão.
+2025-02-26|Microsoft|Phi-4-mini	secundario	L2	nivel	Nível Mini da Phi-4, mesma versão.
+2025-08-28|Microsoft|MAI-1-preview	secundario	L2	serie-secundaria	Primeira versão da série MAI na régua; primeiro modelo da Microsoft AI não é primeiro de um tipo no mercado.
+2026-06-02|Microsoft|MAI-Thinking-1	secundario	L2	serie-secundaria	Primeira versão da linha MAI Thinking na régua.
+2026-06-02|Microsoft|MAI-Code-1-Flash	secundario	L2	serie-secundaria	Primeira versão da linha MAI Code na régua; nível Flash.
+2026-11-17|Microsoft|MAI Code 2	publicado	L1	versao	Versão inteira 2 da série MAI Code, após MAI-Code-1-Flash na régua.
+2026-11-17|Microsoft|MAI Code 2 Flash	secundario	L2	nivel	Nível Flash da MAI Code 2, mesma versão.
+2026-11-17|Microsoft|MAI Cyber 2 Flash	publicado	L1	versao	versão inteira nova pelo nome oficial (MAI Cyber 2, que só saiu como Flash); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.
+2025-04-14|Microsoft|BitNet b1.58 2B4T	publicado	N8	primeiro	Primeiro LLM aberto treinado nativamente com pesos ternários de 1,58 bit em escala de 2B; fonte independente: Ars Technica, 18/04/2025.
+2025-04-30|Microsoft|Phi-4-mini-reasoning	secundario	L2	modo	Variante de raciocínio da Phi-4-mini, mesma versão.
+2025-06-13|Microsoft|Mu	descartado	I2	recurso	Modelo usado dentro do agente de Configurações do Windows, sem modelo ou API próprios; recurso de produto existente.
+2026-03-04|Microsoft|Phi-4-Reasoning-Vision-15B	secundario	L2	variante	Variante de raciocínio e visão da Phi-4, mesma versão.
+2025-06-10|Mistral|Magistral Medium	secundario	L2	serie-secundaria	Primeira versão da série Magistral Medium na régua.
+2026-03-16|Mistral|Mistral Small 4	publicado	L1	versao	Versão inteira 4 da série Mistral Small, após Mistral Small 3.2 na régua.
+2025-12-02|Mistral|Mistral Large 3	publicado	L1	versao	Versão inteira 3 da série Mistral Large, após Mistral Large 2 na régua.
+2025-12-02|Mistral|Ministral 3	publicado	L1	versao	versão inteira nova pelo nome oficial (Ministral 3); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.
+2026-10-06|Mistral|Mistral Large 4	publicado	L1	versao	Versão inteira 4 da série Mistral Large, após Mistral Large 3 na régua.
+2026-07-02|Mistral|Leanstral 1.5	secundario	L2	versao-menor	Versão decimal 1.5, após Leanstral na régua.
+2025-01-13|Mistral|Codestral 25.01	secundario	L2	serie-secundaria	Primeira versão da série Codestral na régua; 25.01 é numeração por data.
+2025-01-30|Mistral|Mistral Small 3	publicado	L1	versao	versão inteira nova pelo nome oficial (Mistral Small 3); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.
+2025-02-17|Mistral|Mistral Saba	secundario	L2	serie-secundaria	Primeira versão da série Saba na régua.
+2025-03-17|Mistral|Mistral Small 3.1	secundario	L2	versao-menor	Versão decimal 3.1, após Mistral Small 3 na régua.
+2025-05-07|Mistral|Mistral Medium 3	publicado	L1	versao	versão inteira nova pelo nome oficial (Mistral Medium 3); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.
+2025-05-21|Mistral|Devstral	secundario	L2	serie-secundaria	Primeira versão da série Devstral na régua.
+2025-06-20|Mistral|Mistral Small 3.2	secundario	L2	versao-menor	Versão decimal 3.2, após Mistral Small 3.1 na régua.
+2025-07-10|Mistral|Devstral Medium	secundario	L2	serie-secundaria	Primeira versão do nível Medium da Devstral na régua.
+2025-07-10|Mistral|Devstral Small 1.1	secundario	L2	serie-secundaria	Versão decimal 1.1, primeira da série Devstral Small na régua.
+2025-07-30|Mistral|Codestral 25.08	secundario	L2	atualizacao	Atualização datada 25.08 da Codestral, mesma série e versão.
+2025-08-12|Mistral|Mistral Medium 3.1	secundario	L2	versao-menor	Versão decimal 3.1, após Mistral Medium 3 na régua.
+2025-09-17|Mistral|Magistral Medium 1.2	secundario	L2	versao-menor	Versão decimal 1.2, após Magistral Medium na régua.
+2025-09-17|Mistral|Magistral Small 1.2	secundario	L2	serie-secundaria	Versão decimal 1.2 da série Magistral Small.
+2025-12-09|Mistral|Devstral 2	publicado	L1	versao	Versão inteira 2 da série Devstral, após Devstral na régua.
+2025-12-09|Mistral|Devstral Small 2	publicado	L1	versao	Versão inteira 2 da série Devstral Small, após Devstral Small 1.1 na régua; cada nível tem numeração própria.
+2025-12-16|Mistral|Mistral Small Creative	secundario	L2	especializada	Especialização criativa da Mistral Small, sem nova versão.
+2026-03-16|Mistral|Leanstral	secundario	L2	serie-secundaria	Primeira versão da série Leanstral na régua.
+2026-04-28|Mistral|Mistral Medium 3.5	secundario	L2	versao-menor	Versão decimal 3.5, após Mistral Medium 3.1 na régua.
+2026-07-14|Motif Technologies|Motif 3 (Beta)	publicado	L1	versao	Versão inteira 3 da série Motif, após Motif-2-12.7B na régua.
+2025-06-09|Motif Technologies|Motif 2.6B	secundario	L2	serie-secundaria	Primeira versão da série Motif na régua; 2,6B é tamanho.
+2025-11-05|Motif Technologies|Motif-2-12.7B	publicado	L1	versao	Versão inteira 2 da série Motif, após Motif 2.6B na régua.
+2025-04-24|NAVER Cloud|HyperCLOVA X SEED	secundario	L2	serie-secundaria	Primeira versão da série HyperCLOVA X SEED na régua.
+2025-07-22|NAVER Cloud|HyperCLOVA X SEED 14B Think	secundario	L2	modo	Variante de raciocínio da série, mesma versão.
+2025-12-29|NAVER Cloud|HyperCLOVA X SEED 8B Omni	secundario	L2	variante	Variante omni da série, mesma versão; primeiro omni da NAVER não é primeiro de um tipo no mercado.
+2025-12-29|NAVER Cloud|HyperCLOVA X SEED 32B Think	secundario	L2	modo	Variante de raciocínio da série, mesma versão.
+2026-04-28|NVIDIA|Nemotron 3 Nano Omni	secundario	L2	variante	Variante omni do Nemotron 3 Nano, mesma versão.
+2026-06-04|NVIDIA|Nemotron 3 Ultra	secundario	L2	nivel	Nível Ultra da versão 3, mais de 30 dias após o Nano; nota 146,97 não bate o recorde aberto de 151,72.
+2026-08-11|NVIDIA|Nemotron 3.5 Lightning	secundario	L2	versao-menor	Versão decimal 3.5, após Nemotron 3 na régua; nível Lightning.
+2026-10-15|NVIDIA|Nemotron 3.5 Super VL	secundario	L2	versao-menor	Versão decimal 3.5, após Nemotron 3 na régua; nível Super VL.
+2025-04-14|NVIDIA|Nemotron-H	secundario	L2	serie-secundaria	Primeira versão da série Nemotron-H na régua.
+2025-08-18|NVIDIA|NVIDIA Nemotron Nano 2	publicado	L1	versao	versão inteira nova pelo nome oficial (Nemotron Nano 2); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.
+2025-10-28|NVIDIA|NVIDIA Nemotron Nano 2 VL	secundario	L2	variante	Variante visual do Nemotron Nano 2, mesma versão.
+2025-12-15|NVIDIA|NVIDIA Nemotron 3 Nano	publicado	L1	versao	Versão inteira 3 da série Nemotron, após Nemotron Nano 2 na régua.
+2026-03-11|NVIDIA|Nemotron 3 Super	secundario	L2	nivel	Nível Super da versão 3, mais de 30 dias após o Nano.
+2026-03-16|NVIDIA|Nemotron 3 Nano 4B	secundario	L2	nivel	Nível compacto (4B) do Nemotron 3, mesma versão.
+2026-10-15|NVIDIA|Nemotron 3.5 Bolt	secundario	L2	serie-secundaria	Primeira versão da linha Bolt na régua.
+2025-02-14|Nous Research|DeepHermes 3	descartado	I2	derivado	Prévia baseada no Llama 3.1, derivado de modelo de outra empresa.
+2025-08-26|Nous Research|Hermes 4	descartado	I2	derivado	Família baseada no Qwen3-14B e no Llama 3.1, derivada de modelos de outras empresas.
+2025-12-03|Nous Research|Hermes 4.3	descartado	I2	derivado	Atualização baseada no Seed-OSS-36B, derivada de modelo de outra empresa.
+2025-12-09|Nous Research|Nomos 1	descartado	I2	derivado	Especialização do Qwen3-30B-A3B-Thinking, derivada de modelo de outra empresa.
+2026-07-21|Poolside|Laguna S 2.1	secundario	L2	serie-secundaria	Versão decimal 2.1 da série Laguna S, sem versão anterior na régua.
+2026-04-28|Poolside|Laguna M.1	secundario	L2	serie-secundaria	Primeira versão da série Laguna M na régua.
+2026-10-16|Reflection AI|Beam 1.0	secundario	L2	serie-secundaria	Primeira versão da série Beam na régua; nota 150,8 não bate o recorde aberto de 158,37 (Kimi K3).
+2025-03-10|Reka|Reka Flash 3	publicado	L1	versao	versão inteira nova pelo nome oficial (Reka Flash 3); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.
+2025-07-10|Reka|Reka Flash 3.1	secundario	L2	versao-menor	Versão decimal 3.1, após Reka Flash 3 na régua.
+2026-03-11|Reka|Reka Edge	secundario	L2	serie-secundaria	Primeira versão da série Edge na régua.
+2026-11-04|Ricursive|Ripple 65B Preview	secundario	L2	serie-secundaria	Primeira versão da série Ripple na régua; a prévia não tem versão anterior.
+2025-01-15|Shanghai AI Laboratory|InternLM3-8B-Instruct	publicado	L1	versao	versão inteira nova pelo nome oficial (InternLM 3); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.
+2025-04-16|Shanghai AI Laboratory|InternVL3	publicado	L1	versao	versão inteira nova pelo nome oficial (InternVL 3); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.
+2025-07-26|Shanghai AI Laboratory|Intern-S1	publicado	N8	primeiro	Primeiro modelo multimodal aberto com raciocínio científico (241B); fonte independente: TMTPOST, 29/07/2025.
+2025-09-03|Shanghai AI Laboratory|InternVL3.5	secundario	L2	versao-menor	Versão decimal 3.5, após InternVL3 na régua.
+2025-07-31|StepFun|Step3	publicado	L1	versao	versão inteira nova pelo nome oficial (Step 3); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.
+2026-02-02|StepFun|Step 3.5 Flash	secundario	L2	versao-menor	Versão decimal 3.5, após Step3 na régua; nível Flash.
+2026-05-29|StepFun|Step 3.7 Flash	secundario	L2	versao-menor	Versão decimal 3.7, após Step 3.5 na régua.
+2026-09-20|StepFun|Step 5 Preview	publicado	L1	versao	Prévia pública da versão inteira 5 da série Step, após Step 3.7 na régua; abre a versão.
+2026-12-01|StepFun|Step 5	secundario	L2	nivel	Liberação final da mesma versão 5 já aberta pela prévia, mais de 30 dias depois.
+2025-09-02|Swiss AI Initiative|Apertus	secundario	L2	serie-secundaria	Primeira versão da série Apertus na régua.
+2026-07-24|Swiss AI Initiative|Apertus 1.5	secundario	L2	versao-menor	Versão decimal 1.5, após Apertus na régua.
+2025-05-21|Technology Innovation Institute|Falcon-H1	secundario	L2	serie-secundaria	Primeira versão da série Falcon-H1 na régua.
+2026-01-05|Technology Innovation Institute|Falcon-H1 Arabic	secundario	L2	variante	Variante árabe da Falcon-H1, mesma versão.
+2026-01-05|Technology Innovation Institute|Falcon H1R 7B	secundario	L2	modo	Variante de raciocínio da Falcon-H1, mesma versão.
+2026-05-03|Technology Innovation Institute|Falcon Perception	secundario	L2	serie-secundaria	Primeira versão da série Falcon Perception na régua.
+2026-07-15|Thinking Machines|Inkling	secundario	L2	serie-secundaria	Primeira versão da série Inkling na régua; primeiro modelo da empresa não é primeiro de um tipo no mercado pela L/N8; nota 148,35 não bate o recorde aberto de 153,02.
+2026-11-20|Thinking Machines|Inkling 2 Mini	publicado	L1	versao	Versão inteira 2 da série Inkling, após Inkling na régua.
+2026-07-30|Thinking Machines|Inkling Small	secundario	L2	nivel	Nível menor da série Inkling, mesma versão.
+2025-07-10|Upstage|Solar Pro 2	publicado	L1	versao	versão inteira nova pelo nome oficial (Solar Pro 2); o número ≥ 2 mostra que houve versão anterior, mesmo fora da régua; L1.
+2026-01-26|Upstage|Solar Pro 3	publicado	L1	versao	Versão inteira 3 da série Solar Pro, após Solar Pro 2 na régua.
+2026-08-06|Upstage|Solar Pro 4	publicado	L1	versao	Versão inteira 4 da série Solar Pro, após Solar Pro 3 na régua.
+2025-05-15|Windsurf|SWE-1	secundario	L2	serie-secundaria	Primeira versão da série SWE na régua.
+2025-12-20|Xiaomi|MiMo-V2-Flash	publicado	L1	versao	Versão inteira 2 da série MiMo, após MiMo-7B na régua; saiu primeiro como Flash, o que a L1 admite.
+2026-03-19|Xiaomi|MiMo-V2-Pro	secundario	L2	nivel	Nível Pro da versão 2, mais de 30 dias após o Flash.
+2026-04-22|Xiaomi|MiMo-V2.5-Pro	secundario	L2	versao-menor	Versão decimal 2.5, após MiMo-V2-Pro na régua.
+2026-09-22|Xiaomi|MiMo-V2.6-Flash	secundario	L2	versao-menor	Versão decimal 2.6, após MiMo-V2.5 na régua.
+2026-09-22|Xiaomi|MiMo-V2.6-Pro	secundario	L2	versao-menor	Versão decimal 2.6, após MiMo-V2.5 na régua.
+2025-04-30|Xiaomi|MiMo-7B	secundario	L2	serie-secundaria	Primeira versão da série MiMo na régua.
+2025-05-30|Xiaomi|MiMo-VL-7B	secundario	L2	variante	Variante visual da MiMo-7B, mesma versão.
+2025-11-19|Xiaomi|MiMo-Embodied	publicado	N8	primeiro	Primeiro VLM aberto que integra direção autônoma e IA incorporada; fonte independente: SCMP, 22/11/2025.
+2026-03-18|Xiaomi|MiMo-V2-Omni	secundario	L2	variante	Variante omni da MiMo V2, mesma versão.
+2025-01-15|iFlytek|Spark X1	secundario	L2	serie-secundaria	Primeira versão da série Spark X na régua.
+2025-04-21|iFlytek|Spark X1 (upgrade 0420)	secundario	L2	atualizacao	Atualização do Spark X1, mesma versão.
+2025-11-06|iFlytek|Spark X1.5	secundario	L2	versao-menor	Versão decimal 1.5, após Spark X1 na régua.
+2026-02-11|iFlytek|Spark X2	publicado	L1	versao	Versão inteira 2 da série Spark X, após Spark X1.5 na régua.
+2026-06-11|iFlytek|Spark X2-VL	secundario	L2	variante	Variante visual do Spark X2, mesma versão.
+2026-09-07|iFlytek|Spark X2.5	secundario	L2	versao-menor	Versão decimal 2.5, após Spark X2 na régua.
+2026-10-22|iFlytek|Spark X2.6	secundario	L2	versao-menor	Versão decimal 2.6, após Spark X2.5 na régua.

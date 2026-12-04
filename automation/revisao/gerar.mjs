@@ -12,7 +12,7 @@ const id = path.basename(arquivo, '.json');
 const dir = path.dirname(arquivo);
 
 // ─── Lista legível ───
-const NOMES = { A: 'Fatos (nome, data, acesso)', 'A+B': 'Fatos e irmãos', B: 'Irmãos do mesmo anúncio', C: 'Acesso restrito (sai da régua até abrir)' };
+const NOMES = { D: 'Nível por regra (linguagem, 12 laboratórios)', E: 'Inclusão e nível por regra (demais lançamentos)', A: 'Fatos (nome, data, acesso)', 'A+B': 'Fatos e irmãos', B: 'Irmãos do mesmo anúncio', C: 'Acesso restrito (sai da régua até abrir)' };
 const camp = (s) => Object.entries(s).map(([k, v]) => `${k} → ${k === 'impacto' ? '(texto novo)' : v}`).join('; ');
 let md = `# ${R.titulo}\n\nCritério: ${R.criterio}.\n\n`;
 md += 'Aplicação: o relógio do radar (gatilho de 3 em 3 h do Apps Script) roda `revisaoNoRelogio_` uma única vez por revisão; à mão, `revisaoReguaEnsaio` (só escreve o relatório na aba `Revisao`) e `revisaoReguaAplicar`. Cada mudança confere o valor atual antes; se a linha já foi mexida, ela é pulada e aparece no relatório.\n\n';

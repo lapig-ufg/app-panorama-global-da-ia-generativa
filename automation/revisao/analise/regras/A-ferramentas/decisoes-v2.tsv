@@ -1,0 +1,246 @@
+chave	decisao	regra	tipo	nota
+2025-04-24|Adobe|Firefly Boards	descartado	I2	recurso	Tela colaborativa dentro do Firefly em beta, sem post de 500+ no HN; recurso do produto, I2.
+2025-06-17|Adobe|Firefly para dispositivos móveis	secundario	F3	cliente	Cliente do Firefly para iOS e Android; F3 (cliente), sem post de 500+ no HN.
+2026-03-19|Adobe|Firefly custom models	descartado	I2	recurso	Treino de modelo próprio dentro do Firefly em beta, sem post de 500+ no HN; recurso do produto, I2.
+2026-11-10|Adobe|Firefly AI Assistant	descartado	I2	recurso	Assistente dentro do Firefly em beta, sem post de 500+ no HN; modo do produto, I2.
+2026-11-10|Adobe|Firefly Design	descartado	I2	recurso	Espaço de edição dentro do Firefly em beta, sem post de 500+ no HN; recurso do produto, I2.
+2026-11-10|Adobe|Firefly Graph	descartado	I2	recurso	Fluxos de trabalho dentro do Firefly em beta, sem post de 500+ no HN; recurso do produto, I2.
+2025-07-22|Alibaba|Qwen Code	secundario	F3	novo	Agente de terminal novo, 7 pts no HN (id 44653981); Alibaba com 2 linhas (sem trilha); F3.
+2026-11-11|Alibaba|Qwen Code 1.0 Preview	secundario	F3	versao	Prévia do 1.0; Alibaba com 2 linhas (sem trilha); F2 não se aplica; F3.
+2025-06-17|All Hands AI|OpenHands CLI	secundario	F3	cliente	CLI do OpenHands; cliente de terminal, 2 pts no HN (id 44312912); F3.
+2026-06-03|All Hands AI|Agent Canvas	secundario	F3	novo	Workspace visual novo em beta, sem post de 500+ no HN; All Hands com 2 linhas (sem trilha); F3.
+2025-02-11|Allen AI|OLMoE para iOS	secundario	F3	cliente	App cliente para iOS do OLMoE; F3 (cliente), sem post no HN.
+2025-08-26|Allen AI|Asta	secundario	F3	novo	Agente de pesquisa novo, 3 pts no HN (id 45052832); Allen AI com 2 linhas (sem trilha); F3.
+2025-07-14|Amazon|Kiro	publicado	F1	novo	1063 pts no HN: 'Kiro: A new agentic IDE' (id 44560662), dentro da janela; F1.
+2025-03-06|Amazon|Amazon Q Developer CLI agent	descartado	I2	recurso	Modo agente acrescentado ao Amazon Q Developer CLI existente, sem post de 500+ no HN; recurso, I2.
+2025-10-09|Amazon|Amazon Quick Suite	secundario	F3	novo	Ambiente novo, mas 3 pts no HN (id 45530980); sem F4; F3.
+2025-10-13|Amazon|Amazon Bedrock AgentCore	secundario	F3	novo	Plataforma nova, sem post de 500+ no HN; sem F4; F3.
+2025-11-17|Amazon|Kiro CLI	secundario	F3	cliente	CLI do Kiro; cliente de terminal, 4 pts no HN (id 46039172); F3.
+2025-12-02|Amazon|AWS DevOps Agent	secundario	F3	novo	Agente novo em prévia, 3 pts no HN (id 46162101); sem F4; F3.
+2025-12-02|Amazon|AWS Security Agent	secundario	F3	novo	Agente novo em prévia, sem post de 500+ no HN; sem F4; F3.
+2025-12-02|Amazon|Kiro autonomous agent	descartado	I2	recurso	Agente assíncrono dentro do Kiro, sem post de 500+ no HN (2 pts, id 46125570); recurso, I2.
+2026-02-04|Amazon|Alexa+	secundario	F3	novo	Assistente novo aberto ao público, mas 2 pts no HN (id 46897093); sem F4; F3.
+2026-03-05|Amazon|Amazon Connect Health	secundario	F3	novo	Serviço novo de agentes para saúde, sem post de 500+ no HN; sem F4; F3.
+2026-04-28|Amazon|Amazon Quick	secundario	F3	novo	App desktop que substitui o Quick Suite, 2 pts no HN (id 47944871); sem F4; F3.
+2026-06-15|Amazon|Agentes SRE personalizados no AWS DevOps Agent	descartado	I2	recurso	Agentes personalizados dentro do AWS DevOps Agent, sem post de 500+ no HN; recurso, I2.
+2026-06-17|Amazon|AgentCore harness	descartado	I2	recurso	Harness gerenciado dentro do AgentCore, sem post de 500+ no HN; recurso, I2.
+2026-06-17|Amazon|Threat modeling no AWS Security Agent	descartado	I2	recurso	Modelagem de ameaças dentro do AWS Security Agent, sem post de 500+ no HN; recurso, I2.
+2026-06-17|Amazon|Agentes autônomos no Amazon Quick	descartado	I2	recurso	Agentes autônomos dentro do Amazon Quick, sem post de 500+ no HN; recurso, I2.
+2026-09-01|Amazon|Kiro Web	secundario	F3	cliente	Cliente web do Kiro; F3 (cliente), sem post de 500+ no HN.
+2026-11-03|Amazon|Kiro CLI 3.0	publicado	F2	versao	Versão principal 3.0 (2.x → 3.0) do Kiro CLI; Amazon com trilha (19 linhas); F2.
+2026-11-12|Amazon|Kiro Mobile	secundario	F3	cliente	Cliente Android do Kiro; F3 (cliente), sem post de 500+ no HN.
+2026-12-01|Amazon|AWS Greenlight	secundario	F3	novo	Serviço novo em prévia, 8 pts no HN (id 50718823); sem F4; F3.
+2025-05-14|Anomaly|OpenCode	secundario	F3	novo	Agente de terminal novo, 3 pts no HN (id 43988566); F4(b) não existe mais e não é primeiro de tipo no mercado; F3.
+2026-07-10|Anomaly|OpenCode 2.0	publicado	F2	versao	Versão principal 2.0 (1.x → 2.0) do OpenCode; Anomaly com trilha (3 linhas); F2.
+2025-10-31|Anomaly|OpenCode 1.0	publicado	F2	versao	Versão principal 1.0 (0.x → 1.0) do OpenCode; Anomaly com trilha (3 linhas); F2.
+2025-02-24|Anthropic|Claude Code	publicado	F1	novo	2127 pts no HN: 'Claude 3.7 Sonnet and Claude Code' (id 43163011); F1.
+2026-06-30|Anthropic|Claude Science	publicado	F1	novo	564 pts no HN: 'Claude Science' (id 48735770), dentro da janela; F1.
+2026-01-12|Anthropic|Claude Cowork	secundario	F3	novo	Agente de desktop novo; o post de 870 pts é sobre falha de segurança ('exfiltrates files', id 46622328), não sobre o lançamento; o de primeiras impressões tem 238 pts; F3.
+2025-04-15|Anthropic|Research no Claude	descartado	I2	recurso	Modo de pesquisa dentro do Claude, sem post de 500+ no HN; recurso, I2.
+2025-06-25|Anthropic|Artifacts com aplicativos de IA	descartado	I2	recurso	Aplicativos dentro do Artifacts/Claude, sem post de 500+ no HN; recurso, I2.
+2025-09-29|Anthropic|Claude Code 2.0	publicado	F2	versao	Versão principal 2.0 (1.x → 2.0) do Claude Code; Anthropic com trilha (23 linhas); F2.
+2025-09-29|Anthropic|Claude Code para VS Code	secundario	F3	extensao	Extensão do Claude Code para o VS Code; F3 (extensão), sem post de 500+ no HN.
+2025-10-16|Anthropic|Agent Skills	descartado	I2	recurso	Conjuntos de instruções e scripts instalados dentro do Claude, sem post de 500+ no HN; recurso, I2.
+2025-10-20|Anthropic|Claude Code on the web	secundario	F3	cliente	Cliente web do Claude Code, 578 pts no HN (id 45647166); F3 (cliente), não F1.
+2025-10-20|Anthropic|Claude for Life Sciences	secundario	F3	extensao	Pacote de conectores e skills para ciências da vida; F3 (integração).
+2025-11-24|Anthropic|Claude Code no aplicativo desktop	secundario	F3	cliente	Cliente desktop do Claude Code; F3 (cliente).
+2025-11-24|Anthropic|Claude for Chrome	secundario	F3	extensao	Extensão para o Chrome; F3 (extensão).
+2025-11-24|Anthropic|Claude for Excel	secundario	F3	extensao	Suplemento para o Excel; F3 (extensão).
+2025-12-08|Anthropic|Claude Code no Slack	secundario	F3	extensao	Integração com o Slack; F3 (integração).
+2026-04-14|Anthropic|Claude Code desktop redesenhado	descartado	I2	recurso	Redesenho do app desktop do Claude Code, sem post de 500+ no HN; I2 (redesenho).
+2026-04-17|Anthropic|Claude Design	publicado	F1	novo	1235 pts no HN: 'Claude Design' (id 47806725); produto novo do Anthropic Labs; F1.
+2026-04-30|Anthropic|Claude Security	secundario	F3	novo	Beta novo, 4 pts no HN (id 48021454); sem F4; F3.
+2026-05-07|Anthropic|Claude for Excel, PowerPoint e Word	descartado	I2	recurso	Saída do beta e ampliação de acesso dos suplementos; I2.
+2026-06-23|Anthropic|Claude Tag	secundario	F3	novo	Claude como membro de equipe no Slack, em beta, 268 pts (id 48648039); sem F4; F3.
+2026-08-26|Anthropic|Claude in Chrome	descartado	I2	recurso	Extensão saiu do beta e foi ampliada a todos os planos pagos; I2 (ampliação de acesso).
+2026-09-16|Anthropic|Claude Docs e Claude Slides	descartado	I2	recurso	Novos tipos de artefato dentro do Claude, sem post de 500+ no HN; I2 (recurso).
+2026-09-23|Anthropic|Claude Code cloud sessions	descartado	I2	recurso	Sessões em nuvem do Claude Code saíram da prévia; ampliação de acesso do 'on the web'; I2.
+2026-11-12|Anthropic|Claude Meetings	secundario	F3	novo	Beta novo para Team e Enterprise, 113 pts (id 50491097); sem F4; F3.
+2025-04-25|Baidu|Xinxiang (心响)	secundario	F3	novo	App novo, sem post de 500+ no HN; Baidu com 2 linhas (sem trilha); F3.
+2026-03-22|Baidu|DuMate	secundario	F3	novo	Agente novo, sem post de 500+ no HN; Baidu com 2 linhas (sem trilha); F3.
+2026-10-29|Cartesia|Managed Agents	secundario	F3	novo	Plataforma nova, sem post de 500+ no HN sobre ela; Cartesia com 1 linha (sem trilha); F3.
+2025-04-03|Cognition|Devin 2.0	publicado	F2	versao	Versão principal 2.0 (1.x → 2.0) do Devin; Cognition com trilha (4 linhas); F2.
+2025-05-15|Cognition|Devin 2.1	secundario	F3	versao-menor	Versão menor 2.1 do Devin; F3.
+2026-02-24|Cognition|Devin 2.2	secundario	F3	versao-menor	Versão menor 2.2 do Devin; F3.
+2026-06-02|Cognition|Devin Desktop	secundario	F3	cliente	App desktop que reúne Windsurf e Devin; F3 (cliente).
+2025-08-06|Cohere|North	secundario	F3	novo	Plataforma nova, mas os posts do HN são sobre a Coreia do Norte; Cohere com 2 linhas (sem trilha); F3.
+2026-10-05|Cohere|North 2	secundario	F3	versao	Versão principal 2.0 do North, mas Cohere tem 2 linhas (sem trilha); F2 não se aplica; 2 pts no HN (id 49981769); F3.
+2025-06-04|Cursor|Cursor 1.0	publicado	F1	novo	613 pts no HN: 'Cursor 1.0' (id 44185256); primeira linha da Cursor na régua; F1.
+2025-10-29|Cursor|Cursor 2.0	publicado	F2	versao	Versão principal 2.0 (1.x → 2.0) do Cursor; Cursor com trilha (7 linhas); F2.
+2025-06-04|Cursor|Bugbot	secundario	F3	novo	Agente de revisão novo, 2 pts no HN (id 44301962); F3.
+2025-06-30|Cursor|Cursor Agent para web	secundario	F3	cliente	Cliente web do agente; F3 (cliente), sem post de 500+ no HN.
+2025-08-07|Cursor|Cursor Agent CLI	secundario	F3	cliente	Cliente de terminal do agente; F3 (cliente).
+2025-11-21|Cursor|Cursor 2.1	secundario	F3	versao-menor	Versão menor 2.1 do Cursor; F3.
+2026-04-02|Cursor|Cursor 3	publicado	F2	versao	Versão principal 3 (2.x → 3) do Cursor; Cursor com trilha (7 linhas); F2; 544 pts no HN (id 47618084).
+2026-10-02|DeepSeek|DeepSeek Harness Desktop	secundario	F3	cliente	App desktop do DeepSeek Harness, 417 pts no HN (id 49929489); F3 (cliente).
+2026-08-13|DeepSeek|DeepSeek Harness	publicado	F1	novo	747 pts no HN: 'DeepSeek Harness developer preview' (id 49285244); F1.
+2025-11-25|Earendil|Pi	secundario	F3	novo	Agente novo, mas os posts de 293/170/89 pts são sobre Raspberry Pi; Earendil com 2 linhas (sem trilha); F3.
+2026-10-01|Earendil|Pi 1.0	secundario	F3	versao	Versão principal 1.0 (0.x → 1.0) do Pi, mas Earendil tem 2 linhas (sem trilha); F2 não se aplica; 1689 pts no HN (id 49926069), mas F1 não vale para versão; F3.
+2025-11-05|Edison Scientific|Kosmos	secundario	F3	novo	Agente novo, 60 pts no HN (id 45823358); Edison com 1 linha (sem trilha); F3.
+2025-06-24|ElevenLabs|ElevenLabs app	secundario	F3	cliente	App cliente para iOS e Android; F3 (cliente).
+2026-04-29|ElevenLabs|ElevenMusic	secundario	F3	novo	Plataforma nova, 1 pt no HN (id 47950239); ElevenLabs com 2 linhas (sem trilha); F3.
+2025-05-01|FutureHouse|FutureHouse Platform	secundario	F3	novo	Plataforma nova, 2 pts no HN (id 43859193); FutureHouse com 1 linha (sem trilha); F3.
+2025-11-18|Google|Antigravity	publicado	F1	novo	1088 pts no HN: 'Google Antigravity' (id 45967814); F1.
+2026-05-19|Google|Antigravity 2.0	publicado	F2	versao	Versão principal 2.0 (1.x → 2.0) do Antigravity; Google com trilha (33 linhas); F2.
+2025-05-20|Google|Jules	publicado	F1	novo	534 pts no HN: 'Jules: An asynchronous coding agent' (id 44034918); F1.
+2025-06-25|Google|Gemini CLI	publicado	F1	novo	1428 pts no HN: 'Gemini CLI' (id 44376919); F1.
+2026-05-19|Google|Antigravity CLI	secundario	F3	cliente	CLI do Antigravity; cliente de terminal, 3 pts no HN (id 48197843); F3.
+2025-02-25|Google|Gemini Code Assist for individuals	descartado	I2	recurso	Edição gratuita/novo plano do Gemini Code Assist, sem post de 500+ no HN; I2 (novo plano).
+2025-03-18|Google|Canvas no Gemini	descartado	I2	recurso	Espaço de edição dentro do Gemini, sem post de 500+ no HN; recurso, I2.
+2025-04-09|Google|Firebase Studio	secundario	F3	novo	Rebrand do Project IDX com agente; 296 pts no HN (id 43635783), abaixo de 500; F3.
+2025-04-15|Google|Whisk Animate	descartado	I2	recurso	Animação dentro do Whisk para assinantes, sem post de 500+ no HN; recurso, I2.
+2025-05-01|Google|AI Mode na Busca Google	descartado	I2	modo	Modo de busca dentro da Busca Google, sem post de 500+ no HN; I2 (modo em produto existente).
+2025-05-19|Google|NotebookLM para Android e iOS	secundario	F3	cliente	App cliente do NotebookLM; F3 (cliente).
+2025-05-20|Google|Flow	publicado	F1	novo	832 pts no HN: 'Veo 3 and Imagen 4, and a new tool for filmmaking called Flow' (id 44044043); F1.
+2025-05-20|Google|Project Mariner	secundario	F3	novo	Agente de navegador novo, mas 12 pts no HN (id 44045952); sem F4; F3.
+2025-05-20|Google|Stitch	secundario	F3	novo	Experimento público novo, 5 pts no HN (id 44048425); F3.
+2025-05-21|Google|Gemini in Chrome	secundario	F3	extensao	Integração do Gemini no Chrome; F3 (extensão).
+2025-06-26|Google|Doppl	secundario	F3	novo	App experimental novo, 6 pts no HN (id 44396853); F3.
+2025-07-24|Google|Opal	secundario	F3	novo	Beta pública nova, 58 pts no HN (id 44681786); F3.
+2025-07-29|Google|Video Overviews do NotebookLM	descartado	I2	recurso	Slides narrados dentro do NotebookLM, sem post de 500+ no HN; I2.
+2025-09-23|Google|Mixboard	secundario	F3	novo	Experimento novo, 2 pts no HN (id 45379477); F3.
+2025-10-02|Google|Jules Tools	secundario	F3	cliente	CLI do Jules; cliente de terminal, 5 pts no HN (id 45493236); F3.
+2025-10-26|Google|Build no Google AI Studio (vibe coding)	descartado	I2	recurso	Atualização do Build dentro do AI Studio, sem post de 500+ no HN; recurso, I2.
+2025-10-28|Google|Pomelli	secundario	F3	novo	Experimento novo, 291 pts no HN (id 45786324); F3.
+2025-11-13|Google|Deep Research no NotebookLM	descartado	I2	recurso	Pesquisa profunda dentro do NotebookLM, sem post de 500+ no HN; I2.
+2025-12-11|Google|Gemini Deep Research Agent	secundario	F3	novo	Agente exposto pela API, sem post de 500+ no HN; F3.
+2026-01-28|Google|Gemini in Chrome com auto browse	descartado	I2	recurso	Atualização do Gemini no Chrome com auto browse, sem post de 500+ no HN; I2.
+2026-03-04|Google|Cinematic Video Overviews do NotebookLM	descartado	I2	recurso	Novo formato de vídeo dentro do NotebookLM, sem post de 500+ no HN; I2.
+2026-03-18|Google|Stitch (vibe design)	descartado	I2	recurso	Reformulação do Stitch em canvas, sem post de 500+ no HN; I2 (redesenho).
+2026-03-18|Google|Google AI Studio Build full-stack	descartado	I2	recurso	Atualização do Build do AI Studio, sem post de 500+ no HN; I2.
+2026-04-08|Google|Notebooks no Gemini	descartado	I2	recurso	Cadernos dentro do app Gemini, sem post de 500+ no HN; I2.
+2026-04-15|Google|Gemini para Mac	secundario	F3	cliente	App cliente para macOS; F3 (cliente).
+2026-04-21|Google|Deep Research agent (04-2026)	secundario	F3	atualizacao	Novas versões e variantes do agente de pesquisa da API; F3 (atualização).
+2026-05-19|Google|Pomelli Agent	descartado	I2	recurso	Agente acrescentado ao Pomelli, sem post de 500+ no HN; recurso, I2.
+2026-12-03|Google|Pillowfort	secundario	F3	novo	Canvas experimental novo, 11 pts no HN (id 50750172); F3.
+2026-04-28|IBM|IBM Bob	secundario	F3	novo	Agente novo, 4 pts no HN (id 47935450); IBM com 1 linha (sem trilha); F3.
+2026-10-22|Ideogram|Ideogram Vector	secundario	F3	novo	Ferramenta nova de SVG, sem post de 500+ no HN; Ideogram com 1 linha (sem trilha); F3.
+2025-04-16|JetBrains|Junie	secundario	F3	novo	Agente novo nos IDEs da JetBrains, 5 pts no HN (id 43714803); F4(b) não existe mais e não é primeiro de tipo no mercado; F3.
+2026-03-09|JetBrains|JetBrains Air	secundario	F3	novo	Ambiente novo em prévia pública, 26 pts no HN (id 47310076); sem F4; F3.
+2026-03-09|JetBrains|Junie CLI	secundario	F3	cliente	CLI do Junie em beta; F3 (cliente).
+2026-12-03|Krea|Krea Bots	secundario	F3	novo	Agentes novos, sem post de 500+ no HN; Krea com 1 linha (sem trilha); F3.
+2026-07-16|LM Studio|LM Studio Bionic	secundario	F3	novo	Agente novo, 331 pts no HN (id 48939662); F3.
+2025-06-25|LM Studio|LM Studio 0.3.17	secundario	F3	atualizacao	Atualização 0.3.17 com suporte a MCP; F3.
+2026-01-28|LM Studio|LM Studio 0.4.0	secundario	F3	versao	Versão 0.4.0: o inteiro (0) não muda; F2 não se aplica; F3.
+2025-07-15|Liquid AI|Liquid Apollo	secundario	F3	cliente	App cliente Android e iOS; Liquid AI com 1 linha (sem trilha); F3.
+2025-04-24|Lovable|Lovable 2.0	publicado	F2	versao	Versão principal 2.0 (1.x → 2.0) do Lovable; Lovable com trilha (3 linhas); F2.
+2025-06-30|Lovable|Agent Mode (Beta)	descartado	I2	modo	Modo agente dentro do Lovable, sem post de 500+ no HN sobre ele (os 93 pts são sobre o Copilot); I2.
+2026-04-27|Lovable|Lovable para iOS e Android	secundario	F3	cliente	App cliente móvel; F3 (cliente).
+2025-06-04|Luma|Modify Video	descartado	I2	recurso	Edição de vídeo dentro do Dream Machine, sem post de 500+ no HN; I2.
+2026-06-16|Luma|Luma Skills	descartado	I2	recurso	Fluxos reutilizáveis dentro do Luma Agents, sem post de 500+ no HN; I2.
+2026-08-11|Luma|Luma Scenes	secundario	F3	novo	Editor novo dentro do Luma, sem post de 500+ no HN; F3.
+2025-05-12|Manus|Manus	secundario	F3	novo	Agente autônomo novo, sem post de 500+ no HN sobre o lançamento (os 5 pts são sobre a revisão do investimento da Benchmark); F4(b) não existe mais; F3.
+2025-10-16|Manus|Manus 1.5	secundario	F3	versao-menor	Versão menor 1.5; F3.
+2026-09-28|Manus|Manus 2.0	publicado	F2	versao	Versão principal 2.0 (1.x → 2.0) do Manus; Manus com trilha (3 linhas); F2.
+2026-08-05|Meta|Muse Code	secundario	F3	novo	Agente de terminal novo, 333 pts no HN (id 49187575); F3.
+2025-04-29|Meta|Meta AI app	secundario	F3	cliente	Aplicativo cliente do assistente Meta AI, 98 pts no HN (id 43833783); F4(b) não existe mais; F3.
+2025-06-11|Meta|Edição de vídeo com Meta AI	descartado	I2	recurso	Transformações de vídeo dentro do app Meta AI, sem post de 500+ no HN; I2.
+2025-09-25|Meta|Vibes	descartado	I2	recurso	Feed de vídeos dentro do Meta AI, sem post de 500+ no HN sobre ele; I2.
+2026-09-08|Meta|Muse	publicado	F1	novo	666 pts no HN: 'Muse – Meta's personal AI agent' (id 49615537); F1.
+2025-05-19|Microsoft|GitHub Copilot coding agent	publicado	F1	novo	564 pts no HN: 'GitHub Copilot Coding Agent' (id 44031432); F1.
+2025-01-15|Microsoft|Microsoft 365 Copilot Chat	secundario	F3	novo	Relançamento do Copilot gratuito como Microsoft 365 Copilot Chat; sem post de 500+ no HN; F3.
+2025-02-06|Microsoft|GitHub Copilot agent mode	descartado	I2	modo	Modo agente dentro do Copilot no VS Code, sem post de 500+ no HN; I2.
+2025-04-04|Microsoft|Copilot Search no Bing	descartado	I2	recurso	Busca com IA dentro do Bing, sem post de 500+ no HN; I2.
+2025-04-23|Microsoft|Analyst	descartado	I2	recurso	Agente dentro do Microsoft 365 Copilot (Frontier), sem post de 500+ no HN; I2.
+2025-04-23|Microsoft|Researcher	descartado	I2	recurso	Agente dentro do Microsoft 365 Copilot (Frontier), sem post de 500+ no HN; I2.
+2025-05-19|Microsoft|Magentic-UI	secundario	F3	novo	Agente aberto da Microsoft Research, sem post de 500+ no HN; F3.
+2025-06-02|Microsoft|Bing Video Creator	descartado	I2	recurso	Geração de vídeo dentro do app Bing, sem post de 500+ no HN; I2.
+2025-06-13|Microsoft|Agente de Configurações do Windows	descartado	I2	recurso	Agente dentro do Windows Insider, sem post de 500+ no HN; I2.
+2025-07-23|Microsoft|GitHub Spark	secundario	F3	novo	App builder novo, 11 pts no HN (id 44662132); F3.
+2025-07-28|Microsoft|Copilot Mode no Edge	descartado	I2	modo	Modo dentro do Edge, sem post de 500+ no HN; I2.
+2025-09-25|Microsoft|GitHub Copilot CLI	secundario	F3	novo	Agente de terminal novo, 24 pts no HN (id 45377734); F3.
+2025-10-28|Microsoft|App Builder	descartado	I2	recurso	Criação de apps dentro do Agent Store do Copilot, sem post de 500+ no HN; I2.
+2025-10-28|Microsoft|Workflows	descartado	I2	recurso	Automações dentro do Microsoft 365 Copilot, sem post de 500+ no HN; I2.
+2026-06-16|Microsoft|Copilot Cowork	descartado	I2	modo	Modo do Copilot para tarefas longas, sem post de 500+ no HN (8 pts, id 48565505); I2.
+2026-06-17|Microsoft|GitHub Copilot app	secundario	F3	cliente	App desktop do Copilot; F3 (cliente).
+2026-11-17|Microsoft|Novo Copilot (Home, Code e Autopilot)	descartado	I2	recurso	Experiência unificada e redesenho do Copilot, sem post de 500+ no HN; I2.
+2025-06-19|MiniMax|MiniMax Agent	secundario	F3	novo	Agente novo, sem post de 500+ no HN; MiniMax com 2 linhas (sem trilha); F3.
+2026-05-29|MiniMax|MiniMax Code	secundario	F3	novo	Agente novo e rebrand, sem post de 500+ no HN; MiniMax com 2 linhas (sem trilha); F3.
+2025-02-06|Mistral|Le Chat para iOS e Android	secundario	F3	cliente	App cliente móvel; F3 (cliente).
+2025-07-17|Mistral|Le Chat – Deep Research	descartado	I2	recurso	Modo de pesquisa dentro do Le Chat, sem post de 500+ no HN; I2.
+2025-12-09|Mistral|Mistral Vibe CLI	publicado	F1	novo	745 pts no HN: 'Mistral releases Devstral2 and Mistral Vibe CLI' (id 46205437); F1.
+2026-01-27|Mistral|Mistral Vibe 2.0	publicado	F2	versao	Versão principal 2.0 (1.x → 2.0) do Vibe CLI; Mistral com trilha (5 linhas); F2.
+2026-05-28|Mistral|Vibe	secundario	F3	novo	Rebrand do Le Chat para Vibe; os posts de 553 e 215 pts são sobre 'vibe coding' em geral, não sobre o lançamento; F3.
+2025-10-21|Moonshot AI|Kimi CLI	secundario	F3	novo	CLI novo, 5 pts no HN (id 45767884); F4(b) não existe mais e não é primeiro de tipo no mercado; F3.
+2025-07-17|Moonshot AI|Kimi Playground	descartado	I2	recurso	Atualização do playground da plataforma, sem post de 500+ no HN; I2.
+2026-06-03|Moonshot AI|Kimi Work	secundario	F3	novo	Agente desktop novo, 2 pts no HN (id 48447607); F3.
+2026-06-06|Moonshot AI|Kimi Code	secundario	F3	versao	Nova geração do kimi-cli sem número de versão; sem post de 500+ no HN; F3.
+2025-05-13|Notion|AI Meeting Notes	descartado	I2	recurso	Bloco de notas de reunião dentro do Notion, sem post de 500+ no HN; I2.
+2025-09-18|Notion|Notion Agent	secundario	F3	novo	Agente novo do Notion 3.0, 3 pts no HN (id 45292976); F4(b) não existe mais; F3.
+2026-02-24|Notion|Notion Custom Agents	descartado	I2	recurso	Agentes personalizados dentro do Notion, sem post de 500+ no HN; I2.
+2026-10-19|Notion|Notion Agents (reconstruído)	descartado	I2	recurso	Reconstrução do harness dos agentes do Notion, sem post de 500+ no HN; I2.
+2026-12-01|Notion|Notion Notetaker	secundario	F3	novo	Gravador de reuniões novo, sem post de 500+ no HN; F3.
+2026-02-25|Nous Research|Hermes Agent	secundario	F3	novo	Agente novo, 4 pts no HN (id 47264225); Nous com 1 linha (sem trilha); F3.
+2025-07-30|Ollama|Ollama app	secundario	F3	cliente	App gráfico cliente; F3 (cliente).
+2026-01-23|Ollama|ollama launch	descartado	I2	recurso	Novo comando dentro do Ollama, sem post de 500+ no HN; I2.
+2025-05-16|OpenAI|Codex	publicado	F1	novo	511 pts no HN: 'A Research Preview of Codex' (id 44006345); F1.
+2026-09-29|OpenAI|Dots	publicado	F1	novo	770 pts no HN: 'Dots: Always-on agents' (id 49896604); F1.
+2025-04-16|OpenAI|Codex CLI	publicado	F1	novo	516 pts no HN: 'OpenAI Codex CLI: Lightweight coding agent...' (id 43708025); F1.
+2025-07-17|OpenAI|ChatGPT agent	publicado	F1	recurso	Modo agente dentro do ChatGPT com 686 pts no HN sobre o lançamento (id 44595492); exceção da I2; F1.
+2026-02-02|OpenAI|Codex app	secundario	F3	cliente	App desktop do Codex, 805 pts no HN (id 46859054); F3 (cliente), como no exemplo do CRITERIO.
+2025-01-23|OpenAI|Operator	secundario	F3	novo	Agente de navegador novo, 436 pts no HN (id 42806301), abaixo de 500; F4(b) não existe mais; F3.
+2025-02-02|OpenAI|Deep research	publicado	F1	recurso	Modo de pesquisa dentro do ChatGPT com 593 pts no HN sobre o lançamento (id 42913251); exceção da I2; F1.
+2025-05-19|OpenAI|Codex no ChatGPT para iOS	secundario	F3	cliente	Cliente iOS do Codex; F3 (cliente).
+2025-07-29|OpenAI|Study mode no ChatGPT	descartado	I2	modo	Modo de estudo dentro do ChatGPT, sem post de 500+ no HN; I2.
+2025-08-27|OpenAI|Codex IDE extension	secundario	F3	extensao	Extensão do Codex para IDEs; F3 (extensão).
+2025-09-25|OpenAI|ChatGPT Pulse	publicado	F1	recurso	Recurso/feed dentro do ChatGPT com 627 pts no HN sobre o lançamento (id 45375477); exceção da I2; F1.
+2025-10-06|OpenAI|Agent Builder	secundario	F3	novo	Editor visual novo em beta, 79 pts no HN (id 45604700); F3.
+2025-10-21|OpenAI|ChatGPT Atlas	publicado	F1	novo	771 pts no HN: 'ChatGPT Atlas' (id 45658479); F1.
+2025-11-24|OpenAI|Shopping research no ChatGPT	descartado	I2	recurso	Modo de compras dentro do ChatGPT, sem post de 500+ no HN; I2.
+2026-01-27|OpenAI|Prism	publicado	F1	novo	781 pts no HN: 'Prism' (id 46783752); workspace novo; F1.
+2026-03-05|OpenAI|ChatGPT for Excel	secundario	F3	extensao	Suplemento para o Excel; F3 (extensão).
+2026-03-06|OpenAI|Codex Security	secundario	F3	especializada	Variante de segurança do Codex; F3 (especializada).
+2026-04-22|OpenAI|Workspace agents	descartado	I2	recurso	Agentes compartilhados dentro do ChatGPT, sem post de 500+ no HN; I2.
+2026-07-09|OpenAI|ChatGPT desktop com navegador embutido	descartado	I2	recurso	Navegador embutido no app desktop, sem post de 500+ no HN; I2.
+2025-11-24|OpenClaw|OpenClaw	secundario	F3	novo	Agente novo, sem post de 500+ no HN; OpenClaw com 2 linhas (sem trilha); F3.
+2026-08-30|OpenClaw|OpenClaw 2.0	secundario	F3	versao	Versão principal 2.0 do OpenClaw, mas a empresa tem 2 linhas (sem trilha); F2 não se aplica; 148 pts no HN (id 49505310); F3.
+2025-01-23|Perplexity|Perplexity Assistant	secundario	F3	novo	Assistente novo para Android, 3 pts no HN (id 42880982); F4(b) não existe mais; F3.
+2025-02-14|Perplexity|Deep Research	secundario	F3	novo	Agente de pesquisa novo, 368 pts no HN (id 43061827); F3.
+2025-05-29|Perplexity|Perplexity Labs	secundario	F3	novo	Ambiente novo, 4 pts no HN (id 44135497); F3.
+2025-07-09|Perplexity|Comet	secundario	F3	novo	Navegador novo, 291 pts no HN (id 44510913); F3.
+2025-11-20|Perplexity|Comet para Android	secundario	F3	cliente	Cliente Android do Comet; F3 (cliente).
+2026-02-25|Perplexity|Perplexity Computer	secundario	F3	novo	Produto novo, 11 pts no HN (id 47153775); F3.
+2026-03-18|Perplexity|Comet para iPhone	secundario	F3	cliente	Cliente iOS do Comet; F3 (cliente).
+2026-04-16|Perplexity|Personal Computer	secundario	F3	cliente	Expansão do Computer para o Mac; F3 (cliente).
+2026-06-11|Perplexity|Deep Research no Computer	descartado	I2	recurso	Integração do Deep Research ao Computer, sem post de 500+ no HN; I2.
+2026-10-13|Physical Intelligence|Pi API	secundario	F3	novo	API nova em beta, sem post de 500+ no HN; Physical Intelligence com 1 linha (sem trilha); F3.
+2026-09-17|Pika|New Pika	descartado	I2	recurso	Reformulação da plataforma Pika, sem post de 500+ no HN; I2 (redesenho).
+2025-06-21|Recraft|Natural Language Editing	descartado	I2	recurso	Edição por linguagem natural dentro do editor, sem post de 500+ no HN; I2.
+2025-12-08|Recraft|Agentic mode	descartado	I2	modo	Modo agente dentro do Recraft, sem post de 500+ no HN; I2.
+2025-07-08|Reka|Reka Vision	secundario	F3	novo	Plataforma nova, 5 pts no HN (id 44502260); Reka com 2 linhas (sem trilha); F3.
+2025-07-10|Reka|Reka Research	secundario	F3	novo	Agente novo, 6 pts no HN (id 44511692); Reka com 2 linhas (sem trilha); F3.
+2025-02-25|Replit|Replit Agent v2	publicado	F2	versao	Versão principal 2 (1.x → 2) do Replit Agent; Replit com trilha (4 linhas); F2.
+2025-09-10|Replit|Agent 3	publicado	F2	versao	Versão principal 3 (2 → 3) do Replit Agent; Replit com trilha (4 linhas); F2.
+2026-03-13|Replit|Replit Agent 4	publicado	F2	versao	Versão principal 4 (3 → 4) do Replit Agent; Replit com trilha (4 linhas); F2.
+2026-07-29|Replit|Replit Design	secundario	F3	novo	Sucessor do Canvas, sem post de 500+ no HN; F3.
+2025-10-24|Runway|Workflows	descartado	I2	recurso	Editor visual de fluxos dentro do Runway, sem post de 500+ no HN; I2.
+2026-03-09|Runway|Runway Characters	secundario	F3	novo	API de personagens de vídeo, sem post de 500+ no HN; F4 exige fonte independente para o 'primeiro do mercado', que não há; F3.
+2026-05-21|Runway|Edit Studio	secundario	F3	novo	App novo, sem post de 500+ no HN; F3.
+2026-07-23|Runway|Runway Media Router	secundario	F3	novo	Roteador novo, sem post de 500+ no HN; F3.
+2026-06-22|Sakana AI|Sakana Fugu	secundario	F3	novo	Orquestrador novo, 247 pts no HN (id 48624782); F3.
+2026-06-22|Sakana AI|Fugu Ultra	secundario	F3	variante	Versão de topo do Fugu, 4 pts no HN (id 48630823); F3 (variante).
+2026-09-11|Sakana AI|Fugu Max	secundario	F3	variante	Versão de custo-benefício do Fugu, 6 pts no HN (id 49653803); F3 (variante).
+2026-09-11|Sakana AI|Fugu Ultra v2.0	publicado	F2	versao	Versão principal 2.0 (1.x → 2.0) do Fugu Ultra; Sakana AI com trilha (7 linhas); F2.
+2025-04-07|Sakana AI|The AI Scientist-v2	publicado	F2	versao	Versão principal 2 (1 → 2) do The AI Scientist; Sakana AI com trilha (7 linhas); F2.
+2025-05-30|Sakana AI|Darwin Gödel Machine	secundario	F3	novo	Agente experimental novo, 250 pts no HN (id 44135369); F3.
+2025-09-25|Sakana AI|ShinkaEvolve	secundario	F3	novo	Sistema aberto novo, 3 pts no HN (id 45369570); F3.
+2025-05-15|Sourcegraph|Amp	secundario	F3	novo	Agente novo, 21 pts no HN (id 43996099); Sourcegraph com 2 linhas (sem trilha); F3.
+2026-05-27|Sourcegraph|Amp, Rebuilt	secundario	F3	versao	Reconstrução do Amp sem número de versão; F3.
+2026-08-18|Stability AI|Stable Audio 3.0 para DAW	secundario	F3	extensao	Plug-in de DAW do Stable Audio 3.0; F3 (extensão).
+2025-10-01|StackBlitz|Bolt v2	secundario	F3	versao	Versão principal 2 do Bolt, mas StackBlitz tem 2 linhas (sem trilha); F2 não se aplica; 2 pts no HN (id 45432102); F3.
+2026-09-14|StackBlitz|Bolt Forge	secundario	F3	variante	Terceiro agente do Bolt; F3 (variante).
+2025-09-25|Suno|Suno Studio	secundario	F3	novo	DAW generativo novo, 208 pts no HN (id 45388822); F4 exige fonte independente para o 'primeiro do mercado' e só há a alegação da Suno; F3.
+2026-08-13|Suno|Studio 2.0	publicado	F2	versao	Versão principal 2.0 (1 → 2) do Suno Studio; Suno com trilha (4 linhas); F2.
+2026-11-13|Suno|Suno Bridge	secundario	F3	extensao	App e plug-in para o Ableton Live; F3 (integração).
+2026-11-17|Suno|Visuals	descartado	I2	recurso	Clipes e capas dentro do app Suno, sem post de 500+ no HN; I2.
+2025-10-09|The Browser Company|Dia	secundario	F3	novo	Navegador novo, sem post de 500+ no HN; Browser Company com 2 linhas (sem trilha); F3.
+2026-10-06|The Browser Company|Dia para Windows	secundario	F3	cliente	Cliente Windows do Dia; F3 (cliente).
+2025-12-12|Thinking Machines|Tinker	secundario	F3	novo	Serviço novo, 5 pts no HN (id 46247245); Thinking Machines com 1 linha (sem trilha); F3.
+2025-05-21|Udio|Udio para iOS	secundario	F3	cliente	App cliente iOS; F3 (cliente).
+2025-06-26|Udio|Sessions	descartado	I2	recurso	Editor de trechos dentro da Udio, sem post de 500+ no HN; I2.
+2025-06-24|Warp|Warp 2.0	secundario	F3	versao	Versão principal 2.0 do Warp, mas Warp tem 2 linhas (sem trilha); F2 não se aplica; 12 pts no HN (id 44366972); F3.
+2026-02-10|Warp|Oz	secundario	F3	novo	Plataforma nova, sem post de 500+ no HN sobre ela (os 56 pts são sobre o Dr. Oz); F3.
+2026-01-21|World Labs|World API	secundario	F3	novo	API nova, 3 pts no HN (id 46711264); World Labs com 1 linha (sem trilha); F3.
+2025-05-07|Zed|Zed Agent	secundario	F3	novo	Agente novo integrado ao editor, sem post de 500+ no HN; Zed com 2 linhas (sem trilha); F3.
+2026-04-29|Zed|Zed 1.0	secundario	F3	versao	Versão principal 1.0 (0.x → 1.0) do Zed, mas Zed tem 2 linhas (sem trilha); F2 não se aplica; 2153 pts no HN (id 47949027), mas F1 não vale para versão; F3.
+2026-05-14|xAI|Grok Build	secundario	F3	novo	CLI novo em beta, 100 pts no HN (id 48139115); xAI com 1 linha (sem trilha); F4(b) não existe mais; F3.

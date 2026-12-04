@@ -1,0 +1,5802 @@
+{
+"2025-05-16|OpenAI|Codex": [
+{
+"points": 511,
+"title": "A Research Preview of Codex",
+"id": "44006345"
+},
+{
+"points": 171,
+"title": "OpenAI Codex hands-on review",
+"id": "44042070"
+},
+{
+"points": 16,
+"title": "Show HN: Engine – A multi-LLM alternative to Codex",
+"id": "44040859"
+}
+],
+"2026-04-21|OpenAI|GPT Image 2.0": [],
+"2025-02-24|Anthropic|Claude Code": [
+{
+"points": 2127,
+"title": "Claude 3.7 Sonnet and Claude Code",
+"id": "43163011"
+},
+{
+"points": 458,
+"title": "I've been using Claude Code for a couple of days",
+"id": "43307809"
+},
+{
+"points": 187,
+"title": "Yes, Claude Code can decompile itself. Here's the source code",
+"id": "43217357"
+}
+],
+"2025-11-18|Google|Antigravity": [
+{
+"points": 1088,
+"title": "Google Antigravity",
+"id": "45967814"
+},
+{
+"points": 768,
+"title": "Google Antigravity exfiltrates data via indirect prompt injection attack",
+"id": "46048996"
+},
+{
+"points": 544,
+"title": "Google Antigravity just deleted the contents of whole drive",
+"id": "46103532"
+}
+],
+"2026-04-28|NVIDIA|Nemotron 3 Nano Omni": [
+{
+"points": 4,
+"title": "Nvidia releases Nemotron 3 Nano Omni multimodal model",
+"id": "47959427"
+},
+{
+"points": 3,
+"title": "Nvidia Nemotron 3 Nano Omni",
+"id": "47937829"
+},
+{
+"points": 3,
+"title": "Nvidia Nemotron 3 Nano Omni",
+"id": "47937343"
+}
+],
+"2025-06-04|Cursor|Cursor 1.0": [
+{
+"points": 613,
+"title": "Cursor 1.0",
+"id": "44185256"
+},
+{
+"points": 7,
+"title": "Cursor 1.0",
+"id": "44186126"
+}
+],
+"2025-11-24|OpenClaw|OpenClaw": [],
+"2025-02-26|IBM|Granite 3.2": [
+{
+"points": 2,
+"title": "IBM Granite 3.2 adds Enhanced Reasoning to its AI mix",
+"id": "43213653"
+}
+],
+"2025-10-02|IBM|Granite 4.0": [
+{
+"points": 10,
+"title": "IBM Granite 4.0",
+"id": "45463553"
+},
+{
+"points": 9,
+"title": "IBM Granite 4.0: hyper-efficient, high performance hybrid models for enterprise",
+"id": "45450841"
+},
+{
+"points": 4,
+"title": "Granite-4.0-Micro: a 3.4B parameter LLM that runs in the browser",
+"id": "45489421"
+}
+],
+"2026-05-18|Cursor|Composer 2.5": [
+{
+"points": 290,
+"title": "Cursor Introduces Composer 2.5",
+"id": "48182516"
+},
+{
+"points": 18,
+"title": "Composer 2.5",
+"id": "48182126"
+},
+{
+"points": 6,
+"title": "OpenCode and Cursor's Composer 2.5",
+"id": "48239520"
+}
+],
+"2026-05-19|Google|Antigravity 2.0": [
+{
+"points": 421,
+"title": "Antigravity 2.0 Tops the OpenSCAD Architectural 3D LLM Benchmark",
+"id": "48234090"
+},
+{
+"points": 16,
+"title": "Google Antigravity 2.0",
+"id": "48196838"
+},
+{
+"points": 6,
+"title": "Antigravity 2.0",
+"id": "48197112"
+}
+],
+"2026-04-29|IBM|Granite 4.1": [
+{
+"points": 328,
+"title": "Granite 4.1: IBM's 8B Model Matching 32B MoE",
+"id": "47960507"
+},
+{
+"points": 88,
+"title": "The IBM Granite 4.1 family of models",
+"id": "47962645"
+},
+{
+"points": 36,
+"title": "IBM Granite 4.1 family of models",
+"id": "47978414"
+}
+],
+"2025-12-20|Xiaomi|MiMo-V2-Flash": [
+{
+"points": 3,
+"title": "Xiaomi MiMo-V2-Flash Model",
+"id": "46299690"
+}
+],
+"2026-03-19|Xiaomi|MiMo-V2-Pro": [
+{
+"points": 5,
+"title": "MiMo-V2-Pro LLM nearing GPT-5.2, Opus 4.6 performance at a fraction of the cost",
+"id": "47439654"
+},
+{
+"points": 3,
+"title": "Xiaomi MiMo-V2-Pro",
+"id": "47452496"
+},
+{
+"points": 3,
+"title": "Xiaomi MiMo-V2-Pro: Flagship Foundation Model Towards Agent Era",
+"id": "47427913"
+}
+],
+"2026-04-22|Xiaomi|MiMo-V2.5-Pro": [
+{
+"points": 24,
+"title": "MiMo-v2.5-Pro",
+"id": "47865856"
+},
+{
+"points": 9,
+"title": "Xiaomi MiMo-v2.5-Pro Open-Sourced: 1T Parameter Model",
+"id": "47928905"
+},
+{
+"points": 2,
+"title": "Xiaomi MiMo-v2.5-Pro",
+"id": "47876250"
+}
+],
+"2026-06-04|NVIDIA|Nemotron 3 Ultra": [
+{
+"points": 23,
+"title": "Nemotron 3 Ultra: Open Moe Hybrid Mamba-Transformer for Agentic Reasoning [pdf]",
+"id": "48398107"
+},
+{
+"points": 7,
+"title": "Nvidia Nemotron 3 Ultra",
+"id": "48401313"
+},
+{
+"points": 4,
+"title": "Nvidia Nemotron 3 Ultra Is Live",
+"id": "48401163"
+}
+],
+"2025-06-10|Mistral|Magistral Medium": [],
+"2026-03-16|Mistral|Mistral Small 4": [
+{
+"points": 126,
+"title": "Mistral Small 4",
+"id": "47404575"
+}
+],
+"2025-04-30|Microsoft|Phi-4-reasoning": [
+{
+"points": 131,
+"title": "Phi-4 Reasoning Models",
+"id": "43852564"
+},
+{
+"points": 2,
+"title": "Microsoft Phi-4 reasoning technical report [pdf]",
+"id": "43855614"
+},
+{
+"points": 2,
+"title": "Phi-4-Reasoning",
+"id": "43854058"
+}
+],
+"2025-10-29|Cursor|Cursor 2.0": [
+{
+"points": 55,
+"title": "Cursor 2.0",
+"id": "45749442"
+},
+{
+"points": 51,
+"title": "Cursor 2.0",
+"id": "45748727"
+},
+{
+"points": 7,
+"title": "Thoughts on Cursor 2.0 and Cursor Compose",
+"id": "45753040"
+}
+],
+"2025-10-29|Cursor|Composer": [
+{
+"points": 215,
+"title": "Composer: Building a fast frontier model with RL",
+"id": "45748725"
+},
+{
+"points": 4,
+"title": "Reviving the IBM Selectric Composer Fonts",
+"id": "45780032"
+},
+{
+"points": 2,
+"title": "Cursor's Composer-1 vs. Windsurf's SWE-1.5: The Rise of Vertical Coding Models",
+"id": "45816231"
+}
+],
+"2026-06-22|Sakana AI|Sakana Fugu": [
+{
+"points": 247,
+"title": "Sakana Fugu",
+"id": "48624782"
+},
+{
+"points": 9,
+"title": "Sakana Fugu: a multi-agent system delivered as one model",
+"id": "48654765"
+},
+{
+"points": 5,
+"title": "Sakana Fugu multi-agent system delivered as one model",
+"id": "48638114"
+}
+],
+"2026-06-22|Sakana AI|Fugu Ultra": [
+{
+"points": 4,
+"title": "Sakana's Fugu Ultra Model Challenges Fable 5 and Mythos Preview",
+"id": "48630823"
+},
+{
+"points": 2,
+"title": "Sakana Fugu Ultra promises to deliver \"the best frontier-level performance\"",
+"id": "48655465"
+},
+{
+"points": 2,
+"title": "Sakana AI Releases 'Fugu Ultra' to Match Frontier Performance",
+"id": "48650106"
+}
+],
+"2025-12-02|Mistral|Mistral Large 3": [],
+"2025-12-02|Mistral|Ministral 3": [
+{
+"points": 3,
+"title": "How to Run Ministral 3 with an AMD GPU on Windows",
+"id": "46243830"
+}
+],
+"2025-02-26|Microsoft|Phi-4-multimodal": [
+{
+"points": 48,
+"title": "Microsoft announces Phi-4-multimodal and Phi-4-mini",
+"id": "43189006"
+},
+{
+"points": 5,
+"title": "Phi-4-mini and Phi-4-multimodal",
+"id": "43224845"
+},
+{
+"points": 3,
+"title": "Microsoft Releases Phi-4-multimodal [pdf]",
+"id": "43188910"
+}
+],
+"2025-02-26|Microsoft|Phi-4-mini": [
+{
+"points": 48,
+"title": "Microsoft announces Phi-4-multimodal and Phi-4-mini",
+"id": "43189006"
+},
+{
+"points": 5,
+"title": "Phi-4-mini and Phi-4-multimodal",
+"id": "43224845"
+}
+],
+"2025-08-28|Microsoft|MAI-1-preview": [
+{
+"points": 27,
+"title": "Microsoft announces new in-house AI models: MAI-Voice-1 and MAI-1-preview",
+"id": "45054569"
+}
+],
+"2025-08-28|Microsoft|MAI-Voice-1": [
+{
+"points": 27,
+"title": "Microsoft announces new in-house AI models: MAI-Voice-1 and MAI-1-preview",
+"id": "45054569"
+},
+{
+"points": 5,
+"title": "Test Microsoft's first in-house voice model, MAI-Voice-1",
+"id": "45056277"
+}
+],
+"2026-04-02|Microsoft|MAI-Image-2": [
+{
+"points": 7,
+"title": "MAI-Transcribe-1, MAI-Voice-1 and MAI-Image-2 are available in Foundry",
+"id": "47614953"
+}
+],
+"2026-04-02|Microsoft|MAI-Transcribe-1": [
+{
+"points": 7,
+"title": "MAI-Transcribe-1, MAI-Voice-1 and MAI-Image-2 are available in Foundry",
+"id": "47614953"
+},
+{
+"points": 2,
+"title": "State of the Art Speech Recognition with MAI-Transcribe-1",
+"id": "47618487"
+}
+],
+"2026-06-02|Microsoft|MAI-Thinking-1": [
+{
+"points": 193,
+"title": "MAI-Thinking-1",
+"id": "48374362"
+},
+{
+"points": 11,
+"title": "MAI-Thinking-1 [pdf]",
+"id": "48374425"
+},
+{
+"points": 5,
+"title": "Microsoft Releases MAI-Thinking-1 Reasoning Model",
+"id": "48374142"
+}
+],
+"2026-06-02|Microsoft|MAI-Code-1-Flash": [
+{
+"points": 540,
+"title": "MAI-Code-1-Flash",
+"id": "48374466"
+},
+{
+"points": 2,
+"title": "Microsoft unveiled MAI-Code-1-Flash",
+"id": "48498329"
+}
+],
+"2026-07-14|Motif Technologies|Motif 3 (Beta)": [
+{
+"points": 5,
+"title": "Motif-3-Beta",
+"id": "48987531"
+}
+],
+"2026-07-07|Meta|Muse Image": [
+{
+"points": 16,
+"title": "Muse Image: Image Generation Built for Your World",
+"id": "48821795"
+},
+{
+"points": 6,
+"title": "Muse Image and Muse Video",
+"id": "48822544"
+},
+{
+"points": 4,
+"title": "Muse Image and Muse Video",
+"id": "48830072"
+}
+],
+"2026-07-31|MiniMax|MiniMax H3": [
+{
+"points": 440,
+"title": "H3-metal – Native MiniMax-H3 inference for Apple Silicon",
+"id": "49252179"
+},
+{
+"points": 334,
+"title": "MiniMax H3 Day-0 Support in ComfyUI: Open Weights, Native Audio, and 2K Video",
+"id": "49155629"
+},
+{
+"points": 9,
+"title": "MiniMax-H3 weights are up",
+"id": "49150583"
+}
+],
+"2026-08-11|NVIDIA|Nemotron 3.5 Lightning": [
+{
+"points": 262,
+"title": "Nvidia Nemotron 3.5 Lightning and NeMo Switchyard",
+"id": "49263340"
+},
+{
+"points": 122,
+"title": "Nvidia Nemotron 3.5 Lightning",
+"id": "49257947"
+},
+{
+"points": 5,
+"title": "The fastest full-precision Nemotron 3.5 Lightning endpoint (540 tok/s)",
+"id": "49298221"
+}
+],
+"2026-08-27|Google|Gemini Omni 1.1 Flash": [
+{
+"points": 297,
+"title": "Gemini Omni 1.1 Flash",
+"id": "49467922"
+},
+{
+"points": 4,
+"title": "Gemini Omni 1.1 Flash",
+"id": "49469013"
+}
+],
+"2026-09-11|Sakana AI|Fugu Max": [
+{
+"points": 6,
+"title": "Fugu Max and Fugu Ultra v2: Orchestrating the Pareto Frontier",
+"id": "49653803"
+},
+{
+"points": 1,
+"title": "Show HN: Fugu Max and Fugu Ultra v2: Orchestrating the Pareto Frontier",
+"id": "49675035"
+}
+],
+"2026-09-11|Sakana AI|Fugu Ultra v2.0": [],
+"2026-09-15|Google|Gemini 3.8 Live": [
+{
+"points": 493,
+"title": "Gemini 3.8 Live and 3.8 Live Extended Thinking",
+"id": "49715947"
+},
+{
+"points": 5,
+"title": "Gemini 3.8 Live Extended Thinking audio-to-audio",
+"id": "49715587"
+},
+{
+"points": 4,
+"title": "Power your agents: Gemini 3.8 Live with Live Avatar is now generally available",
+"id": "49840035"
+}
+],
+"2026-09-15|Google|Gemini 3.8 Live Extended Thinking": [
+{
+"points": 5,
+"title": "Gemini 3.8 Live Extended Thinking audio-to-audio",
+"id": "49715587"
+}
+],
+"2026-09-22|Xiaomi|MiMo-V2.6-Flash": [
+{
+"points": 2,
+"title": "MiMo-v2.6-Flash: on intelligence/price Pareto frontier",
+"id": "49868627"
+},
+{
+"points": 2,
+"title": "MiMo-v2.6-Flash",
+"id": "49805959"
+},
+{
+"points": 1,
+"title": "MiMo-v2.6-Flash (Not Pro): Intelligence, Performance and Price Analysis",
+"id": "49875699"
+}
+],
+"2026-09-22|Xiaomi|MiMo-V2.6-Pro": [
+{
+"points": 166,
+"title": "MiMo-v2.6-Pro: Intelligence, Performance and Price Analysis",
+"id": "49796660"
+},
+{
+"points": 3,
+"title": "Xiaomi MiMo v2.6 Pro: New best open-weight LLM with simple design",
+"id": "49801771"
+}
+],
+"2026-10-06|Mistral|Mistral Large 4": [
+{
+"points": 2044,
+"title": "Mistral Large 4",
+"id": "49977979"
+},
+{
+"points": 522,
+"title": "Mistral Large 4: \"Le Chonk\"",
+"id": "49978116"
+},
+{
+"points": 70,
+"title": "Mistral Large 4",
+"id": "49977844"
+}
+],
+"2026-10-15|NVIDIA|Nemotron 3.5 Super VL": [
+{
+"points": 4,
+"title": "Nvidia Nemotron 3.5 Super VL 120B A12B",
+"id": "50104542"
+},
+{
+"points": 3,
+"title": "Nvidia Nemotron 3.5 Super VL Powers Specialized Agents with Multimodal Reasoning",
+"id": "50141490"
+},
+{
+"points": 3,
+"title": "Nvidia Nemotron 3.5 Super VL",
+"id": "50105453"
+}
+],
+"2026-12-01|Amazon|Amazon Ergo": [
+{
+"points": 1824,
+"title": "Amazon Ergo: A fast, cost-effective open-weights model",
+"id": "50718402"
+},
+{
+"points": 80,
+"title": "Amazon Ergo",
+"id": "50718454"
+},
+{
+"points": 26,
+"title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+"id": "50718441"
+}
+],
+"2026-07-15|Thinking Machines|Inkling": [
+{
+"points": 1227,
+"title": "Inkling: Our Open-Weights Model",
+"id": "48924912"
+},
+{
+"points": 121,
+"title": "Inkling – Open-Weights 975B Parameter LLM",
+"id": "48924929"
+},
+{
+"points": 10,
+"title": "Cloud providers are out of B200 GPUs after the Inkling release",
+"id": "48964020"
+}
+],
+"2026-11-20|Thinking Machines|Inkling 2 Mini": [
+{
+"points": 1493,
+"title": "Inkling 2 Mini",
+"id": "50581260"
+},
+{
+"points": 599,
+"title": "Inkling-2-Mini in 5.4 GB Memory",
+"id": "50591853"
+},
+{
+"points": 158,
+"title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+"id": "50721160"
+}
+],
+"2026-11-17|Microsoft|MAI Code 2": [
+{
+"points": 422,
+"title": "MAI Code 2 and Code 2 Flash",
+"id": "50535885"
+}
+],
+"2026-07-21|Alibaba|Qwen-Image-3.0": [
+{
+"points": 571,
+"title": "Qwen-Image-3.0: Rich Content, Authentic Details, Deep Knowledge",
+"id": "48989701"
+}
+],
+"2026-07-23|Black Forest Labs|FLUX 3": [
+{
+"points": 571,
+"title": "Flux 3",
+"id": "49031796"
+},
+{
+"points": 318,
+"title": "Flux 3 X Mimic: The Next Generation of Video-Action Models",
+"id": "49033127"
+},
+{
+"points": 11,
+"title": "Flux 3: One multi-modal model for Image, Video, Audio and Action-Prediction",
+"id": "49022910"
+}
+],
+"2026-07-08|OpenAI|GPT-Live-1": [],
+"2026-09-29|OpenAI|Dots": [
+{
+"points": 770,
+"title": "Dots: Always-on agents",
+"id": "49896604"
+},
+{
+"points": 398,
+"title": "Flip Fluid on Flip Dots",
+"id": "49854219"
+},
+{
+"points": 91,
+"title": "DEDA – Tracking Dots Extraction, Decoding and Anonymisation Toolkit",
+"id": "49953195"
+}
+],
+"2026-12-02|Google|CellGemma": [
+{
+"points": 580,
+"title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+"id": "50726701"
+},
+{
+"points": 304,
+"title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+"id": "50717614"
+},
+{
+"points": 1,
+"title": "Why is CellGemma a big deal? (AI generated)",
+"id": "50728240"
+}
+],
+"2026-06-30|Google|Nano Banana 2 Lite": [
+{
+"points": 435,
+"title": "Nano Banana 2 Lite",
+"id": "48735444"
+},
+{
+"points": 6,
+"title": "Start Building with Nano Banana 2 Lite and Gemini Omni Flash",
+"id": "48734685"
+},
+{
+"points": 4,
+"title": "Nano Banana 2 Lite",
+"id": "48743697"
+}
+],
+"2026-06-30|Anthropic|Claude Science": [
+{
+"points": 564,
+"title": "Claude Science",
+"id": "48735770"
+},
+{
+"points": 8,
+"title": "Show HN: Open Science, open-source alternative to Claude Science",
+"id": "48800859"
+},
+{
+"points": 4,
+"title": "Anthropic launches Claude Science: an AI workbench for scientists (2026)",
+"id": "48741218"
+}
+],
+"2026-07-02|Mistral|Leanstral 1.5": [
+{
+"points": 374,
+"title": "Leanstral 1.5: Proof abundance for all",
+"id": "48780801"
+},
+{
+"points": 310,
+"title": "Leanstral 1.5",
+"id": "48738938"
+},
+{
+"points": 10,
+"title": "Leanstral 1.5: Proof Abundance for All",
+"id": "48775384"
+}
+],
+"2026-07-16|LM Studio|LM Studio Bionic": [
+{
+"points": 331,
+"title": "LM Studio Bionic: the AI agent for open models",
+"id": "48939662"
+}
+],
+"2026-06-23|Krea|Krea 2": [
+{
+"points": 415,
+"title": "Krea 2: SOTA open-weights 12B image model",
+"id": "48646659"
+}
+],
+"2026-10-15|Krea|Krea 3": [
+{
+"points": 353,
+"title": "Krea 3 – An image model built for editing at scale",
+"id": "50105648"
+}
+],
+"2026-07-21|Poolside|Laguna S 2.1": [
+{
+"points": 416,
+"title": "Laguna S 2.1",
+"id": "48995261"
+},
+{
+"points": 3,
+"title": "Running Laguna S 2.1 locally on Apple Silicon: 52 tok/s with 38.5 GB peak memory",
+"id": "49001323"
+}
+],
+"2026-07-23|InclusionAI|Ling-3.0-flash": [
+{
+"points": 4,
+"title": "AntGroup releases Ling 3.0 Flash MoE model",
+"id": "49101228"
+},
+{
+"points": 3,
+"title": "Ling 3.0 Flash: openweight 124B-A5.1B competitive with MiniMax M2.7",
+"id": "49178733"
+}
+],
+"2026-07-23|Microsoft|MAI-Image-2.5-Pro": [
+{
+"points": 4,
+"title": "MAI-Image-2.5-Pro and MAI-Voice-2-Flash",
+"id": "49025421"
+}
+],
+"2026-07-23|Microsoft|MAI-Voice-2-Flash": [
+{
+"points": 4,
+"title": "MAI-Image-2.5-Pro and MAI-Voice-2-Flash",
+"id": "49025421"
+}
+],
+"2026-07-29|Google|Lyria 3.5": [
+{
+"points": 13,
+"title": "Google Flow Music launches Lyria 3.5 with advances in musicality, lyrics, vocals",
+"id": "49115787"
+}
+],
+"2026-07-29|xAI|Grok Voice Think Fast 2.0": [
+{
+"points": 5,
+"title": "Grok Voice Think Fast 2.0",
+"id": "49101056"
+}
+],
+"2026-07-30|Google|Gemini Robotics 2": [
+{
+"points": 620,
+"title": "Gemini Robotics 2 brings whole body intelligence to robots",
+"id": "49111237"
+},
+{
+"points": 2,
+"title": "Gemini Robotics 2 Expands Google's AI Capabilities for Humanoid Robots",
+"id": "49215047"
+}
+],
+"2026-07-15|NVIDIA|Cosmos 3 Edge": [
+{
+"points": 2,
+"title": "Nvidia Cosmos 3 Edge",
+"id": "48993902"
+}
+],
+"2026-07-31|ByteDance|Seedance 2.5": [
+{
+"points": 442,
+"title": "Seedance 2.5",
+"id": "49138302"
+},
+{
+"points": 11,
+"title": "Seedance 2.5",
+"id": "49122670"
+},
+{
+"points": 4,
+"title": "Tell HN: Seedance 2.5 API Pricing",
+"id": "49170050"
+}
+],
+"2026-08-07|MiniMax|MiniMax Music 3": [],
+"2026-09-14|Alibaba|Qwen-Image-2.1": [
+{
+"points": 740,
+"title": "Qwen Image 2.1",
+"id": "49775499"
+},
+{
+"points": 4,
+"title": "Qwen Image 2.1 beats Google Nano Banana 2.0 with minuscule 7B parameter model",
+"id": "49819252"
+},
+{
+"points": 2,
+"title": "Deterministic Kittens: Fun with Qwen-Image-2.1 on an M2 MacBook Pro",
+"id": "49786295"
+}
+],
+"2026-09-28|ElevenLabs|Eleven v4": [
+{
+"points": 9,
+"title": "Eleven v4 by ElevenLabs",
+"id": "49880748"
+},
+{
+"points": 6,
+"title": "Eleven v4",
+"id": "49881950"
+},
+{
+"points": 1,
+"title": "Eleven v4: Our most expressive text-to-speech AI model yet",
+"id": "49902176"
+}
+],
+"2026-10-03|Aleph Alpha|Bienenelfe": [],
+"2026-10-16|Reflection AI|Beam 1.0": [
+{
+"points": 6,
+"title": "Beam 1.0",
+"id": "50119226"
+},
+{
+"points": 1,
+"title": "Beam 1.0 Intelligence, Performance and Price Analysis",
+"id": "50120173"
+}
+],
+"2026-10-02|DeepSeek|DeepSeek Harness Desktop": [
+{
+"points": 417,
+"title": "DeepSeek Harness Desktop for macOS and Windows",
+"id": "49929489"
+},
+{
+"points": 2,
+"title": "DeepSeek Harness Desktop App Ready in Preview",
+"id": "49897257"
+}
+],
+"2026-10-14|xAI|Grok Voice 3.0": [
+{
+"points": 6,
+"title": "Grok Voice 3.0",
+"id": "50090731"
+}
+],
+"2026-10-19|Inception Labs|Mercury 3": [
+{
+"points": 258,
+"title": "Mercury 3: Diffusion at scale",
+"id": "50155245"
+},
+{
+"points": 1,
+"title": "Mercury 3 vs. the Fast Autoregressive Models: A Technical Report",
+"id": "50197677"
+}
+],
+"2026-10-20|Mistral|Voxtral 3": [
+{
+"points": 770,
+"title": "Voxtral 3",
+"id": "50168396"
+}
+],
+"2026-10-27|Liquid AI|LFM3-1.7B": [],
+"2026-11-04|OpenAI|GPT Image 2.6 Flare": [],
+"2026-11-04|OpenAI|GPT Image 2.6 Sunburst": [],
+"2026-11-04|Ricursive|Ripple 65B Preview": [
+{
+"points": 343,
+"title": "Ripple-65B Preview: U.S. Open-Weight SOTA on Agentic Coding",
+"id": "50369925"
+},
+{
+"points": 1,
+"title": "Introducing Ripple-65B Preview, a Frontier Open-Weight Model",
+"id": "50382957"
+},
+{
+"points": 1,
+"title": "Ripple-65B Preview: Ricursive Intelligence's Open-Weight American SOTA Model",
+"id": "50369618"
+}
+],
+"2026-11-05|Google|Gemini Omni 1.2 Flash": [
+{
+"points": 369,
+"title": "Gemini Omni 1.2 Flash",
+"id": "50392118"
+},
+{
+"points": 7,
+"title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+"id": "50381613"
+},
+{
+"points": 1,
+"title": "Gemini Omni 1.2 Flash now GA",
+"id": "50385632"
+}
+],
+"2026-11-10|MiniMax|H3-Image": [
+{
+"points": 4,
+"title": "MiniMax H3-Image Released, an Open-Weight Image Model Built on H3",
+"id": "50441764"
+}
+],
+"2026-11-11|Baidu|ERNIE 5.5 Flash Preview": [
+{
+"points": 6,
+"title": "Ernie 5.5 Flash Preview is now open source",
+"id": "50625707"
+},
+{
+"points": 2,
+"title": "Ernie 5.5 Flash Preview",
+"id": "50623506"
+},
+{
+"points": 2,
+"title": "Ernie 5.5 Flash Preview",
+"id": "50516702"
+}
+],
+"2026-11-16|Shanghai AI Laboratory|Sage S2.1 Flash": [],
+"2026-11-17|Microsoft|MAI Code 2 Flash": [],
+"2026-11-17|Microsoft|MAI Cyber 2 Flash": [
+{
+"points": 5,
+"title": "MAI Cyber 2 Flash",
+"id": "50536171"
+}
+],
+"2026-11-17|Microsoft|MAI Image 2.7": [
+{
+"points": 3,
+"title": "MAI Image 2.7: Frontier quality at a fraction of the cost",
+"id": "50536193"
+}
+],
+"2026-11-17|Microsoft|MAI Realtime 1": [
+{
+"points": 4,
+"title": "MAI Realtime 1: Leading voice AI at $0.01 per audio minute",
+"id": "50536186"
+},
+{
+"points": 3,
+"title": "MAI Realtime 1",
+"id": "50536645"
+}
+],
+"2025-04-16|OpenAI|Codex CLI": [
+{
+"points": 516,
+"title": "OpenAI Codex CLI: Lightweight coding agent that runs in your terminal",
+"id": "43708025"
+},
+{
+"points": 106,
+"title": "Show HN: Open Codex – OpenAI Codex CLI with open-source LLMs",
+"id": "43754620"
+},
+{
+"points": 4,
+"title": "OpenAI debuts Codex CLI, an open source coding tool for terminals",
+"id": "43707775"
+}
+],
+"2025-04-03|Cognition|Devin 2.0": [
+{
+"points": 6,
+"title": "Devin 2.0",
+"id": "43572388"
+},
+{
+"points": 2,
+"title": "Devin 2.0: Cognition slashes price of AI software engineer to $20 per month",
+"id": "43578902"
+},
+{
+"points": 2,
+"title": "Devin 2.0: IDE UX at $20/month",
+"id": "43574620"
+}
+],
+"2025-05-12|Manus|Manus": [
+{
+"points": 5,
+"title": "The US is reviewing Benchmark's investment into Chinese AI startup Manus",
+"id": "43941568"
+},
+{
+"points": 2,
+"title": "Show HN: Open-source simple Manus like Android Use Agent",
+"id": "43992673"
+},
+{
+"points": 1,
+"title": "Show HN: I Made an Open-Source Manus AI Competitor",
+"id": "44062231"
+}
+],
+"2025-05-14|Anomaly|OpenCode": [
+{
+"points": 3,
+"title": "Show HN: OpenCode – TUI based coding agent",
+"id": "43988566"
+},
+{
+"points": 2,
+"title": "OpenCode brings open source to the German public sector",
+"id": "44109251"
+}
+],
+"2025-05-19|Microsoft|GitHub Copilot coding agent": [
+{
+"points": 564,
+"title": "GitHub Copilot Coding Agent",
+"id": "44031432"
+}
+],
+"2025-05-20|Google|Jules": [
+{
+"points": 534,
+"title": "Jules: An asynchronous coding agent",
+"id": "44034918"
+},
+{
+"points": 11,
+"title": "Show HN: OpenHands, an open source alternative to Devin, Codex, and Jules",
+"id": "44051241"
+},
+{
+"points": 8,
+"title": "Can AI Beat a Human Dev? Jules vs. Codex on Live Django and Postgres Issues",
+"id": "44119574"
+}
+],
+"2025-06-25|Google|Gemini CLI": [
+{
+"points": 1428,
+"title": "Gemini CLI",
+"id": "44376919"
+},
+{
+"points": 94,
+"title": "Gemini CLI: your open-source AI agent",
+"id": "44373754"
+},
+{
+"points": 37,
+"title": "Gemini CLI: your open-source AI agent",
+"id": "44377031"
+}
+],
+"2025-07-14|Amazon|Kiro": [
+{
+"points": 1063,
+"title": "Kiro: A new agentic IDE",
+"id": "44560662"
+},
+{
+"points": 93,
+"title": "Developing with Kiro: Amazon's New Agentic IDE",
+"id": "44634469"
+},
+{
+"points": 9,
+"title": "AWS launches Kiro, an agentic AI IDE",
+"id": "44575621"
+}
+],
+"2025-07-17|OpenAI|ChatGPT agent": [
+{
+"points": 686,
+"title": "ChatGPT agent: bridging research and action",
+"id": "44595492"
+},
+{
+"points": 255,
+"title": "OpenAI's ChatGPT Agent casually clicks through \"I am not a robot\" verification",
+"id": "44716653"
+},
+{
+"points": 18,
+"title": "ChatGPT agent System Card [pdf]",
+"id": "44595497"
+}
+],
+"2025-07-22|Alibaba|Qwen Code": [
+{
+"points": 7,
+"title": "Qwen Code: A command-line AI workflow tool, optimized for Qwen3-Coder models",
+"id": "44653981"
+},
+{
+"points": 2,
+"title": "Claude Code vs. Gemini CLI vs. Cursor vs. Qwen Code",
+"id": "44724909"
+}
+],
+"2025-10-21|Moonshot AI|Kimi CLI": [
+{
+"points": 5,
+"title": "Kimi Releases Kimi-CLI, an Open-Source Python Command-Line Tool",
+"id": "45767884"
+},
+{
+"points": 1,
+"title": "Kimi CLI",
+"id": "45712439"
+}
+],
+"2025-11-25|Earendil|Pi": [
+{
+"points": 293,
+"title": "Most Stable Raspberry Pi? Better NTP with Thermal Management",
+"id": "46042946"
+},
+{
+"points": 170,
+"title": "1GB Raspberry Pi 5, and memory-driven price rises",
+"id": "46106186"
+},
+{
+"points": 89,
+"title": "Scaleway turns Mac Minis into high‑density, Raspberry Pi–managed servers",
+"id": "46060122"
+}
+],
+"2026-01-12|Anthropic|Claude Cowork": [
+{
+"points": 870,
+"title": "Claude Cowork exfiltrates files",
+"id": "46622328"
+},
+{
+"points": 238,
+"title": "First impressions of Claude Cowork",
+"id": "46612919"
+},
+{
+"points": 231,
+"title": "Show HN: OpenWork – An open-source alternative to Claude Cowork",
+"id": "46612494"
+}
+],
+"2026-02-02|OpenAI|Codex app": [
+{
+"points": 805,
+"title": "The Codex App",
+"id": "46859054"
+},
+{
+"points": 81,
+"title": "The Codex app illustrates the shift left of IDEs and coding GUIs",
+"id": "46891131"
+},
+{
+"points": 6,
+"title": "Show HN: Factory Factory, open-source alternative to Codex App for Claude",
+"id": "46944477"
+}
+],
+"2026-02-25|Nous Research|Hermes Agent": [
+{
+"points": 4,
+"title": "NousResearch/hermes-agent: The agent that grows with you",
+"id": "47264225"
+},
+{
+"points": 2,
+"title": "Hermes Agent",
+"id": "47163731"
+},
+{
+"points": 1,
+"title": "Hermes Agent",
+"id": "47307301"
+}
+],
+"2026-05-14|xAI|Grok Build": [
+{
+"points": 100,
+"title": "Grok Build",
+"id": "48139115"
+},
+{
+"points": 33,
+"title": "Early Access Grok Build CLI",
+"id": "48139299"
+},
+{
+"points": 24,
+"title": "Grok Build",
+"id": "48287379"
+}
+],
+"2026-05-19|Google|Antigravity CLI": [
+{
+"points": 3,
+"title": "Google Antigravity CLI",
+"id": "48197843"
+}
+],
+"2026-07-10|Anomaly|OpenCode 2.0": [],
+"2026-07-30|Thinking Machines|Inkling Small": [
+{
+"points": 33,
+"title": "Inkling-Small",
+"id": "49113287"
+},
+{
+"points": 8,
+"title": "thinkingmachines/Inkling-Small",
+"id": "49113099"
+},
+{
+"points": 6,
+"title": "Inkling Small is the highest-scoring open-weight model evaluated by ARC Prize",
+"id": "49117193"
+}
+],
+"2026-08-05|Meta|Muse Code": [
+{
+"points": 333,
+"title": "Muse Code and Muse Spark 1.2",
+"id": "49187575"
+},
+{
+"points": 8,
+"title": "Muse Code Sends Codex and Claude Instructions to Meta by Default",
+"id": "49228655"
+},
+{
+"points": 3,
+"title": "Meta enters the coding-agent race with Muse Code",
+"id": "49206272"
+}
+],
+"2026-08-13|DeepSeek|DeepSeek Harness": [
+{
+"points": 747,
+"title": "DeepSeek Harness developer preview",
+"id": "49285244"
+},
+{
+"points": 10,
+"title": "DeepSeek Harness official website launched",
+"id": "49285631"
+},
+{
+"points": 10,
+"title": "DeepSeek Harness Released",
+"id": "49285620"
+}
+],
+"2025-01-06|NVIDIA|NVIDIA Cosmos": [
+{
+"points": 3,
+"title": "Nvidia Cosmos",
+"id": "42619708"
+},
+{
+"points": 2,
+"title": "Nvidia Cosmos Paper [pdf]",
+"id": "42639594"
+},
+{
+"points": 2,
+"title": "Nvidia Cosmos is a developer-first world foundation model platform",
+"id": "42645387"
+}
+],
+"2025-01-08|Stability AI|Stable Point Aware 3D": [
+{
+"points": 2,
+"title": "Stable Point Aware 3D: RealTime Editing and Complete Object Structure Generation",
+"id": "42646399"
+}
+],
+"2025-01-13|Kyutai|Helium-1 Preview": [],
+"2025-01-13|Mistral|Codestral 25.01": [
+{
+"points": 21,
+"title": "Codestral 25.01",
+"id": "42683923"
+},
+{
+"points": 2,
+"title": "Codestral 25.01",
+"id": "42697810"
+},
+{
+"points": 2,
+"title": "Mistral's new model: Codestral 25.01 - new SOTA coding model, #1 on LMSYS",
+"id": "42693222"
+}
+],
+"2025-01-15|Shengshu|Vidu 2.0": [],
+"2025-01-15|Luma|Ray2": [
+{
+"points": 2,
+"title": "Luma Labs Ray2 Video Generation Model",
+"id": "42714989"
+}
+],
+"2025-01-15|Shanghai AI Laboratory|InternLM3-8B-Instruct": [],
+"2025-01-15|iFlytek|Spark X1": [],
+"2025-01-15|Microsoft|Microsoft 365 Copilot Chat": [],
+"2025-01-15|iFlytek|Spark Voice Simultaneous Interpretation": [],
+"2025-01-21|Tencent|Hunyuan3D 2.0": [
+{
+"points": 323,
+"title": "Hunyuan3D 2.0 – High-Resolution 3D Assets Generation",
+"id": "42786040"
+}
+],
+"2025-01-23|OpenAI|Operator": [
+{
+"points": 436,
+"title": "Operator research preview",
+"id": "42806301"
+},
+{
+"points": 34,
+"title": "Show HN: CopyCat (YC W25) – Free Alternative to OpenAI's $200 Operator",
+"id": "42818525"
+},
+{
+"points": 26,
+"title": "Ask HN: Please Review My Startup Chatty AI – Operator for Your Website",
+"id": "42896920"
+}
+],
+"2025-01-23|Perplexity|Perplexity Assistant": [
+{
+"points": 3,
+"title": "Perplexity Assistant",
+"id": "42880982"
+}
+],
+"2025-01-27|Pika|Pika 2.1": [],
+"2025-01-30|Mistral|Mistral Small 3": [
+{
+"points": 620,
+"title": "Mistral Small 3",
+"id": "42877860"
+},
+{
+"points": 15,
+"title": "Mistral Small 3 Announcement",
+"id": "42877950"
+}
+],
+"2025-02-02|OpenAI|Deep research": [
+{
+"points": 593,
+"title": "Introducing deep research",
+"id": "42913251"
+},
+{
+"points": 395,
+"title": "Open Deep Research",
+"id": "42937701"
+},
+{
+"points": 368,
+"title": "Perplexity Deep Research",
+"id": "43061827"
+}
+],
+"2025-02-04|Physical Intelligence|π₀": [],
+"2025-02-06|Microsoft|GitHub Copilot agent mode": [],
+"2025-02-06|Kyutai|Hibiki": [
+{
+"points": 5,
+"title": "Hibiki: High-Fidelity Simultaneous Speech-to-Speech Translation",
+"id": "42962906"
+},
+{
+"points": 2,
+"title": "Hibiki, a real time speech-to-speech translation that runs locally on an iPhone",
+"id": "42973391"
+}
+],
+"2025-02-06|Mistral|Le Chat para iOS e Android": [],
+"2025-02-11|MiniMax|Hailuo 01 Director": [],
+"2025-02-11|Allen AI|OLMoE para iOS": [],
+"2025-02-12|Adobe|Firefly Video Model": [
+{
+"points": 2,
+"title": "Firefly Video Model: AI-Powered creation with unparalleled creative control",
+"id": "43026796"
+}
+],
+"2025-02-12|Deepgram|Nova-3": [],
+"2025-02-13|Google|Veo 2": [
+{
+"points": 3,
+"title": "Veo 2 is coming to YouTube Shorts",
+"id": "43042053"
+},
+{
+"points": 1,
+"title": "Imagine it, create it: Veo 2 is coming to YouTube Shorts",
+"id": "43057523"
+}
+],
+"2025-02-14|Perplexity|Deep Research": [
+{
+"points": 368,
+"title": "Perplexity Deep Research",
+"id": "43061827"
+},
+{
+"points": 302,
+"title": "The Deep Research problem",
+"id": "43133207"
+},
+{
+"points": 229,
+"title": "DeepSearcher: A local open-source Deep Research",
+"id": "43172338"
+}
+],
+"2025-02-14|Nous Research|DeepHermes 3": [
+{
+"points": 2,
+"title": "DeepHermes-3 Preview, a new LLM that unifies reasoning",
+"id": "43041618"
+},
+{
+"points": 1,
+"title": "DeepHermes 3: unify reasoning and intuitive language model capabilities",
+"id": "43064279"
+}
+],
+"2025-02-15|MiniMax|Image-01": [],
+"2025-02-17|StepFun|Step-Audio": [
+{
+"points": 3,
+"title": "Step-Audio: Apache 2.0-licensed end-to-end voice model",
+"id": "43080917"
+},
+{
+"points": 3,
+"title": "Step-Audio-Chat: a 132B end-to-end speech-to-speech model",
+"id": "43080850"
+},
+{
+"points": 2,
+"title": "Step-Audio: Framework for intelligent speech interaction",
+"id": "43181050"
+}
+],
+"2025-02-17|StepFun|Step-Video": [
+{
+"points": 41,
+"title": "Step-Video-T2V: The Practice, Challenges, and Future of Video Foundation Model",
+"id": "43077074"
+},
+{
+"points": 4,
+"title": "Step-Video-T2V: 30B open source text-to-video foundation model",
+"id": "43076618"
+}
+],
+"2025-02-17|Mistral|Mistral Saba": [
+{
+"points": 145,
+"title": "Mistral Saba",
+"id": "43079046"
+}
+],
+"2025-02-19|Microsoft|Muse": [
+{
+"points": 71,
+"title": "The Day the Muse Died",
+"id": "43236825"
+},
+{
+"points": 9,
+"title": "Muse: Our first generative AI model designed for gameplay ideation",
+"id": "43110648"
+},
+{
+"points": 8,
+"title": "Muse: Our first generative AI model designed for gameplay ideation",
+"id": "43104332"
+}
+],
+"2025-02-20|Hugging Face|SmolVLM2": [],
+"2025-02-25|Alibaba|Wan2.1": [
+{
+"points": 8,
+"title": "Alibaba Open Source Large-Scale Video Generative Models: Wan2.1",
+"id": "43172754"
+},
+{
+"points": 4,
+"title": "Wan2.1-T2V-14B",
+"id": "43172506"
+},
+{
+"points": 1,
+"title": "Wan2.1 Parameter Sweep",
+"id": "43292175"
+}
+],
+"2025-02-25|Google|Gemini Code Assist for individuals": [],
+"2025-02-25|Replit|Replit Agent v2": [
+{
+"points": 1,
+"title": "Replit Agent v2",
+"id": "43181107"
+}
+],
+"2025-02-26|Hume AI|Octave": [
+{
+"points": 4,
+"title": "Octave TTS: the first text-to-speech system that understands what it's saying",
+"id": "43188897"
+}
+],
+"2025-02-26|Inception Labs|Mercury Coder Small": [],
+"2025-02-26|IBM|Granite Vision 3.2": [],
+"2025-02-26|ElevenLabs|Scribe v1": [],
+"2025-02-27|Sesame|Conversational Speech Model": [],
+"2025-02-27|Cohere|Command R7B Arabic": [],
+"2025-02-27|Ideogram|Ideogram 2a": [],
+"2025-02-27|Pika|Pika 2.2": [],
+"2025-03-04|Cohere|Aya Vision": [
+{
+"points": 2,
+"title": "Cohere Aya Vision: Expanding the Worlds AI Can See",
+"id": "43257085"
+},
+{
+"points": 1,
+"title": "Cohere claims its new Aya Vision AI model is best-in-class",
+"id": "43257345"
+}
+],
+"2025-03-04|Zhipu AI|CogView-4": [],
+"2025-03-05|AMD|Instella": [
+{
+"points": 165,
+"title": "AMD Announces \"Instella\" Open-Source 3B Language Models",
+"id": "43278845"
+},
+{
+"points": 7,
+"title": "AMD Announces \"Instella\" Open-Source 3B Language Models",
+"id": "43275088"
+},
+{
+"points": 2,
+"title": "Instella from AMD open 3B-parameter language models",
+"id": "43285566"
+}
+],
+"2025-03-05|Lightricks|LTX-Video 0.9.5": [],
+"2025-03-06|Amazon|Amazon Q Developer CLI agent": [],
+"2025-03-06|AI21|Jamba Large 1.6": [],
+"2025-03-06|Google|Chirp 3: HD voices": [],
+"2025-03-06|AI21|Jamba Mini 1.6": [],
+"2025-03-06|Tencent|HunyuanVideo-I2V": [],
+"2025-03-07|Cartesia|Sonic-2": [],
+"2025-03-07|Cartesia|Sonic Turbo": [],
+"2025-03-10|Reka|Reka Flash 3": [
+{
+"points": 1,
+"title": "Reka Flash 3",
+"id": "43346854"
+}
+],
+"2025-03-12|Google|Gemini 2.0 Flash Experimental Image Generation": [],
+"2025-03-13|Cohere|Command A": [
+{
+"points": 77,
+"title": "Command A: Max performance, minimal compute – 256k context window",
+"id": "43360249"
+},
+{
+"points": 3,
+"title": "Command A",
+"id": "43370442"
+},
+{
+"points": 2,
+"title": "Cohere: Command A (111B Open Weights Model)",
+"id": "43367364"
+}
+],
+"2025-03-13|Allen AI|Olmo 2 32B": [
+{
+"points": 25,
+"title": "OLMo 2 32B: First fully open model to outperform GPT 3.5 and GPT 4o mini",
+"id": "43355914"
+}
+],
+"2025-03-13|Sesame|CSM-1B": [
+{
+"points": 8,
+"title": "Sesame CSM-1B: Open-Source Conversational Speech Model",
+"id": "43359247"
+},
+{
+"points": 2,
+"title": "Run Sesame/csm-1B on serverless cloud",
+"id": "43420366"
+}
+],
+"2025-03-16|Baidu|ERNIE 4.5": [
+{
+"points": 5,
+"title": "Baidu Releases Ernie 4.5 and X1 Models Outperforming GPT-4.5 for 1% the Cost",
+"id": "43385044"
+},
+{
+"points": 1,
+"title": "China Releases GPT-4.5 Rival Ernie 4.5 and X1 at 1% the Cost",
+"id": "43387619"
+}
+],
+"2025-03-16|Baidu|ERNIE X1": [],
+"2025-03-16|NVIDIA|SANA-1.5": [],
+"2025-03-17|Mistral|Mistral Small 3.1": [
+{
+"points": 47,
+"title": "Mistral Small 3.1",
+"id": "43390110"
+},
+{
+"points": 30,
+"title": "Mistral Small 3.1: the best model in its weight class",
+"id": "43390060"
+}
+],
+"2025-03-18|NVIDIA|Isaac GR00T N1": [
+{
+"points": 4,
+"title": "Nvidia released Isaac GR00T N1 under Apache 2 license",
+"id": "43405563"
+},
+{
+"points": 3,
+"title": "Nvidia Isaac GR00T N1 is the first open foundation model for humanoid",
+"id": "43434366"
+},
+{
+"points": 3,
+"title": "Nvidia Announces Isaac GR00T N1 – Open Humanoid Robot Foundation Model",
+"id": "43403954"
+}
+],
+"2025-03-18|Google|Canvas no Gemini": [],
+"2025-03-18|NVIDIA|Cosmos Transfer1": [],
+"2025-03-18|LG AI Research|EXAONE Deep": [
+{
+"points": 4,
+"title": "Exaone Deep Released – Setting a New Standard for Reasoning AI",
+"id": "43398352"
+},
+{
+"points": 3,
+"title": "Exaone Deep 32B – beats DeepSeek 671B",
+"id": "43399162"
+},
+{
+"points": 2,
+"title": "EXAONE Deep: Reasoning Enhanced Language Models",
+"id": "43408602"
+}
+],
+"2025-03-18|Stability AI|Stable Virtual Camera": [],
+"2025-03-18|Udio|Allegro v1.5": [],
+"2025-03-20|OpenAI|gpt-4o-mini-transcribe": [
+{
+"points": 2,
+"title": "OpenAI GPT-4o-transcribe/GPT-4o-mini-transcribe WebSocket example",
+"id": "43448470"
+}
+],
+"2025-03-20|OpenAI|gpt-4o-mini-tts": [
+{
+"points": 6,
+"title": "Hitts.cc – Advanced Text to Speech with GPT-4o Mini TTS",
+"id": "43459809"
+}
+],
+"2025-03-20|OpenAI|gpt-4o-transcribe": [
+{
+"points": 2,
+"title": "OpenAI GPT-4o-transcribe/GPT-4o-mini-transcribe WebSocket example",
+"id": "43448470"
+}
+],
+"2025-03-21|Kyutai|MoshiVis": [
+{
+"points": 2,
+"title": "MoshiVis – an Open-Source Vision Speech Model (VSM)",
+"id": "43476732"
+}
+],
+"2025-03-25|Google|TxGemma": [
+{
+"points": 1,
+"title": "TxGemma: Open models to improve therapeutics development",
+"id": "43494455"
+},
+{
+"points": 1,
+"title": "TxGemma: Open models to improve therapeutics development",
+"id": "43473710"
+}
+],
+"2025-03-25|OpenAI|4o Image Generation": [
+{
+"points": 1072,
+"title": "4o Image Generation",
+"id": "43474112"
+},
+{
+"points": 3,
+"title": "Show HN: First large scale evaluation of 4o Image Generation from OpenAI",
+"id": "43493576"
+},
+{
+"points": 3,
+"title": "Reverse engineered OpenAI's ChatGPT 4o image generation algorithm",
+"id": "43552818"
+}
+],
+"2025-03-26|Ideogram|Ideogram 3.0": [
+{
+"points": 5,
+"title": "Ideogram 3.0",
+"id": "43483683"
+}
+],
+"2025-03-31|Amazon|Amazon Nova Act": [
+{
+"points": 7,
+"title": "Amazon Nova Act",
+"id": "43535379"
+},
+{
+"points": 4,
+"title": "Amazon Nova Act Browser Use Model",
+"id": "43538465"
+},
+{
+"points": 3,
+"title": "Amazon Nova Act",
+"id": "43549861"
+}
+],
+"2025-04-01|Runway|Gen-4": [
+{
+"points": 79,
+"title": "Runway Gen-4",
+"id": "43536085"
+},
+{
+"points": 2,
+"title": "Runway Gen-4 [video]",
+"id": "43549419"
+},
+{
+"points": 2,
+"title": "With new Gen-4 model, Runway has achieved consistency in AI videos",
+"id": "43544632"
+}
+],
+"2025-04-02|MiniMax|Speech-02": [],
+"2025-04-03|Midjourney|Midjourney V7": [
+{
+"points": 3,
+"title": "Midjourney V7 Alpha",
+"id": "43578328"
+}
+],
+"2025-04-04|Microsoft|Copilot Search no Bing": [],
+"2025-04-07|Amazon|Amazon Nova Reel 1.1": [],
+"2025-04-07|Runway|Gen-4 Turbo": [],
+"2025-04-07|Sakana AI|The AI Scientist-v2": [],
+"2025-04-08|Amazon|Amazon Nova Sonic": [],
+"2025-04-09|Google|Firebase Studio": [
+{
+"points": 296,
+"title": "Firebase Studio",
+"id": "43635783"
+},
+{
+"points": 6,
+"title": "Firebase Studio: A cloud-based, agentic dev environment powered by Gemini",
+"id": "43636383"
+},
+{
+"points": 4,
+"title": "Firebase Studio and agentic developer tools to build with Gemini",
+"id": "43633462"
+}
+],
+"2025-04-14|Microsoft|BitNet b1.58 2B4T": [
+{
+"points": 111,
+"title": "BitNet b1.58 2B4T Technical Report",
+"id": "43714004"
+},
+{
+"points": 1,
+"title": "Microsoft BitNet B1.58 2B4T – Scaling Native 1-Bit LLM",
+"id": "43791380"
+}
+],
+"2025-04-14|NVIDIA|Nemotron-H": [],
+"2025-04-15|Kuaishou|Kling AI 2.0 Master Edition": [],
+"2025-04-15|Anthropic|Research no Claude": [],
+"2025-04-15|Google|Whisk Animate": [],
+"2025-04-15|Kuaishou|Kolors 2.0": [],
+"2025-04-15|Lightricks|LTX-Video 0.9.6": [],
+"2025-04-15|Deepgram|Aura-2": [],
+"2025-04-16|IBM|Granite 3.3": [
+{
+"points": 3,
+"title": "IBM Granite 3.3: Speech recognition, refined reasoning, and RAG LoRAs",
+"id": "43722052"
+}
+],
+"2025-04-16|IBM|Granite Speech 3.3": [],
+"2025-04-16|JetBrains|Junie": [
+{
+"points": 5,
+"title": "JetBrains goes live with Junie AI agent, updates AI assistant, adds free tier",
+"id": "43714803"
+}
+],
+"2025-04-16|Shanghai AI Laboratory|InternVL3": [],
+"2025-04-16|ByteDance|Seedream 3.0": [
+{
+"points": 3,
+"title": "Seedream 3.0 beats GPT-4os image generation, says ByteDance",
+"id": "43735417"
+}
+],
+"2025-04-21|Shengshu|Vidu Q1": [
+{
+"points": 1,
+"title": "Vidu Q1 Video Generator",
+"id": "43760674"
+}
+],
+"2025-04-21|iFlytek|Spark X1 (upgrade 0420)": [],
+"2025-04-22|IBM|TerraMind": [],
+"2025-04-23|Microsoft|Analyst": [
+{
+"points": 3,
+"title": "Business Analyst – one of the most harmful roles in software engineering",
+"id": "43829172"
+},
+{
+"points": 2,
+"title": "Jason Snell on Apple's Q2 FY 2025 and Frustrating Analyst Call",
+"id": "43872055"
+},
+{
+"points": 2,
+"title": "M&S online disruption a 'bruise' to reputation, analyst says",
+"id": "43820077"
+}
+],
+"2025-04-23|Microsoft|Researcher": [
+{
+"points": 20,
+"title": "AI researcher launches startup to replace all human workers everywhere",
+"id": "43744853"
+},
+{
+"points": 12,
+"title": "An OpenAI researcher who worked on GPT-4.5 had their green card denied",
+"id": "43796818"
+},
+{
+"points": 9,
+"title": "Star ChatGPT researcher denied green card, enraging tech community",
+"id": "43799917"
+}
+],
+"2025-04-23|Zhipu AI|GLM-ASR": [],
+"2025-04-24|Adobe|Firefly Image Model 4 Ultra": [],
+"2025-04-24|NAVER Cloud|HyperCLOVA X SEED": [],
+"2025-04-24|Adobe|Firefly Boards": [],
+"2025-04-24|Lovable|Lovable 2.0": [],
+"2025-04-25|Baidu|Xinxiang (心响)": [],
+"2025-04-25|Baidu|ERNIE 4.5 Turbo": [],
+"2025-04-25|Baidu|ERNIE X1 Turbo": [],
+"2025-04-25|Moonshot AI|Kimi-Audio": [
+{
+"points": 1,
+"title": "Kimi Audio 7B",
+"id": "43821212"
+}
+],
+"2025-04-25|StepFun|Step1X-Edit": [
+{
+"points": 2,
+"title": "Step1X-Edit: SOTA image editing model (alternative to GPT-4o)",
+"id": "43815875"
+},
+{
+"points": 2,
+"title": "Step1X-Edit: When Open-Source Image Editing Gets Interesting",
+"id": "43797240"
+}
+],
+"2025-04-29|Meta|Meta AI app": [
+{
+"points": 98,
+"title": "Meta AI App built with Llama 4",
+"id": "43833783"
+},
+{
+"points": 6,
+"title": "Zuckerberg's new Meta AI app gets personal in a creepy way",
+"id": "43894978"
+}
+],
+"2025-04-30|Amazon|Amazon Nova Premier": [],
+"2025-04-30|Xiaomi|MiMo-7B": [],
+"2025-04-30|Microsoft|Phi-4-mini-reasoning": [],
+"2025-04-30|Kyutai|Helium 1": [],
+"2025-04-30|Runway|Gen-4 References": [],
+"2025-05-01|Google|AI Mode na Busca Google": [],
+"2025-05-01|FutureHouse|FutureHouse Platform": [
+{
+"points": 2,
+"title": "FutureHouse Platform: Superintelligent AI Agents for Scientific Discovery",
+"id": "43859193"
+}
+],
+"2025-05-01|Suno|v4.5": [
+{
+"points": 390,
+"title": "Suno v4.5",
+"id": "43869353"
+},
+{
+"points": 4,
+"title": "Suno v4.5",
+"id": "43861020"
+}
+],
+"2025-05-01|NVIDIA|Parakeet TDT v2": [],
+"2025-05-02|IBM|Granite 4.0 Tiny Preview": [
+{
+"points": 4,
+"title": "IBM Granite 4.0 Tiny Preview",
+"id": "43893931"
+},
+{
+"points": 1,
+"title": "IBM Granite 4.0 Tiny Preview: A sneak peek at the next generation of Granite LLM",
+"id": "43904409"
+}
+],
+"2025-05-05|Lightricks|LTX-Video 0.9.7": [],
+"2025-05-07|Mistral|Mistral Medium 3": [],
+"2025-05-07|Zed|Zed Agent": [],
+"2025-05-13|StepFun|Step1X-3D": [],
+"2025-05-13|Notion|AI Meeting Notes": [],
+"2025-05-14|Stability AI|Stable Audio Open Small": [],
+"2025-05-15|Sourcegraph|Amp": [
+{
+"points": 21,
+"title": "How I use Amp and how agents have changed how I program",
+"id": "43996099"
+},
+{
+"points": 7,
+"title": "Amp is now available to everyone",
+"id": "43996297"
+},
+{
+"points": 5,
+"title": "Show HN: Amp – a new AI coding agent focused on outcomes",
+"id": "43996864"
+}
+],
+"2025-05-15|Windsurf|SWE-1": [
+{
+"points": 190,
+"title": "Windsurf SWE-1: Our First Frontier Models",
+"id": "43998049"
+},
+{
+"points": 4,
+"title": "Windsurf launches in-house AI models SWE-1, SWE-1-lite, and SWE-1-mini",
+"id": "44000984"
+},
+{
+"points": 3,
+"title": "Windsurf SWE-1 AI coding model",
+"id": "44014167"
+}
+],
+"2025-05-15|Cognition|Devin 2.1": [],
+"2025-05-17|NVIDIA|Cosmos-Reason1-7B": [],
+"2025-05-19|Google|NotebookLM para Android e iOS": [],
+"2025-05-19|Microsoft|Magentic-UI": [],
+"2025-05-19|OpenAI|Codex no ChatGPT para iOS": [],
+"2025-05-19|Marin|Marin 8B": [],
+"2025-05-20|Google|Flow": [
+{
+"points": 832,
+"title": "Veo 3 and Imagen 4, and a new tool for filmmaking called Flow",
+"id": "44044043"
+},
+{
+"points": 25,
+"title": "FlowTSE: Target Speaker Extraction with Flow Matching",
+"id": "44116412"
+},
+{
+"points": 20,
+"title": "Show HN: Svelte Flow 1.0 is out! Rewritten for Svelte 5",
+"id": "44038818"
+}
+],
+"2025-05-20|Google|Imagen 4": [
+{
+"points": 832,
+"title": "Veo 3 and Imagen 4, and a new tool for filmmaking called Flow",
+"id": "44044043"
+},
+{
+"points": 3,
+"title": "You can try Imagen 4 at Krea",
+"id": "44046677"
+},
+{
+"points": 2,
+"title": "Imagen 4",
+"id": "44044063"
+}
+],
+"2025-05-20|Google|Project Mariner": [
+{
+"points": 12,
+"title": "Project Mariner – Browser-Based AI Agent",
+"id": "44045952"
+},
+{
+"points": 4,
+"title": "Google rolls out Project Mariner, its web-browsing AI agent",
+"id": "44047525"
+},
+{
+"points": 3,
+"title": "Google's future depends on AI and Project Mariner",
+"id": "44055421"
+}
+],
+"2025-05-20|Google|Veo 3": [
+{
+"points": 832,
+"title": "Veo 3 and Imagen 4, and a new tool for filmmaking called Flow",
+"id": "44044043"
+},
+{
+"points": 16,
+"title": "Real TikTokers are pretending to be Veo 3 AI creations for fun, attention",
+"id": "44148561"
+},
+{
+"points": 11,
+"title": "Real TikTokers are pretending to be Veo 3 AI creations for fun, attention",
+"id": "44154287"
+}
+],
+"2025-05-20|Google|Gemini 2.5 Flash Native Audio": [],
+"2025-05-20|Google|Gemini 2.5 Flash Preview TTS": [],
+"2025-05-20|Google|Lyria 2": [
+{
+"points": 24,
+"title": "Lyria 2",
+"id": "44043564"
+}
+],
+"2025-05-20|Google|Stitch": [
+{
+"points": 5,
+"title": "From idea to app: Introducing Stitch, a new way to design UIs",
+"id": "44048425"
+},
+{
+"points": 3,
+"title": "Stitch: Design at the Speed of AI",
+"id": "44122715"
+},
+{
+"points": 2,
+"title": "Stitch: Transform ideas into UI designs for mobile and web applications",
+"id": "44045208"
+}
+],
+"2025-05-21|Mistral|Devstral": [
+{
+"points": 701,
+"title": "Devstral",
+"id": "44051733"
+},
+{
+"points": 8,
+"title": "Mistral's new Devstral AI model was designed for coding",
+"id": "44052611"
+}
+],
+"2025-05-21|Technology Innovation Institute|Falcon-H1": [
+{
+"points": 1,
+"title": "Falcon-H1",
+"id": "44120411"
+}
+],
+"2025-05-21|Google|Gemini in Chrome": [
+{
+"points": 51,
+"title": "Gemini in Chrome",
+"id": "44174681"
+}
+],
+"2025-05-21|Udio|Udio para iOS": [],
+"2025-05-26|Shanghai AI Laboratory|VeBrain": [],
+"2025-05-28|NVIDIA|Isaac GR00T N1.5": [],
+"2025-05-28|InclusionAI|Ming-Lite-Omni": [],
+"2025-05-29|Black Forest Labs|FLUX.1 Kontext [max]": [],
+"2025-05-29|Perplexity|Perplexity Labs": [
+{
+"points": 4,
+"title": "Perplexity Labs",
+"id": "44135497"
+},
+{
+"points": 4,
+"title": "Perplexity Labs",
+"id": "44131487"
+},
+{
+"points": 3,
+"title": "Perplexity Labs",
+"id": "44141782"
+}
+],
+"2025-05-29|Kuaishou|Kling 2.1": [],
+"2025-05-29|Black Forest Labs|FLUX.1 Kontext [pro]": [],
+"2025-05-30|Sakana AI|Darwin Gödel Machine": [
+{
+"points": 250,
+"title": "The Darwin Gödel Machine: AI that improves itself by rewriting its own code",
+"id": "44135369"
+},
+{
+"points": 195,
+"title": "A deep dive into self-improving AI and the Darwin-Gödel Machine",
+"id": "44174856"
+},
+{
+"points": 5,
+"title": "The Darwin Gödel Machine: AI that improves itself by rewriting its own code",
+"id": "44132135"
+}
+],
+"2025-05-30|Xiaomi|MiMo-VL-7B": [],
+"2025-06-02|Microsoft|Bing Video Creator": [
+{
+"points": 14,
+"title": "OpenAI's Sora is now available for Free to all users through Bing Video Creator",
+"id": "44235030"
+},
+{
+"points": 5,
+"title": "Create videos with your words for free – Introducing Bing Video Creator",
+"id": "44178536"
+}
+],
+"2025-06-03|ElevenLabs|Eleven v3 (alpha)": [
+{
+"points": 293,
+"title": "Eleven v3",
+"id": "44194521"
+}
+],
+"2025-06-03|Hugging Face|SmolVLA": [
+{
+"points": 4,
+"title": "SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics",
+"id": "44167550"
+}
+],
+"2025-06-04|Cursor|Bugbot": [
+{
+"points": 2,
+"title": "Cursor BugBot vs. Entelligence",
+"id": "44301962"
+}
+],
+"2025-06-04|Luma|Modify Video": [
+{
+"points": 1,
+"title": "Modify Video – Luma AI",
+"id": "44191913"
+}
+],
+"2025-06-09|Apple|Apple Foundation Model – On-device": [],
+"2025-06-09|Motif Technologies|Motif 2.6B": [],
+"2025-06-10|Cartesia|Ink-Whisper": [],
+"2025-06-11|NVIDIA|Cosmos Predict2": [],
+"2025-06-11|ByteDance|Seedance 1.0": [
+{
+"points": 219,
+"title": "Seedance 1.0",
+"id": "44258213"
+},
+{
+"points": 2,
+"title": "Seedance 1.0: Exploring the Boundaries of Video Generation Models [pdf]",
+"id": "44250670"
+},
+{
+"points": 1,
+"title": "ByteDance Seedance 1.0: State‑of‑the‑Art Video Generation",
+"id": "44277331"
+}
+],
+"2025-06-11|Meta|Edição de vídeo com Meta AI": [],
+"2025-06-13|Microsoft|Agente de Configurações do Windows": [],
+"2025-06-13|Microsoft|Mu": [],
+"2025-06-13|Tencent|Hunyuan3D 2.1": [],
+"2025-06-17|Adobe|Firefly para dispositivos móveis": [],
+"2025-06-17|All Hands AI|OpenHands CLI": [
+{
+"points": 2,
+"title": "The OpenHands CLI",
+"id": "44312912"
+},
+{
+"points": 2,
+"title": "The OpenHands CLI",
+"id": "44300515"
+}
+],
+"2025-06-18|Midjourney|V1 Video Model": [
+{
+"points": 11,
+"title": "Midjourney V1 Video Model",
+"id": "44318297"
+},
+{
+"points": 3,
+"title": "Midjourney introduces v1 video model",
+"id": "44311450"
+}
+],
+"2025-06-18|MiniMax|MiniMax Hailuo 02": [],
+"2025-06-19|MiniMax|MiniMax Agent": [],
+"2025-06-19|Kyutai|Kyutai STT": [
+{
+"points": 6,
+"title": "Kyutai STT – A speech-to-text optimized for real-time usage",
+"id": "44322576"
+}
+],
+"2025-06-20|Google|Magenta RealTime": [
+{
+"points": 5,
+"title": "Magenta RealTime: An Open-Weights Live Music Model",
+"id": "44331897"
+},
+{
+"points": 2,
+"title": "Magenta RealTime: An Open-Weights Live Music Model",
+"id": "44448080"
+},
+{
+"points": 2,
+"title": "Magenta RealTime: An Open-Weights Live Music Model",
+"id": "44353992"
+}
+],
+"2025-06-20|MiniMax|Music-1.5": [],
+"2025-06-20|Mistral|Mistral Small 3.2": [
+{
+"points": 23,
+"title": "Mistral Small 3.2 (24B-Instruct-2506)",
+"id": "44329527"
+}
+],
+"2025-06-21|Recraft|Natural Language Editing": [],
+"2025-06-24|Warp|Warp 2.0": [
+{
+"points": 12,
+"title": "Warp 2.0: The Agentic Development Environment",
+"id": "44366972"
+},
+{
+"points": 3,
+"title": "Warp 2.0: Reimagining Coding with Agentic Development Environment",
+"id": "44367868"
+},
+{
+"points": 2,
+"title": "The Future of Development: Introducing Warp 2.0 [video]",
+"id": "44366722"
+}
+],
+"2025-06-24|ElevenLabs|ElevenLabs app": [],
+"2025-06-25|Anthropic|Artifacts com aplicativos de IA": [],
+"2025-06-25|ElevenLabs|Voice Design v3": [],
+"2025-06-25|LM Studio|LM Studio 0.3.17": [],
+"2025-06-26|Google|Doppl": [
+{
+"points": 6,
+"title": "Google's new AI app Doppl lets you try on outfits virtually",
+"id": "44396853"
+}
+],
+"2025-06-26|Black Forest Labs|FLUX.1 Kontext [dev]": [
+{
+"points": 137,
+"title": "FLUX.1 Kontext [Dev] – Open Weights for Image Editing",
+"id": "44388387"
+},
+{
+"points": 4,
+"title": "Show HN: FLUX.1 Kontext[DEV]-juiced SOTA Image Editing but 5x Faster",
+"id": "44388653"
+},
+{
+"points": 3,
+"title": "FLUX.1 Kontext [Dev] Inference and Training",
+"id": "44389980"
+}
+],
+"2025-06-26|Inception Labs|Mercury": [
+{
+"points": 576,
+"title": "Mercury: Ultra-fast language models based on diffusion",
+"id": "44489690"
+},
+{
+"points": 10,
+"title": "Mercury: Ultra-Fast Language Models Based on Diffusion",
+"id": "44412427"
+},
+{
+"points": 9,
+"title": "Why Most Vaccines Don't Contain Mercury Anymore",
+"id": "44387676"
+}
+],
+"2025-06-26|Udio|Sessions": [
+{
+"points": 7,
+"title": "Alden: Detachable terminal sessions without breaking scrollback",
+"id": "44359720"
+},
+{
+"points": 4,
+"title": "Show HN: SX – Transfer files from within SSH sessions without reconnecting",
+"id": "44352634"
+},
+{
+"points": 3,
+"title": "Run parallel Claude Code sessions with Git worktrees",
+"id": "44465935"
+}
+],
+"2025-06-30|Cursor|Cursor Agent para web": [],
+"2025-06-30|Lovable|Agent Mode (Beta)": [
+{
+"points": 93,
+"title": "Developing with GitHub Copilot Agent Mode and MCP",
+"id": "44427688"
+},
+{
+"points": 3,
+"title": "Securing GitHub Copilot agent mode and MCP Workflows with runtime guardrails",
+"id": "44491893"
+}
+],
+"2025-07-02|Amazon|Amazon Nova Canvas (virtual try-on)": [],
+"2025-07-03|Kyutai|Kyutai TTS": [],
+"2025-07-08|Hugging Face|SmolLM3": [
+{
+"points": 388,
+"title": "Smollm3: Smol, multilingual, long-context reasoner LLM",
+"id": "44501413"
+}
+],
+"2025-07-08|Moonvalley|Marey": [],
+"2025-07-08|Reka|Reka Vision": [
+{
+"points": 5,
+"title": "Reka Vision – agentic visual understanding and search platform",
+"id": "44502260"
+}
+],
+"2025-07-09|Perplexity|Comet": [
+{
+"points": 291,
+"title": "Show HN: Open source alternative to Perplexity Comet",
+"id": "44523409"
+},
+{
+"points": 109,
+"title": "First Hubble telescope images of interstellar comet 3I/ATLAS",
+"id": "44649653"
+},
+{
+"points": 68,
+"title": "Perplexity launches Comet, an AI-powered web browser",
+"id": "44510913"
+}
+],
+"2025-07-10|Upstage|Solar Pro 2": [],
+"2025-07-10|Liquid AI|LFM2": [],
+"2025-07-10|Mistral|Devstral Medium": [],
+"2025-07-10|Mistral|Devstral Small 1.1": [],
+"2025-07-10|Reka|Reka Flash 3.1": [
+{
+"points": 1,
+"title": "Reinforcement Learning for Reka Flash 3.1",
+"id": "44522722"
+}
+],
+"2025-07-10|Reka|Reka Research": [
+{
+"points": 6,
+"title": "Show HN: Reka Research – A SOTA research agent",
+"id": "44511692"
+}
+],
+"2025-07-15|LG AI Research|EXAONE 4.0": [],
+"2025-07-15|Zhipu AI|CogVideoX-3": [],
+"2025-07-15|Liquid AI|Liquid Apollo": [],
+"2025-07-15|Mistral|Voxtral": [
+{
+"points": 156,
+"title": "Voxtral – Frontier open source speech understanding models",
+"id": "44571692"
+},
+{
+"points": 64,
+"title": "Voxtral-Mini-3B-2507 – Open source speech understanding model",
+"id": "44574204"
+},
+{
+"points": 3,
+"title": "Mistral announces Voxtral, voice to text model",
+"id": "44573867"
+}
+],
+"2025-07-16|Lightricks|LTX-Video 0.9.8": [],
+"2025-07-17|Moonshot AI|Kimi Playground": [],
+"2025-07-17|Mistral|Le Chat – Deep Research": [],
+"2025-07-17|Runway|Act-Two": [
+{
+"points": 1,
+"title": "Runway – Act Two – motion capture model [video]",
+"id": "44586569"
+}
+],
+"2025-07-21|Motif Technologies|Motif Vision 6B Preview": [],
+"2025-07-22|NAVER Cloud|HyperCLOVA X SEED 14B Think": [],
+"2025-07-23|Microsoft|GitHub Spark": [
+{
+"points": 11,
+"title": "GitHub Spark",
+"id": "44662132"
+},
+{
+"points": 7,
+"title": "Using GitHub Spark to Reverse Engineer GitHub Spark",
+"id": "44671992"
+},
+{
+"points": 4,
+"title": "Using GitHub Spark to Reverse Engineer GitHub Spark",
+"id": "44692861"
+}
+],
+"2025-07-24|Google|Opal": [
+{
+"points": 58,
+"title": "Google Opal",
+"id": "44681786"
+},
+{
+"points": 6,
+"title": "Google is testing a vibe-coding app called Opal",
+"id": "44682108"
+},
+{
+"points": 4,
+"title": "Opal: describe, create, and share your AI mini-apps",
+"id": "44673277"
+}
+],
+"2025-07-26|Shanghai AI Laboratory|Intern-S1": [
+{
+"points": 2,
+"title": "Intern-S1: A 241B parameter open-source MoE multimodal model",
+"id": "44710930"
+}
+],
+"2025-07-26|Tencent|HunyuanWorld 1.0": [],
+"2025-07-28|Alibaba|Wan2.2": [
+{
+"points": 2,
+"title": "Alibaba open-sources Wan2.2: 27B-param MoE video models, 720 p 24 FPS on a 4090",
+"id": "44731317"
+},
+{
+"points": 2,
+"title": "Wan2.2 Is Here: Open-Source AI Video Just Leveled Up",
+"id": "44711795"
+},
+{
+"points": 2,
+"title": "Wan2.2: Open and Advanced Large-Scale Video Generative Models",
+"id": "44710351"
+}
+],
+"2025-07-28|Microsoft|Copilot Mode no Edge": [],
+"2025-07-29|Google|Video Overviews do NotebookLM": [],
+"2025-07-29|OpenAI|Study mode no ChatGPT": [],
+"2025-07-30|Mistral|Codestral 25.08": [
+{
+"points": 19,
+"title": "Codestral 25.08",
+"id": "44747655"
+},
+{
+"points": 3,
+"title": "Codestral 25.08 and the Complete Mistral Coding Stack for Enterprise",
+"id": "44735505"
+},
+{
+"points": 1,
+"title": "Codestral 25.08 and the Mistral Coding Stack",
+"id": "44796321"
+}
+],
+"2025-07-30|Ollama|Ollama app": [],
+"2025-07-31|StepFun|Step3": [
+{
+"points": 2,
+"title": "Step3",
+"id": "44749534"
+}
+],
+"2025-07-31|Runway|Aleph": [
+{
+"points": 1,
+"title": "Runway Aleph AI: A new way to edit, transform, and generate videos",
+"id": "44772309"
+}
+],
+"2025-07-31|Cohere|Command A Vision": [],
+"2025-07-31|Krea|FLUX.1 Krea [dev]": [
+{
+"points": 22,
+"title": "FLUX.1 Krea [Dev]: An 'Opinionated' Text-to-Image Model",
+"id": "44746117"
+}
+],
+"2025-08-04|Alibaba|Qwen-Image": [
+{
+"points": 544,
+"title": "Qwen-Image: Crafting with native text rendering",
+"id": "44787631"
+},
+{
+"points": 54,
+"title": "Qwen Image",
+"id": "44787684"
+},
+{
+"points": 5,
+"title": "Qwen-Image – a 20B MMDiT model for next-gen text-to-image generation",
+"id": "44788771"
+}
+],
+"2025-08-05|ElevenLabs|Eleven Music": [
+{
+"points": 207,
+"title": "Eleven Music",
+"id": "44799479"
+}
+],
+"2025-08-06|Cohere|North": [
+{
+"points": 18,
+"title": "North Korean hackers target open-source repositories in new espionage campaign",
+"id": "44906726"
+},
+{
+"points": 15,
+"title": "CrowdStrike: North Korean spies posing as remote workers in 100s of companies",
+"id": "44789355"
+},
+{
+"points": 13,
+"title": "Laptops, millions of dollars: US woman jailed over North Korea remote-work scam",
+"id": "44783506"
+}
+],
+"2025-08-07|Cursor|Cursor Agent CLI": [
+{
+"points": 2,
+"title": "Neovim Integration with Cursor Agent CLI",
+"id": "44838926"
+}
+],
+"2025-08-12|Allen AI|MolmoAct": [
+{
+"points": 1,
+"title": "MolmoAct: An Action Reasoning Model that reasons in 3D space",
+"id": "44875720"
+}
+],
+"2025-08-12|Liquid AI|LFM2-VL": [
+{
+"points": 3,
+"title": "LFM2-VL: Efficient Vision-Language Models",
+"id": "44880304"
+}
+],
+"2025-08-12|Mistral|Mistral Medium 3.1": [],
+"2025-08-14|Google|Imagen 4 Fast": [],
+"2025-08-14|NVIDIA|Canary-1B-v2": [],
+"2025-08-14|NVIDIA|Parakeet TDT v3": [],
+"2025-08-18|NVIDIA|NVIDIA Nemotron Nano 2": [
+{
+"points": 2,
+"title": "Nvidia Nemotron Nano 2 and the Nemotron Pretraining Dataset v1",
+"id": "44956870"
+}
+],
+"2025-08-20|Aleph Alpha|TFree-HAT 7B": [],
+"2025-08-21|Cohere|Command A Reasoning": [],
+"2025-08-25|Microsoft|VibeVoice": [
+{
+"points": 448,
+"title": "VibeVoice: A Frontier Open-Source Text-to-Speech Model",
+"id": "45114245"
+},
+{
+"points": 14,
+"title": "Microsoft open weights VibeVoice TTS supports 90 minutes speech, 4 speakers",
+"id": "45024338"
+},
+{
+"points": 5,
+"title": "Microsoft pulls VibeVoice speech synthesis repo after misuse",
+"id": "45148114"
+}
+],
+"2025-08-26|Google|Gemini 2.5 Flash Image (Nano Banana)": [
+{
+"points": 1093,
+"title": "Gemini 2.5 Flash Image",
+"id": "45026719"
+},
+{
+"points": 19,
+"title": "Gemini 2.5 Flash Image, our image model",
+"id": "45026949"
+},
+{
+"points": 4,
+"title": "Gemini 2.5 Flash Image, our image model",
+"id": "45026817"
+}
+],
+"2025-08-26|Allen AI|Asta": [
+{
+"points": 3,
+"title": "Asta: Accelerating science through trustworthy agentic AI",
+"id": "45052832"
+},
+{
+"points": 1,
+"title": "AI2 releases Asta: open‑source ecosystem for trustworthy scientific AI agents",
+"id": "45046660"
+}
+],
+"2025-08-26|Nous Research|Hermes 4": [
+{
+"points": 202,
+"title": "Hermes 4",
+"id": "45037064"
+},
+{
+"points": 3,
+"title": "Nous Research – Hermes 4 405B/70B released",
+"id": "45031326"
+}
+],
+"2025-08-27|OpenAI|Codex IDE extension": [
+{
+"points": 3,
+"title": "Codex IDE Extension",
+"id": "45046946"
+}
+],
+"2025-08-27|Krea|Realtime Video": [],
+"2025-08-27|Alibaba|Qwen-MT-Image": [],
+"2025-08-28|OpenAI|gpt-realtime": [
+{
+"points": 31,
+"title": "GPT-realtime and Realtime API updates",
+"id": "45054482"
+},
+{
+"points": 2,
+"title": "GPT-Realtime in the API [video]",
+"id": "45054670"
+}
+],
+"2025-08-28|Allen AI|OLMoASR": [
+{
+"points": 2,
+"title": "OLMoASR: A series of open speech recognition models (with open datasets)",
+"id": "45156267"
+}
+],
+"2025-08-28|Cohere|Command A Translate": [],
+"2025-08-28|Tencent|HunyuanVideo-Foley": [],
+"2025-08-29|StepFun|Step-Audio 2 mini": [],
+"2025-08-29|Google|Chirp 3: Transcription": [],
+"2025-09-01|Meituan|LongCat-Flash-Chat": [
+{
+"points": 2,
+"title": "LongCat-Flash-Chat",
+"id": "45082159"
+}
+],
+"2025-09-02|Swiss AI Initiative|Apertus": [
+{
+"points": 323,
+"title": "Apertus 70B: Truly Open - Swiss LLM by ETH, EPFL and CSCS",
+"id": "45108401"
+},
+{
+"points": 71,
+"title": "Apertus 8B and 70B – a new open multilingual LLM from Switzerland",
+"id": "45107349"
+},
+{
+"points": 16,
+"title": "Apertus: An open, transparent, multilingual language model",
+"id": "45100638"
+}
+],
+"2025-09-03|Shanghai AI Laboratory|InternVL3.5": [],
+"2025-09-08|Physical Intelligence|π0.5": [],
+"2025-09-08|StepFun|Step1X-Edit v1.2": [],
+"2025-09-08|Tencent|HunyuanImage 2.1": [],
+"2025-09-08|Alibaba|Qwen3-ASR-Flash": [],
+"2025-09-09|MBZUAI|K2 Think": [
+{
+"points": 52,
+"title": "K2-think: A parameter-efficient reasoning system",
+"id": "45224219"
+},
+{
+"points": 6,
+"title": "Debunking the Claims of K2-Think",
+"id": "45221629"
+},
+{
+"points": 5,
+"title": "K2 Think",
+"id": "45189953"
+}
+],
+"2025-09-09|ByteDance|Seedream 4.0": [
+{
+"points": 21,
+"title": "Seedream 4.0",
+"id": "45317678"
+},
+{
+"points": 4,
+"title": "Show HN: Seedream 4.0: The Unrivaled King of Image Models Has Arrived",
+"id": "45146587"
+},
+{
+"points": 4,
+"title": "Seedream 4.0",
+"id": "45179255"
+}
+],
+"2025-09-10|Replit|Agent 3": [
+{
+"points": 1,
+"title": "Replit Agent 3",
+"id": "45217288"
+}
+],
+"2025-09-10|Stability AI|Stable Audio 2.5": [
+{
+"points": 2,
+"title": "Stability AI Releases Stable Audio 2.5 for Enterprise-Scale Sound Production",
+"id": "45198003"
+}
+],
+"2025-09-10|InclusionAI|Ling-mini-2.0": [],
+"2025-09-17|Mistral|Magistral Medium 1.2": [],
+"2025-09-17|Mistral|Magistral Small 1.2": [],
+"2025-09-17|IBM|Granite Docling 258M": [
+{
+"points": 2,
+"title": "Granite docling 258M: a small multimodal model for efficient document conversion",
+"id": "45277675"
+}
+],
+"2025-09-18|Luma|Ray3": [
+{
+"points": 8,
+"title": "Ray3: A reasoning video generation model",
+"id": "45290102"
+},
+{
+"points": 2,
+"title": "Ray3 – AI-Powered HDR Video Creation for Professionals",
+"id": "45382276"
+},
+{
+"points": 2,
+"title": "Luma Ray3: World's First Reasoning Video Model",
+"id": "45296714"
+}
+],
+"2025-09-18|Notion|Notion Agent": [
+{
+"points": 3,
+"title": "New in Notion: Agent instructions and memory",
+"id": "45292976"
+}
+],
+"2025-09-18|InclusionAI|Ling-flash-2.0": [],
+"2025-09-19|Xiaomi|MiMo-Audio": [],
+"2025-09-22|Alibaba|Qwen3-TTS-Flash": [],
+"2025-09-22|Meituan|LongCat-Flash-Thinking": [
+{
+"points": 2,
+"title": "LongCat-Flash-Thinking, LLM from Meituan (China's Equivalent of Uber Eats)",
+"id": "45344180"
+}
+],
+"2025-09-23|Suno|v5": [
+{
+"points": 4,
+"title": "Suno v5 [video]",
+"id": "45361931"
+}
+],
+"2025-09-23|Google|Mixboard": [
+{
+"points": 2,
+"title": "Google Mixboard",
+"id": "45379477"
+},
+{
+"points": 2,
+"title": "Mixboard",
+"id": "45352224"
+},
+{
+"points": 1,
+"title": "Mixboard: Google Labs' new experiment to visualize ideas",
+"id": "45362770"
+}
+],
+"2025-09-23|Kuaishou|Kling AI 2.5 Turbo": [],
+"2025-09-23|Alibaba|Qwen3-LiveTranslate-Flash": [],
+"2025-09-24|Alibaba|Wan2.5 Preview": [],
+"2025-09-24|NVIDIA|Audio2Face-3D": [],
+"2025-09-25|Suno|Suno Studio": [
+{
+"points": 208,
+"title": "Suno Studio, a Generative AI DAW",
+"id": "45388822"
+}
+],
+"2025-09-25|Google|Gemini Robotics-ER 1.5": [
+{
+"points": 21,
+"title": "Gemini Robotics-ER 1.5",
+"id": "45374250"
+},
+{
+"points": 5,
+"title": "Building the Next Generation of Physical Agents with Gemini Robotics-ER 1.5",
+"id": "45374713"
+},
+{
+"points": 4,
+"title": "Building the Next Generation of Physical Agents with Gemini Robotics-ER 1.5",
+"id": "45376470"
+}
+],
+"2025-09-25|Meta|Vibes": [
+{
+"points": 364,
+"title": "How to be a leader when the vibes are off",
+"id": "45361394"
+},
+{
+"points": 13,
+"title": "Meta launches 'Vibes,' a short-form video feed of AI slop",
+"id": "45382588"
+},
+{
+"points": 8,
+"title": "Vibes: A New Way to Discover and Create AI Videos",
+"id": "45379514"
+}
+],
+"2025-09-25|Microsoft|GitHub Copilot CLI": [
+{
+"points": 24,
+"title": "GitHub Copilot CLI: The Copilot coding agent in the terminal [public preview]",
+"id": "45377734"
+},
+{
+"points": 13,
+"title": "GitHub Copilot CLI is now in public preview",
+"id": "45383705"
+},
+{
+"points": 6,
+"title": "GitHub Copilot CLI is now in public preview",
+"id": "45377864"
+}
+],
+"2025-09-25|OpenAI|ChatGPT Pulse": [
+{
+"points": 627,
+"title": "ChatGPT Pulse",
+"id": "45375477"
+},
+{
+"points": 8,
+"title": "Computational Graphs in AI [ChatGPT Pulse] – We Are Better",
+"id": "45387563"
+},
+{
+"points": 3,
+"title": "Altman says no current plans for ads in ChatGPT Pulse – but not ruling it out",
+"id": "45497072"
+}
+],
+"2025-09-25|Sakana AI|ShinkaEvolve": [
+{
+"points": 3,
+"title": "ShinkaEvolve: Evolving new algorithms with LLMs with higher sample-efficiency",
+"id": "45369570"
+},
+{
+"points": 1,
+"title": "ShinkaEvolve: Evolving New Algorithms with LLMs, Magnitudes More Efficiently",
+"id": "45393527"
+}
+],
+"2025-09-26|Tencent|Hunyuan3D-Omni": [],
+"2025-09-28|Tencent|HunyuanImage 3.0": [
+{
+"points": 2,
+"title": "HunyuanImage-3.0: A Powerful Native Multimodal Model for Image Generation",
+"id": "45401966"
+}
+],
+"2025-09-29|Anthropic|Claude Code 2.0": [
+{
+"points": 842,
+"title": "Claude Code 2.0",
+"id": "45416228"
+},
+{
+"points": 4,
+"title": "Show HN: Claude Code 2.0 router – preference-aligned routing to multiple LLMs",
+"id": "45439423"
+},
+{
+"points": 4,
+"title": "Preference-aware routing for Claude Code 2.0",
+"id": "45533395"
+}
+],
+"2025-09-29|Anthropic|Claude Code para VS Code": [],
+"2025-09-30|Shengshu|Vidu Q2": [],
+"2025-10-01|Hume AI|Octave 2": [
+{
+"points": 3,
+"title": "Hume AI Octave 2: new text-to-speech model, 11+ languages",
+"id": "45466032"
+}
+],
+"2025-10-01|Hume AI|EVI 4 mini": [],
+"2025-10-01|Liquid AI|LFM2-Audio": [],
+"2025-10-01|StackBlitz|Bolt v2": [
+{
+"points": 2,
+"title": "Bolt v2",
+"id": "45432102"
+}
+],
+"2025-10-02|Google|Jules Tools": [
+{
+"points": 5,
+"title": "Jules Tools: A Command Line Companion for Google's Async Coding Agent",
+"id": "45493236"
+},
+{
+"points": 4,
+"title": "Jules Tools: A Command Line Companion for Google's Async Coding Agent",
+"id": "45453244"
+}
+],
+"2025-10-02|Deepgram|Flux": [
+{
+"points": 1,
+"title": "Serving accelerated FLUX models on Modal",
+"id": "45509843"
+}
+],
+"2025-10-06|NVIDIA|Cosmos Predict2.5": [],
+"2025-10-06|OpenAI|Sora 2": [
+{
+"points": 63,
+"title": "Japan asks OpenAI to keep Sora 2's hands off anime IP",
+"id": "45624310"
+},
+{
+"points": 8,
+"title": "Sora 2: Licensing is all you need",
+"id": "45490339"
+},
+{
+"points": 6,
+"title": "Show HN: API for removing watermarks from Sora 2 videos",
+"id": "45464369"
+}
+],
+"2025-10-06|NVIDIA|Cosmos Transfer2.5": [],
+"2025-10-06|OpenAI|Agent Builder": [
+{
+"points": 79,
+"title": "Show HN: Inkeep (YC W23) – Agent Builder to create agents in code or visually",
+"id": "45604700"
+},
+{
+"points": 10,
+"title": "OpenAI Prepares Visual Agent Builder",
+"id": "45486061"
+},
+{
+"points": 8,
+"title": "Data Exfiltration in OpenAI Agent Builder via MCP",
+"id": "45582075"
+}
+],
+"2025-10-06|OpenAI|gpt-audio-mini": [],
+"2025-10-06|OpenAI|gpt-image-1-mini": [
+{
+"points": 4,
+"title": "GPT-Image-1-Mini",
+"id": "45499824"
+}
+],
+"2025-10-06|OpenAI|gpt-realtime-mini": [
+{
+"points": 3,
+"title": "gpt-realtime-mini",
+"id": "45494376"
+}
+],
+"2025-10-08|AI21|Jamba Reasoning 3B": [
+{
+"points": 3,
+"title": "Jamba Reasoning 3B",
+"id": "45550529"
+}
+],
+"2025-10-09|Amazon|Amazon Quick Suite": [
+{
+"points": 3,
+"title": "Amazon Quick Suite",
+"id": "45530980"
+},
+{
+"points": 2,
+"title": "Amazon Quick Suite: The agentic AI application reshaping how work gets done",
+"id": "45531691"
+},
+{
+"points": 2,
+"title": "AWS Launches Amazon Quick Suite, an Agentic AI Workspace",
+"id": "45617278"
+}
+],
+"2025-10-09|The Browser Company|Dia": [],
+"2025-10-11|InclusionAI|Ling-1T": [
+{
+"points": 5,
+"title": "Ling-1T: 1T-parameter model with 50B active parameters per token",
+"id": "45520502"
+}
+],
+"2025-10-13|Amazon|Amazon Bedrock AgentCore": [],
+"2025-10-14|InclusionAI|Ring-1T": [
+{
+"points": 2,
+"title": "Ring-1T: Trillion-Parameter Model Trained with RLVR and RLHF",
+"id": "45589024"
+}
+],
+"2025-10-15|Google|Veo 3.1": [
+{
+"points": 18,
+"title": "Veo 3.1 and advanced capabilities in Flow",
+"id": "45594616"
+},
+{
+"points": 4,
+"title": "Veo 3.1 and new creative capabilities in the Gemini API",
+"id": "45594818"
+},
+{
+"points": 2,
+"title": "VEO 3.1 Video Generator",
+"id": "45641051"
+}
+],
+"2025-10-15|ByteDance|Seed-TTS 2.0": [],
+"2025-10-16|Anthropic|Agent Skills": [
+{
+"points": 28,
+"title": "Claudeskills.cc – Share, Discover, and Reuse Claude/OpenAI Agent Skills",
+"id": "45701622"
+},
+{
+"points": 4,
+"title": "Equipping Agents for the Real World with Agent Skills",
+"id": "45607205"
+},
+{
+"points": 2,
+"title": "Claude Agent Skills: A First Principles Deep Dive",
+"id": "45742221"
+}
+],
+"2025-10-16|Manus|Manus 1.5": [
+{
+"points": 4,
+"title": "Manus 1.5: Build full-stack web apps",
+"id": "45612526"
+},
+{
+"points": 3,
+"title": "Manus 1.5",
+"id": "45612788"
+},
+{
+"points": 2,
+"title": "Manus 1.5",
+"id": "45607643"
+}
+],
+"2025-10-20|Anthropic|Claude Code on the web": [
+{
+"points": 578,
+"title": "Claude Code on the web",
+"id": "45647166"
+},
+{
+"points": 161,
+"title": "I've been loving Claude Code on the web",
+"id": "45735264"
+}
+],
+"2025-10-20|Anthropic|Claude for Life Sciences": [
+{
+"points": 6,
+"title": "Claude for Life Sciences",
+"id": "45645681"
+},
+{
+"points": 3,
+"title": "Claude for Life Sciences Interview",
+"id": "45696387"
+},
+{
+"points": 1,
+"title": "Claude for Life Sciences",
+"id": "45657660"
+}
+],
+"2025-10-21|OpenAI|ChatGPT Atlas": [
+{
+"points": 771,
+"title": "ChatGPT Atlas",
+"id": "45658479"
+},
+{
+"points": 36,
+"title": "OpenAI Set to Challenge Google with New ChatGPT Atlas Browser",
+"id": "45658268"
+},
+{
+"points": 19,
+"title": "ChatGPT Atlas [video]",
+"id": "45657706"
+}
+],
+"2025-10-21|Suno|v4.5-all": [],
+"2025-10-23|ByteDance|Seed3D 1.0": [],
+"2025-10-24|Runway|Workflows": [
+{
+"points": 169,
+"title": "Absurd Workflows: Durable Execution with Just Postgres",
+"id": "45797228"
+},
+{
+"points": 122,
+"title": "Show HN: Pipelex – Declarative language for repeatable AI workflows",
+"id": "45734865"
+},
+{
+"points": 11,
+"title": "Show HN: Comfy Nodekit – build/serialize ComfyUI workflows in Python",
+"id": "45681199"
+}
+],
+"2025-10-25|Meituan|LongCat-Video": [
+{
+"points": 1,
+"title": "LongCat-Video: 13.6B text-to-video, image-to-video, and video-continuation model",
+"id": "45710230"
+}
+],
+"2025-10-26|Google|Build no Google AI Studio (vibe coding)": [],
+"2025-10-27|Cartesia|Sonic-3": [],
+"2025-10-28|Adobe|Firefly Image Model 5": [],
+"2025-10-28|Google|Pomelli": [
+{
+"points": 291,
+"title": "Pomelli",
+"id": "45786324"
+},
+{
+"points": 4,
+"title": "Create on-brand marketing content for your business with Pomelli",
+"id": "45736489"
+},
+{
+"points": 2,
+"title": "Tried Google's Pomelli to generate branded content, my thoughts",
+"id": "45746985"
+}
+],
+"2025-10-28|IBM|Granite 4.0 Nano": [
+{
+"points": 6,
+"title": "Granite 4.0 Nano: Just how small can you go?",
+"id": "45771346"
+},
+{
+"points": 4,
+"title": "Granite 4.0 Nano: Just how small can you go?",
+"id": "45740792"
+},
+{
+"points": 1,
+"title": "Granite 4.0 Nano: Just how small can you go?",
+"id": "45733741"
+}
+],
+"2025-10-28|Microsoft|App Builder": [
+{
+"points": 2,
+"title": "Show HN: Teda.dev – AI app builder that beats Lovable",
+"id": "45864879"
+}
+],
+"2025-10-28|Microsoft|Workflows": [
+{
+"points": 169,
+"title": "Absurd Workflows: Durable Execution with Just Postgres",
+"id": "45797228"
+},
+{
+"points": 122,
+"title": "Show HN: Pipelex – Declarative language for repeatable AI workflows",
+"id": "45734865"
+},
+{
+"points": 4,
+"title": "Absurd Workflows: Durable Execution with Just Postgres",
+"id": "45802717"
+}
+],
+"2025-10-28|NVIDIA|NVIDIA Nemotron Nano 2 VL": [],
+"2025-10-28|MiniMax|MiniMax Hailuo 2.3": [],
+"2025-10-28|Adobe|Firefly Audio Model": [],
+"2025-10-28|Adobe|Firefly Speech Model": [],
+"2025-10-29|Cognition|SWE-1.5": [
+{
+"points": 11,
+"title": "Cognition Releases SWE-1.5: Near-SOTA Coding Performance at 950 tok/s",
+"id": "45753942"
+},
+{
+"points": 2,
+"title": "Cursor's Composer-1 vs. Windsurf's SWE-1.5: The Rise of Vertical Coding Models",
+"id": "45816231"
+},
+{
+"points": 2,
+"title": "Cognition – Introducing SWE-1.5: Our Fast Agent Model",
+"id": "45771277"
+}
+],
+"2025-10-29|MiniMax|Music-2.0": [],
+"2025-10-29|MiniMax|MiniMax Speech-2.6": [],
+"2025-10-31|Anomaly|OpenCode 1.0": [],
+"2025-11-03|Meituan|LongCat-Flash-Omni": [],
+"2025-11-04|Microsoft|MAI-Image-1": [
+{
+"points": 3,
+"title": "Microsoft AI's first in-house image generator MAI-Image-1 is now available",
+"id": "45817932"
+}
+],
+"2025-11-05|Edison Scientific|Kosmos": [
+{
+"points": 60,
+"title": "Kosmos: An AI Scientist for Autonomous Discovery",
+"id": "45823358"
+},
+{
+"points": 3,
+"title": "Kosmos: An AI Scientist for Autonomous Discovery",
+"id": "45954183"
+},
+{
+"points": 3,
+"title": "Kosmos: An AI Scientist for Autonomous Discovery",
+"id": "45945861"
+}
+],
+"2025-11-05|Motif Technologies|Motif-2-12.7B": [],
+"2025-11-06|iFlytek|Spark X1.5": [],
+"2025-11-10|Meta|Omnilingual ASR": [
+{
+"points": 162,
+"title": "Omnilingual ASR: Advancing automatic speech recognition for 1600 languages",
+"id": "45878826"
+},
+{
+"points": 2,
+"title": "Meta's Omnilingual ASR: Open-Source Speech Recognition for 1600 Languages",
+"id": "45888319"
+}
+],
+"2025-11-11|ElevenLabs|Scribe v2 Realtime": [
+{
+"points": 4,
+"title": "Show HN: Scribe v2 Realtime – new SOTA real-time speech to text model",
+"id": "45905100"
+}
+],
+"2025-11-12|World Labs|Marble": [
+{
+"points": 895,
+"title": "Marble Fountain",
+"id": "45866697"
+},
+{
+"points": 267,
+"title": "Marble: A Multimodal World Model",
+"id": "45907541"
+},
+{
+"points": 48,
+"title": "Marble by World Labs: Multimodal world model to create and edit 3D worlds",
+"id": "45902732"
+}
+],
+"2025-11-13|Google|Deep Research no NotebookLM": [],
+"2025-11-17|Amazon|Kiro CLI": [
+{
+"points": 4,
+"title": "Amazon Q CLI has become Kiro CLI",
+"id": "46039172"
+}
+],
+"2025-11-18|Allen AI|DR Tulu-8B": [],
+"2025-11-19|Meta|SAM 3D Objects": [],
+"2025-11-19|Xiaomi|MiMo-Embodied": [],
+"2025-11-20|Google|Nano Banana Pro (Gemini 3 Pro Image)": [
+{
+"points": 1275,
+"title": "Nano Banana Pro",
+"id": "45993296"
+},
+{
+"points": 6,
+"title": "Free Nano Banana Pro",
+"id": "46086587"
+},
+{
+"points": 6,
+"title": "How to Prompt Nano Banana Pro",
+"id": "46008503"
+}
+],
+"2025-11-20|Allen AI|Olmo 3": [
+{
+"points": 390,
+"title": "Olmo 3: Charting a path through the model flow to lead open-source AI",
+"id": "46001889"
+},
+{
+"points": 20,
+"title": "Olmo 3: Charting a path through the model flow to lead open-source AI",
+"id": "45993118"
+},
+{
+"points": 5,
+"title": "Olmo 3 is a fully open LLM",
+"id": "46022682"
+}
+],
+"2025-11-20|Perplexity|Comet para Android": [],
+"2025-11-20|Tencent|HunyuanVideo 1.5": [
+{
+"points": 3,
+"title": "HunyuanVideo 1.5: High-Quality AI Video Generation with Stable Motion",
+"id": "46074893"
+},
+{
+"points": 2,
+"title": "Tencent Releases HunyuanVideo-1.5 Open-Source AI Video Model for Consumer GPUs",
+"id": "46105654"
+}
+],
+"2025-11-21|Cursor|Cursor 2.1": [
+{
+"points": 3,
+"title": "Cursor 2.1: Improved Plan Mode, AI Code Review in Editor, and Instant Grep",
+"id": "46008703"
+}
+],
+"2025-11-24|Anthropic|Claude Code no aplicativo desktop": [],
+"2025-11-24|Anthropic|Claude for Chrome": [],
+"2025-11-24|Anthropic|Claude for Excel": [
+{
+"points": 11,
+"title": "Data Exfiltration in Claude for Excel",
+"id": "46007287"
+},
+{
+"points": 9,
+"title": "Data Exfiltration in Claude for Excel",
+"id": "46036247"
+}
+],
+"2025-11-24|OpenAI|Shopping research no ChatGPT": [],
+"2025-11-25|Black Forest Labs|FLUX.2 [pro]": [
+{
+"points": 1,
+"title": "Show HN: AI Model Arena – Compare Z-Image, Nano Banana Pro, and Flux.2 Pro",
+"id": "46134533"
+}
+],
+"2025-11-25|Black Forest Labs|FLUX.2 [dev]": [
+{
+"points": 3,
+"title": "Black-forest-labs/FLUX.2-dev",
+"id": "46046955"
+}
+],
+"2025-11-25|Black Forest Labs|FLUX.2 [flex]": [],
+"2025-11-27|StepFun|Step-Audio-R1": [],
+"2025-12-01|Kuaishou|Kling O1": [
+{
+"points": 3,
+"title": "Kling O1, the first unified multi-modal video foundation model",
+"id": "46108361"
+},
+{
+"points": 2,
+"title": "Show HN: Kling O1–Unified Multimodal Video Model for Consistent Video Generation",
+"id": "46119021"
+},
+{
+"points": 1,
+"title": "Show HN: Kling O1 Image –Consistent Image Generation from Multi-Reference Inputs",
+"id": "46143598"
+}
+],
+"2025-12-01|Arcee AI|Trinity Mini": [
+{
+"points": 70,
+"title": "Arcee Trinity Mini: US-Trained Moe Model",
+"id": "46115682"
+},
+{
+"points": 4,
+"title": "Arcee AI Trinity Mini and Nano – US based open weight models",
+"id": "46113841"
+}
+],
+"2025-12-01|NVIDIA|NVIDIA DRIVE Alpamayo-R1": [],
+"2025-12-01|Shengshu|Vidu Q2 Image": [],
+"2025-12-02|Amazon|Amazon Nova 2 Lite": [],
+"2025-12-02|Amazon|Amazon Nova 2 Sonic": [],
+"2025-12-02|Amazon|AWS DevOps Agent": [
+{
+"points": 3,
+"title": "AWS DevOps Agent (Preview)",
+"id": "46162101"
+}
+],
+"2025-12-02|Amazon|AWS Security Agent": [],
+"2025-12-02|Amazon|Kiro autonomous agent": [
+{
+"points": 2,
+"title": "Kiro Autonomous Agent",
+"id": "46125570"
+}
+],
+"2025-12-03|Kuaishou|Kling Video 2.6": [],
+"2025-12-03|Microsoft|VibeVoice-Realtime": [
+{
+"points": 5,
+"title": "Microsoft open sources text-to-speech model VibeVoice‑Realtime‑0.5B",
+"id": "46147423"
+}
+],
+"2025-12-03|Nous Research|Hermes 4.3": [],
+"2025-12-03|ByteDance|Seedream 4.5": [
+{
+"points": 6,
+"title": "Show HN: Doubao Seedream 4.5 – next‑gen image creation and editing model",
+"id": "46132999"
+},
+{
+"points": 3,
+"title": "Seedream 4.5",
+"id": "46133851"
+},
+{
+"points": 1,
+"title": "Show HN: Seedream 4.5 – High-Consistency AI Image Generation for Creators",
+"id": "46142882"
+}
+],
+"2025-12-05|Essential AI|Rnj-1": [
+{
+"points": 6,
+"title": "Rnj-1: Building Instruments of Intelligence",
+"id": "46171445"
+},
+{
+"points": 2,
+"title": "Rnj-1: Building Instruments of Intelligence",
+"id": "46184059"
+},
+{
+"points": 2,
+"title": "Rnj-1: Building Instruments of Intelligence",
+"id": "46175948"
+}
+],
+"2025-12-05|Meituan|LongCat-Image": [],
+"2025-12-08|Anthropic|Claude Code no Slack": [],
+"2025-12-08|Recraft|Agentic mode": [],
+"2025-12-09|Inception (G42)|Jais 2": [
+{
+"points": 1,
+"title": "Jais 2: A Blueprint for Sovereign AI",
+"id": "46309159"
+}
+],
+"2025-12-09|Mistral|Devstral 2": [],
+"2025-12-09|Mistral|Mistral Vibe CLI": [
+{
+"points": 745,
+"title": "Mistral releases Devstral2 and Mistral Vibe CLI",
+"id": "46205437"
+}
+],
+"2025-12-09|Mistral|Devstral Small 2": [],
+"2025-12-09|Nous Research|Nomos 1": [],
+"2025-12-11|Allen AI|Molmo 2": [
+{
+"points": 1,
+"title": "Molmo 2: State-of-the-art video understanding, pointing, and tracking multimodal",
+"id": "46291300"
+}
+],
+"2025-12-11|Runway|Gen-4.5": [],
+"2025-12-11|Google|Gemini Deep Research Agent": [],
+"2025-12-11|Zhipu AI|GLM-TTS": [],
+"2025-12-11|Zhipu AI|SCAIL-Preview": [],
+"2025-12-12|Allen AI|Olmo 3.1": [],
+"2025-12-12|Thinking Machines|Tinker": [
+{
+"points": 5,
+"title": "Tinker: General Availability and Vision Input",
+"id": "46247245"
+},
+{
+"points": 2,
+"title": "Tinker: General Availability and Vision Input",
+"id": "46259554"
+},
+{
+"points": 1,
+"title": "Tinker: General Availability and Vision Input",
+"id": "46339228"
+}
+],
+"2025-12-15|NVIDIA|Isaac GR00T N1.6": [],
+"2025-12-15|NVIDIA|NVIDIA Nemotron 3 Nano": [
+{
+"points": 2,
+"title": "The Open Evaluation Standard: Benchmarking Nvidia Nemotron 3 Nano",
+"id": "46315566"
+},
+{
+"points": 1,
+"title": "Taking the new Nvidia Nemotron 3 Nano model for a spin",
+"id": "46313671"
+}
+],
+"2025-12-16|Microsoft|TRELLIS.2": [
+{
+"points": 86,
+"title": "TRELLIS.2: state-of-the-art large 3D generative model (4B)",
+"id": "46295295"
+},
+{
+"points": 3,
+"title": "TRELLIS.2",
+"id": "46302084"
+}
+],
+"2025-12-16|OpenAI|GPT Image 1.5": [
+{
+"points": 522,
+"title": "GPT Image 1.5",
+"id": "46291941"
+},
+{
+"points": 2,
+"title": "Built a web UI for OpenAI's GPT Image 1.5 (Next.js 16 and React 19)",
+"id": "46309128"
+},
+{
+"points": 2,
+"title": "Show HN: GPT Image 1.5 – An AI image editor with conversational editing",
+"id": "46296925"
+}
+],
+"2025-12-16|Meta|SAM Audio": [
+{
+"points": 168,
+"title": "Our new SAM audio model transforms audio editing",
+"id": "46293932"
+},
+{
+"points": 3,
+"title": "Show HN: AudioGhost AI – Run Meta's Sam-Audio on Consumer GPUs (4GB-6GB VRAM)",
+"id": "46368333"
+}
+],
+"2025-12-16|Black Forest Labs|FLUX.2 [max]": [
+{
+"points": 1,
+"title": "FLUX.2 [max]",
+"id": "46289426"
+}
+],
+"2025-12-16|Mistral|Mistral Small Creative": [
+{
+"points": 5,
+"title": "Mistral Small Creative",
+"id": "46305110"
+}
+],
+"2025-12-16|ByteDance|Seedance 1.5 pro": [
+{
+"points": 2,
+"title": "Seedance 1.5 Pro, better than Kling 2.6. New SOTA image to video model",
+"id": "46365349"
+},
+{
+"points": 1,
+"title": "Show HN: Seedance 1.5 Pro – Native Audio-Visual AI Video Generation",
+"id": "46298791"
+},
+{
+"points": 1,
+"title": "Seedance 1.5 Pro",
+"id": "46290283"
+}
+],
+"2025-12-17|xAI|Grok Voice Agent API": [
+{
+"points": 2,
+"title": "Grok Voice Agent API: Bringing the Power of Grok Voice to All Developers",
+"id": "46305253"
+}
+],
+"2025-12-17|Tencent|HY-World 1.5 (WorldPlay)": [],
+"2025-12-18|Luma|Ray3 Modify": [],
+"2025-12-19|Google|MedASR": [],
+"2025-12-19|Alibaba|Qwen-Image-Layered": [
+{
+"points": 130,
+"title": "Qwen-Image-Layered: transparency and layer aware open diffusion model",
+"id": "46321972"
+},
+{
+"points": 3,
+"title": "Qwen-Image-Layered: Layered Decomposition for Inherent Editablity",
+"id": "46359128"
+},
+{
+"points": 3,
+"title": "Qwen-Image-Layered: Towards Inherent Editability via Layer Decomposition",
+"id": "46330622"
+}
+],
+"2025-12-23|Alibaba|Qwen-Image-Edit-2511": [
+{
+"points": 1,
+"title": "Show HN: Web playground for Qwen-Image-Edit-2511",
+"id": "46382357"
+}
+],
+"2025-12-29|NAVER Cloud|HyperCLOVA X SEED 8B Omni": [],
+"2025-12-29|NAVER Cloud|HyperCLOVA X SEED 32B Think": [],
+"2025-12-30|Tencent|HY-Motion 1.0": [
+{
+"points": 2,
+"title": "Hy-Motion 1.0: Scaling Flow Matching Models for 3D Motion Generation",
+"id": "46435215"
+}
+],
+"2025-12-31|LG AI Research|K-EXAONE": [],
+"2025-12-31|Alibaba|Qwen-Image-2512": [
+{
+"points": 7,
+"title": "Qwen-Image-2512",
+"id": "46442921"
+},
+{
+"points": 4,
+"title": "A New Year gift from Qwen: Qwen-Image-2512 is here",
+"id": "46443105"
+},
+{
+"points": 2,
+"title": "How to Run Qwen-Image-2512 Locally in ComfyUI",
+"id": "46444454"
+}
+],
+"2026-01-05|NVIDIA|Alpamayo 1": [],
+"2026-01-05|NVIDIA|Cosmos Reason 2": [
+{
+"points": 2,
+"title": "Nvidia Cosmos Reason 2 Brings Advanced Reasoning to Physical AI",
+"id": "46514050"
+}
+],
+"2026-01-05|Technology Innovation Institute|Falcon-H1 Arabic": [
+{
+"points": 3,
+"title": "Falcon-H1-Arabic: Pushing the Boundaries of Arabic Language AI",
+"id": "46514067"
+}
+],
+"2026-01-05|Technology Innovation Institute|Falcon H1R 7B": [
+{
+"points": 2,
+"title": "Falcon H1R 7B",
+"id": "46500672"
+}
+],
+"2026-01-05|Liquid AI|LFM2.5": [],
+"2026-01-06|Lightricks|LTX-2": [
+{
+"points": 2,
+"title": "Lightricks (LTX-2 video model company) CEO answers \"why open source releases?\"",
+"id": "46543153"
+},
+{
+"points": 2,
+"title": "LTX-2 AI Video Generator",
+"id": "46526262"
+}
+],
+"2026-01-08|AI21|Jamba2": [],
+"2026-01-13|Kyutai|Pocket TTS": [
+{
+"points": 635,
+"title": "Pocket TTS: A high quality TTS that gives your CPU a voice",
+"id": "46628329"
+}
+],
+"2026-01-14|Zhipu AI|GLM-Image": [
+{
+"points": 5,
+"title": "GLM-Image",
+"id": "46611775"
+},
+{
+"points": 4,
+"title": "GLM-Image Auto-Regressive for Dense-Knowledge and High-Fidelity Image Generation",
+"id": "46612160"
+},
+{
+"points": 2,
+"title": "GLM-Image: Open-Source Auto-Regressive Model for Image Generation",
+"id": "46617033"
+}
+],
+"2026-01-14|Meituan|LongCat-Flash-Thinking-2601": [],
+"2026-01-14|StepFun|Step-Audio-R1.1": [],
+"2026-01-15|NVIDIA|PersonaPlex 7B": [],
+"2026-01-15|Alibaba|Qwen-Image-Edit-Max": [],
+"2026-01-15|Alibaba|Wan2.6 Flash": [],
+"2026-01-15|Black Forest Labs|FLUX.2 [klein]": [
+{
+"points": 227,
+"title": "FLUX.2 [Klein]: Towards Interactive Visual Intelligence",
+"id": "46653721"
+},
+{
+"points": 14,
+"title": "Flux.2 Klein 4B (Apache 2.0)",
+"id": "46685035"
+},
+{
+"points": 6,
+"title": "FLUX.2 [Klein]: Towards Interactive Visual Intelligence",
+"id": "46634137"
+}
+],
+"2026-01-16|MiniMax|Music-2.5": [],
+"2026-01-21|Microsoft|VibeVoice-ASR": [
+{
+"points": 11,
+"title": "VibeVoice-ASR: speech-to-text model designed to handle 60-minute long-form audio",
+"id": "46840218"
+},
+{
+"points": 3,
+"title": "Microsoft releases VibeVoice-ASR, an open speech-to-text model",
+"id": "46732776"
+},
+{
+"points": 2,
+"title": "VibeVoice-ASR: STT with diarization and no chunking",
+"id": "46755122"
+}
+],
+"2026-01-21|World Labs|World API": [
+{
+"points": 3,
+"title": "Benchmarking LLM Accuracy in Real-World API Orchestration",
+"id": "46703386"
+},
+{
+"points": 2,
+"title": "The World API",
+"id": "46711264"
+}
+],
+"2026-01-22|Alibaba|Qwen3-TTS": [
+{
+"points": 744,
+"title": "Qwen3-TTS family is now open sourced: Voice design, clone, and generation",
+"id": "46719229"
+},
+{
+"points": 9,
+"title": "Rewritten Qwen3-TTS in Rust",
+"id": "46810399"
+},
+{
+"points": 4,
+"title": "Tried Qwen3-TTS Open source to clone my voice and created a video",
+"id": "46730238"
+}
+],
+"2026-01-23|MiniMax|Speech-2.8": [],
+"2026-01-23|Ollama|ollama launch": [
+{
+"points": 56,
+"title": "ollama launch",
+"id": "46745138"
+}
+],
+"2026-01-26|Upstage|Solar Pro 3": [],
+"2026-01-26|Tencent|HunyuanImage 3.0-Instruct": [],
+"2026-01-26|Luma|Ray3.14": [],
+"2026-01-27|Arcee AI|Trinity Large": [
+{
+"points": 231,
+"title": "Trinity large: An open 400B sparse MoE model",
+"id": "46789561"
+},
+{
+"points": 1,
+"title": "Trinity-Large: a frontier-scale model",
+"id": "46792839"
+}
+],
+"2026-01-27|MBZUAI|K2 Think V2": [],
+"2026-01-27|OpenAI|Prism": [
+{
+"points": 781,
+"title": "Prism",
+"id": "46783752"
+},
+{
+"points": 6,
+"title": "OpenAI Prism",
+"id": "46783605"
+},
+{
+"points": 4,
+"title": "Show HN: Prism AI – A research agent that generates 2D/3D visualizations",
+"id": "46854260"
+}
+],
+"2026-01-27|Mistral|Mistral Vibe 2.0": [
+{
+"points": 5,
+"title": "Mistral Vibe 2.0",
+"id": "46782239"
+},
+{
+"points": 4,
+"title": "Terminally online Mistral Vibe 2.0",
+"id": "46808332"
+}
+],
+"2026-01-28|Google|Gemini in Chrome com auto browse": [],
+"2026-01-28|LM Studio|LM Studio 0.4.0": [],
+"2026-01-29|Alibaba|Qwen3-ASR": [
+{
+"points": 7,
+"title": "Qwen3-ASR Technical Report",
+"id": "46830595"
+},
+{
+"points": 5,
+"title": "Qwen3-ASR and Qwen3-ForcedAligner Is Now Open Sourced",
+"id": "46810655"
+}
+],
+"2026-01-30|Shengshu|Vidu Q3": [],
+"2026-01-31|Kuaishou|Kling Video 3.0": [
+{
+"points": 4,
+"title": "Show HN: Kling VIDEO 3.0 released: 15-second AI video generation model",
+"id": "46835895"
+}
+],
+"2026-01-31|Kuaishou|Kling Image 3.0": [],
+"2026-02-02|StepFun|Step 3.5 Flash": [
+{
+"points": 7,
+"title": "Step 3.5 Flash",
+"id": "46851806"
+},
+{
+"points": 3,
+"title": "Step 3.5 Flash LLM model, agentic coding ~18x faster than GLM 4.7 / Kimi K2.5",
+"id": "46863873"
+},
+{
+"points": 3,
+"title": "Step 3.5 Flash",
+"id": "46947847"
+}
+],
+"2026-02-04|Amazon|Alexa+": [
+{
+"points": 2,
+"title": "Amazon's Alexa+ Now Free for All U.S. Prime Members",
+"id": "46897093"
+},
+{
+"points": 1,
+"title": "Alexa+ powered by Anthropic now Generally available in the US",
+"id": "46889838"
+}
+],
+"2026-02-04|Mistral|Voxtral Transcribe 2": [
+{
+"points": 1012,
+"title": "Voxtral Transcribe 2",
+"id": "46886735"
+}
+],
+"2026-02-05|Meituan|LongCat-Flash-Lite": [],
+"2026-02-06|Baidu|ERNIE 5.0": [
+{
+"points": 2,
+"title": "Ernie 5.0 Technical Report",
+"id": "46945446"
+}
+],
+"2026-02-10|Warp|Oz": [
+{
+"points": 56,
+"title": "Dr. Oz pushes AI avatars as a fix for rural health care",
+"id": "47016920"
+},
+{
+"points": 7,
+"title": "Oz",
+"id": "46961506"
+},
+{
+"points": 1,
+"title": "Introducing Oz: the orchestration platform for cloud agents",
+"id": "46997037"
+}
+],
+"2026-02-11|iFlytek|Spark X2": [],
+"2026-02-11|Shengshu|Vidu Q3 Turbo": [],
+"2026-02-12|Kyutai|Hibiki-Zero": [
+{
+"points": 1,
+"title": "Hibiki-Zero:real-time and multilingual speech translation model",
+"id": "46992501"
+}
+],
+"2026-02-12|ByteDance|Seedance 2.0": [
+{
+"points": 23,
+"title": "'It's over for us': release of AI video generator Seedance 2.0 spooks Hollywood",
+"id": "47022952"
+},
+{
+"points": 9,
+"title": "Disney sends cease and desist letter to ByteDance over Seedance 2.0",
+"id": "47009132"
+},
+{
+"points": 8,
+"title": "Ask HN: Why are there no talks about Seedance 2.0 on Hacker News?",
+"id": "47064523"
+}
+],
+"2026-02-17|Recraft|Recraft V4": [
+{
+"points": 2,
+"title": "Recraft V4",
+"id": "47059810"
+}
+],
+"2026-02-18|Google|Lyria 3": [
+{
+"points": 39,
+"title": "Lyria 3",
+"id": "47062463"
+},
+{
+"points": 8,
+"title": "Google's Lyria 3: make 30-second audio tracks using text or images (in beta)",
+"id": "47068546"
+},
+{
+"points": 4,
+"title": "Lyria 3 with realtime music generation",
+"id": "47063027"
+}
+],
+"2026-02-24|Notion|Notion Custom Agents": [],
+"2026-02-24|Inception Labs|Mercury 2": [
+{
+"points": 351,
+"title": "Mercury 2: Fast reasoning LLM powered by diffusion",
+"id": "47144464"
+},
+{
+"points": 16,
+"title": "Mercury 2: Diffusion Reasoning Model",
+"id": "47137731"
+},
+{
+"points": 2,
+"title": "Mercury 2: The First Diffusion Model That 'Thinks'\" [video]",
+"id": "47212278"
+}
+],
+"2026-02-24|Cognition|Devin 2.2": [
+{
+"points": 4,
+"title": "Devin 2.2",
+"id": "47141408"
+}
+],
+"2026-02-25|Perplexity|Perplexity Computer": [
+{
+"points": 11,
+"title": "Perplexity Computer",
+"id": "47153775"
+},
+{
+"points": 4,
+"title": "Perplexity Computer",
+"id": "47168151"
+},
+{
+"points": 3,
+"title": "Perplexity Computer",
+"id": "47158108"
+}
+],
+"2026-02-26|Google|Nano Banana 2": [
+{
+"points": 605,
+"title": "Nano Banana 2: Google's latest AI image generation model",
+"id": "47167858"
+},
+{
+"points": 8,
+"title": "Nano Banana 2",
+"id": "47167773"
+},
+{
+"points": 3,
+"title": "Nano Banana 2 is real！Gemini 3.1 Flash Image just appeared in Vertex AI Catalog",
+"id": "47150097"
+}
+],
+"2026-03-03|Alibaba|Qwen-Image-2.0-Pro": [],
+"2026-03-04|Microsoft|Phi-4-Reasoning-Vision-15B": [
+{
+"points": 3,
+"title": "Phi-4-reasoning-vision-15B",
+"id": "47258723"
+}
+],
+"2026-03-04|Google|Cinematic Video Overviews do NotebookLM": [],
+"2026-03-04|MiniMax|MiniMax Music 2.5+": [],
+"2026-03-05|OpenAI|ChatGPT for Excel": [
+{
+"points": 3,
+"title": "ChatGPT for Excel and new financial data integrations",
+"id": "47298946"
+},
+{
+"points": 2,
+"title": "ChatGPT for Excel and new financial data integrations",
+"id": "47267234"
+},
+{
+"points": 2,
+"title": "ChatGPT for Excel",
+"id": "47265255"
+}
+],
+"2026-03-05|Amazon|Amazon Connect Health": [],
+"2026-03-05|Allen AI|OLMo Hybrid": [
+{
+"points": 3,
+"title": "Olmo Hybrid",
+"id": "47264773"
+},
+{
+"points": 2,
+"title": "Olmo Hybrid",
+"id": "47264330"
+}
+],
+"2026-03-05|Lightricks|LTX-2.3": [],
+"2026-03-06|OpenAI|Codex Security": [
+{
+"points": 35,
+"title": "Codex Security: now in research preview",
+"id": "47278862"
+},
+{
+"points": 5,
+"title": "Why Codex Security Doesn't Include a SAST Report",
+"id": "47403930"
+},
+{
+"points": 2,
+"title": "Why Codex Security Doesn't Include a SAST Report",
+"id": "47433713"
+}
+],
+"2026-03-09|JetBrains|JetBrains Air": [
+{
+"points": 26,
+"title": "Jetbrains: Air Launches as Public Preview – A New Wave of Dev Tooling",
+"id": "47310076"
+}
+],
+"2026-03-09|Runway|Runway Characters": [],
+"2026-03-09|JetBrains|Junie CLI": [],
+"2026-03-10|Hume AI|TADA": [
+{
+"points": 103,
+"title": "TADA: Speech generation through text-acoustic synchronization",
+"id": "47332054"
+}
+],
+"2026-03-11|NVIDIA|Nemotron 3 Super": [
+{
+"points": 13,
+"title": "Nvidia Nemotron 3 Super",
+"id": "47337803"
+},
+{
+"points": 7,
+"title": "NVIDIA Nemotron 3 Super",
+"id": "47349022"
+},
+{
+"points": 4,
+"title": "Nvidia Nemotron 3 Super",
+"id": "47345855"
+}
+],
+"2026-03-11|Meituan|LongCat-Flash-Omni-2603": [],
+"2026-03-11|Reka|Reka Edge": [
+{
+"points": 8,
+"title": "Reka Edge – 7B fast, efficient VLM (open-weights)",
+"id": "47339155"
+}
+],
+"2026-03-13|Replit|Replit Agent 4": [
+{
+"points": 3,
+"title": "Replit Agent 4: Built for Creativity",
+"id": "47347155"
+},
+{
+"points": 2,
+"title": "Replit Agent 4",
+"id": "47337681"
+}
+],
+"2026-03-16|NVIDIA|Isaac GR00T N1.7": [],
+"2026-03-16|NVIDIA|Nemotron 3 Nano 4B": [
+{
+"points": 7,
+"title": "Nemotron 3 Nano 4B: A Compact Hybrid Model for Efficient Local AI",
+"id": "47424723"
+}
+],
+"2026-03-16|Mistral|Leanstral": [
+{
+"points": 783,
+"title": "Leanstral: Open-source agent for trustworthy coding and formal proof engineering",
+"id": "47404796"
+},
+{
+"points": 5,
+"title": "Mistral.ai Leanstral: open-source model designed for engineering",
+"id": "47402813"
+}
+],
+"2026-03-17|Midjourney|Midjourney V8": [],
+"2026-03-18|Google|Stitch (vibe design)": [
+{
+"points": 5,
+"title": "\"Vibe Design\" with Stitch",
+"id": "47429153"
+},
+{
+"points": 4,
+"title": "Stitch – Design with AI",
+"id": "47436354"
+},
+{
+"points": 2,
+"title": "Design UI Using AI with Stitch from Google Labs",
+"id": "47455109"
+}
+],
+"2026-03-18|Google|Google AI Studio Build full-stack": [],
+"2026-03-18|Xiaomi|MiMo-V2-Omni": [
+{
+"points": 3,
+"title": "Xiaomi MiMo-V2-Omni: See, Hear, Act in the Agentic Era",
+"id": "47428036"
+}
+],
+"2026-03-18|Xiaomi|MiMo-V2-TTS": [],
+"2026-03-18|Perplexity|Comet para iPhone": [],
+"2026-03-19|Adobe|Firefly custom models": [],
+"2026-03-22|Baidu|DuMate": [],
+"2026-03-23|Luma|Uni-1": [
+{
+"points": 4,
+"title": "Lumalabs Uni-1",
+"id": "47496901"
+}
+],
+"2026-03-23|Mistral|Voxtral TTS": [
+{
+"points": 3,
+"title": "Voxtral TTS",
+"id": "47617990"
+},
+{
+"points": 3,
+"title": "Voxtral TTS – Text to Speech Generator",
+"id": "47561854"
+},
+{
+"points": 2,
+"title": "Mistral Voxtral TTS Running On-Device via MLX on Apple Devices",
+"id": "47554102"
+}
+],
+"2026-03-24|Allen AI|MolmoWeb": [
+{
+"points": 9,
+"title": "AI2 MolmoWeb: An open agent for automating web tasks",
+"id": "47506037"
+},
+{
+"points": 2,
+"title": "MolmoWeb: Give it a task, it clicks, types, and navigates the web itself",
+"id": "47516063"
+}
+],
+"2026-03-25|Meituan|LongCat-Next": [],
+"2026-03-26|Google|Gemini 3.1 Flash Live": [
+{
+"points": 13,
+"title": "Gemini 3.1 Flash Live: Making audio AI more natural and reliable",
+"id": "47531698"
+},
+{
+"points": 2,
+"title": "Gemini 3.1 Flash Live: Making audio AI more natural and reliable",
+"id": "47545017"
+}
+],
+"2026-03-26|Suno|v5.5": [],
+"2026-03-26|Cohere|Cohere Transcribe": [
+{
+"points": 221,
+"title": "Cohere Transcribe: Speech Recognition",
+"id": "47589818"
+},
+{
+"points": 4,
+"title": "Cohere Transcribe: a new in open-source speech recognition",
+"id": "47530904"
+}
+],
+"2026-03-30|Meituan|LongCat-AudioDiT": [],
+"2026-03-31|Google|Veo 3.1 Lite": [
+{
+"points": 3,
+"title": "Build with Veo 3.1 Lite, our most cost-effective video generation model",
+"id": "47589686"
+}
+],
+"2026-04-01|Alibaba|Wan2.7-Image": [],
+"2026-04-01|Arcee AI|Trinity-Large-Thinking": [
+{
+"points": 56,
+"title": "Trinity Large Thinking",
+"id": "47609241"
+},
+{
+"points": 6,
+"title": "Arcee-AI Trinity-Large-Thinking",
+"id": "47609285"
+},
+{
+"points": 5,
+"title": "Trinity-Large-Thinking: Scaling an Open Source Frontier Agent",
+"id": "47649905"
+}
+],
+"2026-04-02|Cursor|Cursor 3": [
+{
+"points": 544,
+"title": "Cursor 3",
+"id": "47618084"
+}
+],
+"2026-04-03|Alibaba|Wan2.7": [],
+"2026-04-07|Allen AI|WildDet3D": [
+{
+"points": 1,
+"title": "WildDet3D: Scaling Promptable 3D Detection in the Wild",
+"id": "47720340"
+},
+{
+"points": 1,
+"title": "WildDet3D: Open model that look at a single photo and understand objects in 3D",
+"id": "47677751"
+}
+],
+"2026-04-07|Cognition|SWE-1.6": [
+{
+"points": 1,
+"title": "Cognition Announces SWE 1.6",
+"id": "47679799"
+}
+],
+"2026-04-08|Google|Notebooks no Gemini": [],
+"2026-04-09|LG AI Research|EXAONE 4.5": [],
+"2026-04-10|MiniMax|Music-2.6": [],
+"2026-04-13|Shengshu|Vidu Q3 Reference-to-Video": [],
+"2026-04-14|Google|Gemini Robotics-ER 1.6": [
+{
+"points": 219,
+"title": "Gemini Robotics-ER 1.6",
+"id": "47779094"
+},
+{
+"points": 6,
+"title": "Gemini Robotics-ER 1.6: Embodied reasoning for real-world robotics tasks",
+"id": "47766946"
+}
+],
+"2026-04-14|Anthropic|Claude Code desktop redesenhado": [],
+"2026-04-14|Midjourney|Midjourney V8.1": [],
+"2026-04-15|Google|Gemini 3.1 Flash TTS": [
+{
+"points": 20,
+"title": "Gemini 3.1 Flash TTS: the next generation of expressive AI speech",
+"id": "47781492"
+},
+{
+"points": 18,
+"title": "Gemini 3.1 Flash TTS – with directed prompts",
+"id": "47782610"
+},
+{
+"points": 1,
+"title": "Gemini 3.1 Flash TTS",
+"id": "47789323"
+}
+],
+"2026-04-15|Google|Gemini para Mac": [],
+"2026-04-15|Baidu|ERNIE-Image": [],
+"2026-04-16|Physical Intelligence|π0.7": [
+{
+"points": 3,
+"title": "Π0.7: A Steerable Model with Emergent Capabilities",
+"id": "47839042"
+},
+{
+"points": 1,
+"title": "Physical Intelligence π0.7: A Steerable Model with Emergent Capabilities",
+"id": "47816372"
+}
+],
+"2026-04-16|Perplexity|Personal Computer": [
+{
+"points": 3,
+"title": "Perplexity: Today we're releasing Personal Computer",
+"id": "47803960"
+},
+{
+"points": 2,
+"title": "Perplexity Personal Computer",
+"id": "47798908"
+}
+],
+"2026-04-17|Anthropic|Claude Design": [
+{
+"points": 1235,
+"title": "Claude Design",
+"id": "47806725"
+},
+{
+"points": 387,
+"title": "Thoughts and feelings around Claude Design",
+"id": "47818700"
+},
+{
+"points": 122,
+"title": "Figma's woes compound with Claude Design",
+"id": "47832366"
+}
+],
+"2026-04-20|Meituan|LongCat-2.0-Preview": [],
+"2026-04-21|Google|Deep Research agent (04-2026)": [
+{
+"points": 14,
+"title": "Show HN: Almanac MCP, turn Claude Code into a Deep Research agent",
+"id": "47855284"
+},
+{
+"points": 2,
+"title": "Converting Claude Code into the top scoring deep research agent",
+"id": "47953372"
+},
+{
+"points": 1,
+"title": "Show HN: Writing a deep-research agent from scratch",
+"id": "47987944"
+}
+],
+"2026-04-22|OpenAI|Workspace agents": [
+{
+"points": 161,
+"title": "Workspace Agents in ChatGPT",
+"id": "47866860"
+},
+{
+"points": 51,
+"title": "OpenAI: Workspace Agents for Business",
+"id": "47867085"
+}
+],
+"2026-04-22|Essential AI|Rnj-1.5": [],
+"2026-04-23|InclusionAI|Ling-2.6": [
+{
+"points": 2,
+"title": "Ant Group Unveils Ling-2.6-Flash",
+"id": "47862944"
+},
+{
+"points": 2,
+"title": "Ling 2.6 (Flash and 1T): Efficient Open Models Competing on Agentic Benchmarks",
+"id": "48035126"
+},
+{
+"points": 2,
+"title": "Ling-2.6-1T: A Trillion-Parameter Comprehensive Flagship Model for Complex Tasks",
+"id": "47973974"
+}
+],
+"2026-04-23|xAI|Grok Voice 1.0": [],
+"2026-04-23|Xiaomi|MiMo-V2.5-TTS": [
+{
+"points": 2,
+"title": "MiMo-v2.5-TTS Series",
+"id": "47884245"
+}
+],
+"2026-04-27|Lovable|Lovable para iOS e Android": [],
+"2026-04-28|Amazon|Amazon Quick": [
+{
+"points": 2,
+"title": "AWS launches Amazon Quick desktop AI assistant",
+"id": "47944871"
+}
+],
+"2026-04-28|IBM|IBM Bob": [
+{
+"points": 4,
+"title": "IBM Bob",
+"id": "47935450"
+},
+{
+"points": 3,
+"title": "IBM Bob: AI Development Partner",
+"id": "47944507"
+}
+],
+"2026-04-28|Mistral|Mistral Medium 3.5": [
+{
+"points": 500,
+"title": "Mistral Medium 3.5",
+"id": "47949642"
+},
+{
+"points": 4,
+"title": "Mistral Medium 3.5 128B",
+"id": "47968810"
+},
+{
+"points": 2,
+"title": "Mistral Medium 3.5 Is Now Available in Puter.js",
+"id": "48056919"
+}
+],
+"2026-04-28|Alibaba|HappyHorse 1.0": [],
+"2026-04-28|Poolside|Laguna M.1": [
+{
+"points": 5,
+"title": "Laguna XS.2 and Laguna M.1 by Poolside",
+"id": "47936628"
+}
+],
+"2026-04-29|IBM|Granite Vision 4.1": [],
+"2026-04-29|IBM|Granite Speech 4.1": [],
+"2026-04-29|StepFun|Step Image Edit 2": [],
+"2026-04-29|ElevenLabs|ElevenMusic": [
+{
+"points": 1,
+"title": "ElevenLabs launches ElevenMusic",
+"id": "47950239"
+}
+],
+"2026-04-29|Zed|Zed 1.0": [
+{
+"points": 2153,
+"title": "Zed 1.0",
+"id": "47949027"
+},
+{
+"points": 4,
+"title": "Zed 1.0 is out – the end of Electron-based IDEs",
+"id": "47963564"
+}
+],
+"2026-04-29|Deepgram|Flux Multilingual": [],
+"2026-04-30|Anthropic|Claude Security": [
+{
+"points": 4,
+"title": "Claude Security",
+"id": "48021454"
+},
+{
+"points": 4,
+"title": "Claude Security enters public beta",
+"id": "47967041"
+},
+{
+"points": 2,
+"title": "Claude Security is now in public beta for Claude Enterprise customers",
+"id": "47965487"
+}
+],
+"2026-05-03|Technology Innovation Institute|Falcon Perception": [],
+"2026-05-04|Cartesia|Sonic 3.5": [],
+"2026-05-05|Allen AI|MolmoAct 2": [],
+"2026-05-06|Alibaba|Fun-Music v1": [],
+"2026-05-07|Anthropic|Claude for Excel, PowerPoint e Word": [],
+"2026-05-07|OpenAI|GPT-Realtime-2": [
+{
+"points": 8,
+"title": "OpenAI launches GPT-Realtime-2",
+"id": "48052118"
+},
+{
+"points": 1,
+"title": "Building low-latency voice agents in 3 lines of code with GPT Realtime 2 and AG2",
+"id": "48138922"
+}
+],
+"2026-05-08|InclusionAI|Ring-2.6": [
+{
+"points": 2,
+"title": "InclusionAI/Ring-2.6-1T is now open-sourced",
+"id": "48157599"
+}
+],
+"2026-05-09|Baidu|ERNIE 5.1": [
+{
+"points": 2,
+"title": "Baidu ERNIE 5.1 just dropped",
+"id": "48091012"
+}
+],
+"2026-05-19|Google|Gemini Omni Flash": [
+{
+"points": 2,
+"title": "Show HN: Gemini Omni flash video editor and generator",
+"id": "48249271"
+},
+{
+"points": 2,
+"title": "Show HN: Gemini Omni Flash access notes and AI video generator",
+"id": "48219536"
+},
+{
+"points": 2,
+"title": "Gemini Omni Gemini Omni Flash is rolling out starting today",
+"id": "48196298"
+}
+],
+"2026-05-19|Google|Pomelli Agent": [],
+"2026-05-19|Alibaba|Qwen3.5-LiveTranslate-Flash-Realtime": [],
+"2026-05-20|Cohere|Command A+": [
+{
+"points": 5,
+"title": "Command A+: Making sovereign agentic capabilities available to all",
+"id": "48210308"
+},
+{
+"points": 4,
+"title": "Cohere Open-Sources Command A+, a 218B Moe Model That Runs on Two H100s",
+"id": "48246750"
+},
+{
+"points": 3,
+"title": "Command A+: Making sovereign agentic capabilities available to all",
+"id": "48222709"
+}
+],
+"2026-05-20|Stability AI|Stable Audio 3.0": [],
+"2026-05-21|Runway|Aleph 2.0": [],
+"2026-05-21|Meituan|LongCat-Video-Avatar 1.5": [],
+"2026-05-21|Runway|Edit Studio": [],
+"2026-05-26|ElevenLabs|Music v2": [],
+"2026-05-27|Sourcegraph|Amp, Rebuilt": [],
+"2026-05-28|Mistral|Vibe": [
+{
+"points": 553,
+"title": "Please Do Not Vibe Fuck Up This Software",
+"id": "48342705"
+},
+{
+"points": 215,
+"title": "Vibe coding my way to a healthy family: Introducing Gamow Labs",
+"id": "48471048"
+},
+{
+"points": 46,
+"title": "Vibe Coding Is Not Engineering",
+"id": "48335640"
+}
+],
+"2026-05-28|ElevenLabs|Dubbing v2": [],
+"2026-05-29|MiniMax|MiniMax Code": [],
+"2026-05-29|StepFun|Step 3.7 Flash": [
+{
+"points": 48,
+"title": "Step 3.7 Flash",
+"id": "48322451"
+},
+{
+"points": 9,
+"title": "Step 3.7 Flash – Open-source multimodal model for speed and agents",
+"id": "48318960"
+},
+{
+"points": 5,
+"title": "Step 3.7 Flash – 198B-A11B MoE vision-language model",
+"id": "48340949"
+}
+],
+"2026-06-01|NVIDIA|Cosmos 3": [
+{
+"points": 150,
+"title": "Nvidia Cosmos 3",
+"id": "48356654"
+},
+{
+"points": 4,
+"title": "Cosmos 3: Omnimodal World Models for Physical AI",
+"id": "48356566"
+}
+],
+"2026-06-02|Microsoft|MAI-Image-2.5": [
+{
+"points": 4,
+"title": "Microsoft's MAI-Image-2.5 is #3 on Image Arena",
+"id": "48374213"
+}
+],
+"2026-06-02|Microsoft|MAI-Voice-2": [],
+"2026-06-02|Cognition|Devin Desktop": [
+{
+"points": 5,
+"title": "Windsurf is now Devin Desktop",
+"id": "48375212"
+},
+{
+"points": 3,
+"title": "Windsurf is now Devin Desktop",
+"id": "48382855"
+}
+],
+"2026-06-03|Ideogram|Ideogram 4.0": [
+{
+"points": 46,
+"title": "Show HN: Ideogram 4.0 – open-weight 9.3B text-to-image model",
+"id": "48385829"
+},
+{
+"points": 4,
+"title": "Ideogram 4.0",
+"id": "48446530"
+},
+{
+"points": 3,
+"title": "Ideogram 4.0 Technical Details: Open model at the forefront of design",
+"id": "48437917"
+}
+],
+"2026-06-03|Moonshot AI|Kimi Work": [
+{
+"points": 2,
+"title": "Kimi Work: The AI Desktop for Knowledge Work",
+"id": "48447607"
+}
+],
+"2026-06-03|All Hands AI|Agent Canvas": [],
+"2026-06-04|NVIDIA|Nemotron 3.5 ASR": [
+{
+"points": 2,
+"title": "Nemotron 3.5 ASR for Your Language",
+"id": "48399354"
+}
+],
+"2026-06-06|Moonshot AI|Kimi Code": [
+{
+"points": 6,
+"title": "Kimi Code K2.7",
+"id": "48502544"
+}
+],
+"2026-06-08|Apple|Apple Foundation Models 3": [],
+"2026-06-08|Apple|ADM 3 Cloud": [],
+"2026-06-09|Luma|Ray3.2": [],
+"2026-06-09|Zhipu AI|SCAIL-2": [],
+"2026-06-09|Cohere|North Mini Code": [
+{
+"points": 10,
+"title": "North Mini Code: Cohere's first agentic open-source coding model",
+"id": "48475095"
+},
+{
+"points": 3,
+"title": "Cohere North Mini Code 30B Moe Apache 2.0",
+"id": "48464690"
+},
+{
+"points": 3,
+"title": "\"North Mini Code\"; open weights, 30B param, Canadian, coding model",
+"id": "48470698"
+}
+],
+"2026-06-11|iFlytek|Spark X2-VL": [],
+"2026-06-11|Perplexity|Deep Research no Computer": [],
+"2026-06-15|Amazon|Agentes SRE personalizados no AWS DevOps Agent": [],
+"2026-06-16|Microsoft|Copilot Cowork": [
+{
+"points": 8,
+"title": "Microsoft Weighs DeepSeek for Copilot Cowork",
+"id": "48565505"
+},
+{
+"points": 4,
+"title": "Microsoft Weighs DeepSeek for Copilot Cowork",
+"id": "48570433"
+}
+],
+"2026-06-16|Alibaba|HappyHorse 1.1": [],
+"2026-06-16|Luma|Luma Skills": [],
+"2026-06-17|Microsoft|GitHub Copilot app": [
+{
+"points": 3,
+"title": "GitHub Copilot App",
+"id": "48596902"
+},
+{
+"points": 3,
+"title": "GitHub Copilot app generally available",
+"id": "48578716"
+}
+],
+"2026-06-17|Amazon|AgentCore harness": [],
+"2026-06-17|Amazon|Threat modeling no AWS Security Agent": [],
+"2026-06-17|Amazon|Agentes autônomos no Amazon Quick": [],
+"2026-06-17|Kuaishou|Kling 3.0 Turbo": [],
+"2026-06-17|Allen AI|MolmoMotion": [],
+"2026-06-23|Anthropic|Claude Tag": [
+{
+"points": 268,
+"title": "Claude Tag",
+"id": "48648039"
+},
+{
+"points": 4,
+"title": "Show HN: Open Tag, the open source Claude Tag",
+"id": "48697420"
+},
+{
+"points": 3,
+"title": "What Is Claude Tag?",
+"id": "48649418"
+}
+],
+"2026-06-30|Meituan|LongCat-2.0": [
+{
+"points": 281,
+"title": "LongCat-2.0, a large-scale MoE model with 1.6T total and 48B Active",
+"id": "48727116"
+},
+{
+"points": 6,
+"title": "China's LongCat-2.0 Becomes the Biggest AI Model Without Nvidia Chips",
+"id": "48791362"
+},
+{
+"points": 6,
+"title": "LongCat-2.0",
+"id": "48792512"
+}
+],
+"2026-07-06|Kyutai|MIRA": [
+{
+"points": 99,
+"title": "MIRA: Multiplayer Interactive World Models Trained on Rocket League",
+"id": "48839355"
+},
+{
+"points": 12,
+"title": "Show HN: MIRA – Multiplayer World Model Trained on Rocket League",
+"id": "48818661"
+},
+{
+"points": 2,
+"title": "MIRA: Multiplayer Interactive World Models with Representation Autoencoders",
+"id": "48822858"
+}
+],
+"2026-07-07|Cohere|Cohere Transcribe Arabic": [],
+"2026-07-08|ByteDance|Seedream 5.0": [
+{
+"points": 2,
+"title": "Seedream 5.0 Pro: ByteDance's Push Toward Controllable Image Generation",
+"id": "48848329"
+}
+],
+"2026-07-09|Cartesia|Ink-2": [],
+"2026-07-09|OpenAI|ChatGPT desktop com navegador embutido": [],
+"2026-07-09|Pika|Pika 2.5": [],
+"2026-07-10|Kyutai|MuScriptor": [],
+"2026-07-14|Alibaba|Qwen-Audio-3.0": [
+{
+"points": 4,
+"title": "Qwen-Audio-3.0-TTS",
+"id": "49020769"
+}
+],
+"2026-07-23|Runway|Runway Media Router": [],
+"2026-07-24|AMD|Instella-MoE": [
+{
+"points": 3,
+"title": "Instella-Moe: An Open Mixture-of-Experts Language Model",
+"id": "49045333"
+}
+],
+"2026-07-24|Midjourney|Midjourney V8.2": [],
+"2026-07-24|Swiss AI Initiative|Apertus 1.5": [
+{
+"points": 10,
+"title": "Apertus 1.5, Swiss open-weight, open-source, open training data model",
+"id": "49056278"
+},
+{
+"points": 7,
+"title": "Apertus 1.5 out – Latest version of Switzerland's open model with 70B version",
+"id": "49031749"
+},
+{
+"points": 3,
+"title": "True open-source LLM Apertus 1.5 released",
+"id": "49050483"
+}
+],
+"2026-07-28|OpenAI|GPT-Transcribe": [
+{
+"points": 3,
+"title": "Open AI announces two new models- GPT-transcribe and GPT-live-transcribe",
+"id": "49092525"
+},
+{
+"points": 2,
+"title": "Anthropic's new MCP spec, Kimi K3 open weights on Ollama, GPT Transcribe, plus",
+"id": "49109406"
+}
+],
+"2026-07-29|Replit|Replit Design": [
+{
+"points": 3,
+"title": "Replit Design",
+"id": "49099532"
+}
+],
+"2026-07-31|LG AI Research|K-EXAONE 2.0": [],
+"2026-08-03|NVIDIA|NemotronLabs VoiceChat 11B": [
+{
+"points": 2,
+"title": "Nvidia NemotronLabs VoiceChat 11B – real-time full duplex with tool calling",
+"id": "49163542"
+}
+],
+"2026-08-04|Black Forest Labs|FLUX 3 Video": [],
+"2026-08-06|Alibaba|Wan3.0": [],
+"2026-08-06|Upstage|Solar Pro 4": [],
+"2026-08-11|Luma|Luma Scenes": [],
+"2026-08-11|Lightricks|LTX-2.5": [
+{
+"points": 2,
+"title": "LTX 2.5 a stronger foundation for what's being built",
+"id": "49262334"
+},
+{
+"points": 1,
+"title": "LTX 2.5 Released",
+"id": "49276955"
+},
+{
+"points": 1,
+"title": "Lightricks/LTX-2.5 – Video, Audio and World Simulation",
+"id": "49262984"
+}
+],
+"2026-08-12|Deepgram|Flux TTS": [],
+"2026-08-13|Suno|Studio 2.0": [],
+"2026-08-18|Stability AI|Stable Audio 3.0 para DAW": [],
+"2026-08-20|Alibaba|Wan3.0-Video-Prime": [],
+"2026-08-20|Adobe|Firefly Music Model": [],
+"2026-08-25|IBM|Granite 4.2": [
+{
+"points": 4,
+"title": "New Model: IBM Granite 4.2",
+"id": "49516070"
+},
+{
+"points": 4,
+"title": "IBM's new Granite 4.2 models ride the wave of interest in local LLMs",
+"id": "49451167"
+},
+{
+"points": 2,
+"title": "Granite 4.2 brings native reasoning to enterprise agents",
+"id": "49438004"
+}
+],
+"2026-08-26|Google|Gemini 3.5 Transcribe": [
+{
+"points": 363,
+"title": "Gemini-3.5-Transcribe",
+"id": "49468818"
+},
+{
+"points": 18,
+"title": "Gemini 3.5 Transcribe",
+"id": "49452393"
+}
+],
+"2026-08-26|Anthropic|Claude in Chrome": [
+{
+"points": 1,
+"title": "Show HN: Yurei – like Claude in Chrome, but for any model and harness",
+"id": "49594358"
+}
+],
+"2026-08-27|Cartesia|Sonic 3.6": [
+{
+"points": 1,
+"title": "Cartesia tops text-to-speech leaderboard with Sonic 3.6",
+"id": "49469727"
+}
+],
+"2026-08-28|Alibaba|Qwen-MT-Image-2.0": [],
+"2026-08-30|OpenClaw|OpenClaw 2.0": [
+{
+"points": 148,
+"title": "OpenClaw 2.0, Accidentally",
+"id": "49505310"
+},
+{
+"points": 2,
+"title": "OpenClaw 2.0",
+"id": "49505871"
+}
+],
+"2026-09-01|Amazon|Kiro Web": [],
+"2026-09-01|Meta|Muse Voice Transcribe": [
+{
+"points": 4,
+"title": "Introducing Muse Voice Transcribe",
+"id": "49527022"
+},
+{
+"points": 2,
+"title": "Meta's Muse Voice Transcribe handles real-time speech",
+"id": "49532617"
+}
+],
+"2026-09-07|iFlytek|Spark X2.5": [],
+"2026-09-08|Meta|Muse": [
+{
+"points": 666,
+"title": "Muse – Meta’s personal AI agent",
+"id": "49615537"
+},
+{
+"points": 184,
+"title": "Muse, the band, lost its social media handles to Muse, Meta's new AI agent",
+"id": "49636345"
+},
+{
+"points": 153,
+"title": "Amazon blocks Meta’s new Muse AI agent from shopping on amazon.com",
+"id": "49789982"
+}
+],
+"2026-09-08|OpenAI|ChatGPT Images 2.5": [
+{
+"points": 384,
+"title": "ChatGPT Images 2.5",
+"id": "49614720"
+}
+],
+"2026-09-09|Suno|v6": [
+{
+"points": 13,
+"title": "Suno v6 released for music creation",
+"id": "49662427"
+},
+{
+"points": 8,
+"title": "Suno launches v6, v6-wild and v6-mini",
+"id": "49626786"
+},
+{
+"points": 3,
+"title": "Suno rolls out v6 song making model, will pay royalties",
+"id": "49624377"
+}
+],
+"2026-09-09|Suno|v6-wild": [
+{
+"points": 8,
+"title": "Suno launches v6, v6-wild and v6-mini",
+"id": "49626786"
+}
+],
+"2026-09-10|Cognition|SWE-2": [
+{
+"points": 447,
+"title": "Cognition launches new SWE-2 model, Rivaling Fable 5.1 and GPT-Astra",
+"id": "49645443"
+},
+{
+"points": 69,
+"title": "Cognition's SWE-2 achieves 92.8 on Terminal-Bench 2.1",
+"id": "49646778"
+},
+{
+"points": 2,
+"title": "SWE-2",
+"id": "49645733"
+}
+],
+"2026-09-10|Cohere|North Small Translate": [
+{
+"points": 1,
+"title": "North Small Translate: a sovereign open-weight translation model",
+"id": "49648452"
+}
+],
+"2026-09-14|Shengshu|Vidu Image": [],
+"2026-09-14|StackBlitz|Bolt Forge": [],
+"2026-09-15|Shengshu|Vidu S2": [],
+"2026-09-15|StepFun|StepAudio 3": [
+{
+"points": 2,
+"title": "StepAudio 3 Gen Technical Report",
+"id": "49714159"
+}
+],
+"2026-09-16|Anthropic|Claude Docs e Claude Slides": [],
+"2026-09-17|Alibaba|HappyOyster 1.0": [],
+"2026-09-17|Pika|New Pika": [],
+"2026-09-20|StepFun|Step 5 Preview": [
+{
+"points": 141,
+"title": "Step 5 Preview: Advancing the Pareto Frontier",
+"id": "49772532"
+},
+{
+"points": 15,
+"title": "Stepfun Step 5 Preview (LLM): On AA Pareto frontier",
+"id": "49763660"
+},
+{
+"points": 5,
+"title": "OnPanda – Open-source token inspection＆data annotation tool from Step 5 Preview",
+"id": "49824693"
+}
+],
+"2026-09-20|Alibaba|Qwen-Audio-3.1": [
+{
+"points": 1,
+"title": "Qwen-Audio-3.1-TTS",
+"id": "49813485"
+}
+],
+"2026-09-22|Google|Gemini 3.8 Flash TTS": [],
+"2026-09-23|Anthropic|Claude Code cloud sessions": [],
+"2026-09-23|Black Forest Labs|FLUX 3 Action": [
+{
+"points": 12,
+"title": "Flux 3 Action: A 7B open-weight world action model for robots",
+"id": "49871965"
+},
+{
+"points": 1,
+"title": "Flux 3 Action Tops RoboLab, but Large Companies Can't Use It in a Product",
+"id": "49836138"
+}
+],
+"2026-09-23|Recraft|Recraft V4.1 Flash": [],
+"2026-09-25|Meituan|LongCat-2.5-Preview": [],
+"2026-09-28|Manus|Manus 2.0": [
+{
+"points": 4,
+"title": "Manus 2.0",
+"id": "49881088"
+},
+{
+"points": 2,
+"title": "Manus 2.0",
+"id": "49887852"
+}
+],
+"2026-10-01|Microsoft|MAI Transcribe 2 Streaming": [
+{
+"points": 2,
+"title": "Microsoft launches MAI-Transcribe-2-Streaming",
+"id": "49932293"
+}
+],
+"2026-10-01|Suno|Speech": [
+{
+"points": 964,
+"title": "Whistle: Speech to Text in 16.9 MB",
+"id": "50008427"
+},
+{
+"points": 436,
+"title": "We turned EmbeddingGemma 2 into a speech-to-text model",
+"id": "50069971"
+},
+{
+"points": 24,
+"title": "US charity plans to use AI to monitor its Gaza classrooms for 'hateful' speech",
+"id": "50021586"
+}
+],
+"2026-10-01|Earendil|Pi 1.0": [
+{
+"points": 1689,
+"title": "Pi 1.0",
+"id": "49926069"
+}
+],
+"2026-10-02|Allen AI|AstaBrief 8B": [],
+"2026-10-05|Amazon|Amazon Nova 2.5 Sonic": [
+{
+"points": 2,
+"title": "Amazon Nova 2.5 Sonic: speech-to-speech model for voice agents",
+"id": "49972978"
+}
+],
+"2026-10-05|Cohere|North 2": [
+{
+"points": 2,
+"title": "North 2: Enterprise AI Without Compromises",
+"id": "49981769"
+},
+{
+"points": 2,
+"title": "North 2",
+"id": "49965650"
+}
+],
+"2026-10-06|Google|Nano Banana 2.1": [
+{
+"points": 7,
+"title": "Google Nano Banana 2.1",
+"id": "49980866"
+},
+{
+"points": 6,
+"title": "Nano Banana 2.1 Model Card",
+"id": "49996775"
+},
+{
+"points": 2,
+"title": "Nano Banana 2.1",
+"id": "49989904"
+}
+],
+"2026-10-06|Technology Innovation Institute|Falcon-ASR": [
+{
+"points": 2,
+"title": "Falcon ASR: TII's 1.6B Speech Model for Arabic and Emirati",
+"id": "50011428"
+}
+],
+"2026-10-06|Sesame|Conversational Speech Model (2026)": [],
+"2026-10-06|The Browser Company|Dia para Windows": [],
+"2026-10-07|Shengshu|Vidu Q4 Preview": [],
+"2026-10-13|Physical Intelligence|Pi API": [],
+"2026-10-15|Kuaishou|Kling 4.0": [
+{
+"points": 2,
+"title": "Kling 4.0 Released",
+"id": "50156131"
+},
+{
+"points": 1,
+"title": "With Kling 4.0 out, what would make AI video useful in production?",
+"id": "50107311"
+}
+],
+"2026-10-15|Inception (G42)|Jais 3": [],
+"2026-10-15|NVIDIA|Nemotron 3.5 Bolt": [
+{
+"points": 7,
+"title": "Nvidia Nemotron 3.5 Bolt 74B-A9B",
+"id": "50110169"
+},
+{
+"points": 5,
+"title": "Nvidia/Nvidia-Nemotron-3.5-Bolt-74B-A9B-24GB",
+"id": "50104922"
+},
+{
+"points": 4,
+"title": "Nvidia's Nemotron 3.5 Bolt 74B Brings 74B AI Models to Local Hardware",
+"id": "50088575"
+}
+],
+"2026-10-15|Black Forest Labs|FLUX 3 Image Klein": [
+{
+"points": 213,
+"title": "FLUX 3 Image Klein",
+"id": "50123580"
+},
+{
+"points": 15,
+"title": "Flux 3 Image Klein",
+"id": "50106622"
+},
+{
+"points": 7,
+"title": "Flux 3 Image Klein",
+"id": "50105288"
+}
+],
+"2026-10-16|Kyutai|REKI": [
+{
+"points": 1,
+"title": "REKI – Registering Knowledge in VLAs",
+"id": "50121855"
+}
+],
+"2026-10-19|Notion|Notion Agents (reconstruído)": [],
+"2026-10-20|ElevenLabs|Eleven Realtime v1": [],
+"2026-10-21|IBM|Granite Speech 5.0": [
+{
+"points": 2,
+"title": "IBM releases granite speech 5.0 2B",
+"id": "50193043"
+}
+],
+"2026-10-22|iFlytek|Spark X2.6": [
+{
+"points": 3,
+"title": "XHToken/Spark-X2.6-4B",
+"id": "50210960"
+}
+],
+"2026-10-22|InclusionAI|Ling-3.1-flash": [],
+"2026-10-22|Ideogram|Ideogram Vector": [],
+"2026-10-23|Deepgram|Nova-3 Multilingual": [],
+"2026-10-27|Liquid AI|LFM3-VL-2B": [],
+"2026-10-27|Liquid AI|LFM3-Audio-2B": [],
+"2026-10-27|Liquid AI|LFM3-Omni-2B": [],
+"2026-10-29|Marin|Snowball 67B-A2B v0.1": [],
+"2026-10-29|Cartesia|Managed Agents": [
+{
+"points": 4,
+"title": "Mistral Studio adds managed agents, workflows and apps",
+"id": "50380719"
+},
+{
+"points": 2,
+"title": "Omnara: Open-source alternative to Claude Managed Agents",
+"id": "50442132"
+},
+{
+"points": 1,
+"title": "Show HN: Kubernetes Operator for the OpenAI Managed Agents API",
+"id": "50343684"
+}
+],
+"2026-11-02|Meituan|LongCat-2.5": [
+{
+"points": 86,
+"title": "LongCat-2.5: Native Multimodality for Agentic Tasks",
+"id": "50337716"
+}
+],
+"2026-11-02|Tencent|HunyuanVideo 2.0": [],
+"2026-11-03|Amazon|Kiro CLI 3.0": [],
+"2026-11-04|Cognition|SWE-2 Flash": [
+{
+"points": 6,
+"title": "SWE-2 Flash",
+"id": "50371089"
+},
+{
+"points": 5,
+"title": "SWE-2 Flash",
+"id": "50386690"
+},
+{
+"points": 3,
+"title": "SWE-2 Flash",
+"id": "50378490"
+}
+],
+"2026-11-05|Meta|Muse Realtime Voice": [],
+"2026-11-05|Meta|Muse Realtime Avatar": [],
+"2026-11-05|Baidu|ERNIE 5.5 Flash Base": [
+{
+"points": 187,
+"title": "Baidu released ERNIE 5.5 Flash Base",
+"id": "50377078"
+}
+],
+"2026-11-09|ByteDance|Seedream 5.5": [
+{
+"points": 1,
+"title": "Seedream 5.5 – 100-Round Editing, Native RGBA and Small Text",
+"id": "50434964"
+}
+],
+"2026-11-09|LG AI Research|K-EXAONE 2.5": [
+{
+"points": 2,
+"title": "LG Research releases K-Exaone 2.5 API for free",
+"id": "50463642"
+}
+],
+"2026-11-10|Adobe|Firefly AI Assistant": [],
+"2026-11-10|Adobe|Firefly Design": [],
+"2026-11-10|Adobe|Firefly Graph": [],
+"2026-11-10|ElevenLabs|Scribe v3": [
+{
+"points": 2,
+"title": "Scribe v3 and v3 Live",
+"id": "50457165"
+}
+],
+"2026-11-11|Runway|Praxis-1": [],
+"2026-11-11|Alibaba|Qwen Code 1.0 Preview": [],
+"2026-11-12|Amazon|Kiro Mobile": [],
+"2026-11-12|Anthropic|Claude Meetings": [
+{
+"points": 113,
+"title": "Claude Meetings",
+"id": "50491097"
+},
+{
+"points": 13,
+"title": "Claude Meetings",
+"id": "50473801"
+},
+{
+"points": 4,
+"title": "Anthropic Launches Claude Meetings",
+"id": "50444745"
+}
+],
+"2026-11-13|Tencent|Hy Realtime": [],
+"2026-11-13|InclusionAI|Ling-3.2-flash": [],
+"2026-11-13|DeepSeek|DeepSeek ASR": [],
+"2026-11-13|Suno|Suno Bridge": [],
+"2026-11-15|Meituan|LongCat-Video-Avatar 1.6": [],
+"2026-11-17|Microsoft|Novo Copilot (Home, Code e Autopilot)": [],
+"2026-11-17|Kuaishou|Kling Image 4.0": [],
+"2026-11-17|Suno|Visuals": [
+{
+"points": 3,
+"title": "Vyrma – Herhlaup (100% AI music/visuals/audio showing what's possible) [video]",
+"id": "50496985"
+},
+{
+"points": 2,
+"title": "Show HN: Make Audioreactive Visuals with Python",
+"id": "50627404"
+}
+],
+"2026-11-17|Cartesia|ink-preview": [],
+"2026-11-18|Inception Labs|Mercury 2.5": [],
+"2026-11-19|Google|Genie 4": [
+{
+"points": 294,
+"title": "Genie 4 is now available",
+"id": "50550415"
+},
+{
+"points": 1,
+"title": "Genie 4 is now available on the Gemini API",
+"id": "50563146"
+}
+],
+"2026-11-19|Ideogram|Ideogram 4.6": [],
+"2026-11-20|Kyutai|AURA": [
+{
+"points": 2,
+"title": "Aura: 1.3B speech-to-video model that runs in real time on a single H100 GPU",
+"id": "50576263"
+},
+{
+"points": 1,
+"title": "Aura v0.2.0: Turning AI Anti-Fraud into a Deterministic Engine",
+"id": "50579604"
+}
+],
+"2026-11-23|Aleph Alpha|Bienenelfe 1.1": [],
+"2026-11-24|NVIDIA|Nemotron-Labs-Image-30B-A3B": [
+{
+"points": 1,
+"title": "Nvidia Nemotron-Labs-Image-30B-A3B: open-weights 30B image generator",
+"id": "50640992"
+}
+],
+"2026-11-24|Cognition|SWE-2.1": [
+{
+"points": 5,
+"title": "SWE-2.1",
+"id": "50633590"
+},
+{
+"points": 2,
+"title": "Cognition Introduces SWE 2.1",
+"id": "50633450"
+},
+{
+"points": 2,
+"title": "Cognition SWE-2.1",
+"id": "50647753"
+}
+],
+"2026-11-27|Tencent|Hy3D 3.6": [],
+"2026-11-30|IBM|Granite Vision 5.0": [],
+"2026-11-30|IBM|Granite Docling V2": [
+{
+"points": 2,
+"title": "Granite Docling V2",
+"id": "50719796"
+}
+],
+"2026-11-30|ByteDance|Seed Audio 1.5": [
+{
+"points": 2,
+"title": "I built a web playground for Seed Audio 1.5",
+"id": "50712114"
+}
+],
+"2026-11-30|Allen AI|Olmicro": [
+{
+"points": 3,
+"title": "Olmicro",
+"id": "50754332"
+},
+{
+"points": 3,
+"title": "Olmicro: Small, efficient hybrid models built in the open",
+"id": "50703544"
+},
+{
+"points": 1,
+"title": "Olmicro: Small, efficient hybrid models built in the open",
+"id": "50723133"
+}
+],
+"2026-12-01|StepFun|Step 5": [
+{
+"points": 4,
+"title": "Step 5",
+"id": "50711180"
+},
+{
+"points": 2,
+"title": "Step 5: Bringing Frontier Intelligence into Everyday Work",
+"id": "50715870"
+},
+{
+"points": 1,
+"title": "Step 5: Bringing Frontier Intelligence into Everyday Work",
+"id": "50725760"
+}
+],
+"2026-12-01|Amazon|AWS Greenlight": [
+{
+"points": 8,
+"title": "AWS Greenlight creates proven rules and boundaries that agents can't work around",
+"id": "50718823"
+},
+{
+"points": 7,
+"title": "AWS Greenlight: Using automated reasoning to verify AI agent safety policies",
+"id": "50728995"
+},
+{
+"points": 2,
+"title": "AWS Greenlight Uses Formal Logic to Constrain AI Agents",
+"id": "50728018"
+}
+],
+"2026-12-01|Notion|Notion Notetaker": [],
+"2026-12-01|Allen AI|DR Tulu 2": [
+{
+"points": 2,
+"title": "DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+"id": "50726492"
+},
+{
+"points": 1,
+"title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+"id": "50726489"
+},
+{
+"points": 1,
+"title": "DR Tulu 2: an open deep research agent",
+"id": "50718140"
+}
+],
+"2026-12-01|Mistral|Voxtral Transcribe 3": [],
+"2026-12-02|Google|Gemini 4 Live": [
+{
+"points": 132,
+"title": "Gemini 4 Live and Gemini 4 Live Translate",
+"id": "50732125"
+},
+{
+"points": 5,
+"title": "Gemini 4 Live",
+"id": "50732911"
+},
+{
+"points": 2,
+"title": "Google prepares Gemini 4 Live for public release this week",
+"id": "50728014"
+}
+],
+"2026-12-02|Google|Gemini 4 Live Translate": [
+{
+"points": 132,
+"title": "Gemini 4 Live and Gemini 4 Live Translate",
+"id": "50732125"
+}
+],
+"2026-12-02|Allen AI|MolmoWeb 2": [],
+"2026-12-03|Allen AI|Molmo 3": [],
+"2026-12-03|Google|Pillowfort": [
+{
+"points": 11,
+"title": "Try Pillowfort, an experimental game creation tool built with game creators",
+"id": "50750172"
+}
+],
+"2026-12-03|Microsoft|MAI Transcribe 2.5": [
+{
+"points": 4,
+"title": "MAI Transcribe 2.5",
+"id": "50749537"
+}
+],
+"2026-12-03|Google|MedGemma 2": [
+{
+"points": 6,
+"title": "MedGemma 2: Our most capable open model for health AI developers",
+"id": "50749334"
+},
+{
+"points": 3,
+"title": "MedGemma 2: our most advanced open model for healthcare",
+"id": "50749166"
+}
+],
+"2026-12-03|Black Forest Labs|FLUX 3.1 Image": [
+{
+"points": 179,
+"title": "Flux 3.1 Image",
+"id": "50750293"
+}
+],
+"2026-12-03|Krea|Krea Bots": []
+}
