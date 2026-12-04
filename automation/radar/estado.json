@@ -6545,6 +6545,19 @@
    "apelidos": [],
    "cadastrada_em": "2026-12-02"
   },
+  "Anomaly": {
+   "nome": "Anomaly",
+   "cor": "#7c6a1f",
+   "logo": "",
+   "logo_fonte": "",
+   "pais": "Estados Unidos",
+   "pais_fonte": "revisão da régua de 2026-12-04",
+   "apelidos": [
+    "anomaly",
+    "sst"
+   ],
+   "cadastrada_em": "2026-12-04"
+  },
   "Cloudflare": {
    "nome": "Cloudflare",
    "cor": "#F38020",
@@ -6554,6 +6567,31 @@
    "pais_fonte": "Wikidata Q4778915 (\"American internet infrastructure and website security company\")",
    "apelidos": [],
    "cadastrada_em": "2026-12-02"
+  },
+  "Cognition": {
+   "nome": "Cognition",
+   "cor": "#6b4c9a",
+   "logo": "",
+   "logo_fonte": "",
+   "pais": "Estados Unidos",
+   "pais_fonte": "revisão da régua de 2026-12-04",
+   "apelidos": [
+    "cognition",
+    "cognition-ai"
+   ],
+   "cadastrada_em": "2026-12-04"
+  },
+  "Earendil": {
+   "nome": "Earendil",
+   "cor": "#5a6f8a",
+   "logo": "",
+   "logo_fonte": "",
+   "pais": "Áustria",
+   "pais_fonte": "revisão da régua de 2026-12-04",
+   "apelidos": [
+    "earendil"
+   ],
+   "cadastrada_em": "2026-12-04"
   },
   "Edge0": {
    "nome": "Edge0",
@@ -6617,6 +6655,19 @@
    "pais_fonte": "data.js (CREATOR_COUNTRY)",
    "apelidos": [],
    "cadastrada_em": "2026-12-02"
+  },
+  "Manus": {
+   "nome": "Manus",
+   "cor": "#a3434f",
+   "logo": "",
+   "logo_fonte": "",
+   "pais": "Singapura",
+   "pais_fonte": "revisão da régua de 2026-12-04",
+   "apelidos": [
+    "manus",
+    "manus-ai"
+   ],
+   "cadastrada_em": "2026-12-04"
   },
   "OpenEuroLLM": {
    "nome": "OpenEuroLLM",
