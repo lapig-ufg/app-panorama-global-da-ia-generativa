@@ -3,8 +3,8 @@
   "source_url": "https://artificialanalysis.ai/",
   "attribution": "Dados: Artificial Analysis — artificialanalysis.ai",
   "api_tier": "free",
-  "fetched_at": "2026-12-04T11:16:19.502Z",
-  "familias_total": 524,
+  "fetched_at": "2026-12-05T10:09:24.267Z",
+  "familias_total": 525,
   "descartados": {
     "entradas_sem_data": 0,
     "anteriores_ao_marco": 0
@@ -3662,6 +3662,13 @@
       "emp": "Zhipu AI",
       "date": "2026-12-02",
       "score": 42,
+      "open_weights": null
+    },
+    {
+      "mod": "MiniMax-M4",
+      "emp": "MiniMax",
+      "date": "2026-12-03",
+      "score": 47,
       "open_weights": null
     },
     {
