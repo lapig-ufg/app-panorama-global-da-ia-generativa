@@ -60,7 +60,7 @@ ByteDance	Seed-OSS-36B	aberto	publicado	N6	primeiro modelo de linguagem aberto d
 ByteDance	Seed1.8	versao	publicado	N1	versão 1.8
 ByteDance	Seed 2.0	versao	publicado	N1	versão 2.0
 ByteDance	Seed 2.1	versao	publicado	N1	versão 2.1
-DeepSeek	DeepSeek-R1	versao	publicado	N1	nova linha de raciocínio (R1)
+DeepSeek	DeepSeek-R1	aberto	publicado	N6	primeira liberação aberta da versão R1; a prévia pública de 20/11/2024 abriu a versão, então a linha de 20/01/2025 conta como N6, não como versão nova de 2025
 DeepSeek	Janus-Pro	especializada	secundario	N5	modelo multimodal especializado
 DeepSeek	DeepSeek-V3-0324	atualizacao	secundario	N4	atualização datada
 DeepSeek	DeepSeek-R1-0528	recorde	publicado	N7	recorde dos modelos abertos na ECI: 140,7 contra 138,6 do DeepSeek-R1

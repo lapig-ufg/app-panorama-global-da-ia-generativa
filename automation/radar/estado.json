@@ -6902,6 +6902,356 @@
    "pais_fonte": "não encontrado: a IA precisa confirmar",
    "apelidos": [],
    "cadastrada_em": "2026-12-02"
+  },
+  "01.AI": {
+   "nome": "01.AI",
+   "cor": "#b4572a",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "China",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Ant Group": {
+   "nome": "Ant Group",
+   "cor": "#9c3f6e",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "China",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Baichuan": {
+   "nome": "Baichuan",
+   "cor": "#FEC13E",
+   "logo": "<path d=\"M7.333 2h-3.2l-2 4.333V17.8L0 22h5.2l2.028-4.2L7.333 2zm7.334 0h-5.2v20h5.2V2zM16.8 7.733H22V22h-5.2V7.733zM22 2h-5.2v4.133H22V2z\"/>",
+   "logo_fonte": "Lobe Icons (baichuan)",
+   "pais": "China",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Casetext": {
+   "nome": "Casetext",
+   "cor": "#7c6a1f",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Cerebras": {
+   "nome": "Cerebras",
+   "cor": "#F15A29",
+   "logo": "<path d=\"M14.121 2.701a9.299 9.299 0 000 18.598V22.7c-5.91 0-10.7-4.791-10.7-10.701S8.21 1.299 14.12 1.299V2.7zm4.752 3.677A7.353 7.353 0 109.42 17.643l-.901 1.074a8.754 8.754 0 01-1.08-12.334 8.755 8.755 0 0112.335-1.08l-.901 1.075zm-2.255.844a5.407 5.407 0 00-5.048 9.563l-.656 1.24a6.81 6.81 0 016.358-12.043l-.654 1.24zM14.12 8.539a3.46 3.46 0 100 6.922v1.402a4.863 4.863 0 010-9.726v1.402z\"/><path d=\"M15.407 10.836a2.24 2.24 0 00-.51-.409 1.084 1.084 0 00-.544-.152c-.255 0-.483.047-.684.14a1.58 1.58 0 00-.84.912c-.074.203-.11.416-.11.631 0 .218.036.43.11.631a1.594 1.594 0 00.84.913c.2.093.43.14.684.14.216 0 .417-.046.602-.135.188-.09.35-.225.475-.392l.928 1.006c-.14.14-.3.261-.482.363a3.367 3.367 0 01-1.083.38c-.17.026-.317.04-.44.04a3.315 3.315 0 01-1.182-.21 2.825 2.825 0 01-.961-.597 2.816 2.816 0 01-.644-.929 2.987 2.987 0 01-.238-1.21c0-.444.08-.847.238-1.21.15-.35.368-.666.643-.929.278-.261.605-.464.962-.596a3.315 3.315 0 011.182-.21c.355 0 .712.068 1.072.204.361.138.685.36.944.649l-.962.97z\"/>",
+   "logo_fonte": "Lobe Icons (cerebras)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Character.AI": {
+   "nome": "Character.AI",
+   "cor": "#7c6a1f",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "D-ID": {
+   "nome": "D-ID",
+   "cor": "#a5762b",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Israel",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Databricks": {
+   "nome": "Databricks",
+   "cor": "#2e8b6f",
+   "logo": "<path d=\"M.95 14.184L12 20.403l9.919-5.55v2.21L12 22.662l-10.484-5.96-.565.308v.77L12 24l11.05-6.218v-4.317l-.515-.309L12 19.118l-9.867-5.653v-2.21L12 16.805l11.05-6.218V6.32l-.515-.308L12 11.974 2.647 6.681 12 1.388l7.76 4.368.668-.411v-.566L12 0 .95 6.27v.72L12 13.207l9.919-5.55v2.26L12 15.52 1.516 9.56l-.565.308Z\"/>",
+   "logo_fonte": "Simple Icons (databricks)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "EleutherAI": {
+   "nome": "EleutherAI",
+   "cor": "#2f6f9f",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Genmo": {
+   "nome": "Genmo",
+   "cor": "#b0523b",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Groq": {
+   "nome": "Groq",
+   "cor": "#7c6a1f",
+   "logo": "<path d=\"M12.036 2c-3.853-.035-7 3-7.036 6.781-.035 3.782 3.055 6.872 6.908 6.907h2.42v-2.566h-2.292c-2.407.028-4.38-1.866-4.408-4.23-.029-2.362 1.901-4.298 4.308-4.326h.1c2.407 0 4.358 1.915 4.365 4.278v6.305c0 2.342-1.944 4.25-4.323 4.279a4.375 4.375 0 01-3.033-1.252l-1.851 1.818A7 7 0 0012.029 22h.092c3.803-.056 6.858-3.083 6.879-6.816v-6.5C18.907 4.963 15.817 2 12.036 2z\"/>",
+   "logo_fonte": "Lobe Icons (groq)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "H2O.ai": {
+   "nome": "H2O.ai",
+   "cor": "#7a4fb3",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "HPC-AI Tech": {
+   "nome": "HPC-AI Tech",
+   "cor": "#2e8b6f",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Singapura",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "HeyGen": {
+   "nome": "HeyGen",
+   "cor": "#a5762b",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Inflection": {
+   "nome": "Inflection",
+   "cor": "#7c6a1f",
+   "logo": "<path d=\"M8.341 24c-.53 0-.841-.308-.841-.824v-.271c0-.514.248-.755.708-.926l1.025-.343c.708-.271.954-.583.954-1.303V3.667c0-.72-.246-1.029-.954-1.303L8.2 2.02c-.46-.171-.701-.408-.701-.926V.824C7.5.309 7.818 0 8.348 0h6.968c.531 0 .85.309.85.824v.271c0 .514-.249.755-.709.926l-1.031.34c-.743.272-.992.583-.992 1.303v16.664c0 .72.249 1.028.992 1.303l1.024.342c.46.172.708.408.708.926v.272c0 .515-.318.824-.85.824L8.342 24z\"/>",
+   "logo_fonte": "Lobe Icons (inflection)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Invoke": {
+   "nome": "Invoke",
+   "cor": "#8a5a2b",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Kakao Brain": {
+   "nome": "Kakao Brain",
+   "cor": "#3f6fb5",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Coreia do Sul",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "MosaicML": {
+   "nome": "MosaicML",
+   "cor": "#3f6fb5",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Mozilla": {
+   "nome": "Mozilla",
+   "cor": "#2f6f9f",
+   "logo": "<path d=\"M4.819 24H1.75V0H4.82zM7.33 12.242H19.48v-.69L11.562 8.67V6.25l7.918-2.872v-.7H10.1V0h12.149v4.89l-6.445 2.224v.69l6.445 2.224v4.89H7.33zm0-9.565h2.77v2.77H7.33z\"/>",
+   "logo_fonte": "Simple Icons (mozilla)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Nomic": {
+   "nome": "Nomic",
+   "cor": "#9c3f6e",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Open Interpreter": {
+   "nome": "Open Interpreter",
+   "cor": "#a5762b",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "OpenBMB": {
+   "nome": "OpenBMB",
+   "cor": "#7c6a1f",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "China",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Peking University": {
+   "nome": "Peking University",
+   "cor": "#b0523b",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "China",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Phind": {
+   "nome": "Phind",
+   "cor": "#2c7d84",
+   "logo": "<path d=\"M3.723 4.542V24H7.37v-7.893s.007 0 .007.007V15.6c1.249 1.201 2.818 2.034 4.555 2.319.418.062.844.097 1.276.097 4.325-.125 8.07-3.332 8.699-7.733a8.916 8.916 0 00-1.723-6.678A9.017 9.017 0 0014.228.092a9.023 9.023 0 00-6.71 1.715c-.238.173-.46.36-.677.555L4.288.321 2 3.153l1.723 1.389zM13 3.306a5.69 5.69 0 015.392 3.853 5.655 5.655 0 01-3.9 7.275 5.57 5.57 0 01-1.492.194c-.976 0-1.89-.243-2.692-.673a5.519 5.519 0 01-1.863-1.59 5.462 5.462 0 01-1.067-2.568 5.355 5.355 0 01-.063-.826c0-3.131 2.546-5.665 5.685-5.665z\"/>",
+   "logo_fonte": "Lobe Icons (phind)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Prime Intellect": {
+   "nome": "Prime Intellect",
+   "cor": "#b4572a",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Reworkd": {
+   "nome": "Reworkd",
+   "cor": "#2f6f9f",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Salesforce": {
+   "nome": "Salesforce",
+   "cor": "#b4572a",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "SenseTime": {
+   "nome": "SenseTime",
+   "cor": "#a3434f",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "China",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Significant Gravitas": {
+   "nome": "Significant Gravitas",
+   "cor": "#6b4c9a",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Reino Unido",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Skywork AI": {
+   "nome": "Skywork AI",
+   "cor": "#4D5EFF",
+   "logo": "<path d=\"M13.433 1.756a8.316 8.316 0 00-10.69.392 8.335 8.335 0 00-.598 11.765 8.317 8.317 0 0010.596 1.476L6.278 8.226l7.155-6.47z\"/><path d=\"M10.568 21.742a8.316 8.316 0 0010.688-.392 8.336 8.336 0 00.598-11.765 8.317 8.317 0 00-10.596-1.476l6.463 7.163-7.155 6.47h.002z\"/>",
+   "logo_fonte": "Lobe Icons (skywork)",
+   "pais": "China",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Snowflake": {
+   "nome": "Snowflake",
+   "cor": "#249EDC",
+   "logo": "<path d=\"M23.252 10.365l-2.843 1.636 2.843 1.631a1.47 1.47 0 01.697.903 1.492 1.492 0 01-.15 1.135c-.202.342-.53.591-.912.693a1.498 1.498 0 01-1.132-.15l-5.09-2.924a1.473 1.473 0 01-.68-.851 1.446 1.446 0 01-.068-.485 1.5 1.5 0 01.745-1.248l5.09-2.921a1.496 1.496 0 012.044.547 1.479 1.479 0 01-.544 2.034zm-2.692 7.927l-5.087-2.92a1.477 1.477 0 00-.867-.195 1.478 1.478 0 00-.982.468c-.257.276-.4.639-.403 1.017v5.847A1.49 1.49 0 0014.718 24c.828 0 1.497-.668 1.497-1.491v-3.27l2.849 1.636a1.493 1.493 0 002.044-.544 1.49 1.49 0 00-.548-2.04zm-5.87-5.719l-2.116 2.102a.42.42 0 01-.265.112h-.621a.427.427 0 01-.265-.112l-2.115-2.102a.42.42 0 01-.11-.262v-.62a.43.43 0 01.11-.265l2.114-2.102a.426.426 0 01.264-.11h.623a.422.422 0 01.265.11l2.116 2.102a.43.43 0 01.109.265v.62a.428.428 0 01-.11.262zM13 11.99a.442.442 0 00-.113-.266l-.612-.607a.431.431 0 00-.266-.11h-.024a.426.426 0 00-.264.11l-.612.607a.436.436 0 00-.107.266v.024c0 .085.047.202.107.262l.612.61c.061.06.179.11.264.11h.024a.434.434 0 00.266-.11l.612-.61a.429.429 0 00.112-.262v-.024zM3.436 5.704l5.089 2.924c.274.157.578.219.868.195.375-.026.726-.194.983-.47.256-.275.4-.64.403-1.017V1.489C10.78.667 10.11 0 9.284 0c-.829 0-1.498.667-1.498 1.49v3.27l-2.85-1.639a1.496 1.496 0 00-2.045.546 1.489 1.489 0 00.546 2.037zm11.17 3.119c.29.024.594-.038.866-.195l5.087-2.923a1.474 1.474 0 00.697-.903 1.496 1.496 0 00-.149-1.135 1.496 1.496 0 00-2.044-.545L16.215 4.76V1.489C16.215.667 15.546 0 14.718 0c-.83 0-1.497.667-1.497 1.49v5.845a1.491 1.491 0 001.385 1.487zm-5.213 6.354a1.479 1.479 0 00-.868.194l-5.089 2.92a1.476 1.476 0 00-.696.905 1.498 1.498 0 00.148 1.135 1.496 1.496 0 002.044.543l2.851-1.636v3.27c0 .825.67 1.491 1.498 1.491.826 0 1.496-.667 1.496-1.49v-5.847a1.5 1.5 0 00-.401-1.017 1.477 1.477 0 00-.982-.468zm-1.38-2.74c.05-.156.072-.32.068-.484a1.497 1.497 0 00-.751-1.248l-5.084-2.92a1.499 1.499 0 00-2.045.547 1.481 1.481 0 00.549 2.034l2.841 1.636L.75 13.633a1.47 1.47 0 00-.698.903 1.492 1.492 0 00.15 1.135c.202.343.53.592.912.693.382.102.789.048 1.132-.15l5.086-2.924c.345-.195.577-.505.684-.852z\"/>",
+   "logo_fonte": "Lobe Icons (snowflake)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Synthesia": {
+   "nome": "Synthesia",
+   "cor": "#b0523b",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Reino Unido",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "Together AI": {
+   "nome": "Together AI",
+   "cor": "#EF2CC1",
+   "logo": "<path d=\"M23.197 4.503A6 6 0 0015 2.307a5.973 5.973 0 00-2.995 4.933l5.996.008v.515h-5.996c.039.937.298 1.87.8 2.74a6 6 0 1010.39-6z\"/><path d=\"M.805 4.5A6 6 0 003 12.697a5.972 5.972 0 005.77.127L5.779 7.627l.446-.257 2.997 5.192A6 6 0 10.804 4.5z\"/><path d=\"M12 23.894a6 6 0 005.999-6c0-2.13-1.1-3.996-2.775-5.06l-3.005 5.189-.444-.258 2.997-5.192A6 6 0 1012 23.894z\"/>",
+   "logo_fonte": "Lobe Icons (together)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "XVERSE": {
+   "nome": "XVERSE",
+   "cor": "#7c6a1f",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "China",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
+  "ggml": {
+   "nome": "ggml",
+   "cor": "#b4572a",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "",
+   "pais_fonte": "não encontrado: a IA precisa confirmar",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
   }
  }
 }

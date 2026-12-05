@@ -91,7 +91,7 @@ function _revisaoRegua_(ensaio) {
       var r = achadas[0], linha = r + 2, v = vals[r];
       var conferiu = Object.keys(m.de || {}).every(function (campo) {
         var i = _col(h, campo);
-        return i >= 0 && String(v[i]).trim().toLowerCase() === String(m.de[campo]).trim().toLowerCase();
+        return i >= 0 && String(campo === 'data' ? _fmtDate(v[i]) : v[i]).trim().toLowerCase() === String(m.de[campo]).trim().toLowerCase();
       });
       if (!conferiu) { rel.push([R.id, m.grupo, chave, '', JSON.stringify(m.de), '', 'pulada: valor atual mudou', m.motivo]); return; }
       Object.keys(m.set).forEach(function (campo) {

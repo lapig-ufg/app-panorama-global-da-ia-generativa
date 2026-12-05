@@ -1,0 +1,696 @@
+chave	decisao	regra	tipo	data	nota	lote
+2023-08-03|Alibaba|Qwen-7B	marco	N1	versao		Estreia aberta da linha Qwen: 7B base e Chat em 3/8. https://github.com/QwenLM/Qwen	N
+2023-08-22|Alibaba|Qwen-VL	secundario	N5	especializada		Variante de visão, com pesos base e Chat e respostas textuais. https://github.com/QwenLM/Qwen-VL	N
+2023-09-25|Alibaba|Qwen-14B	secundario	N3	nivel		(N1/N2 examinadas) 14B posterior da primeira geração, ECI 102,18. A tabela não dá ECI anterior à abertura de 25/9 para a comparação. https://github.com/QwenLM/Qwen	N
+2023-09-25|Alibaba|Qwen-VL-Chat, atualização de setembro	secundario	N4	atualizacao		Revisão do checkpoint Qwen-VL-Chat já aberto em agosto. https://github.com/QwenLM/Qwen-VL	N
+2023-10-15|Alibaba|Qwen-Chat	descartado	I2	duplicata		Fica 2023-08-03|Alibaba|Qwen-7B, que inclui 7B-Chat. O repositório registra revisão em 25/9 e quantização em 17/10. https://github.com/QwenLM/Qwen	N
+2023-10-31|Alibaba|Tongyi Qianwen 2.0	marco	N1	versao		Estreia pública da versão comercial Tongyi Qianwen 2.0. https://www.alibabacloud.com/en/press-room/alibaba-cloud-launches-tongyi-qianwen-2	N
+2023-11-30|Alibaba|Qwen-72B e Qwen-1.8B	secundario	N3	nivel		(N1/N2 examinadas) Novos tamanhos da família aberta de 2023. O 72B não tem ECI e o 1.8B marcou 60,86 ante 102,18 do 14B. https://github.com/QwenLM/Qwen	N
+2023-11-30|Alibaba|Qwen-Audio	secundario	N5	especializada		Variante da família Qwen para compreensão de áudio com saída em texto. https://github.com/QwenLM/Qwen-Audio	N
+2023-11-30|Alibaba|Qwen-72B	descartado	I2	duplicata		Fica 2023-11-30|Alibaba|Qwen-72B e Qwen-1.8B, que inclui o 72B. https://github.com/QwenLM/Qwen	N
+2024-02-04|Alibaba|Qwen1.5	marco	N1	versao		Primeira abertura da versão 1.5 da série pública Qwen. https://qwenlm.github.io/blog/qwen1.5/	N
+2024-03-28|Alibaba|Qwen1.5-MoE	secundario	N5	especializada		Variante de arquitetura MoE da versão 1.5. https://qwenlm.github.io/blog/qwen-moe/	N
+2024-04-02|Alibaba|Qwen1.5-32B	secundario	N3	nivel		(N1/N2 examinadas) Novo tamanho intermediário de Qwen1.5, sem ECI para demonstrar ganho. https://qwenlm.github.io/blog/qwen1.5-32b/	N
+2024-04-16|Alibaba|CodeQwen1.5	secundario	N5	especializada		Variante de código de Qwen1.5-7B, ECI 75,91. https://qwenlm.github.io/blog/codeqwen1.5/	N
+2024-04-25|Alibaba|Qwen1.5-110B	secundario	N3	nivel		(N1/N2 examinadas) 110B saiu 81 dias depois do Qwen1.5, sem ECI para demonstrar ganho. https://qwenlm.github.io/blog/qwen1.5-110b/	N
+2024-06-07|Alibaba|Qwen2	marco	N1	versao		Estreia aberta do Qwen2, liderada pelo 72B (ECI 122,41, também recorde aberto). https://qwenlm.github.io/blog/qwen2/	N
+2024-08-08|Alibaba|Qwen2-Math	secundario	N5	especializada		Variante matemática de Qwen2, com três tamanhos. https://qwenlm.github.io/blog/qwen2-math/	N
+2024-08-09|Alibaba|Qwen2-Audio	secundario	N5	especializada		Variante de compreensão de áudio de Qwen2 com resposta em texto. https://qwenlm.github.io/blog/qwen2-audio/	N
+2024-08-29|Alibaba|Qwen2-VL	secundario	N5	especializada		Variante visual de Qwen2, com pesos públicos de 2B e 7B na estreia. https://qwenlm.github.io/blog/qwen2-vl/	N
+2024-09-19|Alibaba|Qwen 2.5	marco	N1	versao		Estreia da versão 2.5 geral, com 72B aberto (ECI 127,22). https://qwenlm.github.io/blog/qwen2.5/	N
+2024-09-19|Alibaba|Qwen-Coder-Turbo	secundario	N5	especializada		Modelo hospedado de código com ID próprio no Model Studio. https://www.alibabacloud.com/help/en/model-studio/newly-released-models	N
+2024-09-19|Alibaba|Qwen-Math-Turbo	secundario	N5	especializada		Modelo hospedado de matemática com ID próprio no Model Studio. https://www.alibabacloud.com/help/en/model-studio/newly-released-models	N
+2024-09-19|Alibaba|Qwen2.5-Coder	secundario	N5	especializada		Release público de 19/9 dos pesos de 1.5B e 7B (ECI 89,73 e 107,74). O 32B ainda estava anunciado. https://qwenlm.github.io/blog/qwen2.5-coder/	N
+2024-09-19|Alibaba|Qwen2.5-Math	secundario	N5	especializada		Variante matemática da versão 2.5, aberta em três tamanhos. https://qwenlm.github.io/blog/qwen2.5-math/	N
+2024-10-15|Alibaba|Qwen-Max (outubro)	secundario	N4	atualizacao		Atualização do qwen-max de 15/10 no changelog oficial. https://www.alibabacloud.com/help/en/model-studio/newly-released-models	N
+2024-11-12|Alibaba|Qwen-Coder-Plus	secundario	N5	especializada		Nível Plus do modelo hospedado de código, com ID próprio. https://www.alibabacloud.com/help/en/model-studio/newly-released-models	N
+2024-11-12|Alibaba|Qwen2.5-Coder-32B	secundario	N3	nivel		(N1/N2 examinadas) Tamanho posterior do Coder. O 32B marcou 118,73 no ECI ante 127,22 do Qwen2.5-72B. Pesos anunciados como disponíveis em 12/11. https://qwenlm.github.io/blog/qwen2.5-coder-family/	N
+2024-11-15|Alibaba|Qwen2.5-Turbo	secundario	N4	atualizacao		Revisão de 1 milhão de tokens do nível Turbo, já oferecido na família de setembro. https://qwenlm.github.io/blog/qwen2.5-llm/ https://qwenlm.github.io/blog/qwen2.5-turbo/	N
+2024-11-28|Alibaba|QwQ-32B-Preview	secundario	N5	modo		Prévia pública especializada em raciocínio da família Qwen, como o QwQ-32B dos exemplos. https://qwenlm.github.io/blog/qwq-32b-preview/	N
+2024-12-25|Alibaba|QVQ-72B-Preview	secundario	N5	especializada		Prévia de raciocínio visual em texto sobre Qwen2-VL. https://qwenlm.github.io/blog/qvq-72b-preview/	N
+2023-03-14|Anthropic|Claude	marco	N1	versao		Estreia documentada do modelo principal Claude, utilizável no Poe. https://www.anthropic.com/news/introducing-claude	N
+2023-03-14|Anthropic|Claude Instant	secundario	N3	nivel		Nível econômico da primeira família Claude, documentado no anúncio de março. https://www.anthropic.com/news/introducing-claude	N
+2023-07-11|Anthropic|Claude 2	marco	N1	versao		Versão 2 em beta pública no claude.ai e pela API, ECI 117,32. https://www.anthropic.com/news/claude-2	N
+2023-08-09|Anthropic|Claude Instant 1.2	secundario	N3	nivel		Nível Instant, com numeração própria fora da linha principal. ECI 114,22 ante 117,32 do Claude 2. https://www.anthropic.com/news/releasing-claude-instant-1-2	N
+2023-11-21|Anthropic|Claude 2.1	marco	N1	versao		Versão decimal 2.1 da linha principal no chat e na API. https://www.anthropic.com/news/claude-2-1	N
+2024-03-04|Anthropic|Claude 3	marco	N1	versao		Abertura da versão 3 pelo nível de cima (Opus), ECI 125,60 e recorde geral; o Sonnet do mesmo dia tem linha própria (N3). Revisão externa.	N+rev2
+2024-03-13|Anthropic|Claude 3 Haiku	secundario	N3	nivel		Nível Haiku posterior ao Opus, ECI 117,86 ante 125,60. https://www.anthropic.com/news/claude-3-haiku	N
+2024-06-21|Anthropic|Claude 3.5 Sonnet	marco	N1	versao	2024-06-20	Primeira abertura da versão 3.5, disponível no Bedrock em 20/6. ECI 130,00, também recorde geral. https://aws.amazon.com/about-aws/whats-new/2024/06/anthropic-claude-3-5-sonnet-model-bedrock/	N
+2024-10-22|Anthropic|Claude 3.5 Sonnet (outubro)	secundario	N4	atualizacao		(N2/N7 examinadas) Atualização do Claude 3.5 Sonnet, que já estava na régua; a N2 é para modelo posterior distinto, e em 2025–2026 nenhum snapshot subiu por N2. ECI 133,28, abaixo do o1-mini (135,27). Revisão externa.	N+rev2
+2024-11-04|Anthropic|Claude 3.5 Haiku	secundario	N3	nivel		Haiku abriu na API em novembro, após o anúncio de outubro. ECI 124,79 ante 133,28 do Sonnet. https://platform.claude.com/docs/en/release-notes/overview	N
+2023-08-31|ByteDance|Doubao	secundario	F3	produto		App e chat web Doubao; o modelo tem a linha Doubao Pro. Revisão externa.	N+rev2
+2024-02-22|ByteDance|Skylark2 Pro Turbo	secundario	N3	nivel		Turbo 8K posterior aos Skylark2 Pro de dezembro de 2023. https://docs.volcengine.com/docs/ark/model-release-announcement-2024?lang=zh	N
+2024-05-15|ByteDance|Doubao Pro	marco	N1	versao		Estreia identificada pelo changelog da família de API Doubao, representada pelo Pro, com Lite no mesmo anúncio. https://docs.volcengine.com/docs/ark/model-release-announcement-2024?lang=zh	N
+2024-06-15|ByteDance|Doubao Pro 32K	secundario	N3	nivel		Novo nível de contexto da família Pro, publicado com variante de busca. https://docs.volcengine.com/docs/ark/model-release-announcement-2024?lang=zh	N
+2024-09-19|ByteDance|Doubao Lite (setembro)	secundario	N4	atualizacao		Revisão 240828 de Doubao Lite em 32K e 128K, publicada em 19/9 no Ark. https://docs.volcengine.com/docs/ark/model-release-announcement-2024?lang=zh	N
+2023-11-02|DeepSeek|DeepSeek Coder	secundario	N5	especializada		Primeira família de código do laboratório, especializada, com pesos até 33B (ECI 77,26). https://github.com/deepseek-ai/DeepSeek-Coder https://threadreaderapp.com/thread/1720106723518918839.html	N
+2023-11-29|DeepSeek|DeepSeek LLM	marco	N1	versao		Estreia da linha generalista, com 7B e 67B base e Chat no mesmo lançamento. https://github.com/deepseek-ai/DeepSeek-LLM https://huggingface.co/deepseek-ai/deepseek-llm-67b-base/commits/main	N
+2023-11-29|DeepSeek|DeepSeek LLM 67B	descartado	I2	duplicata		Fica 2023-11-29|DeepSeek|DeepSeek LLM, que inclui o 67B. https://github.com/deepseek-ai/DeepSeek-LLM	N
+2024-02-06|DeepSeek|DeepSeekMath	secundario	N5	especializada		Modelo de matemática sobre DeepSeek-Coder do próprio laboratório. https://github.com/deepseek-ai/DeepSeek-Math	N
+2024-03-11|DeepSeek|DeepSeek-VL	secundario	N5	especializada		Variante de visão e linguagem, com saída em texto. https://github.com/deepseek-ai/DeepSeek-VL	N
+2024-05-17|DeepSeek|DeepSeek-V2	marco	N1	versao	2024-05-06	A versão V2 abriu com pesos em 6/5 (ECI 120,80). A data 17/5 é a da revisão V2-0517. https://github.com/deepseek-ai/DeepSeek-V2 https://api-docs.deepseek.com/updates/	N
+2024-06-14|DeepSeek|DeepSeek-Coder-V2	secundario	N5	especializada		Variante Coder da V2, aberta na API em 14/6, antes da publicação de pesos anunciada em 17/6. https://api-docs.deepseek.com/updates/	N
+2024-06-28|DeepSeek|DeepSeek-V2-0628	secundario	N4	atualizacao		Snapshot datado do DeepSeek-V2-Chat no changelog da API. https://api-docs.deepseek.com/updates/	N
+2024-07-24|DeepSeek|DeepSeek-Coder-V2-0724	secundario	N4	atualizacao		Snapshot datado do DeepSeek-Coder-V2, identificado no histórico oficial da V2.5. https://api-docs.deepseek.com/news/news0905/	N
+2024-08-15|DeepSeek|DeepSeek-Prover-V1.5	secundario	N5	especializada		Variante de geração de provas formais em Lean, com pesos próprios publicados. https://huggingface.co/deepseek-ai/DeepSeek-Prover-V1.5-RL/commits/main	N
+2024-09-05|DeepSeek|DeepSeek-V2.5	marco	N1	versao		Nova versão principal 2.5, que reúne V2-Chat e Coder-V2. https://api-docs.deepseek.com/news/news0905/	N
+2024-10-20|DeepSeek|Janus	secundario	N5	especializada	2024-10-18	Variante visual que responde em texto e gera imagem. O checkpoint já estava disponível em 18/10. https://huggingface.co/deepseek-ai/Janus-1.3B/commits/main	N
+2024-11-13|DeepSeek|JanusFlow	secundario	N5	especializada		Variante de Janus que usa fluxo retificado na geração de imagens e mantém compreensão visual com saída em texto. https://github.com/deepseek-ai/Janus https://huggingface.co/deepseek-ai/JanusFlow-1.3B/commits/main	N
+2024-11-20|DeepSeek|DeepSeek-R1-Lite-Preview	marco	N1	versao		Primeira abertura da linha R1 no chat público. A versão completa de 20/1 chegou 61 dias depois. https://api-docs.deepseek.com/news/news1120/	N
+2024-12-10|DeepSeek|DeepSeek-V2.5-1210	secundario	N4	atualizacao		Snapshot datado da versão 2.5 no chat, na API e em pesos. https://api-docs.deepseek.com/news/news1210/	N
+2024-12-13|DeepSeek|DeepSeek-VL2	secundario	N5	especializada		Segunda geração da variante visual DeepSeek-VL, especializada em interpretação visual e saída textual. https://github.com/deepseek-ai/DeepSeek-VL2	N
+2024-12-26|DeepSeek|DeepSeek-V3	marco	N1	versao		Primeira abertura da versão geral V3, também recorde dos pesos abertos (ECI 131,64). https://api-docs.deepseek.com/news/news1226	N
+2023-05-10|Google|PaLM 2	marco	N1	versao		Versão 2 da linha PaLM em uso público no Bard, ECI 113,99 no PaLM 2-L. https://blog.google/technology/ai/google-palm-2-ai-large-language-model/	N
+2023-06-07|Google|Codey	secundario	N5	especializada		Família de código derivada do PaLM 2, em prévia pública no Vertex AI. https://cloud.google.com/blog/products/ai-machine-learning/generative-ai-support-on-vertexai/	N
+2023-08-29|Google|PaLM 2 com contexto de 32 mil tokens	secundario	N4	atualizacao		Revisão dos modelos de texto e chat do PaLM 2 no Vertex AI, com 32 mil tokens e mais idiomas. https://cloud.google.com/blog/products/ai-machine-learning/vertex-ai-next-2023-announcements	N
+2023-12-06|Google|Gemini 1.0	marco	N1	versao		Estreia pública do Gemini 1.0 pelo Pro no Bard. O Ultra só abriu mais de 30 dias depois. https://blog.google/innovation-and-ai/technology/ai/google-gemini-ai/	N
+2023-12-13|Google|Gemini Pro Vision	secundario	N5	especializada		Variante visual 1.0 Pro com endpoint próprio e saída textual. https://developers.googleblog.com/its-time-for-developers-and-enterprises-to-build-with-gemini-pro/	N
+2024-02-08|Google|Gemini 1.0 Ultra	secundario	N3	nivel		(N1/N2 examinadas) Ultra abriu no Gemini Advanced 64 dias depois do Pro, sem ECI na tabela. https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/	N
+2024-02-21|Google|Gemma	marco	N6	aberto		Abertura da família Gemma, liderada pelo 7B (ECI 103,50), pelo mesmo critério das versões 3 e 4 dos exemplos. https://blog.google/innovation-and-ai/technology/developers-tools/gemma-open-models/	N
+2024-04-09|Google|Gemini 1.5 Pro	marco	N1	versao		Versão 1.5 abriu em prévia pública em 9/4. A de 15/2 era privada. ECI 125,46 para o Pro de maio. https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-2024-generative-ai-gemini/	N
+2024-04-09|Google|CodeGemma	secundario	N5	especializada		Variante aberta de Gemma para código, com dois tamanhos. https://developers.googleblog.com/en/gemma-family-expands-with-models-tailored-for-developers-and-researchers/	N
+2024-04-09|Google|RecurrentGemma	secundario	N5	especializada		Variante de arquitetura recorrente da família Gemma. https://developers.googleblog.com/en/gemma-family-expands-with-models-tailored-for-developers-and-researchers/	N
+2024-05-14|Google|Gemini 1.5 Flash	secundario	N3	nivel	2024-05-10	Nível menor da versão 1.5, em prévia na API em 10/5 segundo o changelog. ECI 120,69 ante 125,46. https://ai.google.dev/gemini-api/docs/changelog#05-10-24	N
+2024-05-14|Google|PaliGemma	secundario	N5	especializada		Variante visual da família Gemma que responde em texto. https://blog.google/innovation-and-ai/technology/developers-tools/gemini-gemma-developer-updates-may-2024/	N
+2024-06-27|Google|Gemma 2	marco	N6	aberto		Abertura principal do Gemma 2, com 27B (ECI 118,73) e 9B, pelo mesmo critério dos Gemma 3 e 4. https://blog.google/innovation-and-ai/technology/developers-tools/new-gemma-2/	N
+2024-07-31|Google|Gemma 2 2B	secundario	N3	nivel		Tamanho menor do Gemma 2, aberto em junho pelo 27B; N6 é só para a abertura principal. Revisão externa.	N+rev2
+2024-08-27|Google|Gemini 1.5 Flash-8B	secundario	N3	nivel		Nível de 8B em prévia pública, menor que o Flash inicial. https://ai.google.dev/gemini-api/docs/changelog#08-27-24	N
+2024-09-24|Google|Gemini 1.5 Flash-002	secundario	N4	atualizacao		Snapshot estável do Flash, ECI 127,04 ante 130,48 do Pro-002 do mesmo dia. https://ai.google.dev/gemini-api/docs/changelog#09-24-24	N
+2024-09-24|Google|Gemini 1.5 Pro-002	secundario	N4	atualizacao		(N2/N7 examinadas) Snapshot do Gemini 1.5 Pro, já na régua; em 2025–2026 snapshots só subiram por N7. ECI 130,48, abaixo do recorde geral na data (o1-mini, 135,27, de 12/09). Revisão externa.	N+rev2
+2024-09-24|Google|Gemini 1.5 Pro-002 / Flash-002	descartado	I2	duplicata		Ficam 2024-09-24|Google|Gemini 1.5 Pro-002 e 2024-09-24|Google|Gemini 1.5 Flash-002. https://ai.google.dev/gemini-api/docs/changelog#09-24-24	N
+2024-11-14|Google|gemini-exp-1114	secundario	N4	atualizacao		Checkpoint experimental de Gemini com ID datado, sem geração numerada identificada no anúncio. https://ai.google.dev/gemini-api/docs/changelog#11-14-24	N
+2024-11-21|Google|gemini-exp-1121	secundario	N4	atualizacao		Novo checkpoint experimental depois do 1114, sem nova versão numerada identificada. https://ai.google.dev/gemini-api/docs/changelog#11-21-24	N
+2024-11-21|Google|LearnLM 1.5 Pro Experimental	secundario	N5	especializada		Variante experimental de Gemini 1.5 voltada à tutoria, pública no AI Studio. https://blog.google/products-and-platforms/products/education/learning-in-the-ai-era/	N
+2024-12-05|Google|PaliGemma 2	secundario	N5	especializada		Revisão numerada da especialização visual PaliGemma, com pesos de três tamanhos. https://developers.googleblog.com/en/introducing-paligemma-2-powerful-vision-language-models-simple-fine-tuning/	N
+2024-12-11|Google|Gemini 2.0	marco	N1	versao		Estreia pública do Gemini 2.0 com Flash Experimental. O 2.0 Pro só chegou em fevereiro, fora da janela. https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/	N
+2024-12-19|Google|Gemini 2.0 Flash Thinking Experimental	secundario	N5	modo		Variante Thinking do Flash da versão 2.0 já aberta. https://ai.google.dev/gemini-api/docs/changelog	N
+2022-12-22|Meta|OPT-IML	secundario	N5	especializada		Ajuste de instruções do OPT da própria Meta, com download público dos checkpoints de 30B. https://github.com/facebookresearch/metaseq/tree/main/projects/OPT-IML	N
+2023-02-24|Meta|LLaMA	restrito	acesso	versao		Acesso oficial apenas caso a caso para pesquisadores. A publicação não autorizada dos pesos não conta como abertura da Meta. ECI 101,90 no 65B. https://ai.meta.com/blog/large-language-model-llama-meta-ai/ https://www.blumenthal.senate.gov/imo/media/doc/06062023metallamamodelleakletter.pdf	N
+2023-07-18|Meta|Llama 2	marco	N1	versao		Primeira abertura da versão 2, com tamanhos e variantes Chat no mesmo lançamento. O 70B marcou ECI 105,95. https://about.fb.com/news/2023/07/llama-2/	N
+2023-08-24|Meta|Code Llama	secundario	N5	especializada		Família de código derivada do Llama 2 da própria Meta, com três tamanhos. https://ai.meta.com/blog/code-llama-large-language-model-coding/	N
+2024-04-18|Meta|Llama 3	marco	N1	versao		Estreia aberta da versão 3, representada pelo 70B (ECI 121,40, também recorde aberto). https://ai.meta.com/blog/meta-llama-3/	N
+2024-06-18|Meta|Chameleon	secundario	N5	especializada	2024-07-19	Modelo de pesquisa multimodal do FAIR (como Perception LM e CWM, N5, em 2025); checkpoints públicos em julho, com geração de imagem desligada. Revisão externa.	N+rev2
+2024-07-23|Meta|Llama 3.1	marco	N1	versao		Estreia aberta da versão 3.1, com 405B (ECI 127,92, também recorde aberto). https://ai.meta.com/blog/meta-llama-3-1/	N
+2024-09-25|Meta|Llama 3.2	marco	N1	versao		Estreia aberta da versão 3.2, com modelos de texto e visão. O 90B visual marcou ECI 122,95. https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices/	N
+2024-10-18|Meta|Spirit LM	restrito	acesso	versao		Checkpoints de Spirit LM enviados por e-mail mediante aprovação. https://github.com/facebookresearch/spiritlm/blob/main/checkpoints/README.md	N
+2024-10-18|Meta|LayerSkip	restrito	acesso	variante		Checkpoints de Llama com LayerSkip exigem formulário e aprovação. Código público sem os checkpoints não oferece o modelo. https://github.com/facebookresearch/LayerSkip	N
+2024-10-30|Meta|MobileLLM	secundario	N5	especializada		Modelo de pesquisa compacto do FAIR, como Perception Language Model e CWM (N5) em 2025. Revisão externa.	N+rev2
+2024-12-06|Meta|Llama 3.3	marco	N1	versao		Estreia da versão 3.3 com pesos do 70B Instruct (ECI 126,20). https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct	N
+2024-04-17|MiniMax|abab6.5	marco	N1	versao		Estreia da versão principal abab6.5, representada pelo modelo 6.5 com o 6.5s no mesmo lançamento. https://www.minimax.io/news/abab65-series	N
+2023-11-16|Moonshot AI|Kimi Chat	marco	N1	versao		Primeira linha generalista da Moonshot, utilizável ao público pelo Kimi Chat de 128K em 16/11. https://moonshot.ai https://www.36kr.com/p/3042093782597767	N
+2022-11-30|OpenAI|ChatGPT (GPT-3.5)	marco	N1	versao		Estreia pública do modelo conversacional ChatGPT ajustado da série GPT-3.5. Sem medição ECI em novembro de 2022. https://openai.com/index/chatgpt/	N
+2023-03-01|OpenAI|GPT-3.5 Turbo	secundario	N3	nivel		(N1/N2 examinadas) Primeiro checkpoint nomeado de API da variante Turbo da versão 3.5 já aberta pelo ChatGPT, sem ECI do 0301 na tabela. https://openai.com/index/introducing-chatgpt-and-whisper-apis/	N
+2023-03-14|OpenAI|GPT-4	marco	N1	versao		Versão 4 aberta aos assinantes do ChatGPT Plus. ECI 121,63, também recorde geral. https://openai.com/index/gpt-4-research/	N
+2023-06-13|OpenAI|GPT-3.5 Turbo-0613	secundario	N4	atualizacao		Snapshot de GPT-3.5 Turbo para chamadas de função e seguimento de instruções. ECI 106,19 ante 121,63. https://openai.com/index/function-calling-and-other-api-updates/	N
+2023-06-13|OpenAI|GPT-4-0613	secundario	N4	atualizacao		Snapshot datado do GPT-4 com chamadas de função. ECI 119,92 ante 121,63. https://openai.com/index/function-calling-and-other-api-updates/	N
+2023-09-25|OpenAI|GPT-4V(ision)	secundario	N5	especializada		Variante visual GPT-4V, aberta a partir do rollout a assinantes. https://openai.com/index/gpt-4v-system-card/	N
+2023-09-25|OpenAI|GPT-4 with Vision (GPT-4V)	descartado	I2	duplicata		Fica 2023-09-25|OpenAI|GPT-4V(ision), nome do cartão oficial para o mesmo modelo. https://openai.com/index/gpt-4v-system-card/	N
+2023-11-06|OpenAI|GPT-4 Turbo	secundario	N3	nivel		(N1/N2 examinadas) Nível Turbo de GPT-4, aberto como 1106-preview. A ECI de 124,80 está datada de 25/1 e associada ao 0125 no catálogo. https://openai.com/index/new-models-and-developer-products-announced-at-devday/ https://epoch.ai/data-insights/gpt-4-longest-eci-lead	N
+2023-11-06|OpenAI|GPT-3.5 Turbo-1106	secundario	N4	atualizacao		Snapshot GPT-3.5 Turbo de novembro, ECI 112,73 ante o melhor anterior de 121,63. https://openai.com/index/new-models-and-developer-products-announced-at-devday/	N
+2024-01-25|OpenAI|gpt-4-0125-preview	marco	N7	recorde		Recorde geral na ECI com 124,80. A entrada da Epoch rotulada Nov 2023 tem data de 25/1/2024 e é ligada ao 0125. https://epoch.ai/data-insights/gpt-4-longest-eci-lead	N
+2024-02-01|OpenAI|gpt-3.5-turbo-0125	secundario	N4	atualizacao		Snapshot 0125 do Turbo aberto em 1/2 pelo changelog, com ECI 112,97 ante 124,80. https://developers.openai.com/api/docs/changelog	N
+2024-04-09|OpenAI|GPT-4 Turbo com visão	marco	N7	recorde		Snapshot de abril com ECI 125,91, recorde geral acima dos 125,60 do Claude 3 Opus. https://developers.openai.com/api/docs/changelog	N
+2024-05-13|OpenAI|GPT-4o	marco	N1	versao		Nova versão principal GPT-4o, aberta em texto e visão em maio. ECI 128,11, também recorde geral. https://openai.com/index/hello-gpt-4o/	N
+2024-07-18|OpenAI|GPT-4o mini	secundario	N3	nivel		Nível mini de GPT-4o, ECI 123,89 ante 128,11. https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/	N
+2024-08-06|OpenAI|gpt-4o-2024-08-06	secundario	N4	atualizacao		Snapshot de GPT-4o com saída estruturada, ECI 127,18 ante 128,11. https://openai.com/index/introducing-structured-outputs-in-the-api/	N
+2024-09-12|OpenAI|o1-preview	marco	N1	versao		Estreia da linha o1 com a prévia principal e o mini no mesmo dia. ECI 133,55 da prévia e 135,27 do mini. https://openai.com/index/introducing-openai-o1-preview/	N
+2024-10-01|OpenAI|gpt-4o-realtime-preview	secundario	N5	especializada	2024-09-24	Variante de fala e texto do GPT-4o. A abertura do Advanced Voice começou em 24/9. A OpenAI identifica a mesma versão na Realtime API. https://x.com/openai/status/1838642444365369814 https://openai.com/index/introducing-the-realtime-api/	N
+2024-10-17|OpenAI|gpt-4o-audio-preview	descartado	I2	duplicata		Fica 2024-10-01|OpenAI|gpt-4o-realtime-preview. O changelog identifica o mesmo modelo subjacente, exposto em outro endpoint. https://developers.openai.com/api/docs/changelog	N
+2024-11-20|OpenAI|gpt-4o-2024-11-20	secundario	N4	atualizacao		Snapshot de GPT-4o com ECI 128,75, abaixo do melhor do laboratório, o1-mini com 135,27. https://developers.openai.com/api/docs/changelog	N
+2024-12-05|OpenAI|o1	marco	N7	recorde		Edição completa de o1 no ChatGPT 84 dias após a prévia. Recorde geral de 141,17 na ECI, 5,90 pontos sobre o1-mini. https://openai.com/index/introducing-chatgpt-pro/	N
+2024-12-05|OpenAI|o1 pro mode	secundario	N5	modo		Modo do o1 com mais computação, aberto na assinatura Pro, sem recorde elegível pela N7. https://openai.com/index/introducing-chatgpt-pro/	N
+2024-12-17|OpenAI|GPT-4o mini Audio Preview	descartado	I2	duplicata		Fica 2024-12-17|OpenAI|GPT-4o mini Realtime Preview. O anúncio identifica o mesmo snapshot no Chat Completions e na Realtime API. https://openai.com/index/o1-and-new-tools-for-developers/	N
+2024-12-17|OpenAI|GPT-4o mini Realtime Preview	secundario	N5	especializada		Primeira variante pública de GPT-4o mini para áudio em tempo real, com os dois IDs do mesmo snapshot agrupados. https://openai.com/index/o1-and-new-tools-for-developers/	N
+2023-09-07|Tencent|Tencent Hunyuan	marco	N1	versao	2024-05-30	Estreia pública comprovada da linha Hunyuan no app Yuanbao. Em setembro, a oferta era empresarial e o assistente exigia aprovação. https://www.tencent.com/tencent-unveils-hunyuan-its-proprietary-large-foundation-model-on-tencent-cloud/ https://static.www.tencent.com/uploads/2024/08/14/027889ef78b4ed2b83337dd4a7c2ffef.pdf#page=3 https://finance.ifeng.com/c/8a0QAAObsHk	N
+2024-09-05|Tencent|Hunyuan Turbo	secundario	N3	nivel		(N1/N2 examinadas) Nível Turbo posterior da família Hunyuan, sem ECI para demonstrar ganho sobre o melhor anterior da Tencent. https://cloud.tencent.com/product/events/detail/5934	N
+2024-11-05|Tencent|Hunyuan-Large	marco	N6	aberto		Abertura dos pesos principais da família Hunyuan, com 389B totais em variantes base e Instruct. https://github.com/Tencent-Hunyuan/Tencent-Hunyuan-Large	N
+2023-11-04|xAI|Grok-1	marco	N1	versao	2023-12-07	Estreia pública da versão 1 na assinatura X Premium+ dos EUA. O anúncio de novembro oferecia acesso inicial restrito. https://x.ai/news/grok https://x.com/X/status/1732880272088076454	N
+2024-03-17|xAI|Grok-1 (pesos abertos)	marco	N6	aberto		Abertura dos pesos base principais do Grok-1 de 314B, depois da versão fechada. https://x.ai/news/grok-os	N
+2024-03-28|xAI|Grok-1.5	marco	N1	versao	2024-05-15	Versão 1.5 aberta a assinantes do X. O anúncio de 28/3 previa liberação posterior. https://x.ai/news/grok-1.5 https://economics.mit.edu/sites/default/files/2026-06/Do%20Markets%20Believe%20in%20Transformative%20AI_0.pdf#page=11	N
+2024-04-12|xAI|Grok-1.5V	restrito	acesso	variante		A xAI anunciou a variante visual para testes futuros. Sem abertura pública confirmada para o 1.5V. https://x.ai/news/grok-1.5v	N
+2024-08-13|xAI|Grok-2	marco	N1	versao		Versão 2 abriu no X em beta para assinantes, representada pelo Grok-2 acima do mini. https://x.ai/news/grok-2	N
+2024-11-04|xAI|grok-beta	secundario	N4	atualizacao		Prévia textual grok-beta na beta pública documentada da API da xAI, sem numeração de nova versão. https://x.ai/news/api	N
+2024-12-12|xAI|Grok-2 (dezembro)	secundario	N4	atualizacao		Revisão do Grok-2 no X com ECI 129,74, sem recorde geral e sem ECI do Grok anterior para demonstrar N2. https://x.ai/news/grok-1212	N
+2023-03-14|Zhipu AI|ChatGLM-6B	marco	N1	versao		Estreia pública da linha conversacional ChatGLM-6B com pesos disponíveis. https://github.com/zai-org/ChatGLM-6B/blob/main/README_en.md	N
+2023-06-25|Zhipu AI|ChatGLM2-6B	marco	N1	versao		Nova versão ChatGLM2, aberta em pesos. ECI 74,63 para chatglm2-6b. https://github.com/THUDM/ChatGLM2-6B	N
+2023-10-05|Zhipu AI|CogVLM	descartado	I2	derivado		A base de linguagem declarada do CogVLM é Vicuna-7B, de outra organização. https://arxiv.org/html/2311.03079	N
+2023-10-27|Zhipu AI|ChatGLM3	marco	N1	versao		Nova versão ChatGLM3 com pesos Base, Chat e contexto longo. https://github.com/zai-org/ChatGLM3/blob/main/README_en.md	N
+2023-11-20|Zhipu AI|CogVLM-Chat v1.1	descartado	I2	derivado		Revisão do CogVLM-Chat, com a mesma base de linguagem Vicuna-7B. https://github.com/zai-org/CogVLM https://arxiv.org/html/2311.03079	N
+2023-12-15|Zhipu AI|CogAgent	descartado	I2	derivado		O CogAgent de 18B usa Vicuna-7B na parte de linguagem, conforme o artigo dos autores. https://arxiv.org/html/2312.08914	N
+2024-01-16|Zhipu AI|GLM-4	marco	N1	versao		Primeira abertura da versão principal GLM-4 como serviço, via API 0116. https://arxiv.org/abs/2406.12793 https://pdf.dfcfw.com/pdf/H3_AP202401181617672675_1.pdf#page=1	N
+2024-06-05|Zhipu AI|GLM-4-9B	marco	N6	aberto		Primeira abertura dos pesos generalistas principais da geração GLM-4, que já tinha serviço fechado. https://github.com/zai-org/GLM-4	N
+2024-06-05|Zhipu AI|GLM-4V-9B	secundario	N5	especializada		Variante de visão e linguagem que responde em texto, com pesos próprios da geração GLM-4. https://github.com/zai-org/GLM-4	N
+2024-07-05|Zhipu AI|CodeGeeX4-ALL-9B	secundario	N5	especializada		Variante aberta de código sobre o GLM-4 da própria Zhipu. https://huggingface.co/zai-org/codegeex4-all-9b	N
+2024-10-25|Zhipu AI|GLM-4-Voice	secundario	N5	especializada		Variante GLM-4 para conversa falada e textual. Pesos acompanhados da licença em 25/10. https://huggingface.co/zai-org/glm-4-voice-9b/commits/main	N
+2024-12-24|Zhipu AI|CogAgent-9B-20241220	secundario	N5	especializada		Modelo de interfaces com pesos sobre GLM-4V-9B da própria Zhipu, publicado em 24/12. https://github.com/zai-org/CogAgent https://huggingface.co/zai-org/cogagent-9b-20241220/commits/main	N
+2023-11-02|01.AI|Yi	secundario	L2	serie-secundaria		primeira versão da série Yi (6B e 34B); ECI 94,81 (Yi 6B), sem recorde	C
+2023-11-02|01.AI|Yi-34B	descartado	I2	duplicata		mesmo lançamento de 02/11/2023 do Yi (6B e 34B); fica a linha Yi	C
+2023-11-05|01.AI|Yi-200K	secundario	L2	variante		variante de contexto de 200K da geração Yi, publicada em 05/11/2023	C
+2024-01-23|01.AI|Yi-VL	secundario	L2	variante		primeira variante visual da série Yi, com pesos abertos	C
+2024-03-06|01.AI|Yi-9B	secundario	L2	nivel		novo tamanho de 9B da mesma geração; ECI 102,48, sem recorde	C
+2024-03-16|01.AI|Yi-9B-200K	secundario	L2	variante		variante de contexto de 200K do Yi-9B, publicada em 16/03/2024	C
+2024-05-13|01.AI|Yi-1.5	secundario	L2	versao-menor		versão decimal 1.5 da série Yi (6B, 9B e 34B)	C
+2024-09-05|01.AI|Yi-Coder	secundario	L2	serie-secundaria		primeira versão da série Yi-Coder, especializada em código	C
+2023-03-09|AI21|Jurassic-2	marco	L1	versao		versão inteira 2 da série Jurassic, após a Jurassic-1; playground e API do AI21 Studio	C
+2024-03-28|AI21|Jamba	secundario	L2	serie-secundaria		primeira versão da série Jamba; pesos abertos	C
+2024-05-02|AI21|Jamba-Instruct	secundario	L2	variante		variante de instruções do Jamba, aberta no AI21 Studio	C
+2024-08-22|AI21|Jamba 1.5 Large	secundario	L2	versao-menor		versão decimal 1.5 da série Jamba; nível Large	C
+2024-08-22|AI21|Jamba 1.5 Mini	descartado	I2	duplicata		Tamanho do mesmo lançamento Jamba 1.5 (a AI21 descreve dois tamanhos da mesma arquitetura); fica 2024-08-22|AI21|Jamba 1.5 Large. Revisão externa (Astra).	C+rev2
+2024-08-26|Aleph Alpha|Pharia-1-LLM	secundario	L2	serie-secundaria		primeira versão da série Pharia; pesos e código para pesquisa e educação	C
+2024-02-01|Allen AI|OLMo	secundario	L2	serie-secundaria		primeira versão da série OLMo; pesos e dados de treinamento abertos	C
+2024-04-17|Allen AI|OLMo 7B 1.7	secundario	L2	atualizacao		atualização de abril (OLMo 7B April 2024), contexto de 4.096 tokens	C
+2024-07-31|Allen AI|OLMo (julho)	secundario	L2	atualizacao		atualização de julho dos tamanhos 1B e 7B	C
+2024-09-03|Allen AI|OLMoE	secundario	L2	serie-secundaria		primeira versão da série OLMoE (MoE de 7B totais e 1B ativos)	C
+2024-09-25|Allen AI|Molmo	secundario	L2	serie-secundaria		primeira versão da série Molmo; um tamanho sobre base própria OLMoE	C
+2024-11-26|Allen AI|OLMo 2	marco	L1	versao		versão inteira 2 da série OLMo, com pesos de 7B e 13B	C
+2023-11-29|Amazon|Amazon Titan Text	secundario	L2	serie-secundaria		primeira versão da série Titan Text (Express e Lite), no Bedrock	C
+2023-11-29|Amazon|Amazon Titan Text Express e Lite	descartado	I2	duplicata		mesmo lançamento de 29/11/2023; fica a linha Amazon Titan Text	C
+2024-05-07|Amazon|Amazon Titan Text Premier	secundario	L2	nivel		nível Premier da série Titan Text, publicado em 07/05/2024	C
+2024-12-03|Amazon|Amazon Nova Lite	secundario	L2	nivel		nível menor do anúncio Nova de 03/12/2024; o marco do anúncio é o Nova Pro, fora do lote	C
+2024-12-03|Amazon|Amazon Nova Micro	secundario	L2	nivel		nível Micro do anúncio Nova de 03/12/2024; o marco é o Nova Pro, fora do lote	C
+2024-09-27|AMD|AMD-135M	secundario	L2	serie-secundaria		primeira série de modelos compactos da AMD; pesos abertos	C
+2024-04-24|Apple|OpenELM	secundario	L2	serie-secundaria		primeira versão da série OpenELM; pesos abertos para pesquisa	C
+2024-10-28|Apple|Apple Foundation Model – On-device (2024)	descartado	I2	interno		Modelo usado dentro do Apple Intelligence, sem pesos nem API em 2024 (como Microsoft Mu, descartado em 2025). Revisão externa (Neon).	C+rev2
+2024-10-28|Apple|Apple Foundation Model – Server (2024)	descartado	I2	interno		Modelo usado dentro do Apple Intelligence, sem pesos nem API em 2024 (como Microsoft Mu, descartado em 2025). Revisão externa (Neon).	C+rev2
+2023-06-15|Baichuan|Baichuan-7B	secundario	L2	serie-secundaria		primeira versão da série Baichuan; pesos abertos	C
+2023-07-11|Baichuan|Baichuan-13B	secundario	L2	nivel		novo tamanho de 13B da primeira geração	C
+2023-09-06|Baichuan|Baichuan 2	marco	L1	versao		versão inteira 2 da série Baichuan; ECI 92,38 (Baichuan2-13B)	C
+2023-12-29|Baichuan|Baichuan2-13B-Chat v2	secundario	L2	atualizacao		atualização do Chat de 13B, permanecendo na geração 2	C
+2024-05-22|Baichuan|Baichuan 4	marco	L1	versao		versão inteira 4 da série Baichuan; API para desenvolvedores e app Baixiaoying	C
+2023-03-16|Baidu|ERNIE Bot	secundario	F3	produto	2023-08-31	Chatbot da Baidu (os modelos são ERNIE 3.5 e 4.0): em março só por convite; aberto ao público em 31/08/2023. Revisão externa.	C+rev2
+2023-06-27|Baidu|ERNIE 3.5	secundario	L2	versao-menor		versão decimal 3.5, após a 3.0; API no Qianfan desde 27/06/2023 (chat aberto em 31/08)	C
+2023-11-01|Baidu|ERNIE 4.0	marco	L1	versao		versão inteira 4 da série ERNIE; assinatura paga a partir de 01/11/2023 e API para empresas	C
+2024-03-14|Baidu|ERNIE Speed 128K	secundario	L2	nivel		nível de contexto de 128K da linha Speed, no Qianfan	C
+2024-05-16|Baidu|ERNIE 3.5 128K	secundario	L2	variante		variante de contexto de 128K da versão 3.5	C
+2024-06-13|Baidu|ERNIE 3.5 (0613)	secundario	L2	atualizacao		snapshot 0613 da versão 3.5	C
+2024-06-28|Baidu|ERNIE 4.0 Turbo	secundario	L2	nivel		nível Turbo da versão 4.0	C
+2024-07-01|Baidu|ERNIE 3.5 (0701)	secundario	L2	atualizacao		snapshot 0701 da versão 3.5	C
+2024-08-30|Baidu|ERNIE Speed Pro	secundario	L2	nivel		nível Pro da linha Speed	C
+2024-08-28|Cartesia|René	secundario	L2	serie-secundaria		primeira versão da série René; pesos abertos no pacote Edge	C
+2023-03-28|Cerebras|Cerebras-GPT	secundario	L2	serie-secundaria		primeira série da Cerebras (111M a 13B); ECI 50,44, sem recorde	C
+2024-03-11|Cohere|Command R	secundario	L2	serie-secundaria		primeira versão da série Command R, no Azure/API	C
+2024-04-04|Cohere|Command R+	secundario	L2	serie-secundaria		nova linha Command R+; o + não muda o número da versão	C
+2024-05-23|Cohere|Aya 23	secundario	L2	serie-secundaria		primeira versão da série Aya; 23 é o número de idiomas, não a versão	C
+2024-08-30|Cohere|Command R (agosto)	secundario	L2	atualizacao		atualização do Command R em 30/08/2024; o mesmo refresh também atualizou o Command R+	C
+2024-10-24|Cohere|Aya Expanse	secundario	L2	serie-secundaria		primeira versão da série Aya Expanse	C
+2024-12-13|Cohere|Command R7B	secundario	L2	serie-secundaria		primeira versão da linha Command R7B; 7B é tamanho, não versão	C
+2024-03-27|Databricks|DBRX	secundario	L2	serie-secundaria		primeira versão da série DBRX; pesos abertos; sem nota no ECI até 2024	C
+2022-12-16|EleutherAI|Pythia	secundario	L2	serie-secundaria		primeira versão da série Pythia (16 modelos e 154 checkpoints); pesos Apache 2.0	C
+2023-04-03|EleutherAI|Pythia, revisão de abril	secundario	L2	atualizacao		re-execução de toda a série Pythia (v1) em 03/04/2023	C
+2023-11-02|EleutherAI|Pythia 14M e 31M	secundario	L2	nivel		novos tamanhos de 14M e 31M adicionados à série	C
+2024-07-17|H2O.ai|H2O-Danube3	marco	L1	versao		versão inteira 3 da série Danube, após Danube 1.8B e Danube2; pesos Apache 2.0	C
+2023-07-07|Huawei|PanGu 3.0	restrito	acesso	versao		Plataforma industrial sob contrato no Huawei Cloud, sem API aberta de autosserviço (como EXAONE 2.0 e Hunyuan de set./2023). Revisão externa (Neon).	C+rev2
+2023-05-04|Hugging Face|StarCoder	secundario	L2	serie-secundaria		primeira versão da série StarCoder; pesos abertos	C
+2024-02-28|Hugging Face|StarCoder2	marco	L1	versao		versão inteira 2 da série StarCoder; ECI 96,56 (15B), sem recorde	C
+2024-07-16|Hugging Face|SmolLM	secundario	L2	serie-secundaria		primeira versão da série SmolLM	C
+2024-11-02|Hugging Face|SmolLM2	marco	L1	versao		versão inteira 2 da série SmolLM, antes do SmolLM3 de 2025	C
+2024-11-26|Hugging Face|SmolVLM	secundario	L2	serie-secundaria		primeira versão da série visual SmolVLM	C
+2023-09-28|IBM|Granite	secundario	L2	serie-secundaria		primeira versão da série Granite, no watsonx.ai	C
+2024-05-06|IBM|Granite Code	secundario	L2	serie-secundaria		primeira versão da série especializada Granite Code; pesos abertos	C
+2024-10-21|IBM|Granite 3.0	marco	L1	versao		versão inteira 3 da série Granite; pesos Apache 2.0	C
+2024-12-18|IBM|Granite 3.1	secundario	L2	versao-menor		versão decimal 3.1, após a 3.0; contexto de 128K	C
+2023-09-05|iFlytek|iFlytek Spark	secundario	L2	serie-secundaria		primeira versão da série Spark; registro público aberto em 05/09/2023	C
+2023-10-24|iFlytek|iFlytek Spark V3.0	marco	L1	versao		versão inteira 3 da série Spark, após 1.0 e 2.0; API na plataforma iFlytek	C
+2024-01-30|iFlytek|Spark V3.5	secundario	L2	versao-menor		versão decimal 3.5, após a 3.0	C
+2024-04-26|iFlytek|Spark V3.5 (abril)	secundario	L2	atualizacao		atualização de abril do Spark V3.5	C
+2024-06-27|iFlytek|Spark V4.0	marco	L1	versao		versão inteira 4 da série Spark, após a 3.5	C
+2024-10-24|iFlytek|Spark 4.0 Turbo	secundario	L2	nivel		nível Turbo da versão 4.0	C
+2023-08-30|Inception (G42)|Jais	secundario	L2	serie-secundaria		primeira versão da série Jais (13B), com MBZUAI e Cerebras; pesos abertos	C
+2024-10-22|JetBrains|Mellum	secundario	L2	serie-secundaria		primeira versão da série Mellum; acesso pelo AI Assistant (assinatura)	C
+2023-07-19|LG AI Research|EXAONE 2.0	restrito	acesso	versao		beta fechada para pesquisadores da LG e universidades parceiras; sem pesos ou API públicos em 2023	C
+2024-08-07|LG AI Research|EXAONE 3.0	marco	L1	versao		versão inteira 3 da série EXAONE, após a 2.0 (restrita); pesos abertos	C
+2024-12-09|LG AI Research|EXAONE 3.5	secundario	L2	versao-menor		versão decimal 3.5, após a 3.0; pesos de 2,4B, 7,8B e 32B	C
+2024-09-30|Liquid AI|Liquid Foundation Models	secundario	L2	serie-secundaria		primeira versão da série LFM (1,3B, 3,1B e MoE de 40,3B)	C
+2023-08-30|MBZUAI|Jais-13B	descartado	I2	duplicata		mesmo lançamento de 30/08/2023 do Jais; fica a linha Inception (G42)|Jais	C
+2023-11-08|MBZUAI|Jais-30B	secundario	L2	nivel		Tamanho maior da série Jais, registrada sob Inception (G42) como em 2025–2026. Revisão externa (Neon).	C+rev2
+2023-06-20|Microsoft|Phi-1	secundario	L2	serie	2023-09-10	Primeira versão da série Phi; pesos liberados em 10/09/2023 (junho era o artigo). Revisão externa (Astra).	C+rev2
+2023-09-11|Microsoft|Phi-1.5	secundario	L2	versao-menor		versão decimal 1.5, após o Phi-1; ECI 69,41	C
+2023-12-12|Microsoft|Phi-2	marco	L1	versao		versão inteira 2 da série Phi; ECI 96,66	C
+2024-04-23|Microsoft|Phi-3-mini	marco	L1	versao		versão inteira 3 da série Phi, aberta pelo mini; ECI 110,75	C
+2024-05-21|Microsoft|Phi-3 Small e Medium	secundario	L2	nivel		níveis Small (7B) e Medium (14B) da versão 3; ECI 116,38 e 114,26	C
+2024-05-21|Microsoft|Phi-3 Vision	secundario	L2	variante		variante multimodal da versão 3, no mesmo anúncio de 21/05/2024	C
+2024-05-21|Microsoft|Phi-3-medium	descartado	I2	duplicata		mesmo lançamento de 21/05/2024 do Phi-3 Small e Medium; fica essa linha	C
+2024-06-18|Microsoft|Florence-2	marco	L1	versao		versão inteira 2 da série Florence, após a Florence-1; pesos e código sob MIT	C
+2024-08-20|Microsoft|Phi-3.5	secundario	L2	versao-menor		versão decimal 3.5, após a versão 3	C
+2024-12-12|Microsoft|Phi-4	marco	L1	versao		versão inteira 4 da série Phi; ECI 129,29, recorde dos abertos na data (L1 antes de N7)	C
+2023-09-27|Mistral|Mistral 7B	secundario	L2	serie-secundaria		primeira versão da série Mistral 7B; ECI 103,11, abaixo do recorde aberto de 109,70	C
+2023-12-11|Mistral|Mixtral 8x7B	marco	N7	recorde	2023-12-08	Recorde dos abertos na ECI (113,35); pesos base por torrent em 08/12/2023. Revisão externa (Astra).	C+rev2
+2023-12-11|Mistral|Mistral 7B Instruct v0.2	secundario	L2	versao-menor		versão decimal 0.2 da linha de instruções do Mistral 7B	C
+2024-02-26|Mistral|Mistral Large	secundario	L2	serie-secundaria		primeira versão da série Large; ECI 120,01, sem recorde	C
+2024-02-26|Mistral|Mistral Small	secundario	L2	serie-secundaria		primeira versão da série Small	C
+2024-04-17|Mistral|Mixtral 8x22B	marco	N7	recorde	2024-04-10	Recorde dos abertos na ECI (118,79); pesos base por torrent em 10/04/2024. Revisão externa (Astra).	C+rev2
+2024-05-22|Mistral|Mistral 7B v0.3	secundario	L2	versao-menor		versão decimal 0.3 da série Mistral 7B, com tokenizador novo	C
+2024-05-29|Mistral|Codestral 24.05	secundario	L2	serie-secundaria		primeira versão da série Codestral; 24.05 é numeração por data	C
+2024-07-16|Mistral|Codestral Mamba	secundario	L2	variante		variante de arquitetura Mamba da série Codestral	C
+2024-07-16|Mistral|Mathstral	secundario	L2	serie-secundaria		primeira versão da série Mathstral	C
+2024-07-18|Mistral|Mistral NeMo	secundario	L2	serie-secundaria		primeira versão da série NeMo; ECI 114,01, sem recorde	C
+2024-07-24|Mistral|Mistral Large 2	marco	L1	versao		versão inteira 2 da série Large; ECI 126,48, abaixo do recorde aberto de 127,92	C
+2024-09-17|Mistral|Mistral Small 24.09	secundario	L2	atualizacao		atualização datada 24.09 da série Small (22B)	C
+2024-09-17|Mistral|Pixtral 12B	secundario	L2	serie-secundaria		primeira versão da série Pixtral, com pesos Apache 2.0	C
+2024-10-16|Mistral|Ministral	secundario	L2	serie-secundaria		primeira versão da série Ministral (3B e 8B), com acesso pela API	C
+2024-10-16|Mistral|Ministral 3B e 8B	descartado	I2	duplicata		mesmo lançamento de 16/10/2024; fica a linha Ministral	C
+2024-11-18|Mistral|Mistral Large 24.11	secundario	L2	atualizacao		snapshot 24.11 do Large 2	C
+2024-11-18|Mistral|Pixtral Large	secundario	L2	nivel		nível Large da série Pixtral (124B)	C
+2023-05-05|MosaicML|MPT-7B	secundario	L2	serie-secundaria		primeira versão da série MPT; ECI 74,44	C
+2023-06-22|MosaicML|MPT-30B	secundario	L2	nivel		novo tamanho de 30B; ECI 86,00	C
+2023-08-24|NAVER Cloud|HyperCLOVA X	secundario	L2	serie-secundaria		primeira versão da série HyperCLOVA X; beta do CLOVA X	C
+2023-11-01|NVIDIA|Nemotron-3 8B	marco	L1	versao	2023-11-15	versão inteira 3 da série Nemotron; pesos abertos em 15/11/2023	C
+2024-06-01|NVIDIA|Nemotron-4 340B	marco	L1	versao	2024-06-14	versão inteira 4 da série Nemotron; pesos abertos em 14/06/2024	C
+2024-07-22|NVIDIA|Minitron	secundario	L2	serie-secundaria		primeira versão da série Minitron, podada do Nemotron-4 15B	C
+2024-02-01|OpenBMB|MiniCPM	secundario	L2	serie-secundaria		primeira versão da série MiniCPM; pesos de ~2B	C
+2024-04-11|OpenBMB|MiniCPM (abril)	secundario	L2	atualizacao		atualização de abril com MiniCPM-1B e MiniCPM-2B-128K	C
+2024-04-11|OpenBMB|MiniCPM-MoE	secundario	L2	variante		variante MoE 8x2B da família, no mesmo anúncio de 11/04/2024	C
+2024-07-05|OpenBMB|MiniCPM-S	secundario	L2	variante		variante esparsa de 1B da família MiniCPM	C
+2024-02-12|Reka|Reka Edge	secundario	L2	serie-secundaria		primeira versão da série Edge, no Reka Playground	C
+2024-02-12|Reka|Reka Flash	secundario	L2	serie-secundaria		primeira versão da série Flash, em beta no Reka Playground	C
+2024-04-15|Reka|Reka Core	secundario	L2	serie-secundaria		primeira versão da série Core; API e on-premise	C
+2023-05-02|Replit|replit-code-v1-3b	secundario	L2	serie-secundaria		primeira versão da série Replit Code; pesos abertos	C
+2023-10-10|Replit|replit-code-v1.5-3b	secundario	L2	versao-menor		versão decimal 1.5 da série Replit Code	C
+2023-04-10|SenseTime|SenseNova	restrito	acesso	serie		Oferta corporativa no SenseCore; o chat público SenseChat (31/08/2023) tem linha própria. Revisão externa (Neon).	C+rev2
+2023-07-06|Shanghai AI Laboratory|InternLM-7B	secundario	L2	serie-secundaria		primeira versão da série InternLM; ECI 85,34	C
+2023-09-20|Shanghai AI Laboratory|InternLM-20B	secundario	L2	nivel		novo tamanho de 20B; ECI 99,42	C
+2023-09-27|Shanghai AI Laboratory|InternLM-XComposer	secundario	L2	serie-secundaria		primeira versão da série XComposer	C
+2023-12-13|Shanghai AI Laboratory|InternLM-Chat, atualização de dezembro	secundario	L2	atualizacao		atualização de dezembro do InternLM-Chat	C
+2024-01-17|Shanghai AI Laboratory|InternLM2	marco	L1	versao		versão inteira 2 da série InternLM, com 7B e 20B	C
+2024-01-23|Shanghai AI Laboratory|InternLM2-Math	secundario	L2	especializada		variante matemática da versão 2	C
+2024-01-26|Shanghai AI Laboratory|InternLM-XComposer2	marco	L1	versao		versão inteira 2 da série XComposer	C
+2024-04-09|Shanghai AI Laboratory|InternLM-XComposer2-4KHD	secundario	L2	variante		variante de alta resolução da XComposer2	C
+2024-07-03|Shanghai AI Laboratory|InternLM-XComposer2.5	secundario	L2	versao-menor		versão decimal 2.5 da série XComposer	C
+2024-07-03|Shanghai AI Laboratory|InternLM2.5	secundario	L2	versao-menor		versão decimal 2.5 da série InternLM	C
+2024-07-04|Shanghai AI Laboratory|InternVL2	marco	L1	versao		versão inteira 2 da série InternVL, com base própria InternLM2	C
+2024-12-05|Shanghai AI Laboratory|InternVL2.5	secundario	L2	versao-menor		versão decimal 2.5 da série InternVL	C
+2024-12-12|Shanghai AI Laboratory|InternLM-XComposer2.5-OmniLive	secundario	L2	variante		variante OmniLive da XComposer2.5	C
+2024-12-20|Shanghai AI Laboratory|InternVL2.5-MPO	secundario	L2	variante		variante MPO da InternVL2.5	C
+2023-10-30|Skywork AI|Skywork-13B	secundario	L2	serie-secundaria		primeira versão da série Skywork; Base e Math de 13B	C
+2024-06-03|Skywork AI|Skywork-MoE	secundario	L2	serie-secundaria		primeira versão da linha Skywork-MoE	C
+2024-04-24|Snowflake|Snowflake Arctic	secundario	L2	serie-secundaria		primeira versão da série Arctic; pesos abertos	C
+2023-04-19|Stability AI|Stable LM Alpha	secundario	L2	serie-secundaria		primeira versão da série Stable LM	C
+2023-08-08|Stability AI|Stable Code Alpha	secundario	L2	serie-secundaria		primeira versão da série Stable Code	C
+2023-10-02|Stability AI|Stable LM 3B	secundario	L2	nivel		novo tamanho de 3B da série Stable LM	C
+2024-01-16|Stability AI|Stable Code 3B	secundario	L2	atualizacao		primeira versão estável da série Stable Code, após o Alpha	C
+2024-01-19|Stability AI|Stable LM 2	marco	L1	versao		versão inteira 2 da série Stable LM, aberta com 1,6B	C
+2024-03-25|Stability AI|Stable Code Instruct 3B	secundario	L2	variante		variante de instruções da Stable Code 3B	C
+2024-04-08|Stability AI|Stable LM 2 12B	secundario	L2	nivel		novo tamanho de 12B da versão 2	C
+2023-05-25|TII|Falcon	secundario	L2	serie-secundaria		primeira versão da série Falcon (7B a 40B); ECI 91,31 (40B)	C
+2023-09-06|TII|Falcon 180B	marco	N7	recorde		Recorde dos abertos elegíveis na ECI: 107,25 contra 105,95 do Llama 2-70B (o Stable Beluga 2 é ajuste fino do Llama 2 e o LLaMA era restrito). Revisão externa (Neon).	C+rev2
+2024-05-13|TII|Falcon 2	marco	L1	versao		versão inteira 2 da série Falcon; ECI 99,73 (11B)	C
+2024-05-14|TII|Falcon 2 VLM	secundario	L2	variante		variante visual da Falcon 2	C
+2024-08-12|TII|Falcon Mamba 7B	secundario	L2	serie-secundaria		primeira versão da série Falcon Mamba	C
+2024-12-17|TII|Falcon 3	marco	L1	versao		versão inteira 3 da série Falcon (1B, 3B, 7B e 10B)	C
+2023-05-05|Together AI|RedPajama-INCITE	secundario	L2	serie-secundaria		primeira versão da série RedPajama-INCITE; ECI 58,95	C
+2024-09-11|Upstage|Solar Pro	secundario	L2	serie-secundaria		primeira versão da série Solar Pro; prévia com pesos e API	C
+2023-08-07|XVERSE|XVERSE-13B	secundario	L2	serie-secundaria		primeira versão da série XVERSE-13B; pesos abertos	C
+2023-09-26|XVERSE|XVERSE-7B	secundario	L2	nivel		novo tamanho de 7B da família	C
+2023-11-06|XVERSE|XVERSE-13B-2	secundario	L2	atualizacao		Retreinamento do XVERSE-13B no mesmo repositório, não geração 2. Revisão externa (Neon).	C+rev2
+2023-03-21|Adobe|Adobe Firefly	restrito	acesso	serie		Beta privada por inscrição (lista de espera), sem abertura pública em 21/03; HN 35246139 confirma o acesso restrito. A abertura pública é a linha de 13/09.	B
+2023-09-13|Adobe|Adobe Firefly Image Model	secundario	M2	serie	2023-05-23	Primeiro modelo Firefly; uso público na beta web com Adobe ID e no Photoshop beta até 23/05/2023 (março tinha fila). Revisão externa (Astra).	B+rev2
+2023-10-10|Adobe|Adobe Firefly Image 2 Model	marco	M1	versao		Versão inteira 2 da série Firefly Image; M1.	B
+2023-10-10|Adobe|Adobe Firefly Design Model	secundario	M2	serie		Série nova (design/layout), irmã secundária do anúncio da Image 2; M2.	B
+2023-10-10|Adobe|Adobe Firefly Vector Model	secundario	M2	serie		Série nova (geração vetorial); alegação de pioneirismo sem fonte independente; M2.	B
+2024-04-23|Adobe|Firefly Image 3 Model	marco	M1	versao		Versão inteira 3 da série Firefly Image; M1.	B
+2024-07-23|Adobe|Firefly Vector Model (julho)	secundario	M2	atualizacao		Atualização da série vetorial, sem número novo; M2.	B
+2024-10-14|Adobe|Firefly Image 3 Model (outubro)	secundario	M2	atualizacao		Atualização da versão 3 já lançada; M2.	B
+2024-10-14|Adobe|Firefly Video Model (Generative Extend)	secundario	M2	serie		O modelo já podia ser usado no Premiere Pro beta (público) em 14/10/2024; a fila era só do módulo web, aberto em 12/02/2025. Revisão externa (Astra).	B+rev2
+2023-12-15|Alibaba|I2VGen-XL	secundario	M2	serie		Série nova de imagem para vídeo, com checkpoints públicos; M2.	B
+2023-11-29|Amazon|Amazon Titan Image Generator	secundario	M2	serie		Série nova de imagem, em prévia pública no Bedrock; M2.	B
+2024-08-06|Amazon|Amazon Titan Image Generator v2	marco	M1	versao		Versão inteira 2 da série Titan Image; M1.	B
+2024-12-03|Amazon|Amazon Nova Canvas	secundario	M2	serie		Série nova de imagem da Amazon; M2.	B
+2024-12-03|Amazon|Amazon Nova Reel	secundario	M2	serie		Série nova de vídeo da Amazon; M2.	B
+2024-08-01|Black Forest Labs|FLUX.1	secundario	M2	serie		Série nova; primeira versão FLUX.1 com pesos Dev/Schnell e API Pro; M2.	B
+2024-10-02|Black Forest Labs|FLUX1.1 [pro]	secundario	M2	decimal		Versão decimal 1.1; M2.	B
+2024-11-06|Black Forest Labs|FLUX1.1 [pro] Ultra	secundario	M2	nivel		Nível Ultra da versão 1.1; M2.	B
+2024-11-21|Black Forest Labs|FLUX.1 Canny	secundario	M2	variante		Variante de controle por contornos; M2.	B
+2024-11-21|Black Forest Labs|FLUX.1 Depth	secundario	M2	variante		Variante de controle por profundidade; M2.	B
+2024-11-21|Black Forest Labs|FLUX.1 Fill	secundario	M2	variante		Variante de preenchimento/expansão; M2.	B
+2024-11-21|Black Forest Labs|FLUX.1 Redux	secundario	M2	variante		Variante de referência visual; M2.	B
+2024-06-25|ByteDance|Doubao Speech Synthesis	secundario	M2	serie		Série nova de síntese de fala no Volcengine; M2.	B
+2024-06-25|ByteDance|Doubao Text-to-Image	secundario	M2	serie		Série nova de texto para imagem no Volcengine; M2.	B
+2024-06-25|ByteDance|Doubao Voice Cloning	secundario	M2	variante		Variante de clonagem de voz com API própria; M2.	B
+2024-08-06|ByteDance|Doubao Image Stylization	secundario	M2	variante		Variante de estilização de imagem; M2.	B
+2024-08-15|ByteDance|Doubao Speech Recognition	secundario	M2	serie		Série nova de transcrição de fala; M2.	B
+2024-09-24|ByteDance|PixelDance	secundario	M2	serie	2024-11-15	Em setembro, teste fechado; aberto no Jimeng em 15/11/2024 (seletor P2.0 Pro). Revisão externa (Astra).	B+rev2
+2024-11-11|ByteDance|SeedEdit	secundario	M2	variante		Variante de edição por instruções da família Seedream; M2.	B
+2024-12-05|ByteDance|Seedream 2.0	marco	M1	versao		Versão inteira 2 da série Seedream; M1.	B
+2024-05-31|Cartesia|Sonic	secundario	M2	serie		Série nova de síntese de voz; M2.	B
+2024-10-08|Cartesia|Sonic Multilingual (outubro)	secundario	M2	atualizacao		Atualização multilíngue da série Sonic; M2.	B
+2024-10-30|Cartesia|Cartesia Voice Changer	secundario	M2	variante		Variante de conversão de voz; M2.	B
+2023-09-20|Deepgram|Nova-2	marco	M1	versao		Versão inteira 2 da série Nova; M1.	B
+2024-03-12|Deepgram|Aura	secundario	M2	serie		Série nova de síntese de fala; M2.	B
+2023-01-23|ElevenLabs|Eleven Monolingual v1	secundario	M2	serie		Série nova; beta pública em 23/01/2023 (blog oficial); M2.	B
+2023-04-27|ElevenLabs|Eleven Multilingual v1	secundario	M2	serie		Série nova multilíngue; M2.	B
+2023-08-22|ElevenLabs|Eleven Multilingual v2	marco	M1	versao		Versão inteira 2 da série Multilingual; M1.	B
+2023-11-09|ElevenLabs|Eleven Turbo v2	secundario	M2	variante		Variante Turbo da geração 2, sem série Turbo anterior; M2.	B
+2024-05-31|ElevenLabs|Sound Effects	secundario	M2	serie		Série nova de efeitos sonoros; M2.	B
+2024-07-19|ElevenLabs|Eleven Turbo v2.5	secundario	M2	decimal		Versão decimal 2.5 da Turbo; M2.	B
+2024-12-18|ElevenLabs|Eleven Flash	secundario	M2	serie		Série nova Flash (v2 e v2.5 no mesmo anúncio); M2.	B
+2024-10-22|Genmo|Mochi 1 Preview	secundario	M2	serie		Série nova; primeira liberação aberta do Mochi; M2.	B
+2022-12-13|Google|RT-1	secundario	M2	serie		Série nova de robótica, com código, dados e checkpoints; M2.	B
+2023-05-10|Google|MusicLM	secundario	M2	serie	2023-12-01	Em maio só por lista de espera; o Google identificava o MusicLM como o modelo aberto a qualquer usuário no Instrument Playground em 01/12/2023. Revisão externa (Astra).	B+rev2
+2023-11-06|Google|Speech-to-Text Telephony	secundario	M2	variante		Variantes de domínio telefônico da série de transcrição; M2.	B
+2024-02-01|Google|MusicLM (fevereiro)	descartado	I2	recurso		Melhoria de qualidade dentro do MusicFX, sem modelo numerado novo, sem post de 500+ no HN sobre ele. Revisão externa.	B+rev2
+2024-05-08|Google|AlphaFold 3	marco	M1	versao		Versão inteira 3 da série AlphaFold; M1.	B
+2024-08-28|Google|Imagen 3	marco	M1	versao		Versão inteira 3 da série Imagen; M1.	B
+2024-12-04|Google|GenCast	secundario	M2	serie		Série nova de previsão meteorológica, com pesos abertos; M2.	B
+2024-12-10|Google|Imagen 3 Fast	secundario	M2	nivel		Nível Fast da versão 3 do Imagen; M2.	B
+2024-12-16|Google|Imagen 3 (dezembro)	secundario	M2	atualizacao		Atualização da versão 3 do Imagen; M2.	B
+2024-11-01|HeyGen|Avatar 3.0	marco	M1	versao		Versão inteira 3 da série de avatares; M1.	B
+2024-03-18|HPC-AI Tech|Open-Sora 1.0	descartado	I2	derivado		Parte dos pesos de PixArt-α, de outra organização (I2, derivado). Revisão externa.	B+rev2
+2024-04-25|HPC-AI Tech|Open-Sora 1.1	secundario	M2	decimal		Versão decimal 1.1; M2.	B
+2024-06-17|HPC-AI Tech|Open-Sora 1.2	descartado	I2	derivado		Parte dos pesos de PixArt-Σ, de outra organização (I2, derivado). Revisão externa.	B+rev2
+2024-04-18|Hume AI|Empathic Voice Interface (EVI)	secundario	M2	serie		Série nova de voz conversacional; M2.	B
+2024-09-11|Hume AI|EVI 2	marco	M1	versao		Versão inteira 2 da série EVI; M1.	B
+2023-08-29|Ideogram|Ideogram 0.1	secundario	M2	serie		Série nova; acesso gratuito a todos; M2.	B
+2024-08-21|Ideogram|Ideogram 2.0	marco	M1	versao		Versão inteira 2 da série Ideogram; M1.	B
+2024-08-19|iFlytek|Spark TrueVoice	secundario	M2	atualizacao		Atualização da fala da família Spark; M2.	B
+2022-12-01|Kakao Brain|Karlo 1.0 Alpha	secundario	M2	serie		Série nova; pesos públicos; M2.	B
+2024-07-06|Kuaishou|Kolors	secundario	M2	serie		Série nova de imagem com pesos públicos; M2.	B
+2024-07-25|Kuaishou|Kling AI 1.0	secundario	M2	serie		Série nova de vídeo; beta ampla com cadastro; M2.	B
+2024-09-01|Kuaishou|Kolors Virtual Try-On	secundario	M2	variante		Variante de prova virtual da série Kolors; M2.	B
+2024-09-19|Kuaishou|Kling AI 1.5	secundario	M2	decimal		Versão decimal 1.5; M2.	B
+2024-12-19|Kuaishou|Kolors 1.5	secundario	M2	decimal		Versão decimal 1.5; M2.	B
+2024-12-22|Kuaishou|Kling AI 1.6	secundario	M2	decimal	2024-12-19	Versão decimal 1.6; lançamento em 19/12/2024 (Kling/PiAPI), não 22/12.	B
+2024-07-03|Kyutai|Moshi	secundario	M2	serie		Série nova; demonstração pública em 03/07/2024 (pesos em 18/09); M2.	B
+2024-11-21|Lightricks|LTX-Video 0.9.0	secundario	M2	serie		Série nova aberta de vídeo; M2.	B
+2024-12-20|Lightricks|LTX-Video 0.9.1	secundario	M2	atualizacao		Patch 0.9.1 da série 0.9; M2.	B
+2024-06-12|Luma|Ray1	secundario	M2	serie		Série nova; primeiro modelo no Dream Machine; M2.	B
+2023-06-09|Meta|MusicGen	secundario	M2	serie		Série nova de geração musical; M2.	B
+2023-08-02|Meta|AudioGen	secundario	M2	serie		Série nova de efeitos sonoros; M2.	B
+2023-08-22|Meta|SeamlessM4T	secundario	M2	serie		Série nova de tradução de fala; M2.	B
+2023-11-30|Meta|SeamlessM4T v2	marco	M1	versao		Versão inteira 2 da série SeamlessM4T; M1.	B
+2023-11-30|Meta|SeamlessExpressive	secundario	M2	variante		Variante de expressão da tradução de fala; M2.	B
+2023-11-30|Meta|SeamlessStreaming	secundario	M2	variante		Variante de tradução simultânea; M2.	B
+2023-12-06|Meta|Emu	secundario	M2	serie		Série nova de imagem, pública no Imagine nos EUA; M2.	B
+2024-06-18|Meta|JASCO	restrito	acesso	serie		Em junho só anúncio; código de inferência e checkpoints saíram em 14/01/2025 (linha de 2025 a acrescentar). Revisão externa (Astra).	B+rev2
+2024-12-06|Microsoft|TRELLIS	secundario	M2	serie		Série nova de 3D, com demonstração pública; M2.	B
+2022-12-20|Midjourney|Niji 4	secundario	M2	serie		Primeiro modelo da série Niji (o 4 é a geração Midjourney de origem); M2.	B
+2023-03-15|Midjourney|Midjourney V5	marco	M1	versao		Versão inteira 5 da série Midjourney; M1.	B
+2023-05-04|Midjourney|Midjourney V5.1	secundario	M2	decimal		Versão decimal 5.1; docs oficiais dão 04/05/2023 (default desde 03/05).	B
+2023-06-22|Midjourney|Midjourney V5.2	secundario	M2	decimal		Versão decimal 5.2; M2.	B
+2023-12-20|Midjourney|Midjourney V6	marco	M1	versao		Versão inteira 6 da série Midjourney; M1.	B
+2024-07-30|Midjourney|Midjourney V6.1	secundario	M2	decimal		Versão decimal 6.1; M2.	B
+2024-08-31|MiniMax|abab-music-1	secundario	M2	serie		Série nova de música; M2.	B
+2024-08-31|MiniMax|abab-video-1	descartado	I2	duplicata		Mesmo lançamento do video-01 (nome de API); fica a linha video-01.	B
+2024-08-31|MiniMax|video-01	secundario	M2	serie		Série nova de vídeo; primeiro modelo de vídeo da MiniMax; M2.	B
+2024-10-14|NVIDIA|SANA	secundario	M2	serie		Série nova de imagem eficiente, com pesos Apache 2.0; M2.	B
+2022-12-08|OpenAI|Whisper large-v2	marco	M1	versao	2022-12-06	Versão inteira 2 da série Whisper large (large-v1 → v2 → v3), mesma leitura do large-v3; pesos publicados em 06/12. Revisão externa.	B+rev2
+2022-12-16|OpenAI|Point-E	secundario	M2	serie		Série nova de geração 3D a partir de texto; pesos e código públicos; M2.	B
+2023-10-01|OpenAI|DALL·E 3	marco	M1	versao		Versão inteira 3 da série DALL·E; acesso público no Bing em 01/10/2023; M1.	B
+2023-11-06|OpenAI|Whisper large-v3	marco	M1	versao		Versão inteira 3 da série Whisper large; M1.	B
+2023-11-06|OpenAI|TTS-1	secundario	M2	serie		Série nova de síntese de fala por API (tts-1 e tts-1-hd); M2.	B
+2023-11-06|OpenAI|TTS (tts-1 e tts-1-hd)	descartado	I2	duplicata		Mesmo lançamento da TTS-1, com as mesmas variantes; fica a linha TTS-1.	B
+2024-12-09|OpenAI|Sora	secundario	M2	serie		Série nova sem número de versão; pela M2, secundário (a régua antiga tinha marco); acesso por assinatura Plus/Pro.	B
+2024-04-07|Peking University|Open-Sora Plan v1.0	secundario	M2	serie		Série nova aberta de vídeo; M2.	B
+2024-05-27|Peking University|Open-Sora Plan v1.1.0	secundario	M2	decimal		Versão decimal 1.1.0; M2.	B
+2024-07-24|Peking University|Open-Sora Plan v1.2.0	secundario	M2	decimal		Versão decimal 1.2.0; M2.	B
+2024-08-13|Peking University|Open-Sora Plan v1.2.0 I2V	secundario	M2	variante		Variante imagem para vídeo da versão 1.2; M2.	B
+2024-10-10|Peking University|Pyramid Flow	descartado	I2	derivado		Parte dos pesos de Stable Diffusion 3, de outra organização (I2, derivado). Revisão externa.	B+rev2
+2024-10-16|Peking University|Open-Sora Plan v1.3.0	secundario	M2	decimal		Versão decimal 1.3.0; M2.	B
+2024-10-29|Peking University|Pyramid Flow miniFLUX	secundario	M2	variante		Variante de arquitetura da Pyramid Flow, treinada do zero; M2.	B
+2023-12-27|Pika|Pika 1.0	secundario	M2	serie		Série nova que começa em 1; a beta pública anterior no Discord não era numerada 0.x; abertura geral em 27/12/2023.	B
+2024-10-01|Pika|Pika 1.5	secundario	M2	decimal		Versão decimal 1.5; M2.	B
+2024-12-13|Pika|Pika 2.0	marco	M1	versao		Versão inteira 2 da série Pika; M1.	B
+2024-03-13|Recraft|Recraft V2	marco	M1	versao		Versão inteira 2 da série Recraft (V1 de 2023); M1.	B
+2024-10-30|Recraft|Recraft V3	marco	M1	versao		Versão inteira 3 da série Recraft; M1.	B
+2023-04-24|Runway|Gen-1	secundario	M2	serie		Série nova; primeira versão pública ampla no app; M2.	B
+2023-06-07|Runway|Gen-2	marco	M1	versao		Versão inteira 2 da série Gen; M1.	B
+2024-03-22|Runway|Lip Sync	secundario	M2	variante		Variante de sincronização labial; M2.	B
+2024-07-01|Runway|Gen-3 Alpha	marco	M1	versao		Versão inteira 3 da série Gen; disponibilidade geral em 01/07/2024; M1.	B
+2024-07-29|Runway|Gen-3 Alpha Image to Video	secundario	M2	variante		Variante imagem para vídeo da Gen-3; M2.	B
+2024-08-14|Runway|Gen-3 Alpha Turbo	secundario	M2	nivel		Nível Turbo da Gen-3; M2.	B
+2024-09-13|Runway|Gen-3 Alpha Video to Video	secundario	M2	variante		Variante vídeo para vídeo da Gen-3; M2.	B
+2024-10-25|Runway|Act-One	secundario	M2	variante	2024-10-22	Variante de captura de atuação; lançamento em 22/10/2024.	B
+2024-11-25|Runway|Frames	restrito	acesso	serie		Distribuição gradual anunciada em novembro; acesso nos planos Unlimited e Enterprise em 17/01/2025 (linha de 2025 a acrescentar). Revisão externa (Astra).	B+rev2
+2024-07-30|Shengshu|Vidu 1.0	secundario	M2	serie		Série nova de vídeo; M2.	B
+2024-11-13|Shengshu|Vidu 1.5	secundario	M2	decimal		Versão decimal 1.5; M2.	B
+2022-12-07|Stability AI|Stable Diffusion 2.1	secundario	M2	decimal		Versão decimal 2.1 da SD 2; M2.	B
+2023-04-13|Stability AI|Stable Diffusion XL Beta	secundario	M2	serie		Série nova SDXL, aberta em beta no DreamStudio; M2.	B
+2023-04-28|Stability AI|DeepFloyd IF	secundario	M2	serie		Série nova de imagem do laboratório DeepFloyd; M2.	B
+2023-06-22|Stability AI|SDXL 0.9	secundario	M2	decimal		Versão 0.9 da série SDXL; M2.	B
+2023-07-26|Stability AI|SDXL 1.0	marco	M1	versao		Passagem de 0.x público para 1.0; versão inteira nova; M1.	B
+2023-09-13|Stability AI|Stable Audio	secundario	M2	serie		Série nova de áudio; M2.	B
+2023-11-21|Stability AI|Stable Video Diffusion	secundario	M2	serie		Série nova de vídeo aberta; M2.	B
+2023-11-28|Stability AI|SDXL Turbo	secundario	M2	variante		Variante de velocidade da SDXL; M2.	B
+2024-02-12|Stability AI|Stable Cascade	secundario	M2	serie		Série nova de imagem; M2.	B
+2024-03-04|Stability AI|TripoSR	secundario	M2	serie		Série nova de reconstrução 3D; M2.	B
+2024-03-18|Stability AI|Stable Video 3D	secundario	M2	serie		Série nova de síntese multivista 3D; M2.	B
+2024-04-03|Stability AI|Stable Audio 2.0	marco	M1	versao		Versão inteira 2 da série Stable Audio; M1.	B
+2024-04-17|Stability AI|Stable Diffusion 3	marco	M1	versao		Versão inteira 3 da série Stable Diffusion; API aberta em 17/04/2024; M1.	B
+2024-06-05|Stability AI|Stable Audio Open	secundario	M2	serie		Série nova aberta de áudio; M2.	B
+2024-06-12|Stability AI|Stable Diffusion 3 Medium	secundario	M2	nivel		Nível Medium da versão 3, com pesos abertos; M2.	B
+2024-07-24|Stability AI|Stable Video 4D	secundario	M2	serie		Série nova de vídeo 4D; M2.	B
+2024-08-01|Stability AI|Stable Fast 3D	secundario	M2	serie		Série nova de geração 3D rápida; M2.	B
+2024-10-22|Stability AI|Stable Diffusion 3.5	secundario	M2	decimal		Versão decimal 3.5; M2.	B
+2024-10-29|Stability AI|Stable Diffusion 3.5 Medium	secundario	M2	nivel		Nível Medium da versão 3.5; M2.	B
+2023-04-25|Suno|Bark	secundario	M2	serie		Série nova de áudio; pesos públicos; M2.	B
+2024-02-22|Suno|Suno v3	marco	M1	versao		Versão inteira 3 da série Suno; alfa para assinantes Pro/Premier em 22/02/2024; M1.	B
+2024-05-24|Suno|Suno v3.5	secundario	M2	decimal		Versão decimal 3.5; M2.	B
+2024-11-19|Suno|Suno v4	marco	M1	versao		Versão inteira 4 da série Suno; M1.	B
+2024-04-22|Synthesia|EXPRESS-1	secundario	M2	serie		Série nova de avatares expressivos; M2.	B
+2024-05-14|Tencent|Hunyuan-DiT	secundario	M2	serie		Série nova de imagem; M2.	B
+2024-06-13|Tencent|Hunyuan-DiT v1.1	secundario	M2	decimal		Versão decimal 1.1; M2.	B
+2024-11-05|Tencent|Hunyuan3D 1.0	secundario	M2	serie		Série nova de 3D; M2.	B
+2024-12-03|Tencent|HunyuanVideo	secundario	M2	serie		Série nova de vídeo; M2.	B
+2024-04-10|Udio|Udio v1.0	secundario	M2	serie		Série nova de música; M2.	B
+2024-07-23|Udio|Udio v1.5	secundario	M2	decimal		Versão decimal 1.5; M2.	B
+2024-12-09|xAI|Aurora	secundario	M2	serie		Série nova de imagem no Grok; M2.	B
+2024-08-06|Zhipu AI|CogVideoX	secundario	M2	serie		Série nova de vídeo; M2.	B
+2024-08-27|Zhipu AI|CogVideoX-5B	secundario	M2	nivel		Nível de 5B da série CogVideoX; M2.	B
+2024-08-27|Zhipu AI|CogView3-Plus	marco	M1	versao		Primeira liberação pública da geração 3 do CogView (API BigModel); M1.	B
+2024-09-19|Zhipu AI|CogVideoX-I2V	secundario	M2	variante		Variante imagem para vídeo; M2.	B
+2024-09-29|Zhipu AI|CogView3	secundario	M2	atualizacao		Pesos abertos da geração 3, já aberta com o CogView3-Plus; atualização, M2.	B
+2024-11-08|Zhipu AI|CogVideoX1.5	secundario	M2	decimal		Versão decimal 1.5; M2.	B
+2023-09-16|Acly|Krita AI Diffusion 1.0.0	descartado	I2	pessoa		Projeto de uma pessoa, sem empresa na régua; em 2025–2026 projetos de pessoas ficaram de fora (Void, NanoChat, Claudia; HN-VARREDURA). Revisão final.	A+rev2
+2022-12-19|Adobe|Enhance Speech	secundario	F3	produto		Ferramenta com endereço próprio (podcast.adobe.com/enhance), usada no dia; 340 pontos no HN afastam a F1. Revisão externa (Astra).	A+rev2
+2023-09-13|Adobe|Adobe Firefly	descartado	I2	ampliacao		Saída de beta do app web, aberto em maio com o modelo; ampliação de acesso. Revisão externa.	A+rev2
+2024-03-07|Adobe|Adobe Express com Firefly para Android	secundario	F3	cliente		Cliente Android em beta pública no Google Play; F3. A disponibilidade geral veio em abril.	A
+2024-03-26|Adobe|Adobe Firefly Services	secundario	F3	api		Plataforma de APIs com acesso próprio; F3.	A
+2024-04-18|Adobe|Adobe Express com Firefly para iOS	secundario	F3	cliente		Cliente iOS em disponibilidade geral; F3.	A
+2023-03-09|AI21|AI21 Studio Task-Specific APIs	descartado	I2	recurso		Endpoints dentro do AI21 Studio, sem post de 500+ no HN sobre ele. Revisão externa.	A+rev2
+2024-08-26|Aleph Alpha|PhariaAI	secundario	F3	produto		Plataforma empresarial com APIs e identidade próprias; F3.	A
+2023-07-07|Alibaba|ModelScopeGPT	secundario	F3	produto		Framework que orquestra modelos da plataforma; F3.	A
+2023-09-25|Alibaba|Qwen-Agent	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2024-03-13|All Hands AI|OpenHands (OpenDevin)	secundario	F3	produto		Agente de código aberto com sandbox próprio, lançado como OpenDevin; sem post de 500+; F3.	A
+2023-09-28|Amazon|Amazon Bedrock	secundario	F3	produto		Plataforma gerenciada com console e APIs próprios; F3.	A
+2023-11-16|Amazon|PartyRock	secundario	F3	produto		Editor web separado do console AWS; F3.	A
+2023-11-20|Amazon|Amazon CodeWhisperer para linha de comando	secundario	F3	cliente		Cliente de terminal em prévia pública; F3.	A
+2023-11-27|Amazon|AWS HealthScribe	secundario	F3	api		Serviço com API própria para transcrição e notas clínicas; F3.	A
+2023-11-28|Amazon|Agents for Amazon Bedrock	secundario	F3	api		Serviço de agentes com interfaces próprias de criação e execução; F3.	A
+2023-11-28|Amazon|Amazon Q	secundario	F3	produto		Assistente em prévia pública com acesso próprio; F3.	A
+2024-05-07|Amazon|Amazon Bedrock Studio	secundario	F3	produto		Ambiente web de equipes sobre o Bedrock; F3.	A
+2024-09-05|Ant Group|Zhixiaobao	secundario	F3	produto		Aplicativo independente na China; F3.	A
+2023-07-11|Anthropic|Claude.ai	secundario	F3	cliente		Cliente web próprio em beta pública nos EUA e no Reino Unido; F3.	A
+2024-05-01|Anthropic|Claude para iOS	secundario	F3	cliente		Primeiro cliente móvel do Claude; F3.	A
+2024-07-16|Anthropic|Claude para Android	secundario	F3	cliente		Cliente Android do Claude; F3.	A
+2024-10-08|Anthropic|Message Batches API	descartado	I2	recurso		Endpoint dentro da API da Anthropic, sem post de 500+ no HN sobre ele. Revisão externa.	A+rev2
+2024-10-22|Anthropic|Computer use no Claude	descartado	I2	duplicata		Mesmo lançamento de 2024-10-22|Anthropic|Computer use; fica a linha Computer use, que tem o post de 1.454 pts no HN.	A
+2024-10-22|Anthropic|Computer use	marco	F1	recurso		1.454 pts no HN: 'Computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku' (id 41914989), no dia; recurso com o sinal da F1; F1.	A
+2024-10-31|Anthropic|Claude Desktop	secundario	F3	cliente		Aplicativo independente para macOS e Windows; F3.	A
+2024-11-25|Anthropic|Model Context Protocol	marco	F1	protocolo		872 pts no HN: 'Model Context Protocol' (id 42237424), no dia; protocolo aberto com especificação própria; F1.	A
+2022-12-01|Apple|Stable Diffusion com Core ML	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2023-12-06|Apple|MLX	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2024-12-11|Apple|Image Playground	secundario	F3	produto		Aplicativo próprio distribuído com a atualização do sistema; F3.	A
+2024-05-22|Baichuan|Baixiaoying	secundario	F3	produto		Assistente com site e aplicativos próprios; F3.	A
+2023-08-31|Baidu|ERNIE Bot	descartado	I2	duplicata		Mesmo lançamento da linha 2023-03-16|Baidu|ERNIE Bot, que passa para 31/08/2023 como ferramenta. Revisão externa.	A+rev2
+2024-10-02|Black Forest Labs|BFL API	secundario	F3	api		API própria de geração FLUX; F3.	A
+2024-02-01|ByteDance|Coze (China)	secundario	F3	produto		Plataforma chinesa com endereço próprio para criar bots; F3.	A
+2022-12-07|Canva|Canva Docs	descartado	I2	recurso		Tipo de documento dentro do Canva, sem post de 500+ no HN sobre ele. Revisão externa.	A+rev2
+2024-08-28|Cartesia|Cartesia Edge	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2023-03-01|Casetext|CoCounsel	secundario	F3	produto		Assistente jurídico comercial com produto próprio; F3.	A
+2024-08-27|Cerebras|Cerebras Inference	secundario	F3	api		Serviço de inferência com API própria; F3.	A
+2023-05-23|Character.AI|Character.AI para iOS e Android	secundario	F3	cliente		Clientes móveis do Character.AI; F3.	A
+2024-12-10|Cognition|Devin	secundario	F3	produto		Agente aberto por assinatura; o anúncio de março era restrito e o post de 530 pts não é da abertura; sem F1; F3.	A
+2023-09-27|Cohere|Cohere Chat API	secundario	F3	api	2023-09-29	O changelog oficial é de 29/09/2023 e anuncia a beta pública do co.chat(); data corrigida; F3.	A
+2023-03-14|Cursor|Cursor	secundario	F3	produto		IDE próprio; posts de lançamento abaixo de 500 pts; F3.	A
+2023-04-06|Cursor|Cursor 0.2.0	secundario	F3	versao-menor		Atualização 0.x do editor; F3.	A
+2024-08-22|Cursor|Cursor 0.40	secundario	F3	versao-menor		Versão menor 0.40; F3.	A
+2024-11-24|Cursor|Cursor 0.43	secundario	F3	versao-menor		Versão menor 0.43; F3.	A
+2024-12-17|Cursor|Cursor 0.44	secundario	F3	versao-menor		Versão menor 0.44; F3.	A
+2023-03-01|D-ID|D-ID Streaming API	secundario	F3	api		API própria para avatares em tempo real; F3.	A
+2023-03-07|D-ID|chat.D-ID	secundario	F3	produto		Aplicativo web próprio de conversa com avatar; F3.	A
+2023-10-26|D-ID|Creative Reality Studio para iOS e Android	secundario	F3	cliente		Clientes móveis do estúdio; F3.	A
+2023-01-23|ElevenLabs|ElevenLabs AI Speech Platform	descartado	I2	duplicata		Interface de estreia do próprio Eleven Monolingual v1, lançado no mesmo dia; fica a linha do modelo, como em 2025–2026 (Sora 2, Veo 3, Kling 2.0). Revisão externa.	A+rev2
+2023-10-10|ElevenLabs|AI Dubbing	descartado	I2	recurso		Recurso da plataforma ElevenLabs, sem post de 500+ no HN sobre ele. Revisão externa.	A+rev2
+2024-01-22|ElevenLabs|Dubbing Studio	descartado	I2	recurso		Editor dentro da plataforma ElevenLabs, sem post de 500+ no HN sobre ele. Revisão externa.	A+rev2
+2024-06-25|ElevenLabs|ElevenReader para iOS	secundario	F3	cliente		Aplicativo próprio para iOS; F3.	A
+2024-07-22|ElevenLabs|ElevenReader para Android	secundario	F3	cliente		Cliente Android; F3.	A
+2024-11-11|ElevenLabs|Conversational AI	secundario	F3	produto		Plataforma de agentes de voz com API própria; F3.	A
+2024-09-11|FutureHouse|PaperQA2	marco	F2	versao		Versão inteira 2 do PaperQA, após o PaperQA (v1); F2.	A
+2023-03-10|ggml|llama.cpp	marco	F1	produto		989 pts no HN: 'Llama.cpp: Port of Facebook's LLaMA model in C/C++, with Apple Silicon support' (id 35100086), no dia; F1.	A
+2023-05-10|Google|Bard	secundario	F3	produto		Assistente web próprio, aberto sem lista de espera em 180+ países; sem post de 500+; F3.	A
+2023-06-07|Google|Generative AI Studio	secundario	F3	produto		Estúdio do Vertex AI com acesso próprio; F3.	A
+2023-08-02|Google|TextFX	secundario	F3	produto		Aplicativo web próprio; F3.	A
+2023-08-29|Google|Duet AI for Google Workspace	secundario	F3	produto		Assinatura de assistente própria; F3.	A
+2023-12-08|Google|NotebookLM	secundario	F3	produto		Aplicativo web próprio; F3.	A
+2023-12-13|Google|Duet AI for Developers	secundario	F3	extensao		Assistente integrado ao editor; F3.	A
+2023-12-13|Google|Duet AI in Security Operations	secundario	F3	produto		Oferta especializada própria do Google Cloud; F3.	A
+2023-12-13|Google|Google AI Studio	secundario	F3	produto		Ambiente web próprio para a Gemini API; F3.	A
+2024-02-01|Google|ImageFX	secundario	F3	produto		Aplicativo experimental com endereço próprio; F3.	A
+2024-02-08|Google|Gemini para Android	marco	F1	cliente		668 pts no HN: 'Bard is now Gemini, and we're rolling out a mobile app and Gemini Advanced' (id 39301495), no dia; F1.	A
+2024-11-07|Google|Google Vids	secundario	F3	produto		Aplicativo de vídeo do Workspace; F3.	A
+2024-11-14|Google|Gemini para iPhone	secundario	F3	cliente		Cliente iOS do Gemini; F3.	A
+2024-12-11|Google|Deep Research no Gemini	descartado	I2	recurso		Recurso dentro do Gemini; o post de 1.015 pontos é sobre o modelo Gemini 2.0 e não cita o recurso no título (em 2025–2026 a F1 em post conjunto exigiu o recurso no título), sem post de 500+ no HN sobre ele. Revisão externa.	A+rev2
+2024-12-16|Google|Whisk	secundario	F3	produto		Experimento do Google Labs com endereço próprio; F3.	A
+2024-03-01|Groq|GroqCloud	secundario	F3	api		Serviço de inferência com API própria; F3.	A
+2023-04-25|Hugging Face|HuggingChat	secundario	F3	produto		Cliente web próprio do Hugging Face; F3.	A
+2023-05-10|Hugging Face|Transformers Agents	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2023-10-31|Hugging Face|Gradio 4.0	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2024-04-18|Hume AI|Hume EVI API	secundario	F3	api		API de voz com acesso próprio; F3.	A
+2023-07-11|IBM|watsonx.ai	secundario	F3	produto		Estúdio comercial com acesso próprio; F3.	A
+2023-10-26|IBM|watsonx Code Assistant for Red Hat Ansible Lightspeed	secundario	F3	produto		Produto integrado ao Ansible; F3.	A
+2023-10-26|IBM|watsonx Code Assistant for Z	secundario	F3	produto		Edição própria para IBM Z; F3.	A
+2023-08-29|Ideogram|Ideogram	descartado	I2	duplicata		Interface de estreia do próprio Ideogram 0.1, lançado no mesmo dia; fica a linha do modelo, como em 2025–2026 (Sora 2, Veo 3, Kling 2.0). Revisão externa.	A+rev2
+2024-08-21|Ideogram|Ideogram API	secundario	F3	api		API beta própria; F3.	A
+2024-08-21|Ideogram|Ideogram para iOS	secundario	F3	cliente		Cliente iOS; F3.	A
+2023-05-02|Inflection|Pi	secundario	F3	produto		Assistente próprio, aberto em inglês; F3.	A
+2024-10-07|Inflection|Inflection API	secundario	F3	api		API comercial própria; F3.	A
+2024-04-01|Invoke|InvokeAI 4.0	marco	F2	versao	2024-03-11	Versão inteira 4; a prévia pública (RC instalável) abriu em 11/03/2024, como Qwen Code 1.0 Preview em 2026. Revisão externa.	A+rev2
+2024-09-24|Invoke|InvokeAI 5.0	marco	F2	versao	2024-09-09	Versão inteira 5; instaladores alfa públicos em 09/09/2024. Revisão externa.	A+rev2
+2022-12-19|Jasper|Jasper Chat	descartado	I2	modo		Modo de conversa dentro do Jasper, acessado no mesmo produto; sem post de 500+; I2.	A
+2024-02-06|Jasper|Jasper Tone and Knowledge API	descartado	I2	recurso		Recurso da plataforma Jasper, sem post de 500+ no HN sobre ele. Revisão externa.	A+rev2
+2023-12-06|JetBrains|JetBrains AI Assistant	secundario	F3	extensao		Extensão instalável nos IDEs JetBrains; F3.	A
+2024-04-04|JetBrains|JetBrains AI Assistant 2024.1	secundario	F3	versao-menor		Número de versão por ano civil, não geração nova (Codestral 25.01 e o AI Assistant 2025.1 não viraram marco em 2025). Revisão externa.	A+rev2
+2024-11-15|Kuaishou|Kling AI para celular	secundario	F3	cliente		Aplicativo móvel próprio do Kling; F3.	A
+2023-10-12|LangChain|LangServe	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2024-08-22|LM Studio|LM Studio 0.3.0	secundario	F3	versao-menor		Versão 0.x do cliente local; F3.	A
+2023-03-30|LMSYS|FastChat	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2024-11-21|Lovable|Lovable	secundario	F3	produto		Construtor web próprio; post do Show HN com 32 pts; F3.	A
+2024-06-12|Luma|Dream Machine	descartado	I2	duplicata		Interface de estreia do próprio Ray1, lançado no mesmo dia; fica a linha do modelo, como em 2025–2026 (Sora 2, Veo 3, Kling 2.0). Revisão externa.	A+rev2
+2024-11-20|Luma|Dream Machine para iOS	secundario	F3	cliente		Cliente iOS do Dream Machine; F3.	A
+2023-08-02|Meta|Treinamento no AudioCraft	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2023-12-06|Meta|Imagine with Meta AI	secundario	F3	cliente		Site próprio de geração de imagens nos EUA; F3.	A
+2023-12-06|Meta|Meta AI	secundario	F3	produto		Assistente próprio disponível nos aplicativos da Meta; F3.	A
+2024-04-18|Meta|Meta AI para web	secundario	F3	cliente		Cliente web em meta.ai; F3.	A
+2024-07-29|Meta|Meta AI Studio	secundario	F3	produto		Plataforma de criação com endereço próprio; F3.	A
+2024-09-25|Meta|Llama Stack Distribution	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2023-01-17|Microsoft|Azure OpenAI Service	restrito	acesso	produto		Em jan./2023 a disponibilidade geral exigia pedido e aprovação (clientes gerenciados); o autosserviço só veio em 2024. Revisão externa (Astra).	A+rev2
+2023-03-08|Microsoft|Visual ChatGPT	marco	F1	produto		698 pts no HN: 'Visual ChatGPT' (id 35090163), em 10/03, dois dias depois; repositório público executável; F1.	A
+2023-03-21|Microsoft|Bing Image Creator	secundario	F3	produto		Site próprio de geração de imagens; F3.	A
+2023-05-04|Microsoft|Bing Chat	secundario	F3	produto		Assistente aberto sem lista de espera no Bing e no Edge; sem post de 500+; F3.	A
+2023-07-20|Microsoft|GitHub Copilot Chat	secundario	F3	extensao		Interface de chat instalável no VS Code e no Visual Studio; F3.	A
+2023-08-13|Microsoft|Azure ChatGPT	marco	F1	produto		891 pts no HN: 'Azure ChatGPT: Private and secure ChatGPT for internal enterprise use' (id 37112741), no dia; repositório público autohospedável; F1.	A
+2023-09-25|Microsoft|AutoGen	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2023-09-26|Microsoft|Copilot in Windows	secundario	F3	cliente		Cliente do assistente no Windows 11; F3.	A
+2023-11-01|Microsoft|Microsoft 365 Chat	descartado	I2	recurso		Chat incluído no Microsoft 365 Copilot, lançado no mesmo dia, sem post de 500+ no HN sobre ele. Revisão externa.	A+rev2
+2023-11-01|Microsoft|Microsoft 365 Copilot	secundario	F3	produto		Produto corporativo vendido como assinatura; F3.	A
+2023-11-08|Microsoft|GitHub Copilot in the CLI	secundario	F3	extensao		Extensão do GitHub CLI em beta pública; F3.	A
+2023-11-15|Microsoft|Azure AI Studio	secundario	F3	produto		Estúdio de desenvolvimento com acesso próprio; F3.	A
+2023-11-15|Microsoft|Microsoft Copilot Studio	secundario	F3	produto		Ambiente web próprio de criação de copilotos; F3.	A
+2024-02-27|Microsoft|GitHub Copilot Enterprise	descartado	I2	recurso		Plano do Copilot (como Gemini Code Assist for individuals, 2025), sem post de 500+ no HN sobre ele. Revisão externa.	A+rev2
+2024-07-17|Microsoft|Microsoft Designer para iOS e Android	secundario	F3	cliente		Clientes móveis do Designer; F3.	A
+2024-09-17|Microsoft|GitHub Copilot Extensions	secundario	F3	extensao		Catálogo de extensões instaláveis; F3.	A
+2024-10-29|Microsoft|GitHub Copilot para Xcode	secundario	F3	extensao		Extensão para o Xcode; F3.	A
+2024-10-29|Microsoft|GitHub Models	secundario	F3	produto		Catálogo e API próprios; F3.	A
+2024-12-30|Microsoft|GitHub Copilot Workspace	secundario	F3	produto		Ambiente web separado, aberto a assinantes do Copilot; F3.	A
+2024-08-23|Midjourney|Midjourney para web	secundario	F3	cliente		Cliente web independente do Discord; F3.	A
+2024-02-26|Mistral|Le Chat	secundario	F3	produto		Assistente web em beta pública; F3.	A
+2024-06-05|Mistral|Mistral Fine-tuning API	descartado	I2	recurso		Recurso da API da Mistral, sem post de 500+ no HN sobre ele. Revisão externa.	A+rev2
+2024-11-06|Mistral|Mistral Batch API	descartado	I2	recurso		Endpoint da API da Mistral, sem post de 500+ no HN sobre ele. Revisão externa.	A+rev2
+2023-11-20|Mozilla|llamafile	marco	F1	produto		1.075 pts no HN: 'Llamafile lets you distribute and run LLMs with a single file' (id 38464057), em 29/11, nove dias depois; F1.	A
+2024-03-31|Mozilla|llamafile v0.7	secundario	F3	versao-menor		Versão 0.x de produto já na régua; a F1 vale para produto, cliente, extensão ou recurso, não para versão menor. Revisão externa.	A+rev2
+2023-08-24|NAVER Cloud|CLOVA X	secundario	F3	produto		Assistente web em beta pública; F3.	A
+2023-03-28|Nomic|GPT4All	marco	F1	produto		593 pts no HN: 'Gpt4all: A chatbot trained on ~800k GPT-3.5-Turbo Generations based on LLaMa' (id 35349608), no dia; cliente local executável; F1.	A
+2023-04-25|NVIDIA|NeMo Guardrails	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2023-07-13|NVIDIA|Audio2Face 2023.1	secundario	F3	versao-menor		Número de versão por ano civil, não geração nova (Codestral 25.01 e o AI Assistant 2025.1 não viraram marco em 2025). Revisão externa.	A+rev2
+2023-10-19|NVIDIA|TensorRT-LLM	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2023-11-28|NVIDIA|Audio2Face 2023.2	secundario	F3	versao-menor		Versão decimal 2023.2 da geração 2023.1; F3.	A
+2024-02-13|NVIDIA|Chat with RTX	secundario	F3	produto		Aplicativo baixável com instalador próprio; F3.	A
+2023-07-08|Ollama|Ollama	secundario	F3	produto		Ferramenta local com API própria; sem post de 500+; F3.	A
+2023-10-05|Ollama|Ollama para Docker	secundario	F3	cliente		Distribuição oficial em contêiner; F3.	A
+2024-01-23|Ollama|Bibliotecas Python e JavaScript do Ollama	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2024-02-08|Ollama|Compatibilidade do Ollama com a API da OpenAI	marco	F1	recurso		643 pts no HN: 'OpenAI compatibility' (id 39307330), no dia; recurso com o sinal da F1; F1.	A
+2024-02-15|Ollama|Ollama para Windows	secundario	F3	cliente		Cliente nativo para Windows; F3.	A
+2024-03-14|Ollama|Suporte do Ollama a GPUs AMD	marco	F1	recurso		633 pts no HN: 'Ollama now supports AMD graphics cards' (id 39718558), em 15/03, um dia depois; F1.	A
+2023-08-30|Open Interpreter|Open Interpreter	secundario	F3	produto		Agente de terminal com distribuição pública; o Show HN teve 82 pts; F3.	A
+2023-03-01|OpenAI|ChatGPT API	descartado	I2	duplicata		Interface de estreia do próprio GPT-3.5 Turbo, lançado no mesmo dia; fica a linha do modelo, como em 2025–2026 (Sora 2, Veo 3, Kling 2.0). Revisão externa.	A+rev2
+2023-05-12|OpenAI|ChatGPT Plugins	secundario	F3	extensao		Plugins liberados aos assinantes Plus em 12/05; a alfa de 23/03 era com lista de espera; sem post de 500+ na janela da abertura; F3.	A
+2023-05-18|OpenAI|ChatGPT para iOS	marco	F1	cliente		675 pts no HN: 'ChatGPT app for iOS' (id 35990552), no dia; F1.	A
+2023-06-13|OpenAI|Function calling na API da OpenAI	marco	F1	recurso		604 pts no HN: 'Native JSON Output from GPT-4' (id 36330972), em 14/06, um dia depois; o anúncio é o mesmo da function calling; F1.	A
+2023-07-25|OpenAI|ChatGPT para Android	secundario	F3	cliente		Cliente Android aberto em quatro países; sem post de 500+; F3.	A
+2023-08-28|OpenAI|ChatGPT Enterprise	marco	F1	produto		860 pts no HN: 'ChatGPT Enterprise' (id 37297304), no dia; F1.	A
+2023-09-25|OpenAI|ChatGPT por voz e imagens	marco	F1	recurso		1.149 pts no HN: 'We are beginning to roll out new voice and image capabilities in ChatGPT' (id 37642335), no dia; F1.	A
+2023-11-06|OpenAI|GPTs	marco	F1	recurso		555 pts no HN: 'GPTs: Custom versions of ChatGPT' (id 38166431), no dia; F1.	A
+2023-11-06|OpenAI|OpenAI Python SDK 1.0	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2023-11-06|OpenAI|Assistants API	secundario	F3	api		"O post de 1.146 pontos (""New models and developer products"") não cita a Assistants API no título; em 2025–2026 a F1 em post conjunto exigiu o item no título. Revisão externa."	A+rev2
+2023-11-30|OpenAI|OpenAI Deno SDK	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2024-01-10|OpenAI|GPT Store	descartado	I2	recurso		Catálogo dentro do ChatGPT, sem post de 500+ no HN sobre ele. Revisão externa.	A+rev2
+2024-05-13|OpenAI|ChatGPT para macOS	secundario	F3	cliente		Cliente macOS para assinantes Plus; F3.	A
+2024-08-06|OpenAI|Structured Outputs na API da OpenAI	marco	F1	recurso		764 pts no HN: 'Structured Outputs in the API' (id 41173223), no dia; F1.	A
+2024-10-01|OpenAI|Realtime API	secundario	F3	api		API beta pública com endpoint próprio; F3.	A
+2024-10-03|OpenAI|Canvas no ChatGPT	marco	F1	recurso		985 pts no HN: 'Canvas is a new way to write and code with ChatGPT' (id 41732634), no dia; F1.	A
+2024-10-10|OpenAI|Swarm	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2024-10-17|OpenAI|ChatGPT para Windows	secundario	F3	cliente		Cliente nativo para Windows em prévia; F3.	A
+2024-10-31|OpenAI|ChatGPT Search	marco	F1	recurso		1.485 pts no HN: 'ChatGPT Search' (id 42008569), no dia; F1.	A
+2024-12-09|OpenAI|Sora (aplicativo web)	descartado	I2	duplicata		Interface de estreia do próprio Sora, lançado no mesmo dia; fica a linha do modelo, como em 2025–2026 (Sora 2, Veo 3, Kling 2.0). Revisão externa.	A+rev2
+2022-12-07|Perplexity|Perplexity Ask	secundario	F3	produto		Buscador generativo com interface própria; não é o primeiro do tipo; F3.	A
+2024-05-30|Perplexity|Perplexity Pages	descartado	I2	recurso		Recurso que transforma uma pesquisa em página dentro do Perplexity; sem post de 500+; I2.	A
+2023-04-12|Phind|Phind com GPT-4	marco	F1	produto		1.401 pts no HN: 'Show HN: GPT-4-powered web searches for developers' (id 35543668), no dia; F1.	A
+2023-08-07|Phind|Phind V2	marco	F2	versao		Versão inteira 2 do Phind, após a V1; F2.	A
+2023-08-07|Phind|Phind para VS Code	secundario	F3	extensao		Extensão instalável para VS Code; F3.	A
+2023-12-27|Pika|Pika na web	descartado	I2	duplicata		Interface de estreia do próprio Pika 1.0, lançado no mesmo dia; fica a linha do modelo, como em 2025–2026 (Sora 2, Veo 3, Kling 2.0). Revisão externa.	A+rev2
+2024-10-30|Recraft|Recraft API	secundario	F3	api		API própria de geração e edição; F3.	A
+2024-09-05|Replit|Replit Agent	secundario	F3	produto		Agente para assinantes em acesso antecipado; sem post de 500+ na abertura; F3.	A
+2023-04-19|Reworkd|AgentGPT v0.2.0	secundario	F3	versao-menor		Atualização 0.x do AgentGPT; F3.	A
+2022-12-15|Riffusion|Riffusion	descartado	I2	derivado		Parte dos pesos de Stable Diffusion 1.5 (Stability AI), de outra organização (I2, derivado). Revisão externa.	A+rev2
+2022-12-27|Riffusion|Riffusion v0.3	descartado	I2	derivado		Parte dos pesos de Stable Diffusion 1.5 (Stability AI), de outra organização (I2, derivado). Revisão externa.	A+rev2
+2023-04-24|Runway|Runway para iOS	secundario	F3	cliente		Primeiro aplicativo móvel da Runway; F3.	A
+2024-10-09|Runway|Runway API	secundario	F3	api		API aberta a todos os desenvolvedores; a etapa de setembro era para parceiros; F3.	A
+2024-08-13|Sakana AI|The AI Scientist	secundario	F3	produto		Agente de pesquisa com código aberto; a discussão teve ~203 pts; F3.	A
+2023-08-31|SenseTime|SenseChat	secundario	F3	produto		Assistente web com registro público; F3.	A
+2023-04-15|Significant Gravitas|Auto-GPT v0.2.0	secundario	F3	versao-menor		Atualização 0.x do Auto-GPT; F3.	A
+2023-05-18|Simon Willison|LLM	descartado	I2	pessoa		Projeto de uma pessoa, sem empresa na régua; em 2025–2026 projetos de pessoas ficaram de fora (Void, NanoChat, Claudia; HN-VARREDURA). Revisão final.	A+rev2
+2023-02-27|Snap|My AI	descartado	I2	recurso		Chat dentro do Snapchat, sem post de 500+ no HN sobre ele. Revisão externa.	A+rev2
+2023-05-02|Sourcegraph|Cody	secundario	F3	produto		Assistente com cliente web e extensão para VS Code; F3.	A
+2023-12-14|Sourcegraph|Cody 1.0	marco	F2	versao		Versão 1.0 do Cody, após as 0.x públicas desde março; F2.	A
+2024-06-04|Sourcegraph|Cody para JetBrains	secundario	F3	extensao		Extensão para os IDEs JetBrains; F3.	A
+2023-05-17|Stability AI|StableStudio	secundario	F3	produto		Interface instalável de código aberto; F3.	A
+2023-07-13|Stability AI|Stable Doodle	secundario	F3	produto		Ferramenta com página própria no Clipdrop; F3.	A
+2023-09-13|Stability AI|Stable Audio, aplicativo web	descartado	I2	duplicata		Interface de estreia do próprio Stable Audio, lançado no mesmo dia; fica a linha do modelo, como em 2025–2026 (Sora 2, Veo 3, Kling 2.0). Revisão externa.	A+rev2
+2024-10-03|StackBlitz|Bolt.new	secundario	F3	produto		Agente web próprio; sem post de 500+ na janela; F3.	A
+2024-07-01|Suno|Suno para iOS	secundario	F3	cliente		Primeiro aplicativo móvel da Suno; F3.	A
+2024-05-30|Tencent|Tencent Yuanbao	secundario	F3	produto		Aplicativo próprio nas lojas; F3.	A
+2024-01-28|The Browser Company|Arc Search para iOS	secundario	F3	produto		Cliente iOS com páginas de síntese; F3.	A
+2023-07-14|Together AI|Together API	secundario	F3	api		Plataforma de inferência com API própria; F3.	A
+2024-06-11|Together AI|Together MoA	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2024-07-18|Together AI|Together Inference Engine 2.0	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2024-04-10|Udio|Udio	descartado	I2	duplicata		Interface de estreia do próprio Udio v1.0, lançado no mesmo dia; fica a linha do modelo, como em 2025–2026 (Sora 2, Veo 3, Kling 2.0). Revisão externa.	A+rev2
+2023-06-15|Vercel|Vercel AI SDK	descartado	I2	biblioteca		SDK, biblioteca ou motor de inferência: 2025 e 2026 não registram nenhum (OpenAI Agents SDK, LangGraph, vLLM, Gradio 5 ficaram fora). Revisão externa.	A+rev2
+2024-02-22|Warp|Warp para Linux	descartado	I2	nao-ia		Versão do editor/terminal para outro sistema, não é lançamento de IA (como Zed no Windows em 2025, HN-VARREDURA). Revisão externa.	A+rev2
+2024-11-13|Windsurf|Windsurf Editor	secundario	F3	produto		IDE próprio com o agente Cascade; o post no HN teve 101 pts; F3.	A
+2023-12-07|xAI|Grok no X	descartado	I2	duplicata		Interface de estreia do próprio Grok-1, lançado no mesmo dia; fica a linha do modelo, como em 2025–2026 (Sora 2, Veo 3, Kling 2.0). Revisão externa.	A+rev2
+2024-11-04|xAI|xAI API	secundario	F3	api		Beta pública com API própria; F3.	A
+2022-12-23|You.com|YouChat	descartado	I2	recurso		Chat dentro do buscador You.com (como AI Mode na Busca, 2025), sem post de 500+ no HN sobre ele. Revisão externa.	A+rev2
+2024-07-10|Zed|Zed para Linux	descartado	I2	nao-ia		Versão do editor/terminal para outro sistema, não é lançamento de IA (como Zed no Windows em 2025, HN-VARREDURA). Revisão externa.	A+rev2
+2022-12-11|Zhipu AI|CodeGeeX para JetBrains	secundario	F3	extensao		Extensão para IntelliJ IDEA e outros IDEs; F3.	A
+2024-03-04|Anthropic|Claude 3 Sonnet	secundario	N3			Irmão menor do Claude 3 Opus no mesmo anúncio (como Sonnet 4 junto do Opus 4 em 2025). Acrescentado na revisão externa.	rev2
+2024-09-12|OpenAI|o1-mini	marco	N7			Recorde geral da ECI na data: 135,27, acima dos 133,55 do o1-preview. Acrescentado na revisão externa.	rev2
+2024-08-13|xAI|Grok-2 mini	secundario	N3			Irmão menor do Grok-2 no mesmo anúncio. Acrescentado na revisão externa.	rev2
+2024-04-17|MiniMax|abab6.5s	secundario	N3			Irmão menor do abab6.5. Acrescentado na revisão externa.	rev2
+2024-05-15|ByteDance|Doubao Lite	secundario	N3			Irmão menor do Doubao Pro. Acrescentado na revisão externa.	rev2
+2024-05-16|DeepSeek|DeepSeek-V2-Lite	secundario	N3			Tamanho menor da versão V2, dez dias depois. Acrescentado na revisão externa.	rev2
+2024-05-17|DeepSeek|DeepSeek-V2-0517	secundario	N4			Atualização de modelo já na régua. Acrescentado na revisão externa.	rev2
+2023-09-25|Alibaba|Qwen-7B (atualização de setembro)	secundario	N4			Atualização de modelo já na régua. Acrescentado na revisão externa.	rev2
+2024-01-29|Meta|Code Llama 70B	secundario	N5			Tamanho posterior da série especializada. Acrescentado na revisão externa.	rev2
+2024-12-06|Google|gemini-exp-1206	secundario	N4			Prévia experimental, como gemini-exp-1114 e 1121. Acrescentado na revisão externa.	rev2
+2024-12-12|xAI|Grok-2 Vision	secundario	N5			Variante especializada. Acrescentado na revisão externa.	rev2
+2023-12-11|Mistral|Mistral Medium	secundario	L2			Primeira versão da série Medium. Acrescentado na revisão externa.	rev2
+2024-08-30|Cohere|Command R+ (agosto)	secundario	L2			Atualização de série já na régua. Acrescentado na revisão externa.	rev2
+2024-12-03|Amazon|Amazon Nova Pro	secundario	L2			Primeira geração de série nova (o marco é o Nova 2, em 2025). Acrescentado na revisão externa.	rev2
+2023-06-28|Salesforce|XGen-7B	secundario	L2			Primeira versão de série nova; ECI 71,36. Acrescentado na revisão externa.	rev2
+2024-11-29|Prime Intellect|INTELLECT-1	secundario	L2			Primeira versão de série nova; ECI 84,1. Acrescentado na revisão externa.	rev2
+2024-09-05|OpenBMB|MiniCPM3-4B	marco	L1			Versão inteira 3 da série MiniCPM. Acrescentado na revisão externa.	rev2
+2024-04-10|H2O.ai|H2O-Danube2	marco	L1			Versão inteira 2 da série Danube (data até a qual o acesso público está comprovado). Acrescentado na revisão externa.	rev2
+2024-02-01|Google|Imagen 2	marco	M1			Versão inteira 2 da série Imagen. Acrescentado na revisão externa.	rev2
+2023-04-02|Midjourney|Niji 5	marco	M1			Versão inteira 5 da série Niji. Acrescentado na revisão externa.	rev2
+2024-01-24|Midjourney|Niji 6	marco	M1			Versão inteira 6 da série Niji. Acrescentado na revisão externa.	rev2
+2024-02-28|Ideogram|Ideogram 1.0	marco	M1			Passagem de 0.x para 1.0 (como SDXL). Acrescentado na revisão externa.	rev2
+2024-11-15|ByteDance|Seaweed	secundario	M2			Série nova. Acrescentado na revisão externa.	rev2
+2024-09-30|OpenAI|Whisper large-v3-turbo	secundario	M2			Variante da série. Acrescentado na revisão externa.	rev2
+2023-05-22|Meta|Massively Multilingual Speech	secundario	M2			Série nova. Acrescentado na revisão externa.	rev2
+2023-10-03|Google|RT-1-X	secundario	M2			Variante. Acrescentado na revisão externa.	rev2
+2024-11-21|Google|Veo	secundario	M2			Série nova (o marco é o Veo 2, em 2025). Acrescentado na revisão externa.	rev2
+2023-12-13|Google|MusicFX	secundario	F3			Produto novo sem sinal de F1. Acrescentado na revisão externa.	rev2
+2023-03-01|OpenAI|Whisper API	marco	F1			"Produto novo citado no título do post de 1.423 pontos (""Introducing ChatGPT and Whisper APIs""). Acrescentado na revisão externa."	rev2
+2025-01-14|Meta|JASCO	secundario	M2	serie		Série nova de música condicionada; em 18/06/2024 era só anúncio, e o código e os checkpoints saíram em 14/01/2025 (AudioCraft 1.4.0a2).	2025
+2025-01-17|Runway|Frames	secundario	M2	serie		Série nova de imagem (primeiro modelo de imagem da Runway); o anúncio de 25/11/2024 era distribuição gradual e o acesso aos planos Unlimited/Enterprise veio em 17/01/2025.	2025
+2025-02-12|Adobe|Firefly Video Model	descartado	I2	acesso		Ampliação de acesso do Firefly Video Model, que já estava na régua em 14/10/2024 (beta no Premiere Pro); a abertura do módulo web em 12/02/2025 sai de 2025.	2025
+2025-03-06|AI21|Jamba Mini 1.6	descartado	granularidade	serie		Irmãos do mesmo anúncio que só diferem por tamanho contam uma vez; o Jamba Large 1.6 representa a linha, como o Jamba 1.5.	2025

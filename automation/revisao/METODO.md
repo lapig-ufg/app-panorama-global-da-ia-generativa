@@ -1,4 +1,7 @@
-# Método da revisão de 2025 × 2026
+# Método das revisões da régua (2022–2026)
+
+As seções 1 a 9 descrevem a revisão de 2025 × 2026, feita em 04/12/2026. A seção 10 descreve a
+régua de 2022–2024, feita em 05/12/2026 com o mesmo método.
 
 Revisão feita em 04/12/2026 para a Retrospectiva 2026 do Observatório. Ela responde a duas
 perguntas: **2026 teve mais lançamentos de IA que 2025?** e **os grandes laboratórios
@@ -344,6 +347,35 @@ Neon apontou 12 problemas e o Astra 17; quase todos se confirmaram na conferênc
 - **Não acatado**: o Neon sugeriu rebaixar o Vidu S2 (o Vidu S1, de julho de 2026, existe; o S2 é
   versão inteira da série S). O Astra sugeriu acrescentar o Composer 2 (é derivado do Kimi K2.5:
   fica fora pela I2).
+
+## 10. A régua de 2022 a 2024 (05/12/2026)
+
+A pedido do Victor, a régua foi completada para trás com o mesmo método de 2025 × 2026. A régua
+começa no ChatGPT (30/11/2022), o início público do boom; 122 itens anteriores a ele ficaram de fora.
+
+- **Busca simétrica por ano.** Um GPT-6.2 Sol high fez a rodada direta (empresas dos lotes A, B e C)
+  e um DeepSeek V4.1 Flash max fez a inversa (famílias de 2025 voltando no tempo e catálogos
+  externos), em paralelo e sem ver um o outro. A junção somou os dois sem repetir o mesmo lançamento
+  e aplicou a granularidade do critério.
+- **Sinais e regras.** Varredura dos 2.811 posts de 500+ do Hacker News de 27/11/2022 a 14/01/2025
+  e ECI da Epoch até 2024; quatro lotes de regras (N, C, B e A), como em 2025 e 2026, com as 35
+  linhas que já estavam na régua decididas junto.
+- **Revisões externas.** GPT-6.2 Astra (32 achados) e Gemini 4 Neon high (26), conferidos contra as
+  decisões de 2025 e 2026; quando divergiram, valeu o que 2025 e 2026 fizeram. Resultado: 89
+  correções e 29 lançamentos que faltavam.
+- **Números.** A revisão insere 570 lançamentos e muda 17 linhas de 2022–2024; com os ajustes de
+  2025 (JASCO e Runway Frames entram; Firefly Video e Jamba Mini 1.6 saem), o total fica em 12
+  linhas em 2022, 198 em 2023, 392 em 2024 e 517 em 2025 (158 marcos).
+- **Limite de comparação.** As regras de marco favorecem os anos em que as séries já estão na
+  segunda versão: a primeira versão de uma série é secundária, e quase todas nasceram em 2023–2024.
+  Comparar o total de linhas entre os anos é defensável; comparar marcos entre 2023–2024 e 2025–2026
+  pede essa ressalva, ou uma contagem à parte de estreias de série.
+- **Ajuste de 2025.** O DeepSeek-R1-Lite-Preview (20/11/2024) abriu a versão R1; o R1 de 20/01/2025
+  continua marco, mas pela N6 (pesos abertos), e deixa de contar como versão nova de 2025. A
+  Retrospectiva passa de 24 → 46 para 23 → 46, e o DeepSeek de 3 → 2.
+- **Arquivos.** `automation/revisao/2026-12-05-anos-2022-2024.json` (revisão aplicada pelo relógio),
+  `...-decisoes.tsv` (decisão de cada linha) e o relatório completo em
+  `C:\Users\amara\pesquisas-2026-12-05\regua-2022-2024\RELATORIO.md`.
 
 ## Histórico
 

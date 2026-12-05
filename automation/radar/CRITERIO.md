@@ -58,6 +58,8 @@ V7, Kling 2.0, Gemini 3 Pro Image, Cursor 3, Mistral Medium 3). Os detalhes:
 - **Nome técnico oficial manda.** Quando o produto tem nome comercial e nome técnico, a numeração é
   a do nome técnico (Nano Banana 2 é o Gemini 3.1 Flash Image, decimal da geração 3, que abriu com o
   Gemini 3 Pro Image).
+- **Ano civil não é versão.** Um número que é o ano (JetBrains AI Assistant 2024.1, Audio2Face
+  2023.1) é atualização, não versão inteira nova.
 - **Série nova é secundário:** série sem número, que começa em 1 ou com nome novo, ainda que suceda
   outro modelo (GPT-Transcribe depois do gpt-4o-transcribe). Letras antes do número fazem parte do
   nome (Vidu Q2 é a versão 2 da série Q). Número que é da família e não da série não conta:
@@ -91,6 +93,11 @@ própria.
   Composer 2.5 (Kimi K2.5), Hermes 4. Uma família com pelo menos um tamanho sobre base própria entra
   (Molmo 2, com uma versão sobre o Olmo; InternVL3, com uma sobre o InternLM3). Sem declaração da
   base, o modelo entra;
+- **SDK ou biblioteca** para desenvolvedores, sem app, programa ou API própria, não entra; ferramenta
+  com execução própria (CLI, app, IDE) entra. Exemplos de 2022–2024: LangChain, LlamaIndex e Gradio
+  ficaram fora; llama.cpp entrou.
+- **App de estreia do modelo no mesmo dia** não vira linha própria: o modelo é a linha, e o app fica
+  no impacto.
 - duplicata de outra linha (mesmo lançamento com outro nome).
 
 Na dúvida entre I1 e I2, a pergunta é: **isso tem endereço, app, programa, extensão ou API
@@ -120,6 +127,10 @@ A data de cada linha é a da abertura ao público, também para decidir as janel
 | **N7** | marco | Modelo que bate o recorde geral da nota ou o recorde dos modelos abertos, inclusive atualização ou prévia (DeepSeek-R1-0528, Qwen3-2507, DeepSeek-V4.1-Flash-1017). Modo de mais computação não entra por esta regra. |
 | **N8** | marco | **Primeiro de um tipo no mercado**: capacidade que nenhum modelo anterior tinha, com fonte que não seja só o material da própria empresa. "Primeiro da empresa" não conta (uma empresa nova entra pelas outras regras). A nota da decisão diz o primeiro de quê. |
 
+A N2 não vale para snapshot do mesmo modelo: snapshot é atualização (N4), mesmo que a nota suba. O
+recorde da N7 só conta modelos elegíveis: públicos e não derivados de outra empresa; restritos e
+derivados ficam fora da comparação.
+
 Quando duas regras de marco se aplicam, a coluna `regra` registra a que define o `tipo` (N1 antes
 de N7: uma versão nova que também é recorde conta como versão). Quando uma regra de marco é
 examinada e não atendida, a nota começa com "(N1/N2 examinadas)" e a regra registrada é a que
@@ -145,6 +156,9 @@ de um modelo aberto e um fechado, ou de tipos diferentes (texto e imagem).
 | **F2** | marco | **Versão inteira nova** de um produto (ver o topo). |
 | **F3** | secundário | Produto novo sem o sinal de F1; versão menor (1.5, 2.1); cliente para outra plataforma; extensão, plugin, integração; padrão ou protocolo; qualquer ferramenta que não cumpre F1, F2 ou F4. |
 | **F4** | marco | **Primeiro de um tipo no mercado** (ver "Primeiro de um tipo", abaixo). |
+
+Post que cobre vários lançamentos só vale para o item que aparece no título; os demais precisam de
+post próprio.
 
 ### M. Mídia (imagem, vídeo, áudio: voz, fala, música) e "outros" (ciência, robótica)
 
