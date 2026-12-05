@@ -1,0 +1,36 @@
+{
+ "titulo": "Revisão da régua de 05/12/2026 (b): app de estreia em 2023 (Claude.ai e CLOVA X)",
+ "criterio": "automation/radar/CRITERIO.md (regra do app de estreia no mesmo dia)",
+ "mudancas": [
+  {
+   "grupo": "E",
+   "data": "2023-07-11",
+   "empresa": "Anthropic",
+   "modelo": "Claude.ai",
+   "set": {
+    "status": "rejeitado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra do app de estreia (CRITERIO.md, regras implícitas): o app que estreia com o modelo no mesmo dia não vira linha própria; o modelo é a linha e o impacto já cita o app. Achado da revisão do GPT-6.2 Astra de 05/12/2026. O Claude 2 cita a beta pública do claude.ai."
+  },
+  {
+   "grupo": "E",
+   "data": "2023-08-24",
+   "empresa": "NAVER Cloud",
+   "modelo": "CLOVA X",
+   "set": {
+    "status": "rejeitado"
+   },
+   "de": {
+    "status": "secundario"
+   },
+   "motivo": "Regra do app de estreia (CRITERIO.md, regras implícitas): o app que estreia com o modelo no mesmo dia não vira linha própria; o modelo é a linha e o impacto já cita o app. Achado da revisão do GPT-6.2 Astra de 05/12/2026. O HyperCLOVA X cita a beta do CLOVA X."
+  }
+ ],
+ "pendentes": [],
+ "propostas": [],
+ "decididas": [],
+ "direto": true
+}
