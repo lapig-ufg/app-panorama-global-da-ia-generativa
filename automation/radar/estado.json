@@ -6699,9 +6699,23 @@
   "50764475": {
    "em": "2026-12-05T03:22:30.616Z",
    "resultado": []
+  },
+  "50767789": {
+   "em": "2026-12-05T14:40:38.745Z",
+   "resultado": []
   }
  },
  "empresas": {
+  "01.AI": {
+   "nome": "01.AI",
+   "cor": "#b4572a",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "China",
+   "pais_fonte": "cadastro manual da revisão 2026-12-05",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-05"
+  },
   "Aleph Alpha": {
    "nome": "Aleph Alpha",
    "cor": "#2f6f9f",
@@ -6724,194 +6738,6 @@
     "sst"
    ],
    "cadastrada_em": "2026-12-04"
-  },
-  "Cloudflare": {
-   "nome": "Cloudflare",
-   "cor": "#F38020",
-   "logo": "<path d=\"M16.493 17.4c.135-.52.08-.983-.161-1.338-.215-.328-.592-.519-1.05-.519l-8.663-.109a.148.148 0 01-.135-.082c-.027-.054-.027-.109-.027-.163.027-.082.108-.164.189-.164l8.744-.11c1.05-.054 2.153-.9 2.556-1.937l.511-1.31c.027-.055.027-.11.027-.164C17.92 8.91 15.66 7 12.942 7c-2.503 0-4.628 1.638-5.381 3.903a2.432 2.432 0 00-1.803-.491c-1.21.109-2.153 1.092-2.287 2.32-.027.328 0 .628.054.9C1.56 13.688 0 15.326 0 17.319c0 .19.027.355.027.545 0 .082.08.137.161.137h15.983c.08 0 .188-.055.215-.164l.107-.437\"/><path d=\"M19.238 11.75h-.242c-.054 0-.108.054-.135.109l-.35 1.2c-.134.52-.08.983.162 1.338.215.328.592.518 1.05.518l1.855.11c.054 0 .108.027.135.082.027.054.027.109.027.163-.027.082-.108.164-.188.164l-1.91.11c-1.05.054-2.153.9-2.557 1.937l-.134.355c-.027.055.026.137.107.137h6.592c.081 0 .162-.055.162-.137.107-.41.188-.846.188-1.31-.027-2.62-2.153-4.777-4.762-4.777\"/>",
-   "logo_fonte": "Lobe Icons (cloudflare)",
-   "pais": "Estados Unidos",
-   "pais_fonte": "Wikidata Q4778915 (\"American internet infrastructure and website security company\")",
-   "apelidos": [],
-   "cadastrada_em": "2026-12-02"
-  },
-  "Cognition": {
-   "nome": "Cognition",
-   "cor": "#6b4c9a",
-   "logo": "",
-   "logo_fonte": "",
-   "pais": "Estados Unidos",
-   "pais_fonte": "revisão da régua de 2026-12-04",
-   "apelidos": [
-    "cognition",
-    "cognition-ai"
-   ],
-   "cadastrada_em": "2026-12-04"
-  },
-  "Earendil": {
-   "nome": "Earendil",
-   "cor": "#5a6f8a",
-   "logo": "",
-   "logo_fonte": "",
-   "pais": "Áustria",
-   "pais_fonte": "revisão da régua de 2026-12-04",
-   "apelidos": [
-    "earendil"
-   ],
-   "cadastrada_em": "2026-12-04"
-  },
-  "Edge0": {
-   "nome": "Edge0",
-   "cor": "#3c8a5c",
-   "logo": "",
-   "logo_fonte": "nenhuma (a régua usa a inicial)",
-   "pais": "",
-   "pais_fonte": "não encontrado: a IA precisa confirmar",
-   "apelidos": [],
-   "cadastrada_em": "2026-12-02"
-  },
-  "Fireworks AI": {
-   "nome": "Fireworks AI",
-   "cor": "#5019C5",
-   "logo": "<path d=\"M14.8 5l-2.801 6.795L9.195 5H7.397l3.072 7.428a1.64 1.64 0 003.038.002L16.598 5H14.8zm1.196 10.352l5.124-5.244-.699-1.669-5.596 5.739a1.664 1.664 0 00-.343 1.807 1.642 1.642 0 001.516 1.012L16 17l8-.02-.699-1.669-7.303.041h-.002zM2.88 10.104l.699-1.669 5.596 5.739c.468.479.603 1.189.343 1.807a1.643 1.643 0 01-1.516 1.012l-8-.018-.002.002.699-1.669 7.303.042-5.122-5.246z\"/>",
-   "logo_fonte": "Lobe Icons (fireworks)",
-   "pais": "",
-   "pais_fonte": "não encontrado: a IA precisa confirmar",
-   "apelidos": [],
-   "cadastrada_em": "2026-12-02"
-  },
-  "Krea": {
-   "nome": "Krea",
-   "cor": "#2c7d84",
-   "logo": "<path d=\"M7.421.017c1.956-.137 3.68 1.224 3.932 3.103.24 1.784-.982 3.51-2.818 3.915-.46.102-.97.073-1.458.135a5.126 5.126 0 00-3.042 1.483l-.01.005-.01-.001-.007-.006-.003-.01a.03.03 0 01.005-.017.044.044 0 00.008-.025 485.376 485.376 0 01-.011-5.028C4.01 1.711 5.478.155 7.42.017z\"/><path d=\"M7.627 15.562c-2.488-.02-4.271-2.47-3.405-4.761a3.665 3.665 0 013.052-2.336c.425-.045.936-.034 1.345-.109 2.104-.39 3.73-2 4.058-4.049.073-.454.034-.996.142-1.478.497-2.232 3.055-3.484 5.203-2.476 1.119.527 1.87 1.522 2.056 2.71.037.243.05.545.037.905-.243 6.468-5.768 11.647-12.488 11.592m3.135 1.03a.044.044 0 01-.024-.022v-.007l.002-.006c0-.003 0-.004.003-.005l.006-.003c2.553-.585 4.764-1.76 6.635-3.526.033-.031.064-.029.092.007.299.396.613.82.863 1.225a11.736 11.736 0 011.755 5.414c.027.391.036.693.026.907-.093 1.888-1.672 3.41-3.665 3.421-1.763.011-3.313-1.192-3.647-2.875-.08-.399-.056-.95-.122-1.371-.208-1.295-.841-2.344-1.899-3.144l-.025-.015zm-3.73 7.352c-1.498-.26-2.703-1.424-2.972-2.871a5.537 5.537 0 01-.055-.905V15.38c0-.016.005-.018.017-.008.979.87 2.009 1.402 3.353 1.49l.36.011c1.751.057 3.234 1.204 3.576 2.87.506 2.464-1.724 4.645-4.28 4.2z\"/>",
-   "logo_fonte": "Lobe Icons (krea)",
-   "pais": "",
-   "pais_fonte": "não encontrado: a IA precisa confirmar",
-   "apelidos": [],
-   "cadastrada_em": "2026-12-02"
-  },
-  "LM Studio": {
-   "nome": "LM Studio",
-   "cor": "#4f5fbf",
-   "logo": "<path d=\"M2.84 2a1.273 1.273 0 100 2.547h14.107a1.273 1.273 0 100-2.547H2.84zM7.935 5.33a1.273 1.273 0 000 2.548H22.04a1.274 1.274 0 000-2.547H7.935zM3.624 9.935c0-.704.57-1.274 1.274-1.274h14.106a1.274 1.274 0 010 2.547H4.898c-.703 0-1.274-.57-1.274-1.273zM1.273 12.188a1.273 1.273 0 100 2.547H15.38a1.274 1.274 0 000-2.547H1.273zM3.624 16.792c0-.704.57-1.274 1.274-1.274h14.106a1.273 1.273 0 110 2.547H4.898c-.703 0-1.274-.57-1.274-1.273zM13.029 18.849a1.273 1.273 0 100 2.547h9.698a1.273 1.273 0 100-2.547h-9.698z\"/><path d=\"M2.84 2a1.273 1.273 0 100 2.547h10.287a1.274 1.274 0 000-2.547H2.84zM7.935 5.33a1.273 1.273 0 000 2.548H18.22a1.274 1.274 0 000-2.547H7.935zM3.624 9.935c0-.704.57-1.274 1.274-1.274h10.286a1.273 1.273 0 010 2.547H4.898c-.703 0-1.274-.57-1.274-1.273zM1.273 12.188a1.273 1.273 0 100 2.547H11.56a1.274 1.274 0 000-2.547H1.273zM3.624 16.792c0-.704.57-1.274 1.274-1.274h10.286a1.273 1.273 0 110 2.547H4.898c-.703 0-1.274-.57-1.274-1.273zM13.029 18.849a1.273 1.273 0 100 2.547h5.78a1.273 1.273 0 100-2.547h-5.78z\"/>",
-   "logo_fonte": "Lobe Icons (lmstudio)",
-   "pais": "",
-   "pais_fonte": "não encontrado: a IA precisa confirmar",
-   "apelidos": [],
-   "cadastrada_em": "2026-12-02"
-  },
-  "Liquid AI": {
-   "nome": "Liquid AI",
-   "cor": "#a5762b",
-   "logo": "<path d=\"M12.028 8.546l-.008.005 3.03 5.25a3.94 3.94 0 01.643 2.162c0 .754-.212 1.46-.58 2.062l6.173-1.991L11.63 0 9.304 3.872l2.724 4.674zM6.837 24l4.85-4.053h-.013c-2.219 0-4.017-1.784-4.017-3.984 0-.794.235-1.534.64-2.156l2.865-4.976-2.381-4.087L2 16.034 6.83 24h.007zM13.737 19.382h-.001L8.222 24h8.182l4.148-6.769-6.815 2.151z\"/>",
-   "logo_fonte": "Lobe Icons (liquid)",
-   "pais": "Estados Unidos",
-   "pais_fonte": "data.js (CREATOR_COUNTRY)",
-   "apelidos": [
-    "liquid",
-    "LiquidAI"
-   ],
-   "cadastrada_em": "2026-12-02"
-  },
-  "MBZUAI Institute of Foundation Models": {
-   "nome": "MBZUAI Institute of Foundation Models",
-   "cor": "#7a4fb3",
-   "logo": "",
-   "logo_fonte": "nenhuma (a régua usa a inicial)",
-   "pais": "Emirados Árabes",
-   "pais_fonte": "data.js (CREATOR_COUNTRY)",
-   "apelidos": [],
-   "cadastrada_em": "2026-12-02"
-  },
-  "Manus": {
-   "nome": "Manus",
-   "cor": "#a3434f",
-   "logo": "",
-   "logo_fonte": "",
-   "pais": "Singapura",
-   "pais_fonte": "revisão da régua de 2026-12-04",
-   "apelidos": [
-    "manus",
-    "manus-ai"
-   ],
-   "cadastrada_em": "2026-12-04"
-  },
-  "OpenEuroLLM": {
-   "nome": "OpenEuroLLM",
-   "cor": "#3f6fb5",
-   "logo": "",
-   "logo_fonte": "nenhuma (a régua usa a inicial)",
-   "pais": "",
-   "pais_fonte": "não encontrado: a IA precisa confirmar",
-   "apelidos": [],
-   "cadastrada_em": "2026-12-03"
-  },
-  "PrismML": {
-   "nome": "PrismML",
-   "cor": "#8a5a2b",
-   "logo": "",
-   "logo_fonte": "avatar do Hugging Face (prism-ml)",
-   "pais": "",
-   "pais_fonte": "não encontrado: a IA precisa confirmar",
-   "apelidos": [
-    "prism-ml"
-   ],
-   "cadastrada_em": "2026-12-02"
-  },
-  "Reflection AI": {
-   "nome": "Reflection AI",
-   "cor": "#1E3207",
-   "logo": "<path d=\"M24 12a5.718 5.718 0 1 1-11.437 0A5.718 5.718 0 0 1 24 12M5.718 6.282a5.718 5.718 0 1 0 0 11.436 5.718 5.718 0 0 0 0-11.436M10.31 12a4.591 4.591 0 1 1-9.182 0 4.591 4.591 0 0 1 9.182 0\"/>",
-   "logo_fonte": "Lobe Icons (reflection)",
-   "pais": "Estados Unidos",
-   "pais_fonte": "Wikidata Q140315597 (\"American artificial intelligence company developing open-weight foundation models\")",
-   "apelidos": [],
-   "cadastrada_em": "2026-12-02"
-  },
-  "Ricursive": {
-   "nome": "Ricursive",
-   "cor": "#9c3f6e",
-   "logo": "",
-   "logo_fonte": "avatar do Hugging Face (ricursiveAI)",
-   "pais": "",
-   "pais_fonte": "não encontrado: a IA precisa confirmar",
-   "apelidos": [
-    "ricursiveai",
-    "ricursiveAI"
-   ],
-   "cadastrada_em": "2026-12-02"
-  },
-  "Thinking Machines": {
-   "nome": "Thinking Machines",
-   "cor": "#2e8b6f",
-   "logo": "",
-   "logo_fonte": "avatar do Hugging Face (thinkingmachines)",
-   "pais": "Estados Unidos",
-   "pais_fonte": "data.js (CREATOR_COUNTRY)",
-   "apelidos": [
-    "thinkingmachines"
-   ],
-   "cadastrada_em": "2026-12-02"
-  },
-  "fx": {
-   "nome": "fx",
-   "cor": "#b0523b",
-   "logo": "",
-   "logo_fonte": "nenhuma (a régua usa a inicial)",
-   "pais": "",
-   "pais_fonte": "não encontrado: a IA precisa confirmar",
-   "apelidos": [],
-   "cadastrada_em": "2026-12-02"
-  },
-  "01.AI": {
-   "nome": "01.AI",
-   "cor": "#b4572a",
-   "logo": "",
-   "logo_fonte": "nenhuma (a régua usa a inicial)",
-   "pais": "China",
-   "pais_fonte": "cadastro manual da revisão 2026-12-05",
-   "apelidos": [],
-   "cadastrada_em": "2026-12-05"
   },
   "Ant Group": {
    "nome": "Ant Group",
@@ -6963,6 +6789,29 @@
    "apelidos": [],
    "cadastrada_em": "2026-12-05"
   },
+  "Cloudflare": {
+   "nome": "Cloudflare",
+   "cor": "#F38020",
+   "logo": "<path d=\"M16.493 17.4c.135-.52.08-.983-.161-1.338-.215-.328-.592-.519-1.05-.519l-8.663-.109a.148.148 0 01-.135-.082c-.027-.054-.027-.109-.027-.163.027-.082.108-.164.189-.164l8.744-.11c1.05-.054 2.153-.9 2.556-1.937l.511-1.31c.027-.055.027-.11.027-.164C17.92 8.91 15.66 7 12.942 7c-2.503 0-4.628 1.638-5.381 3.903a2.432 2.432 0 00-1.803-.491c-1.21.109-2.153 1.092-2.287 2.32-.027.328 0 .628.054.9C1.56 13.688 0 15.326 0 17.319c0 .19.027.355.027.545 0 .082.08.137.161.137h15.983c.08 0 .188-.055.215-.164l.107-.437\"/><path d=\"M19.238 11.75h-.242c-.054 0-.108.054-.135.109l-.35 1.2c-.134.52-.08.983.162 1.338.215.328.592.518 1.05.518l1.855.11c.054 0 .108.027.135.082.027.054.027.109.027.163-.027.082-.108.164-.188.164l-1.91.11c-1.05.054-2.153.9-2.557 1.937l-.134.355c-.027.055.026.137.107.137h6.592c.081 0 .162-.055.162-.137.107-.41.188-.846.188-1.31-.027-2.62-2.153-4.777-4.762-4.777\"/>",
+   "logo_fonte": "Lobe Icons (cloudflare)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "Wikidata Q4778915 (\"American internet infrastructure and website security company\")",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-02"
+  },
+  "Cognition": {
+   "nome": "Cognition",
+   "cor": "#6b4c9a",
+   "logo": "",
+   "logo_fonte": "",
+   "pais": "Estados Unidos",
+   "pais_fonte": "revisão da régua de 2026-12-04",
+   "apelidos": [
+    "cognition",
+    "cognition-ai"
+   ],
+   "cadastrada_em": "2026-12-04"
+  },
   "D-ID": {
    "nome": "D-ID",
    "cor": "#a5762b",
@@ -6983,6 +6832,28 @@
    "apelidos": [],
    "cadastrada_em": "2026-12-05"
   },
+  "Earendil": {
+   "nome": "Earendil",
+   "cor": "#5a6f8a",
+   "logo": "",
+   "logo_fonte": "",
+   "pais": "Áustria",
+   "pais_fonte": "revisão da régua de 2026-12-04",
+   "apelidos": [
+    "earendil"
+   ],
+   "cadastrada_em": "2026-12-04"
+  },
+  "Edge0": {
+   "nome": "Edge0",
+   "cor": "#3c8a5c",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "",
+   "pais_fonte": "não encontrado: a IA precisa confirmar",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-02"
+  },
   "EleutherAI": {
    "nome": "EleutherAI",
    "cor": "#2f6f9f",
@@ -6992,6 +6863,16 @@
    "pais_fonte": "cadastro manual da revisão 2026-12-05",
    "apelidos": [],
    "cadastrada_em": "2026-12-05"
+  },
+  "Fireworks AI": {
+   "nome": "Fireworks AI",
+   "cor": "#5019C5",
+   "logo": "<path d=\"M14.8 5l-2.801 6.795L9.195 5H7.397l3.072 7.428a1.64 1.64 0 003.038.002L16.598 5H14.8zm1.196 10.352l5.124-5.244-.699-1.669-5.596 5.739a1.664 1.664 0 00-.343 1.807 1.642 1.642 0 001.516 1.012L16 17l8-.02-.699-1.669-7.303.041h-.002zM2.88 10.104l.699-1.669 5.596 5.739c.468.479.603 1.189.343 1.807a1.643 1.643 0 01-1.516 1.012l-8-.018-.002.002.699-1.669 7.303.042-5.122-5.246z\"/>",
+   "logo_fonte": "Lobe Icons (fireworks)",
+   "pais": "",
+   "pais_fonte": "não encontrado: a IA precisa confirmar",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-02"
   },
   "Genmo": {
    "nome": "Genmo",
@@ -7073,6 +6954,62 @@
    "apelidos": [],
    "cadastrada_em": "2026-12-05"
   },
+  "Krea": {
+   "nome": "Krea",
+   "cor": "#2c7d84",
+   "logo": "<path d=\"M7.421.017c1.956-.137 3.68 1.224 3.932 3.103.24 1.784-.982 3.51-2.818 3.915-.46.102-.97.073-1.458.135a5.126 5.126 0 00-3.042 1.483l-.01.005-.01-.001-.007-.006-.003-.01a.03.03 0 01.005-.017.044.044 0 00.008-.025 485.376 485.376 0 01-.011-5.028C4.01 1.711 5.478.155 7.42.017z\"/><path d=\"M7.627 15.562c-2.488-.02-4.271-2.47-3.405-4.761a3.665 3.665 0 013.052-2.336c.425-.045.936-.034 1.345-.109 2.104-.39 3.73-2 4.058-4.049.073-.454.034-.996.142-1.478.497-2.232 3.055-3.484 5.203-2.476 1.119.527 1.87 1.522 2.056 2.71.037.243.05.545.037.905-.243 6.468-5.768 11.647-12.488 11.592m3.135 1.03a.044.044 0 01-.024-.022v-.007l.002-.006c0-.003 0-.004.003-.005l.006-.003c2.553-.585 4.764-1.76 6.635-3.526.033-.031.064-.029.092.007.299.396.613.82.863 1.225a11.736 11.736 0 011.755 5.414c.027.391.036.693.026.907-.093 1.888-1.672 3.41-3.665 3.421-1.763.011-3.313-1.192-3.647-2.875-.08-.399-.056-.95-.122-1.371-.208-1.295-.841-2.344-1.899-3.144l-.025-.015zm-3.73 7.352c-1.498-.26-2.703-1.424-2.972-2.871a5.537 5.537 0 01-.055-.905V15.38c0-.016.005-.018.017-.008.979.87 2.009 1.402 3.353 1.49l.36.011c1.751.057 3.234 1.204 3.576 2.87.506 2.464-1.724 4.645-4.28 4.2z\"/>",
+   "logo_fonte": "Lobe Icons (krea)",
+   "pais": "",
+   "pais_fonte": "não encontrado: a IA precisa confirmar",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-02"
+  },
+  "LM Studio": {
+   "nome": "LM Studio",
+   "cor": "#4f5fbf",
+   "logo": "<path d=\"M2.84 2a1.273 1.273 0 100 2.547h14.107a1.273 1.273 0 100-2.547H2.84zM7.935 5.33a1.273 1.273 0 000 2.548H22.04a1.274 1.274 0 000-2.547H7.935zM3.624 9.935c0-.704.57-1.274 1.274-1.274h14.106a1.274 1.274 0 010 2.547H4.898c-.703 0-1.274-.57-1.274-1.273zM1.273 12.188a1.273 1.273 0 100 2.547H15.38a1.274 1.274 0 000-2.547H1.273zM3.624 16.792c0-.704.57-1.274 1.274-1.274h14.106a1.273 1.273 0 110 2.547H4.898c-.703 0-1.274-.57-1.274-1.273zM13.029 18.849a1.273 1.273 0 100 2.547h9.698a1.273 1.273 0 100-2.547h-9.698z\"/><path d=\"M2.84 2a1.273 1.273 0 100 2.547h10.287a1.274 1.274 0 000-2.547H2.84zM7.935 5.33a1.273 1.273 0 000 2.548H18.22a1.274 1.274 0 000-2.547H7.935zM3.624 9.935c0-.704.57-1.274 1.274-1.274h10.286a1.273 1.273 0 010 2.547H4.898c-.703 0-1.274-.57-1.274-1.273zM1.273 12.188a1.273 1.273 0 100 2.547H11.56a1.274 1.274 0 000-2.547H1.273zM3.624 16.792c0-.704.57-1.274 1.274-1.274h10.286a1.273 1.273 0 110 2.547H4.898c-.703 0-1.274-.57-1.274-1.273zM13.029 18.849a1.273 1.273 0 100 2.547h5.78a1.273 1.273 0 100-2.547h-5.78z\"/>",
+   "logo_fonte": "Lobe Icons (lmstudio)",
+   "pais": "",
+   "pais_fonte": "não encontrado: a IA precisa confirmar",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-02"
+  },
+  "Liquid AI": {
+   "nome": "Liquid AI",
+   "cor": "#a5762b",
+   "logo": "<path d=\"M12.028 8.546l-.008.005 3.03 5.25a3.94 3.94 0 01.643 2.162c0 .754-.212 1.46-.58 2.062l6.173-1.991L11.63 0 9.304 3.872l2.724 4.674zM6.837 24l4.85-4.053h-.013c-2.219 0-4.017-1.784-4.017-3.984 0-.794.235-1.534.64-2.156l2.865-4.976-2.381-4.087L2 16.034 6.83 24h.007zM13.737 19.382h-.001L8.222 24h8.182l4.148-6.769-6.815 2.151z\"/>",
+   "logo_fonte": "Lobe Icons (liquid)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "data.js (CREATOR_COUNTRY)",
+   "apelidos": [
+    "liquid",
+    "LiquidAI"
+   ],
+   "cadastrada_em": "2026-12-02"
+  },
+  "MBZUAI Institute of Foundation Models": {
+   "nome": "MBZUAI Institute of Foundation Models",
+   "cor": "#7a4fb3",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Emirados Árabes",
+   "pais_fonte": "data.js (CREATOR_COUNTRY)",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-02"
+  },
+  "Manus": {
+   "nome": "Manus",
+   "cor": "#a3434f",
+   "logo": "",
+   "logo_fonte": "",
+   "pais": "Singapura",
+   "pais_fonte": "revisão da régua de 2026-12-04",
+   "apelidos": [
+    "manus",
+    "manus-ai"
+   ],
+   "cadastrada_em": "2026-12-04"
+  },
   "MosaicML": {
    "nome": "MosaicML",
    "cor": "#3f6fb5",
@@ -7123,6 +7060,16 @@
    "apelidos": [],
    "cadastrada_em": "2026-12-05"
   },
+  "OpenEuroLLM": {
+   "nome": "OpenEuroLLM",
+   "cor": "#3f6fb5",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "",
+   "pais_fonte": "não encontrado: a IA precisa confirmar",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-03"
+  },
   "Peking University": {
    "nome": "Peking University",
    "cor": "#b0523b",
@@ -7153,6 +7100,28 @@
    "apelidos": [],
    "cadastrada_em": "2026-12-05"
   },
+  "PrismML": {
+   "nome": "PrismML",
+   "cor": "#8a5a2b",
+   "logo": "",
+   "logo_fonte": "avatar do Hugging Face (prism-ml)",
+   "pais": "",
+   "pais_fonte": "não encontrado: a IA precisa confirmar",
+   "apelidos": [
+    "prism-ml"
+   ],
+   "cadastrada_em": "2026-12-02"
+  },
+  "Reflection AI": {
+   "nome": "Reflection AI",
+   "cor": "#1E3207",
+   "logo": "<path d=\"M24 12a5.718 5.718 0 1 1-11.437 0A5.718 5.718 0 0 1 24 12M5.718 6.282a5.718 5.718 0 1 0 0 11.436 5.718 5.718 0 0 0 0-11.436M10.31 12a4.591 4.591 0 1 1-9.182 0 4.591 4.591 0 0 1 9.182 0\"/>",
+   "logo_fonte": "Lobe Icons (reflection)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "Wikidata Q140315597 (\"American artificial intelligence company developing open-weight foundation models\")",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-02"
+  },
   "Reworkd": {
    "nome": "Reworkd",
    "cor": "#2f6f9f",
@@ -7162,6 +7131,19 @@
    "pais_fonte": "cadastro manual da revisão 2026-12-05",
    "apelidos": [],
    "cadastrada_em": "2026-12-05"
+  },
+  "Ricursive": {
+   "nome": "Ricursive",
+   "cor": "#9c3f6e",
+   "logo": "",
+   "logo_fonte": "avatar do Hugging Face (ricursiveAI)",
+   "pais": "",
+   "pais_fonte": "não encontrado: a IA precisa confirmar",
+   "apelidos": [
+    "ricursiveai",
+    "ricursiveAI"
+   ],
+   "cadastrada_em": "2026-12-02"
   },
   "Salesforce": {
    "nome": "Salesforce",
@@ -7223,6 +7205,18 @@
    "apelidos": [],
    "cadastrada_em": "2026-12-05"
   },
+  "Thinking Machines": {
+   "nome": "Thinking Machines",
+   "cor": "#2e8b6f",
+   "logo": "",
+   "logo_fonte": "avatar do Hugging Face (thinkingmachines)",
+   "pais": "Estados Unidos",
+   "pais_fonte": "data.js (CREATOR_COUNTRY)",
+   "apelidos": [
+    "thinkingmachines"
+   ],
+   "cadastrada_em": "2026-12-02"
+  },
   "Together AI": {
    "nome": "Together AI",
    "cor": "#EF2CC1",
@@ -7242,6 +7236,16 @@
    "pais_fonte": "cadastro manual da revisão 2026-12-05",
    "apelidos": [],
    "cadastrada_em": "2026-12-05"
+  },
+  "fx": {
+   "nome": "fx",
+   "cor": "#b0523b",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "",
+   "pais_fonte": "não encontrado: a IA precisa confirmar",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-02"
   },
   "ggml": {
    "nome": "ggml",
