@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T11:16:57Z",
+  "generated_at": "2026-12-05T10:10:12Z",
   "sources": {
     "lmarena": {
       "name": "LMArena",
       "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
-      "collected_at": "2026-12-04T11:16:54.848478+00:00",
+      "collected_at": "2026-12-05T10:10:04.782446+00:00",
       "measures": "preferência humana em conversas às cegas (Arena Score, Bradley-Terry)",
       "license": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/ (dataset: https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset)",
       "attribution": "LMArena — Arena Leaderboard Dataset (Hugging Face)",
@@ -15,7 +15,7 @@
     "epoch": {
       "name": "Epoch AI",
       "url": "https://epoch.ai/benchmarks",
-      "collected_at": "2026-12-04T11:16:32.629117+00:00",
+      "collected_at": "2026-12-05T10:09:37.410985+00:00",
       "measures": "benchmarks de fronteira em matemática, ciência, código, agentes e conhecimento",
       "license": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/ (https://epoch.ai/benchmarks/use-this-data); benchmarks de terceiros no hub mantêm a licença original",
       "attribution": "Epoch AI — Capabilities & benchmarking (epoch.ai)",
@@ -25,7 +25,7 @@
     "vals": {
       "name": "Vals AI",
       "url": "https://vals.ai",
-      "collected_at": "2026-12-04T11:16:32.674806+00:00",
+      "collected_at": "2026-12-05T10:09:37.503912+00:00",
       "measures": "benchmarks de trabalho real em finanças, direito, saúde, código e agentes",
       "license": "Sem licença de republicação identificada (conferido em 17/11/2026): conteúdo © Vals AI, todos os direitos reservados (https://vals.ai; não encontrei termos de uso nem licença de dados publicados no site). Os números não foram incluídos.",
       "attribution": "Vals AI — vals.ai",
@@ -222,6 +222,10 @@
           "mystery_game_puzzles": {
             "score": 90.0,
             "label": "Mystery Game Puzzles"
+          },
+          "frontiermath_erdos": {
+            "score": 2.9,
+            "label": "FrontierMath Erdős"
           },
           "furniture_assembly": {
             "score": 90.0,
@@ -1743,6 +1747,41 @@
           "mystery_game_puzzles": {
             "score": 8.0,
             "label": "Mystery Game Puzzles"
+          }
+        }
+      }
+    },
+    "glm-5-4": {
+      "epoch": {
+        "effort": "max",
+        "benchmarks": {
+          "gpqa_diamond": {
+            "score": 90.5,
+            "label": "GPQA Diamond"
+          },
+          "otis_mock_aime_2024_2025": {
+            "score": 97.2,
+            "label": "AIME 2024-2025"
+          },
+          "frontiermath_tiers_1_3_v2": {
+            "score": 67.4,
+            "label": "FrontierMath Tiers 1-3"
+          },
+          "frontiermath_tier_4_v2": {
+            "score": 41.5,
+            "label": "FrontierMath Tier 4"
+          },
+          "simpleqa_verified": {
+            "score": 37.0,
+            "label": "SimpleQA Verified"
+          },
+          "mystery_game_puzzles": {
+            "score": 43.0,
+            "label": "Mystery Game Puzzles"
+          },
+          "furniture_assembly": {
+            "score": 23.3,
+            "label": "Furniture Assembly"
           }
         }
       }
