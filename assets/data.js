@@ -464,7 +464,10 @@ const LAYOUT_GROUPS = [
       { name: 'IBM', filter: r => r.emp && r.emp.trim().toUpperCase() === 'IBM' },
       { name: 'xAI', filter: r => r.emp && r.emp.trim().toUpperCase() === 'XAI' },
       { name: 'NVIDIA', filter: r => r.emp && r.emp.trim().toUpperCase() === 'NVIDIA' },
-      { name: PANORAMA_EN ? 'Other' : 'Outros', filter: r => ['META', 'CURSOR', 'OPENCLAW'].includes(empDe(r)) || (desconhecida(r) && grupoDaLinha(r) === 'ECOSSISTEMA NORTE-AMERICANO') }
+      // Meta ganhou trilha própria em dez/2026: é um dos 9 laboratórios de
+      // fronteira (FRONTIER_LABS), que a régua mostra na abertura.
+      { name: 'Meta', filter: r => empDe(r) === 'META' || empDe(r) === 'META AI' },
+      { name: PANORAMA_EN ? 'Other' : 'Outros', filter: r => ['CURSOR', 'OPENCLAW'].includes(empDe(r)) || (desconhecida(r) && grupoDaLinha(r) === 'ECOSSISTEMA NORTE-AMERICANO') }
     ]
   },
   {
@@ -646,7 +649,37 @@ const CREATOR_COUNTRY = {
   'TII UAE': 'Emirados Árabes',
   'MBZUAI Institute of Foundation Models': 'Emirados Árabes',
   'Swiss AI Initiative': 'Suíça',
-  'Multiverse Computing': 'Espanha'
+  'Multiverse Computing': 'Espanha',
+  // — Nomes como a planilha grava (04/12/2026). Sem país, a linha caía em
+  //   OUTROS PAÍSES mesmo sendo dos EUA ou da China. Chave = nome da planilha,
+  //   sem apelido, para não mudar o nome que aparece na pílula. Ficaram de fora
+  //   as sedes em que as fontes divergem (Recraft: Londres ou São Francisco;
+  //   Moonvalley: Los Angeles ou Toronto): valem pela coluna `grupo`. ElevenLabs
+  //   tem a sede corporativa em Nova York (Londres é a sede europeia, no blog
+  //   da própria empresa); a Poolside mudou a sede para Paris em ago/2024
+  //   (Sifted). Sem cadastro, as duas ficavam divididas entre dois grupos. —
+  'ElevenLabs': 'Estados Unidos', 'Poolside': 'França',
+  'Allen AI': 'Estados Unidos', 'Adobe': 'Estados Unidos', 'Runway': 'Estados Unidos',
+  'Suno': 'Estados Unidos', 'Luma': 'Estados Unidos', 'Cartesia': 'Estados Unidos',
+  'Deepgram': 'Estados Unidos', 'Krea': 'Estados Unidos', 'Inception Labs': 'Estados Unidos',
+  'Reka': 'Estados Unidos', 'Midjourney': 'Estados Unidos', 'Notion': 'Estados Unidos',
+  'Pika': 'Estados Unidos', 'Physical Intelligence': 'Estados Unidos', 'Replit': 'Estados Unidos',
+  'Hume AI': 'Estados Unidos', 'LM Studio': 'Estados Unidos', 'Hugging Face': 'Estados Unidos',
+  'Sesame': 'Estados Unidos', 'Udio': 'Estados Unidos', 'Apple': 'Estados Unidos',
+  'AMD': 'Estados Unidos', 'Zed': 'Estados Unidos', 'Sourcegraph': 'Estados Unidos',
+  'Marin': 'Estados Unidos', 'All Hands AI': 'Estados Unidos', 'Warp': 'Estados Unidos',
+  'Ollama': 'Estados Unidos', 'StackBlitz': 'Estados Unidos', 'The Browser Company': 'Estados Unidos',
+  'World Labs': 'Estados Unidos', 'Essential AI': 'Estados Unidos', 'FutureHouse': 'Estados Unidos',
+  'Windsurf': 'Estados Unidos', 'Edison Scientific': 'Estados Unidos',
+  'Ideogram': 'Canadá',
+  'ByteDance': 'China', 'Meituan': 'China', 'Shengshu': 'China', 'iFlytek': 'China',
+  'Shanghai AI Laboratory': 'China',
+  'Black Forest Labs': 'Alemanha', 'Kyutai': 'França', 'Stability AI': 'Reino Unido',
+  'Lovable': 'Suécia', 'JetBrains': 'Tchéquia',
+  'Lightricks': 'Israel', 'AI21': 'Israel',
+  'NAVER Cloud': 'Coreia do Sul',
+  'Technology Innovation Institute': 'Emirados Árabes', 'MBZUAI': 'Emirados Árabes',
+  'Inception (G42)': 'Emirados Árabes'
 };
 
 // País → grupo da régua. Canadá entra no ecossistema norte-americano (é o que
@@ -819,6 +852,16 @@ function buildExpandedGroups(rows) {
 // nunca de LAYOUT_GROUPS direto — para que os dois modos passem pelo mesmo
 // código de desenho. app.js troca as duas variáveis juntas.
 let MODO = 'padrao';                  // 'padrao' | 'ampliada'
+
+/* ─── LABORATÓRIOS DE FRONTEIRA (camada inicial da régua, dez/2026) ───
+   Os que tiveram, em 2025 ou 2026, um modelo a até 10 pontos do melhor modelo
+   do mundo no índice ECI (Epoch AI) no dia do lançamento — o mesmo grupo da
+   análise 2025 × 2026 (automation/revisao/METODO.md, seção 3). O 10º, ByteDance,
+   fica a 11,8 pontos. Mudar a lista exige refazer a conta lá. O Observatório
+   repete a lista em src/panoramaTimeline.ts (FRONTIER_LABS). */
+const FRONTIER_LABS = ['OpenAI', 'Anthropic', 'Google', 'xAI', 'Meta', 'DeepSeek', 'Alibaba', 'Moonshot AI', 'Zhipu AI'];
+const FRONTIER_SET = new Set(FRONTIER_LABS);
+const ehFronteira = r => FRONTIER_SET.has(canonicalCompany(r.emp));
 let ACTIVE_GROUPS = LAYOUT_GROUPS;
 
 /* ─── TIPOS DE LANÇAMENTO (coluna `categoria` da planilha) ───

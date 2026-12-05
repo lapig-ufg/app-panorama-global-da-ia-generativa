@@ -97,3 +97,6 @@ nenhuma mudança pulada. Lista completa em [`2026-12-04.md`](2026-12-04.md).
   gerada comparando as duas tabelas de decisões com a planilha inteira, então substitui todas as
   revisões anteriores não aplicadas: 376 mudanças e 25 lançamentos novos. Gerada por
   `analise/regras/revisao2.py`; lista em [`2026-12-04-regras-2.md`](2026-12-04-regras-2.md).
+  Aplicada pelo relógio na noite de 04/12/2026: a planilha ficou com 1.124 linhas (86
+  `rejeitado`), e `metricas.py` sem ensaio repete os números do ensaio e acha 0 divergências com a
+  tabela de níveis ([`analise/metricas-2026-12-04.md`](analise/metricas-2026-12-04.md)).

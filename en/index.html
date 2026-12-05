@@ -32,7 +32,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <!-- Estilos -->
-<link href="../assets/styles.css?v=31" rel="stylesheet"/>
+<link href="../assets/styles.css?v=32" rel="stylesheet"/>
 <link href="../assets/guia.css?v=27" rel="stylesheet"/>
 <!-- Google Analytics (GA4) -->
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-CSBR3JMT2X"></script>
@@ -196,31 +196,11 @@
 <span class="btn-text">Fit</span>
 </button>
 </div>
-<div class="control-cluster modo-cluster">
-<button class="icon-btn tipos-btn" id="tipos-btn" type="button" aria-haspopup="true" aria-expanded="false"
-        title="Choose which kinds of release appear on the timeline">
-  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8.5V19l-4 2v-7.5z" /></svg>
-  <span class="btn-text">Types</span>
-  <span class="tipos-count" id="tipos-count" hidden></span>
-</button>
-<button aria-pressed="false" class="icon-btn modo-btn" id="modo-btn" title="Also show secondary releases and the full Artificial Analysis catalog" type="button">
-<svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14">
-<path d="M12 2L2 7l10 5 10-5-10-5z"></path>
-<path d="M2 17l10 5 10-5"></path>
-<path d="M2 12l10 5 10-5"></path>
-</svg>
-<span class="btn-text">Expanded timeline</span>
-<span class="modo-count" hidden="" id="modo-count"></span>
-</button>
-<button aria-expanded="false" aria-haspopup="true" aria-label="What is the expanded timeline" class="modo-info" id="modo-info" type="button">
-<svg aria-hidden="true" fill="none" height="13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="13">
-<circle cx="12" cy="12" r="10"></circle>
-<line x1="12" x2="12" y1="16" y2="12"></line>
-<line x1="12" x2="12.01" y1="8" y2="8"></line>
-</svg>
-</button>
-</div>
-<div class="control-cluster actions-cluster">
+<!-- Busca (dez/2026): procura em todas as camadas e leva até a pílula.
+         Montada por app.js (initBusca). -->
+    <div class="control-cluster busca-cluster" id="busca-cluster"></div>
+
+    <div class="control-cluster actions-cluster">
 <button aria-expanded="false" aria-haspopup="true" class="icon-btn novidades-btn" hidden="" id="novidades-btn" title="Latest models added to the timeline" type="button">
 <svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14">
 <path d="M12 3l1.9 5.6a2 2 0 0 0 1.3 1.3L21 12l-5.8 2.1a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.6a2 2 0 0 0-1.3-1.3L3 12l5.8-2.1a2 2 0 0 0 1.3-1.3z"></path>
@@ -237,7 +217,12 @@
 </button>
 </div>
 </div>
-<div class="modo-aviso" hidden="" id="modo-aviso" role="status"></div>
+<!-- Camadas (dez/2026): o que a régua mostra. Abre com os marcos de linguagem
+       dos 9 laboratórios de fronteira; o leitor liga o resto. Montada por app.js
+       (renderCamadas). -->
+  <div class="layers-bar" id="layers-bar" role="group"></div>
+
+  <div class="modo-aviso" hidden="" id="modo-aviso" role="status"></div>
 <div class="help-popover export-popover" hidden="" id="export-popover">
 <button aria-label="Close export" class="help-close" id="export-close" type="button">×</button>
 <div class="novidades-title">Export</div>
@@ -262,53 +247,21 @@
 </li>
 </ul>
 <div class="novidades-hint">
-      PNG and SVG use the timeline’s current mode — standard or expanded.
+      PNG and SVG export exactly the layers currently shown.
     </div>
 </div>
-<div class="help-popover tipos-popover" id="tipos-popover" hidden>
-  <button class="help-close" id="tipos-close" type="button" aria-label="Close types">×</button>
-  <div class="novidades-title">Release types</div>
-  <ul class="tipos-list" id="tipos-list"></ul>
-  <button class="tipos-todos" id="tipos-todos" type="button">Show all</button>
-  <div class="novidades-hint">The standard timeline shows milestones of every type, tools (agents, IDEs and apps) included; secondary releases are in the expanded timeline. The number next to each type is how many of its releases are in the current mode.</div>
-</div>
-<div class="help-popover modo-popover" hidden="" id="modo-popover">
-<button aria-label="Close explanation" class="help-close" id="modo-close" type="button">×</button>
-<div class="novidades-title">Expanded timeline</div>
-<p class="modo-intro">
-      The standard timeline shows <strong>milestones</strong>: releases that changed the field, selected one by one, plus tools. The expanded timeline adds everything else we know as
-      <strong>compact dashed pills</strong> — the same timeline with a different level of curation.
+<div class="help-popover modo-popover" id="modo-popover" hidden>
+    <button class="help-close" id="modo-close" type="button" aria-label="Close explanation">×</button>
+    <div class="novidades-title">Timeline layers</div>
+    <p class="modo-intro">
+      The timeline opens with the core layer: <strong>language-model milestones from the 9 frontier
+      labs</strong> — the ones that came within 10 points of the world’s best model on the ECI index
+      (Epoch AI) in 2025 or 2026. Turn on the rest under “Show”; each button says how many releases it adds.
     </p>
-<ul>
-<li><strong>Milestone:</strong> solid pill with logo and date. Fully curated from a primary source.</li>
-<li><strong>Secondary:</strong> a real, reviewed release that does not change the overall landscape — including image, video and audio.</li>
-<li><strong>Catalog:</strong> an automated census from Artificial Analysis, <strong>no editorial
-          curation</strong>. It covers only text models offered through APIs.</li>
-</ul>
-<p class="modo-fonte" id="modo-fonte"></p>
-<div class="novidades-hint">
-      The expanded view is about three times taller. Counterintuitively, <strong>zooming in</strong>
-      (<kbd>+</kbd>) spreads pills across time and <em>shortens</em> the timeline; zooming out compresses and lengthens it. Data:
-      <a href="https://artificialanalysis.ai/" rel="noopener" target="_blank">Artificial Analysis</a>.
-    </div>
-</div>
-<div class="help-popover novidades-popover" hidden="" id="novidades-popover">
-<button aria-label="Close updates" class="help-close" id="novidades-close" type="button">×</button>
-<div class="novidades-title">Latest additions to the timeline</div>
-<ul class="novidades-list" id="novidades-list"></ul>
-<div class="novidades-hint">Select an item to locate it on the timeline.</div>
-</div>
-<div class="help-popover" hidden="" id="help-popover">
-<button aria-label="Close help" class="help-close" id="help-close" type="button">×</button>
-<ul>
-<li><strong>Swimlanes:</strong> each lane represents a company or region.</li>
-<li><strong>Scale:</strong> proportional to time since 30 Nov 2022. The timeline opens fitted to the screen; the <kbd>Fit</kbd> button remains active while it is fitted.</li>
-<li><strong>Navigate:</strong> edge arrows, the <kbd>←</kbd> / <kbd>→</kbd>
-          (<kbd>Home</kbd> / <kbd>End</kbd> for the ends), or drag. The corner label shows the period currently visible.</li>
-<li><strong>Zoom:</strong> buttons, slider, <kbd>Ctrl/⌘ + scroll</kbd> or keys <kbd>+</kbd> / <kbd>−</kbd>.</li>
-<li><strong>Details:</strong> select a pill to open the model card.</li>
-<li><strong>Types:</strong> shows or hides language, image, video, audio, tools and science.</li>
-<li><strong>Expanded timeline:</strong> also shows secondary releases and the full Artificial Analysis catalog as compact dashed pills.</li>
+    <ul>
+      <li><strong>Who:</strong> frontier labs or every company. Each region ends with a “+ other companies” row that turns them on.</li>
+      <li><strong>Show:</strong> the timeline opens with language-model milestones from the 9 frontier labs; turn on other companies, types and secondary releases there.</li>
+<li><strong>Search:</strong> type a model or company and press Enter to go to it.</li>
 </ul>
 </div>
 <main class="main" id="main">
@@ -354,8 +307,8 @@
        estão no cabeçalho, e ~50px de altura valem mais para a régua. Os
        créditos e a fonte seguem no rodapé do guia e das IAs gratuitas. -->
 <!-- Scripts -->
-<script src="../assets/i18n.js?v=1"></script><script src="../assets/data.js?v=29"></script>
-<script src="../assets/render.js?v=17"></script>
-<script src="../assets/app.js?v=22"></script>
+<script src="../assets/i18n.js?v=1"></script><script src="../assets/data.js?v=30"></script>
+<script src="../assets/render.js?v=18"></script>
+<script src="../assets/app.js?v=23"></script>
 </body>
 </html>

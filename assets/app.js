@@ -121,21 +121,63 @@ let catalogoEstado = 'ausente';   // 'ausente' | 'carregando' | 'ok' | 'erro'
 // nos dois modos.
 const tipoDe = r => r.tipo || 'linguagem';   // cache antigo não tem `tipo`
 
+/* ─── CAMADAS (dez/2026) ───
+   A régua abre com a camada principal: marcos de modelos de linguagem dos 9
+   laboratórios de fronteira (FRONTIER_LABS, em data.js). O leitor liga o resto
+   na fileira "Mostrar": quem (fronteira ou todas as empresas), tipos e nível
+   de detalhe (1 marcos; 2 + secundários; 3 + catálogo da AA). O modo
+   ampliado antigo é o nível 2 ou 3. Tudo fica na sessão: quem volta outro dia
+   encontra a régua no padrão. */
+const CAMADAS_KEY = 'panorama-llms-camadas-v1';
+const CAMADAS_PADRAO = { escopo: 'fronteira', detalhe: 1 };
+let CAMADAS = { ...CAMADAS_PADRAO };
+try {
+  const salvo = JSON.parse(sessionStorage.getItem(CAMADAS_KEY) || 'null');
+  if (salvo && typeof salvo === 'object') {
+    CAMADAS = {
+      escopo: salvo.escopo === 'todas' ? 'todas' : 'fronteira',
+      detalhe: [1, 2, 3].includes(salvo.detalhe) ? salvo.detalhe : 1
+    };
+  }
+} catch (e) { /* sessionStorage indisponível */ }
+
+function salvarCamadas() {
+  try {
+    sessionStorage.setItem(CAMADAS_KEY, JSON.stringify(CAMADAS));
+    sessionStorage.setItem(TIPOS_KEY, JSON.stringify([...TIPOS_OCULTOS]));
+  } catch (e) { /* ignora */ }
+}
+
+// Linhas das camadas atuais; `ignorar` tira um critério para as contagens
+// ("quantos entrariam se eu ligasse isto").
+function rowsDasCamadas(ignorar) {
+  let base = SHEET_ROWS.filter(r => (r.nivel || 1) <= CAMADAS.detalhe);
+  if (CAMADAS.detalhe === 3) base = base.concat(CATALOGO_ROWS);
+  if (ignorar !== 'tipos' && TIPOS_OCULTOS.size) base = base.filter(r => !TIPOS_OCULTOS.has(tipoDe(r)));
+  if (ignorar !== 'escopo' && CAMADAS.escopo === 'fronteira') base = base.filter(ehFronteira);
+  return base;
+}
+
 function rowsDoModo() {
-  const base = MODO === 'ampliada'
-    ? SHEET_ROWS.concat(CATALOGO_ROWS)
-    : SHEET_ROWS.filter(r => r.nivel === 1);
-  return TIPOS_OCULTOS.size ? base.filter(r => !TIPOS_OCULTOS.has(tipoDe(r))) : base;
+  MODO = CAMADAS.detalhe >= 2 ? 'ampliada' : 'padrao';
+  ESCONDER_TRILHAS_VAZIAS = CAMADAS.escopo === 'fronteira';
+  return rowsDasCamadas();
+}
+
+function vistaPadrao() {
+  return CAMADAS.escopo === CAMADAS_PADRAO.escopo && CAMADAS.detalhe === CAMADAS_PADRAO.detalhe &&
+    TIPOS_OCULTOS.size === TIPOS.length - 1 && !TIPOS_OCULTOS.has('linguagem');
 }
 
 /* ─── FILTRO DE TIPOS ───
    Guarda os tipos DESLIGADOS (não os ligados): um tipo novo que apareça na
    planilha entra ligado. Fica na sessão, como o modo: quem volta outro dia
    encontra a régua no padrão. */
-const TIPOS_KEY = 'panorama-llms-tipos-v1';
-let TIPOS_OCULTOS = new Set();
+const TIPOS_KEY = 'panorama-llms-tipos-v2';   // v2: a régua abre só com linguagem
+const tiposPadrao = () => new Set(TIPOS.map(t => t.id).filter(id => id !== 'linguagem'));
+let TIPOS_OCULTOS = tiposPadrao();
 try {
-  const salvo = JSON.parse(sessionStorage.getItem(TIPOS_KEY) || '[]');
+  const salvo = JSON.parse(sessionStorage.getItem(TIPOS_KEY) || 'null');
   if (Array.isArray(salvo)) TIPOS_OCULTOS = new Set(salvo.filter(id => TIPOS.some(t => t.id === id)));
 } catch (e) { /* sessionStorage indisponível */ }
 
@@ -251,6 +293,7 @@ function processRows(allRows) {
   // As trilhas do modo ampliado dependem das linhas (empresa com >= 3 modelos
   // ganha faixa própria), então são remontadas a cada carga.
   ACTIVE_GROUPS = MODO === 'ampliada' ? buildExpandedGroups(RAW) : LAYOUT_GROUPS;
+  marcarEscondidas();
 
   RAW.forEach(r => {
     const parts = r.date.split('-');
@@ -312,8 +355,11 @@ function processRows(allRows) {
 // na régua, ou só "#emp=OpenAI" quando não existe (aí abre o lançamento mais
 // recente da empresa). Reusa o focusPill das Novidades, que rola a régua até a
 // pílula e abre o tooltip. O nome da empresa já chega canônico via data.js.
+let hashTratado = null;
 function focusCompanyFromHash() {
   const hash = location.hash || '';
+  // Um link é atendido uma vez: ligar uma camada depois não volta a saltar.
+  if (hashTratado === hash) return;
   const readParam = re => {
     const m = hash.match(re);
     if (!m) return '';
@@ -322,9 +368,12 @@ function focusCompanyFromHash() {
   const emp = readParam(/[#&]emp=([^&]+)/);
   const mod = readParam(/[#&]mod=([^&]+)/);
   if (!emp && !mod) return;
+  hashTratado = hash;
 
-  let hits = RAW;
-  if (emp) hits = hits.filter(r => (r.emp || '').trim().toUpperCase() === emp.toUpperCase());
+  // Procura em TODAS as camadas: o link do guia pode apontar para uma empresa
+  // fora dos laboratórios de fronteira ou para um secundário.
+  let hits = SHEET_ROWS.concat(CATALOGO_ROWS);
+  if (emp) hits = hits.filter(r => canonicalCompany(r.emp).toUpperCase() === canonicalCompany(emp).toUpperCase());
   // Com modelo: exige nome idêntico (normalizado). Nunca aproxima — mandar para
   // o modelo errado é pior do que só posicionar na empresa.
   if (mod) {
@@ -332,8 +381,11 @@ function focusCompanyFromHash() {
     if (exact.length) hits = exact;
   }
   if (!hits.length) return;
-  const latest = hits.reduce((a, b) => (b.dias > a.dias ? b : a));
-  focusPill(latest);
+  // Prefere o que já está na régua; entre iguais, o mais recente e o mais curado.
+  const naRegua = hits.filter(h => RAW.some(r => r.date === h.date && r.emp === h.emp && r.mod === h.mod));
+  const pool = naRegua.length ? naRegua : hits;
+  const latest = pool.reduce((a, b) => (b.date > a.date || (b.date === a.date && (b.nivel || 1) < (a.nivel || 1)) ? b : a));
+  if (naRegua.length) focusPill(latest); else revelar(latest);
 }
 
 // ─── NOVIDADES (últimos modelos adicionados à régua) ───
@@ -464,11 +516,23 @@ function salvarModo(modo) {
   try { sessionStorage.setItem(CONFIG.MODO_KEY, modo); } catch (e) { /* ignora */ }
 }
 
-async function setModo(modo, opts = {}) {
-  if (modo === MODO && !opts.forcar) return;
+// Compatibilidade: o antigo "Régua ampliada" é o nível 3 com todas as empresas e tipos.
+async function setModo(modo) {
+  if (modo === 'ampliada') {
+    CAMADAS.escopo = 'todas';
+    TIPOS_OCULTOS = new Set();
+    return setDetalhe(3);
+  }
+  return setDetalhe(1);
+}
+
+async function setDetalhe(detalhe) {
+  const modo = detalhe >= 2 ? 'ampliada' : 'padrao';
+  CAMADAS.detalhe = detalhe;
+  salvarCamadas();
   const btn = document.getElementById('modo-btn');
 
-  if (modo === 'ampliada' && catalogoEstado !== 'ok') {
+  if (detalhe === 3 && catalogoEstado !== 'ok') {
     if (btn) { btn.classList.add('is-loading'); btn.disabled = true; }
     showLoading();
     const ok = await carregarCatalogo();
@@ -484,16 +548,16 @@ async function setModo(modo, opts = {}) {
   }
 
   MODO = modo;
-  salvarModo(modo);
   atualizarBotaoModo();
   processRows(rowsDoModo());
+  renderCamadas();
 
   // Voltar para a padrão com a régua rolada lá embaixo deixaria o usuário
   // olhando para o vazio: a ampliada é muito mais alta.
   const area = document.getElementById('timeline-area');
   if (area && modo === 'padrao') area.scrollTop = 0;
 
-  if (window.gtag) gtag('event', 'troca_modo_regua', { modo });
+  if (window.gtag) gtag('event', 'troca_modo_regua', { modo: 'detalhe-' + detalhe });
 }
 
 function atualizarBotaoModo() {
@@ -1007,6 +1071,7 @@ function hideTip(immediate) {
 
 // ─── HANDLERS DAS PÍLULAS ───
 function attachPillHandlers() {
+  attachMoreRowHandlers();
   const pills = document.querySelectorAll('.pill-group');
   pills.forEach(pill => {
     const id = pill.getAttribute('data-pill-id');
@@ -1385,7 +1450,7 @@ function initScrollAffordance() {
    passa de 300px, abriam por cima da navegação que deveriam respeitar. */
 function syncChromeHeight() {
   let h = 0;
-  ['.app-header', '.controls'].forEach(sel => {
+  ['.app-header', '.controls', '.layers-bar'].forEach(sel => {
     const el = document.querySelector(sel);
     if (el) h += el.getBoundingClientRect().height;
   });
@@ -1410,7 +1475,7 @@ function initLayoutSync() {
   // observer pega isso sem depender de um evento de resize da janela.
   if (typeof ResizeObserver === 'function') {
     const ro = new ResizeObserver(() => syncChromeHeight());
-    ['.app-header', '.controls'].forEach(sel => {
+    ['.app-header', '.controls', '.layers-bar'].forEach(sel => {
       const el = document.querySelector(sel);
       if (el) ro.observe(el);
     });
@@ -1500,6 +1565,7 @@ async function downloadPNG() {
 
     // ─── CLONA E CONFIGURA O SVG ───
     const cloned = svg.cloneNode(true);
+    cloned.querySelectorAll('.more-row').forEach(n => n.remove());   // controle, não dado
     
     // Configura as dimensões físicas e o viewBox da cópia para o tamanho ampliado.
     // Isso garante que o canvas final tenha a resolução desejada.
@@ -1633,6 +1699,7 @@ function downloadSVG() {
   if (!svg) return;
 
   const cloned = svg.cloneNode(true);
+  cloned.querySelectorAll('.more-row').forEach(n => n.remove());   // controle, não dado
   const style = document.createElementNS('http://www.w3.org/2000/svg', 'style');
   style.textContent = `
     @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Inter:wght@400;500;600;700;800&display=swap');
@@ -1711,6 +1778,260 @@ function downloadCSV() {
   }
 }
 
+/* ═══════════════════════════════════════════════════════════════
+   CAMADAS: fileira "Mostrar", fileira "+ outras empresas" e busca
+   ═══════════════════════════════════════════════════════════════ */
+
+// O que a camada de fronteira esconde em cada grupo (com tipos e detalhe valendo).
+function marcarEscondidas() {
+  const escondidas = CAMADAS.escopo === 'fronteira'
+    ? rowsDasCamadas('escopo').filter(r => !ehFronteira(r))
+    : [];
+  ACTIVE_GROUPS.forEach(g => {
+    const chave = g.key || g.title;
+    const doGrupo = escondidas.filter(r => grupoDaLinha(r) === chave);
+    if (!doGrupo.length) { g.hidden = null; return; }
+    const conta = new Map();
+    doGrupo.forEach(r => { const c = canonicalCompany(r.emp); conta.set(c, (conta.get(c) || 0) + 1); });
+    const empresas = [...conta.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([c]) => c);
+    g.hidden = { count: doGrupo.length, empresas };
+  });
+}
+
+const TXT_CAMADAS = PANORAMA_EN ? {
+  mostrar: 'Show', quem: 'Who', fronteira: 'Frontier labs', todas: 'All companies',
+  fronteiraDica: 'The 9 labs that came within 10 points of the world\u2019s best model on the ECI index (Epoch AI) in 2025 or 2026: ' + FRONTIER_LABS.join(', ') + '.',
+  todasDica: 'Every company on the timeline, in every country.',
+  tipos: 'Types', todosTipos: 'All types', umTipo: 'At least one type stays on',
+  detalhe: 'Level of detail',
+  niveis: { 1: 'Milestones', 2: '+ Secondary', 3: '+ AA catalog' },
+  niveisDica: {
+    1: 'Only milestones: the releases that changed the field, curated one by one.',
+    2: 'Adds curated secondary releases: smaller versions, tiers and updates.',
+    3: 'Also adds the automatic Artificial Analysis catalog (text models served by API, without editorial curation).'
+  },
+  padrao: 'Back to the default view', layers: 'What the timeline shows',
+  busca: 'Find a model or company…', buscaRotulo: 'Find a release on the timeline',
+  liga: 'turns on', outras: 'other companies', nada: 'No release with this name.'
+} : {
+  mostrar: 'Mostrar', quem: 'Quem', fronteira: 'Laboratórios de fronteira', todas: 'Todas as empresas',
+  fronteiraDica: 'Os 9 que chegaram a até 10 pontos do melhor modelo do mundo no índice ECI (Epoch AI) em 2025 ou 2026: ' + FRONTIER_LABS.join(', ') + '.',
+  todasDica: 'Todas as empresas da régua, de todos os países.',
+  tipos: 'Tipos', todosTipos: 'Todos os tipos', umTipo: 'Pelo menos um tipo fica ligado',
+  detalhe: 'Nível de detalhe',
+  niveis: { 1: 'Marcos', 2: '+ Secundários', 3: '+ Catálogo AA' },
+  niveisDica: {
+    1: 'Só os marcos: os lançamentos que mudaram o setor, curados um a um.',
+    2: 'Acrescenta os lançamentos secundários curados: versões menores, níveis e atualizações.',
+    3: 'Acrescenta também o catálogo automático da Artificial Analysis (modelos de texto servidos por API, sem curadoria editorial).'
+  },
+  padrao: 'Voltar ao padrão', layers: 'O que a régua mostra',
+  busca: 'Buscar modelo ou empresa…', buscaRotulo: 'Buscar um lançamento na régua',
+  liga: 'liga', outras: 'outras empresas', nada: 'Nenhum lançamento com esse nome.'
+};
+
+const ICONE_TIPO = {
+  linguagem: '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>',
+  imagem: '<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/>',
+  video: '<rect x="2" y="6" width="14" height="12" rx="2"/><path d="M22 8l-6 4 6 4z"/>',
+  audio: '<path d="M2 10v3M6 6v11M10 3v18M14 8v7M18 5v13M22 10v3"/>',
+  ferramenta: '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"/>',
+  outros: '<path d="M9 3h6M10 3v6L4 20a1 1 0 0 0 .9 1.5h14.2A1 1 0 0 0 20 20L14 9V3"/>'
+};
+const svgIcone = d => `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+
+// Redesenha a fileira "Mostrar" com as contagens do momento: ligado mostra
+// quantos estão na régua; desligado, quantos entrariam ("+53").
+function renderCamadas() {
+  const bar = document.getElementById('layers-bar');
+  if (!bar) return;
+  const T = TXT_CAMADAS;
+  const semEscopo = rowsDasCamadas('escopo');
+  const nFront = semEscopo.filter(ehFronteira).length;
+  const semTipos = rowsDasCamadas('tipos');
+  const porTipo = {};
+  semTipos.forEach(r => { const t = tipoDe(r); porTipo[t] = (porTipo[t] || 0) + 1; });
+  const ligados = TIPOS.filter(t => !TIPOS_OCULTOS.has(t.id)).length;
+
+  const escopoBtn = (id, nome, dica, n) => `<button type="button" role="radio" class="layer-seg${CAMADAS.escopo === id ? ' is-on' : ''}" aria-checked="${CAMADAS.escopo === id}" data-escopo="${id}" title="${escapeXml(dica)}">${nome} <small>${n}</small></button>`;
+  const tipoBtn = t => {
+    const on = !TIPOS_OCULTOS.has(t.id);
+    const so = on && ligados === 1;
+    const n = porTipo[t.id] || 0;
+    return `<button type="button" class="layer-chip${on ? ' is-on' : ''}" aria-pressed="${on}" data-tipo="${t.id}"${so ? ` aria-disabled="true" title="${escapeXml(T.umTipo)}"` : ''}>${svgIcone(ICONE_TIPO[t.id] || '')}<span>${PANORAMA_EN ? t.en : t.pt}</span><small>${on ? n : '+' + n}</small></button>`;
+  };
+  const nivelBtn = d => `<button type="button" role="radio" class="layer-seg${CAMADAS.detalhe === d ? ' is-on' : ''}" aria-checked="${CAMADAS.detalhe === d}" data-detalhe="${d}" title="${escapeXml(T.niveisDica[d])}">${T.niveis[d]}</button>`;
+
+  bar.innerHTML = `
+    <span class="layers-title" aria-hidden="true">${T.mostrar}</span>
+    <div class="layer-segs" role="radiogroup" aria-label="${T.quem}">
+      ${escopoBtn('fronteira', T.fronteira, T.fronteiraDica, nFront)}
+      ${escopoBtn('todas', T.todas, T.todasDica, semEscopo.length)}
+    </div>
+    <span class="layers-sep" aria-hidden="true"></span>
+    <div class="layer-chips" role="group" aria-label="${T.tipos}">
+      ${TIPOS.map(tipoBtn).join('')}
+      ${TIPOS_OCULTOS.size ? `<button type="button" class="layer-all" data-todos-tipos="1">${T.todosTipos}</button>` : ''}
+    </div>
+    <span class="layers-sep" aria-hidden="true"></span>
+    <div class="layer-segs" role="radiogroup" aria-label="${T.detalhe}">${[1, 2, 3].map(nivelBtn).join('')}</div>
+    <button class="modo-info" id="modo-info" type="button" aria-label="${PANORAMA_EN ? 'About the layers' : 'Sobre as camadas'}" aria-haspopup="true" aria-expanded="false">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+    </button>
+    ${vistaPadrao() ? '' : `<button type="button" class="layer-reset" data-padrao="1"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>${T.padrao}</button>`}`;
+}
+
+function aplicarCamadas(rotulo) {
+  salvarCamadas();
+  processRows(rowsDoModo());
+  renderCamadas();
+  if (rotulo && window.gtag) gtag('event', 'camadas_regua', { acao: rotulo });
+}
+
+function setEscopo(escopo) {
+  CAMADAS.escopo = escopo;
+  aplicarCamadas('escopo:' + escopo);
+}
+
+function voltarAoPadrao() {
+  CAMADAS = { ...CAMADAS_PADRAO };
+  TIPOS_OCULTOS = tiposPadrao();
+  const area = document.getElementById('timeline-area');
+  if (area) area.scrollTop = 0;
+  aplicarCamadas('padrao');
+}
+
+function initCamadas() {
+  const bar = document.getElementById('layers-bar');
+  if (!bar) return;
+  bar.setAttribute('aria-label', TXT_CAMADAS.layers);
+  renderCamadas();
+  bar.addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b || !bar.contains(b)) return;
+    if (b.id === 'modo-info') {
+      e.stopPropagation();
+      const pop = document.getElementById('modo-popover');
+      toggleModoPopover(pop && pop.hidden);
+      return;
+    }
+    if (b.dataset.escopo) return setEscopo(b.dataset.escopo);
+    if (b.dataset.detalhe) return setDetalhe(+b.dataset.detalhe);
+    if (b.dataset.todosTipos) { TIPOS_OCULTOS = new Set(); return aplicarCamadas('tipos:todos'); }
+    if (b.dataset.padrao) return voltarAoPadrao();
+    if (b.dataset.tipo) {
+      const id = b.dataset.tipo;
+      if (TIPOS_OCULTOS.has(id)) TIPOS_OCULTOS.delete(id);
+      else if (TIPOS.length - TIPOS_OCULTOS.size > 1) TIPOS_OCULTOS.add(id);
+      else return; // o último tipo ligado fica ligado
+      aplicarCamadas('tipo:' + id);
+    }
+  });
+}
+
+/* Fileira "+ outras empresas" dentro do SVG: liga todas as empresas. */
+function attachMoreRowHandlers() {
+  document.querySelectorAll('.more-row').forEach(row => {
+    row.addEventListener('click', () => { if (!justDragged) setEscopo('todas'); });
+    row.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setEscopo('todas'); }
+    });
+  });
+}
+
+/* Mostra um lançamento: liga só o que falta (tipo, empresas, nível), redesenha
+   e localiza a pílula (rola, destaca e abre o cartão). */
+async function revelar(ev) {
+  const tipo = tipoDe(ev);
+  if (TIPOS_OCULTOS.has(tipo)) TIPOS_OCULTOS.delete(tipo);
+  if (CAMADAS.escopo === 'fronteira' && !ehFronteira(ev)) CAMADAS.escopo = 'todas';
+  const nivel = ev.nivel || 1;
+  if (nivel > CAMADAS.detalhe) await setDetalhe(nivel);
+  else aplicarCamadas('');
+  setTimeout(() => focusPill(ev), 120);
+}
+
+// O que falta ligar para um resultado aparecer (vazio = já aparece).
+function camadasQueFaltam(ev) {
+  const faltam = [];
+  const tipo = tipoDe(ev);
+  if (TIPOS_OCULTOS.has(tipo)) { const t = TIPOS.find(x => x.id === tipo); faltam.push(t ? (PANORAMA_EN ? t.en : t.pt) : tipo); }
+  if (CAMADAS.escopo === 'fronteira' && !ehFronteira(ev)) faltam.push(TXT_CAMADAS.outras);
+  const nivel = ev.nivel || 1;
+  if (nivel > CAMADAS.detalhe) faltam.push(TXT_CAMADAS.niveis[nivel].replace(/^\+\s*/, ''));
+  return faltam;
+}
+
+const semAcento = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+
+/* Busca: procura em todas as camadas, diz o que vai ligar e, ao escolher
+   (clique ou Enter), liga só isso e leva até a pílula. Combobox ARIA: setas
+   percorrem, Enter escolhe, Esc fecha. */
+function initBusca() {
+  const caixa = document.getElementById('busca-cluster');
+  if (!caixa) return;
+  caixa.innerHTML = `<label class="tl-search">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <span class="sr-only">${TXT_CAMADAS.buscaRotulo}</span>
+      <input type="search" id="tl-search-input" role="combobox" aria-expanded="false" aria-controls="tl-search-list" aria-autocomplete="list" placeholder="${TXT_CAMADAS.busca}" autocomplete="off">
+    </label>
+    <ul class="tl-search-list" id="tl-search-list" role="listbox" hidden></ul>`;
+  const input = caixa.querySelector('input');
+  const lista = caixa.querySelector('ul');
+  let resultados = [];
+  let ativo = 0;
+
+  function fechar() { lista.hidden = true; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); }
+  function escolher(ev) {
+    fechar();
+    input.value = '';
+    revelar(ev);
+    if (window.gtag) gtag('event', 'busca_regua', { modelo: ev.mod, empresa: ev.emp });
+  }
+  function desenhar() {
+    const q = semAcento(input.value.trim());
+    if (q.length < 2) { fechar(); return; }
+    const pontua = r => { const m = semAcento(r.mod); return m === q ? 0 : m.startsWith(q) ? 1 : m.includes(q) ? 2 : 3; };
+    resultados = SHEET_ROWS.concat(CATALOGO_ROWS)
+      .filter(r => semAcento(r.mod).includes(q) || semAcento(r.emp).includes(q))
+      .sort((a, b) => pontua(a) - pontua(b) || (a.nivel || 1) - (b.nivel || 1) || b.date.localeCompare(a.date))
+      .slice(0, 8);
+    ativo = Math.min(ativo, Math.max(0, resultados.length - 1));
+    lista.innerHTML = resultados.length ? resultados.map((r, i) => {
+      const faltam = camadasQueFaltam(r);
+      const t = TIPOS.find(x => x.id === tipoDe(r));
+      const tipoTxt = t && t.id !== 'linguagem' ? ` · ${PANORAMA_EN ? t.en : t.pt}` : '';
+      return `<li id="tl-search-${i}" role="option" aria-selected="${i === ativo}" class="tl-search-item${i === ativo ? ' is-active' : ''}" data-i="${i}">
+        <span class="tl-search-dot" style="background:${companyColor(r.emp)}" aria-hidden="true"></span>
+        <span class="tl-search-body"><strong>${escapeXml(r.mod)}</strong><span>${escapeXml(r.emp)} · ${fmtFull(r.date)}${escapeXml(tipoTxt)}</span>
+        ${faltam.length ? `<em>${TXT_CAMADAS.liga}: ${escapeXml(faltam.join(' + '))}</em>` : ''}</span>
+      </li>`;
+    }).join('') : `<li class="tl-search-empty" role="option" aria-selected="false" aria-disabled="true">${TXT_CAMADAS.nada}</li>`;
+    lista.hidden = false;
+    input.setAttribute('aria-expanded', 'true');
+    if (resultados.length) input.setAttribute('aria-activedescendant', `tl-search-${ativo}`);
+  }
+  input.addEventListener('input', () => { ativo = 0; desenhar(); });
+  input.addEventListener('focus', desenhar);
+  input.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown' && resultados.length) { e.preventDefault(); ativo = (ativo + 1) % resultados.length; desenhar(); }
+    else if (e.key === 'ArrowUp' && resultados.length) { e.preventDefault(); ativo = (ativo - 1 + resultados.length) % resultados.length; desenhar(); }
+    else if (e.key === 'Enter' && !lista.hidden && resultados[ativo]) { e.preventDefault(); escolher(resultados[ativo]); }
+    else if (e.key === 'Escape') fechar();
+  });
+  lista.addEventListener('pointerdown', e => {
+    const li = e.target.closest('[data-i]');
+    if (!li) return;
+    e.preventDefault();
+    escolher(resultados[+li.dataset.i]);
+  });
+  lista.addEventListener('mousemove', e => {
+    const li = e.target.closest('[data-i]');
+    if (li && +li.dataset.i !== ativo) { ativo = +li.dataset.i; desenhar(); }
+  });
+  document.addEventListener('pointerdown', e => { if (!caixa.contains(e.target)) fechar(); });
+}
+
 // ─── INICIALIZAÇÃO ───
 document.addEventListener('DOMContentLoaded', () => {
   loadZoom();
@@ -1718,12 +2039,20 @@ document.addEventListener('DOMContentLoaded', () => {
   initDragPan();
   initScrollAffordance();
   initLayoutSync();
+  initCamadas();
   initModoControls();
-  initTiposMenu();
-  // A régua padrão é desenhada primeiro em qualquer caso; só depois o modo
-  // salvo (ou o #modo=ampliada do link) baixa o catálogo e redesenha. Assim o
-  // primeiro paint nunca espera por um arquivo que 90% das visitas não usa.
+  initBusca();
+  // Link antigo #modo=ampliada: todas as empresas, todos os tipos, nível 3.
+  if (/[#&]modo=ampliada/.test(location.hash || '')) {
+    CAMADAS = { escopo: 'todas', detalhe: 3 };
+    TIPOS_OCULTOS = new Set();
+  }
+  // A camada pedida é desenhada primeiro; o catálogo (nível 3) só é baixado
+  // depois, para o primeiro paint não esperar por ele.
+  const detalheInicial = CAMADAS.detalhe;
+  if (detalheInicial === 3 && catalogoEstado !== 'ok') CAMADAS.detalhe = 2;
   loadSheetData().then(() => {
-    if (modoSalvo() === 'ampliada') setModo('ampliada');
+    renderCamadas();
+    if (detalheInicial === 3) setDetalhe(3);
   });
 });

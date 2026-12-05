@@ -6,6 +6,17 @@
 let GLOBAL_MAX_DIAS = 1220;
 let RAW = [];
 window.tooltipData = {};
+/* Camada de fronteira ligada: trilhas sem lançamento não são desenhadas (a
+   régua mostra só quem tem algo na vista) e cada grupo pode ganhar a fileira
+   "+ outras empresas" (group.hidden, montado por app.js). */
+let ESCONDER_TRILHAS_VAZIAS = false;
+const HIDDEN_ROW_H = 40;
+
+// Altura total de um grupo: título, trilhas e a fileira de empresas escondidas.
+function alturaDoGrupo(group, groupLayout, titleH) {
+  return titleH + groupLayout.tracks.reduce((acc, t) => acc + t.trackHeight, 0) +
+    (group.hidden ? HIDDEN_ROW_H : 0) + 16;
+}
 
 // ─── HELPERS ───
 function escapeXml(s) {
@@ -68,7 +79,7 @@ function computeTrackLayout(maxDias, pxPerDay) {
 
     group.tracks.forEach(track => {
       // Régua opcional (catch-all): só é desenhada quando tem eventos
-      if (track.hideIfEmpty && !(track.events || []).length) return;
+      if ((track.hideIfEmpty || ESCONDER_TRILHAS_VAZIAS) && !(track.events || []).length) return;
 
       const lanes = []; // lanes[l] = x final (right) da última pílula na lane l
       const events = [];
@@ -176,7 +187,7 @@ function rebuildV2(customMaxDias, pxPerDay) {
   // ─── PASS 1: Backgrounds dos grupos ───
   let currentY = HEADER_H;
   ACTIVE_GROUPS.forEach((g, gIdx) => {
-    const groupH = GROUP_TITLE_H + layout[gIdx].tracks.reduce((acc, t) => acc + t.trackHeight, 0) + 16;
+    const groupH = alturaDoGrupo(g, layout[gIdx], GROUP_TITLE_H);
     bgSvg += `<rect x="0" y="${currentY}" width="${SVG_W}" height="${groupH}" fill="url(#bg-grad-${gIdx})"/>`;
     currentY += groupH + GROUP_GAP;
   });
@@ -294,7 +305,7 @@ function rebuildV2(customMaxDias, pxPerDay) {
   currentY = HEADER_H;
   ACTIVE_GROUPS.forEach((group, gIdx) => {
     const groupLayout = layout[gIdx];
-    const groupHeight = GROUP_TITLE_H + groupLayout.tracks.reduce((acc, t) => acc + t.trackHeight, 0) + 16;
+    const groupHeight = alturaDoGrupo(group, groupLayout, GROUP_TITLE_H);
 
     // Barra de acento regional
     elementsSvg += `<rect x="20" y="${currentY + 14}" width="44" height="3" rx="1.5" fill="${group.accent}"/>`;
@@ -407,6 +418,26 @@ function rebuildV2(customMaxDias, pxPerDay) {
 
       trackY += trackHeight;
     });
+
+    /* Fileira "+ outras empresas": a régua continua dizendo que o resto existe
+       e quanto é; um clique liga todas as empresas (app.js). É controle, não
+       dado: as exportações PNG e SVG a removem (classe more-row). */
+    if (group.hidden) {
+      const h = group.hidden;
+      const nomes = h.empresas.slice(0, 4);
+      const resto = h.empresas.length - nomes.length;
+      const resumo = PANORAMA_EN
+        ? `+ ${h.empresas.length} other ${h.empresas.length === 1 ? 'company' : 'companies'} · ${h.count} ${h.count === 1 ? 'release' : 'releases'}`
+        : `+ ${h.empresas.length} ${h.empresas.length === 1 ? 'outra empresa' : 'outras empresas'} · ${h.count} ${h.count === 1 ? 'lançamento' : 'lançamentos'}`;
+      const lista = PANORAMA_EN
+        ? `${nomes.join(', ')}${resto ? ` and ${resto} more` : ''} — show`
+        : `${nomes.join(', ')}${resto ? ` e mais ${resto}` : ''} — mostrar`;
+      elementsSvg += `<g class="more-row" role="button" tabindex="0" aria-label="${escapeXml(resumo + ': ' + lista)}">
+        <rect class="more-row-bg" x="0" y="${trackY}" width="${SVG_W}" height="${HIDDEN_ROW_H}"/>
+        <text x="${CONFIG.PAD_L - 28}" y="${trackY + HIDDEN_ROW_H / 2 + 4}" text-anchor="end" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#0c7a5c">${PANORAMA_EN ? 'Other companies' : 'Outras empresas'}</text>
+        <text x="${CONFIG.PAD_L + 16}" y="${trackY + HIDDEN_ROW_H / 2 + 4}" font-family="Inter,sans-serif" font-size="11.5"><tspan font-weight="700" fill="#0c7a5c">${escapeXml(resumo)}</tspan><tspan dx="8" fill="#6b6860">${escapeXml(lista)}</tspan></text>
+      </g>`;
+    }
 
     currentY += groupHeight + GROUP_GAP;
   });

@@ -642,6 +642,27 @@ Do outro lado, a API da Artificial Analysis — que este projeto **já consulta 
 para o guia — cataloga 420+ famílias de modelos com data de estreia. Esses dados chegavam e
 eram descartados pelo corte do top-20.
 
+### 15.1b Camadas (desde 04/12/2026)
+
+Com ~1.000 lançamentos curados, a régua padrão (todos os marcos de todos os tipos) passou de 7 mil
+px de altura. Desde 04/12/2026 ela abre com uma **camada principal** e o leitor liga o resto na
+fileira "Mostrar", logo abaixo dos controles:
+
+- **Quem:** os 9 laboratórios de fronteira (`FRONTIER_LABS` em `assets/data.js`: os que chegaram a
+  até 10 pontos do melhor modelo na ECI em 2025 ou 2026, ver `automation/revisao/METODO.md`) ou
+  todas as empresas. Cada região termina com a fileira "+ N outras empresas · M lançamentos", que
+  liga todas; trilhas vazias somem enquanto o escopo é a fronteira.
+- **Tipos:** botões sempre à vista; ligado mostra quantos estão na régua, desligado quantos entram.
+  Abre só com linguagem.
+- **Nível de detalhe:** marcos (1), + secundários (2), + catálogo da AA (3). Os níveis 2 e 3 são o
+  antigo modo ampliado (trilhas promovidas, pílulas tracejadas, legenda); o catálogo só é baixado
+  no nível 3. O link antigo `#modo=ampliada` abre todas as empresas, todos os tipos e o nível 3.
+- **Busca:** procura em todas as camadas, diz o que vai ligar e leva até a pílula.
+
+As camadas ficam na sessão (`panorama-llms-camadas-v1`, `panorama-llms-tipos-v2`). PNG e SVG saem
+com as camadas da tela, sem a fileira de outras empresas. O Observatório tem as mesmas camadas
+(`src/panoramaTimeline.ts`, `src/panorama/Timeline.tsx`).
+
 ### 15.2 A solução: níveis explícitos, não uma régua "completa"
 
 Um botão **Régua ampliada** (`index.html`) alterna entre dois modos de leitura da MESMA

@@ -38,7 +38,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Estilos -->
-  <link rel="stylesheet" href="assets/styles.css?v=31">
+  <link rel="stylesheet" href="assets/styles.css?v=32">
   <link rel="stylesheet" href="assets/guia.css?v=27">
 
   <!-- Google Analytics (GA4) -->
@@ -224,32 +224,9 @@
       </button>
     </div>
 
-    <div class="control-cluster modo-cluster">
-      <button class="icon-btn tipos-btn" id="tipos-btn" type="button" aria-haspopup="true" aria-expanded="false"
-              title="Escolher os tipos de lançamento que aparecem na régua">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8.5V19l-4 2v-7.5z" /></svg>
-        <span class="btn-text">Tipos</span>
-        <span class="tipos-count" id="tipos-count" hidden></span>
-      </button>
-      <button class="icon-btn modo-btn" id="modo-btn" type="button" aria-pressed="false"
-              title="Mostrar também os lançamentos secundários e o catálogo completo da Artificial Analysis">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M12 2L2 7l10 5 10-5-10-5z" />
-          <path d="M2 17l10 5 10-5" />
-          <path d="M2 12l10 5 10-5" />
-        </svg>
-        <span class="btn-text">Régua ampliada</span>
-        <span class="modo-count" id="modo-count" hidden></span>
-      </button>
-      <button class="modo-info" id="modo-info" type="button"
-              aria-label="O que é a régua ampliada" aria-haspopup="true" aria-expanded="false">
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="10" />
-          <line x1="12" y1="16" x2="12" y2="12" />
-          <line x1="12" y1="8" x2="12.01" y2="8" />
-        </svg>
-      </button>
-    </div>
+    <!-- Busca (dez/2026): procura em todas as camadas e leva até a pílula.
+         Montada por app.js (initBusca). -->
+    <div class="control-cluster busca-cluster" id="busca-cluster"></div>
 
     <div class="control-cluster actions-cluster">
       <button class="icon-btn novidades-btn" id="novidades-btn" type="button"
@@ -270,6 +247,11 @@
       </button>
     </div>
   </div>
+
+  <!-- Camadas (dez/2026): o que a régua mostra. Abre com os marcos de linguagem
+       dos 9 laboratórios de fronteira; o leitor liga o resto. Montada por app.js
+       (renderCamadas). -->
+  <div class="layers-bar" id="layers-bar" role="group"></div>
 
   <div class="modo-aviso" id="modo-aviso" role="status" hidden></div>
 
@@ -297,64 +279,22 @@
       </li>
     </ul>
     <div class="novidades-hint">
-      PNG e SVG saem no modo em que a régua está agora — padrão ou ampliada.
+      PNG e SVG saem com as camadas que estão na tela.
     </div>
-  </div>
-
-  <div class="help-popover tipos-popover" id="tipos-popover" hidden>
-    <button class="help-close" id="tipos-close" type="button" aria-label="Fechar tipos">×</button>
-    <div class="novidades-title">Tipos de lançamento</div>
-    <ul class="tipos-list" id="tipos-list"></ul>
-    <button class="tipos-todos" id="tipos-todos" type="button">Mostrar todos</button>
-    <div class="novidades-hint">A régua padrão mostra os marcos de todos os tipos, inclusive ferramentas (agentes, IDEs e apps); os secundários ficam na régua ampliada. O número ao lado de cada tipo é quantos lançamentos dele estão no modo atual.</div>
   </div>
 
   <div class="help-popover modo-popover" id="modo-popover" hidden>
     <button class="help-close" id="modo-close" type="button" aria-label="Fechar explicação">×</button>
-    <div class="novidades-title">Régua ampliada</div>
+    <div class="novidades-title">Camadas da régua</div>
     <p class="modo-intro">
-      A régua padrão mostra <strong>marcos</strong>: os lançamentos que mudaram o setor,
-      escolhidos um a um, e também as ferramentas. A régua ampliada acrescenta tudo o mais que se sabe, em
-      <strong>pílulas compactas e tracejadas</strong> — mesma linha do tempo, curadoria diferente.
+      A régua abre com a camada principal: <strong>marcos de modelos de linguagem dos 9 laboratórios de
+      fronteira</strong>, os que chegaram a até 10 pontos do melhor modelo do mundo no índice ECI (Epoch AI)
+      em 2025 ou 2026. O resto se liga em “Mostrar”; cada botão diz quantos lançamentos acrescenta.
     </p>
     <ul>
-      <li><strong>Marco:</strong> pílula cheia, com logo e data. Curadoria completa, com fonte primária.</li>
-      <li><strong>Secundário:</strong> lançamento real, curado e aprovado, mas que não muda o panorama —
-          inclui imagem, vídeo e áudio.</li>
-      <li><strong>Catálogo:</strong> censo automático da Artificial Analysis, <strong>sem curadoria
-          editorial</strong>. Cobre só modelos de texto servidos por API.</li>
-    </ul>
-    <p class="modo-fonte" id="modo-fonte"></p>
-    <div class="novidades-hint">
-      A ampliada é ~3× mais alta. Contraintuitivo, mas: <strong>aproximar</strong> o zoom
-      (<kbd>+</kbd>) espalha as pílulas no tempo e <em>encurta</em> a régua — afastar
-      comprime e alonga. Dados:
-      <a href="https://artificialanalysis.ai/" target="_blank" rel="noopener">Artificial Analysis</a>.
-    </div>
-  </div>
-
-  <div class="help-popover novidades-popover" id="novidades-popover" hidden>
-    <button class="help-close" id="novidades-close" type="button" aria-label="Fechar novidades">×</button>
-    <div class="novidades-title">Últimas adições à régua</div>
-    <ul class="novidades-list" id="novidades-list"></ul>
-    <div class="novidades-hint">Clique num item para localizá-lo na timeline.</div>
-  </div>
-
-  <div class="help-popover" id="help-popover" hidden>
-    <button class="help-close" id="help-close" type="button" aria-label="Fechar ajuda">×</button>
-    <ul>
-      <li><strong>Swimlanes:</strong> cada faixa é uma empresa/região.</li>
-      <li><strong>Escala:</strong> proporcional ao tempo desde 30 Nov 2022. A régua abre
-          com tudo cabendo na tela; o botão <kbd>Tela</kbd> fica marcado enquanto for assim.</li>
-      <li><strong>Navegar:</strong> setas nas bordas, teclas <kbd>←</kbd> / <kbd>→</kbd>
-          (<kbd>Home</kbd> / <kbd>End</kbd> para os extremos) ou arraste. A etiqueta no canto
-          diz que período está na tela.</li>
-      <li><strong>Zoom:</strong> botões, slider, <kbd>Ctrl/⌘ + scroll</kbd> ou teclas <kbd>+</kbd> / <kbd>−</kbd>.</li>
-      <li><strong>Detalhes:</strong> clique numa pílula para abrir o cartão do modelo.</li>
-      <li><strong>Tipos:</strong> mostra ou esconde linguagem, imagem, vídeo, áudio,
-          ferramentas e ciência.</li>
-      <li><strong>Régua ampliada:</strong> mostra também lançamentos secundários e o catálogo
-          completo da Artificial Analysis, em pílulas compactas tracejadas.</li>
+      <li><strong>Quem:</strong> laboratórios de fronteira ou todas as empresas. Cada região termina com a fileira “+ outras empresas”, que as liga.</li>
+      <li><strong>Mostrar:</strong> a régua abre com os marcos de linguagem dos 9 laboratórios de fronteira; ligue ali outras empresas, tipos e os secundários.</li>
+      <li><strong>Busca:</strong> digite um modelo ou empresa e aperte Enter para ir até ele.</li>
     </ul>
   </div>
 
@@ -411,9 +351,9 @@
 
   <!-- Scripts -->
   <script src="assets/i18n.js?v=1"></script>
-  <script src="assets/data.js?v=29"></script>
-  <script src="assets/render.js?v=17"></script>
-  <script src="assets/app.js?v=22"></script>
+  <script src="assets/data.js?v=30"></script>
+  <script src="assets/render.js?v=18"></script>
+  <script src="assets/app.js?v=23"></script>
 </body>
 
 </html>
