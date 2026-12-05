@@ -353,6 +353,10 @@ Neon apontou 12 problemas e o Astra 17; quase todos se confirmaram na conferênc
 A pedido do Victor, a régua foi completada para trás com o mesmo método de 2025 × 2026. A régua
 começa no ChatGPT (30/11/2022), o início público do boom; 122 itens anteriores a ele ficaram de fora.
 
+As seções 1 a 9 são a fotografia de 04/12/2026. O ajuste de 05/12/2026 muda a contagem de versões
+de 2025 de 24 → 23 e a dos 12 laboratórios de 30 → 29; onde o texto antigo diz "só a DeepSeek
+caiu" ou 24 → 46 / 30 → 55, vale esta nota.
+
 - **Busca simétrica por ano.** Um GPT-6.2 Sol high fez a rodada direta (empresas dos lotes A, B e C)
   e um DeepSeek V4.1 Flash max fez a inversa (famílias de 2025 voltando no tempo e catálogos
   externos), em paralelo e sem ver um o outro. A junção somou os dois sem repetir o mesmo lançamento
