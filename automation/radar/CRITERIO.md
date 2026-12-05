@@ -108,7 +108,7 @@ acessado dentro de um produto que já existia, I2 (com a exceção do sinal da F
 
 Não há exceções nominais: um caso que as regras resolvem mal muda a regra, para os dois anos.
 Valem para os modelos de linguagem dos 12 laboratórios com trilha própria (os 9 que chegaram a
-10 pontos da fronteira na ECI mais MiniMax, ByteDance e Tencent; ver `../revisao/METODO.md`), aplicadas linha a linha a eles (OpenAI, Anthropic, Google, xAI, Meta, DeepSeek, Alibaba,
+10 pontos da fronteira na ECI em 2025 ou 2026 mais MiniMax, ByteDance e Tencent; ver `../revisao/METODO.md`, seção 3; a lista é a desta revisão e não acompanha a camada de fronteira do site, seção 3b), aplicadas linha a linha a eles (OpenAI, Anthropic, Google, xAI, Meta, DeepSeek, Alibaba,
 Moonshot AI, Zhipu AI, MiniMax, ByteDance e Tencent) em 2025 e 2026. A decisão de cada linha,
 com a regra usada, está em [`../revisao/2026-12-04-niveis-decisoes.tsv`](../revisao/2026-12-04-niveis-decisoes.tsv).
 "Nota" é o Epoch Capabilities Index (ECI) da Epoch AI.

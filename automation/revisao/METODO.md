@@ -97,6 +97,38 @@ saíram como Flash).
   A janela de 12 meses até 4 de dezembro só serve para a ECI: dezembro de 2024 não passou pela
   curadoria simétrica (4 linhas públicas na régua, contra 62 em dezembro de 2025, 45 delas de 5 a 31/12).
 
+### 3b. Camada "laboratórios de fronteira e sua história" no site (05/12/2026)
+
+Com a régua desde o ChatGPT (30/11/2022), a vista inicial do site deixou de usar o grupo da seção 3
+como lista fixa. Regra única, discutida com o GPT-6.2 Astra high (duas rodadas, em
+`C:\Users\amara\pesquisas-2026-12-05\fronteira\`):
+- **Grupo recente:** laboratórios com um modelo público a até 10 pontos do líder na ECI nos
+  **24 meses até o corte**. A camada mostra a história inteira deles.
+- **Por ano:** laboratório fora do grupo recente que chegou a até 10 pontos do líder num ano civil
+  entra na camada **só naquele ano**. A camada só soma; não tira nada da história do grupo recente.
+- **Líder** é a maior nota entre os modelos públicos já abertos no dia. **Data** é a da abertura ao
+  público (a da régua, como manda o `CRITERIO.md`), não a da API ou do artigo. Modelos restritos
+  (LLaMA, fev./2023) e não lançados não contam. Laboratório-ano **sem modelo medido** não qualifica
+  (é desconhecido, não "longe"); a tabela distingue os dois casos.
+
+Resultado no corte de 04/12/2026 (`analise/camada.py`; tabela por laboratório e ano em
+[`analise/camada-fronteira.md`](analise/camada-fronteira.md), com modelo, líder e distância): o
+grupo recente são os mesmos 9 da seção 3 (ByteDance a 11,8; Microsoft a 11,9; Thinking Machines a
+13,2), e por ano entra só a **Mistral em 2023 e 2024** (Mixtral 8x7B a 8,3 do GPT-4; Mistral Large 2
+a 3,5 do Claude 3.5 Sonnet). A Microsoft só passaria do corte com as datas da ECI: o o1 abriu ao
+público em 05/12/2024 (a ECI usa 17/12, da API), o que deixa o Phi-4 a 11,9; o phi-3-small abriu
+em 21/05/2024 (a ECI usa a data do artigo, 23/04), depois do GPT-4o: 11,7. Na vista inicial do
+site, 135 → 138 marcos de linguagem.
+
+Se um laboratório do grupo recente passar 24 meses sem modelo a até 10 pontos, ele sai do grupo, e
+os anos em que não chegou perto saem da camada (continuam em "Todas as empresas").
+
+A seção 3 continua sendo a definição da comparação 2025 × 2026 e da Retrospectiva 2026 (lista fixa
+em `scripts/retro-lancamentos.mjs` do Observatório). As regras N do `CRITERIO.md` valem para os 12
+laboratórios desta revisão e não acompanham a camada do site. No site, a lista está em
+`src/panoramaTimeline.ts` (`FRONTIER_LABS` e `FRONTIER_BY_YEAR`); recalcular com `camada.py` quando a
+ECI ou a régua mudarem, e a cada ano.
+
 ## 4. Métricas
 
 Geradas por [`analise/metricas.py`](analise/metricas.py) a partir da aba `Lancamentos` (gviz),
