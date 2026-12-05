@@ -1,7 +1,9 @@
 # Método das revisões da régua (2022–2026)
 
 As seções 1 a 9 descrevem a revisão de 2025 × 2026, feita em 04/12/2026. A seção 10 descreve a
-régua de 2022–2024, feita em 05/12/2026 com o mesmo método.
+régua de 2022–2024, feita em 05/12/2026 com o mesmo método. Os números de 2025 nas seções 1 a 9 são
+a fotografia de 04/12; o ajuste de 05/12 está na seção 10: versões de 2025 passam de 24 para 23,
+as dos 12 laboratórios de 30 para 29 e a DeepSeek de 3 para 2.
 
 Revisão feita em 04/12/2026 para a Retrospectiva 2026 do Observatório. Ela responde a duas
 perguntas: **2026 teve mais lançamentos de IA que 2025?** e **os grandes laboratórios
