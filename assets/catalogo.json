@@ -3,8 +3,8 @@
   "source_url": "https://artificialanalysis.ai/",
   "attribution": "Dados: Artificial Analysis — artificialanalysis.ai",
   "api_tier": "free",
-  "fetched_at": "2026-12-05T10:09:24.267Z",
-  "familias_total": 525,
+  "fetched_at": "2026-12-07T13:10:58.580Z",
+  "familias_total": 526,
   "descartados": {
     "entradas_sem_data": 0,
     "anteriores_ao_marco": 0
@@ -3683,6 +3683,13 @@
       "emp": "Alibaba",
       "date": "2026-12-04",
       "score": 25,
+      "open_weights": null
+    },
+    {
+      "mod": "Ling 3.2 Flash",
+      "emp": "InclusionAI",
+      "date": "2026-12-05",
+      "score": 33,
       "open_weights": null
     }
   ]
