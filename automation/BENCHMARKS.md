@@ -16,6 +16,14 @@ interativos por tipo de tarefa.
 > escreve `benchmarks.json` escreve direto no site. Por isso as **guardas de
 > sanidade** (abaixo) são a rede de segurança.
 
+> **10/dez/2026 — Performance v3.** A AA aposentou o bloco `performance`
+> (medianas e tempo total de resposta); os números passaram para
+> `performance_v3`, que publica **médias** de tok/s, tempo até o primeiro token
+> e tempo até o primeiro token de resposta. O pipeline lê v3 primeiro e só cai
+> no bloco antigo enquanto ele vier preenchido. `performance_v3` **não tem**
+> tempo total de resposta: `guia-modelos.json` grava `first_answer_s` e mantém
+> `e2e_s` apenas como resíduo do contrato antigo.
+
 ---
 
 ## 1. Fluxo em uma figura
@@ -70,7 +78,7 @@ Cada modelo (campos que usamos):
 | Nome | `name` | ex.: `GPT-5.6 Sol (max)` — o sufixo `(…)` é a variante de esforço |
 | Empresa | `model_creator.name` | objeto `{id,name,country}` |
 | Preço | `pricing.price_1m_blended_3_to_1` | **Pro-only** — no free calculamos `(3·input + output)/4` |
-| Velocidade | `performance.median_output_tokens_per_second` | agora **aninhado em `performance`** |
+| Velocidade | `performance_v3.mean_output_tokens_per_second` | v3 substitui `performance` em 10/dez/2026; no antigo era `median_…` |
 | Data | `release_date` | ISO |
 | Pesos abertos | `licensing.is_open_weights` | **Pro-only** — no free o selo fica oculto |
 | Scores | `evaluations.<key>` | percentuais em fração 0–1; índices compostos em 0–100 |
@@ -213,7 +221,7 @@ o arquivo anterior continua no ar.
 | **Sem criador** | maioria das linhas com `creator = "Desconhecido"` | schema do criador mudou |
 | **Sem preço** | **nenhuma** linha com preço | schema de pricing mudou |
 | **Paginação aberta** | última página ainda com `has_more: true` | catálogo parcial |
-| **Sem velocidade** | **nenhuma** linha com `tok_per_sec > 0` | `performance.*` mudou de lugar |
+| **Sem velocidade** | **nenhuma** linha com `tok_per_sec > 0` | `performance_v3.*` mudou de lugar |
 
 As duas últimas nasceram da migração de ago/2026 (§6), e existem porque falhariam
 **em silêncio**: sem seguir a paginação publicaríamos 200 dos 591 modelos — número

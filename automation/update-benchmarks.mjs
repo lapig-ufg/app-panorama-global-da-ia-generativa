@@ -117,12 +117,28 @@ function priceBlended(model) {
   return null;
 }
 
+/* Performance v3 (10/dez/2026): a AA aposentou o bloco `performance`, que
+   trazia medianas e tempo total de resposta. O substituto, `performance_v3`,
+   publica MÉDIAS e não tem tempo total. Preferimos v3 quando ele traz alguma
+   medição e só caímos no bloco antigo enquanto ele existir — assim a virada
+   não zera as colunas. */
+function temMedicaoV3(bloco) {
+  return !!bloco && typeof bloco === 'object' &&
+    ['mean_output_tokens_per_second', 'mean_time_to_first_token_seconds',
+     'mean_time_to_first_answer_token_seconds'].some((k) => bloco[k] != null);
+}
+
+function performanceBlock(model) {
+  const v3 = model && model.performance_v3;
+  if (temMedicaoV3(v3)) return v3;
+  const antigo = model && model.performance;
+  return (antigo && typeof antigo === 'object') ? antigo : model;
+}
+
 function tokenSpeed(model) {
-  // Contrato v2: as métricas de performance vivem em model.performance.*.
   // Sem este aninhamento a velocidade viraria 0 em TODA linha, em silêncio —
   // por isso a guarda de velocidade lá embaixo.
-  const perf = (model && model.performance && typeof model.performance === 'object') ? model.performance : model;
-  return getValue(perf, ['median_output_tokens_per_second', 'tok_per_sec', 'tokens_per_second', 'output_tokens_per_second', 'throughput_tokens_per_second']);
+  return getValue(performanceBlock(model), ['mean_output_tokens_per_second', 'median_output_tokens_per_second', 'tok_per_sec', 'tokens_per_second', 'output_tokens_per_second', 'throughput_tokens_per_second']);
 }
 
 /* Custo por tarefa do Intelligence Index, em US$. A v5 passou a publicar o
@@ -380,7 +396,13 @@ function numberOrNull(v) {
 }
 
 function perfMetric(model, keys) {
-  const perf = (model && model.performance && typeof model.performance === 'object') ? model.performance : model;
+  return numberOrNull(getValue(performanceBlock(model), keys));
+}
+
+/* Só o bloco legado tem tempo total de resposta; `performance_v3` o removeu.
+   Isolado para deixar claro que esse número desaparece em 10/dez/2026. */
+function legacyPerfMetric(model, keys) {
+  const perf = (model && model.performance && typeof model.performance === 'object') ? model.performance : {};
   return numberOrNull(getValue(perf, keys));
 }
 
@@ -466,8 +488,13 @@ function construirGuiaModelos(models, canonicalCompany) {
         blended_3_1: roundTo(priceBlended(m), 4),
       },
       tps: roundTo(tokenSpeed(m), 2),
-      ttft_s: roundTo(perfMetric(m, ['median_time_to_first_token_seconds', 'median_time_to_first_answer_token_seconds', 'ttft_seconds']), 2),
-      e2e_s: roundTo(perfMetric(m, ['median_end_to_end_response_time_seconds', 'e2e_seconds']), 2),
+      ttft_s: roundTo(perfMetric(m, ['mean_time_to_first_token_seconds', 'median_time_to_first_token_seconds', 'mean_time_to_first_answer_token_seconds', 'median_time_to_first_answer_token_seconds', 'ttft_seconds']), 2),
+      /* `performance_v3` não publica tempo total de resposta. `first_answer_s`
+         (média até o primeiro token de resposta) é o substituto disponível e
+         passa a ser o tempo exibido; `e2e_s` só sobrevive enquanto o bloco
+         legado existir. */
+      e2e_s: roundTo(legacyPerfMetric(m, ['median_end_to_end_response_time_seconds', 'e2e_seconds']), 2),
+      first_answer_s: roundTo(perfMetric(m, ['mean_time_to_first_answer_token_seconds', 'median_time_to_first_answer_token_seconds']), 2),
     };
 
     /* Variantes repetidas do mesmo nível (ex.: "High" e "High, Default
@@ -758,10 +785,10 @@ async function main() {
       'mudou o schema de pricing. Nada foi escrito; confira priceBlended().');
     process.exit(1);
   }
-  /* Velocidade: só ~51% dos modelos têm medição, então não dá para exigir
-     maioria. Mas ZERO linhas com velocidade significa que performance.* mudou
-     de lugar — e como o guia trata ausência como 0, o ordenador "mais rápido"
-     viraria uma lista aleatória sem nenhum sinal de erro. */
+  /* Velocidade: só ~57% dos modelos têm medição, então não dá para exigir
+     maioria. Mas ZERO linhas com velocidade significa que performance_v3.*
+     mudou de lugar — e como o guia trata ausência como 0, o ordenador "mais
+     rápido" viraria uma lista aleatória sem nenhum sinal de erro. */
   if (nTop > 0 && comVeloc === 0) {
     console.error(`::error::Nenhuma das ${nTop} linhas veio com velocidade — a AA provavelmente ` +
       'mudou o schema de performance. Nada foi escrito; confira tokenSpeed().');
