@@ -122,10 +122,14 @@ function priceBlended(model) {
    publica MÉDIAS e não tem tempo total. Preferimos v3 quando ele traz alguma
    medição e só caímos no bloco antigo enquanto ele existir — assim a virada
    não zera as colunas. */
+function numeroValido(v) {
+  return typeof v === 'number' && Number.isFinite(v);
+}
+
 function temMedicaoV3(bloco) {
   return !!bloco && typeof bloco === 'object' &&
     ['mean_output_tokens_per_second', 'mean_time_to_first_token_seconds',
-     'mean_time_to_first_answer_token_seconds'].some((k) => bloco[k] != null);
+     'mean_time_to_first_answer_token_seconds'].some((k) => numeroValido(bloco[k]));
 }
 
 function performanceBlock(model) {
