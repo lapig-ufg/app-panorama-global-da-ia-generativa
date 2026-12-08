@@ -140,8 +140,22 @@ export function podePublicarSozinho(c, cfg) {
 }
 
 // ─── Envio ao Apps Script ───
-export async function enviarRadar(linhas, { url, token, dryRun = false }) {
-  if (!url || !token) throw new Error('APPS_SCRIPT_URL e APPS_SCRIPT_TOKEN são obrigatórios para escrever');
+const TENTATIVAS_ENVIO = 2;
+const ESPERA_ENVIO_MS = 5_000;
+
+/* Só repete o que pode ser transitório. Uma recusa lógica do Apps Script
+   (`ok: false`) não melhora numa segunda tentativa. */
+function erroTransitorio(e) {
+  if (!e) return false;
+  if (e.name === 'TimeoutError' || e.name === 'AbortError') return true;
+  const codigo = e.cause?.code || e.code;
+  if (['ECONNRESET', 'ETIMEDOUT', 'EAI_AGAIN', 'ENOTFOUND', 'UND_ERR_CONNECT_TIMEOUT', 'UND_ERR_SOCKET'].includes(codigo)) return true;
+  if (/fetch failed|network|socket hang up|timed? out/i.test(e.message || '')) return true;
+  if (/\bHTTP 5\d\d\b/.test(e.message || '')) return true;
+  return false;
+}
+
+async function enviarRadarUmaVez(linhas, { url, token, dryRun }) {
   const res = await fetch(url, {
     method: 'POST',
     headers: { 'Content-Type': 'text/plain;charset=utf-8' },
@@ -154,6 +168,28 @@ export async function enviarRadar(linhas, { url, token, dryRun = false }) {
   try { j = JSON.parse(txt); } catch { throw new Error(`Apps Script devolveu algo que não é JSON (HTTP ${res.status}): ${txt.slice(0, 200)}`); }
   if (!j.ok) throw new Error(`Apps Script recusou: ${j.error}`);
   return j; // { ok, recibos: [{ radar_id, resultado, motivo? }] }
+}
+
+/* O timeout pode significar que a planilha gravou e só a resposta se perdeu.
+   Repetir é seguro porque as linhas são identificadas por `radar_id`: a
+   próxima rodada reconcilia o recibo perdido e o Apps Script devolve
+   `duplicado`/`atualizado` quando a linha já existe. */
+export async function enviarRadar(linhas, {
+  url, token, dryRun = false,
+  tentativas = TENTATIVAS_ENVIO, esperaMs = ESPERA_ENVIO_MS,
+} = {}) {
+  if (!url || !token) throw new Error('APPS_SCRIPT_URL e APPS_SCRIPT_TOKEN são obrigatórios para escrever');
+  let ultimoErro;
+  for (let tentativa = 1; tentativa <= tentativas; tentativa++) {
+    try {
+      return await enviarRadarUmaVez(linhas, { url, token, dryRun });
+    } catch (e) {
+      ultimoErro = e;
+      if (tentativa >= tentativas || !erroTransitorio(e)) throw e;
+      if (esperaMs > 0) await new Promise((r) => setTimeout(r, esperaMs));
+    }
+  }
+  throw ultimoErro;
 }
 
 // ─── Bloco de empresas no data.js ───

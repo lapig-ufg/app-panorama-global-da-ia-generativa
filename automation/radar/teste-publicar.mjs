@@ -1,7 +1,50 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { svgSeguro, podePublicarSozinho, montarBloco, registroEmpresa, textoRadar, categoria } from './lib/publicar.mjs';
+import { svgSeguro, podePublicarSozinho, montarBloco, registroEmpresa, textoRadar, categoria, enviarRadar } from './lib/publicar.mjs';
 import { avaliar } from './lib/avaliacao.mjs';
+
+test('enviarRadar repete timeout e aceita a segunda resposta', async () => {
+  const original = globalThis.fetch;
+  let chamadas = 0;
+  globalThis.fetch = async () => {
+    chamadas++;
+    if (chamadas === 1) {
+      const e = new Error('The operation was aborted due to timeout');
+      e.name = 'TimeoutError';
+      throw e;
+    }
+    return new Response(JSON.stringify({ ok: true, recibos: [] }), {
+      status: 200, headers: { 'content-type': 'application/json' },
+    });
+  };
+  try {
+    const r = await enviarRadar([], { url: 'https://exemplo', token: 'x', esperaMs: 0 });
+    assert.equal(chamadas, 2);
+    assert.equal(r.ok, true);
+  } finally {
+    globalThis.fetch = original;
+  }
+});
+
+test('enviarRadar não repete recusa lógica do Apps Script', async () => {
+  const original = globalThis.fetch;
+  let chamadas = 0;
+  globalThis.fetch = async () => {
+    chamadas++;
+    return new Response(JSON.stringify({ ok: false, error: 'sem permissão' }), {
+      status: 200, headers: { 'content-type': 'application/json' },
+    });
+  };
+  try {
+    await assert.rejects(
+      () => enviarRadar([], { url: 'https://exemplo', token: 'x', esperaMs: 0 }),
+      /sem permissão/,
+    );
+    assert.equal(chamadas, 1);
+  } finally {
+    globalThis.fetch = original;
+  }
+});
 
 test('svg: só caminhos com caracteres de desenho', () => {
   assert.equal(svgSeguro('<path d="M1 2L3 4z"></path>'), '<path d="M1 2L3 4z"/>');
