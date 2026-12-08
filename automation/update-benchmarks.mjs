@@ -134,9 +134,15 @@ function temMedicaoV3(bloco) {
 
 function performanceBlock(model) {
   const v3 = model && model.performance_v3;
-  if (temMedicaoV3(v3)) return v3;
   const antigo = model && model.performance;
-  return (antigo && typeof antigo === 'object') ? antigo : model;
+  if (!temMedicaoV3(v3)) {
+    return (antigo && typeof antigo === 'object') ? antigo : model;
+  }
+  /* v3 parcial: completa com o legado o que v3 não trouxer. Assim um bloco
+     com só tok/s não apaga a latência antiga que ainda existe. */
+  const limpo = {};
+  for (const [k, v] of Object.entries(v3)) if (numeroValido(v)) limpo[k] = v;
+  return { ...(antigo && typeof antigo === 'object' ? antigo : {}), ...limpo };
 }
 
 function tokenSpeed(model) {
@@ -848,6 +854,8 @@ async function main() {
      extra. Guarda própria: se vier pequeno demais, mantém o arquivo anterior. */
   const guia = construirGuiaModelos(models, canonicalCompany);
   const guiaVariantes = guia.familias.reduce((n, f) => n + f.variants.length, 0);
+  const guiaComTempo = guia.familias.reduce(
+    (n, f) => n + f.variants.filter((v) => v.first_answer_s != null).length, 0);
   const guiaOut = {
     schema: 1,
     source: 'Artificial Analysis Data API v2 (free)',
@@ -855,6 +863,10 @@ async function main() {
     attribution: 'Dados: Artificial Analysis — artificialanalysis.ai',
     fetched_at: fetchedAt,
     intelligence_index_version: versaoIndice,
+    /* Tipo do campo `tempo` das variantes: média até o primeiro token de
+       resposta. O `e2e_s` antigo continua no arquivo como fallback, mas não é
+       a métrica padrão. */
+    time_metric: 'time_to_first_answer_token',
     indices: GUIA_INDICES.map(([nome]) => nome),
     families: guia.familias,
   };
@@ -972,12 +984,21 @@ async function main() {
     console.log(`::warning::O guia-modelos saiu com só ${guia.comIntelligence} ${rotulo} com ` +
       'Intelligence Index (esperado: 40+). assets/guia-modelos.json NÃO foi reescrito — ' +
       'o anterior continua valendo.');
+  } else if (guiaComTempo === 0) {
+    /* Sem NENHUMA medição de primeira resposta, o guia sairia com a coluna de
+       tempo vazia em todas as linhas. É o sinal de que o schema de
+       performance_v3 mudou; melhor manter o guia anterior do que publicar um
+       guia sem tempo. Cobertura parcial continua passando. */
+    console.log(`::warning::O guia-modelos saiu sem nenhuma medição de primeira resposta ` +
+      `(0 de ${guiaVariantes} variantes). assets/guia-modelos.json NÃO foi reescrito — ` +
+      'o anterior continua valendo. Confira performance_v3 em update-benchmarks.mjs.');
   } else if (!dry) {
     await writeFile(GUIA_MODELOS_PATH, JSON.stringify(guiaOut), 'utf8');
     console.log(`Salvo: ${GUIA_MODELOS_PATH}`);
   }
   console.log(`Guia de modelos: ${guia.familias.length} famílias · ` +
-    `${guia.comIntelligence} com Intelligence Index · ${guiaVariantes} variantes`);
+    `${guia.comIntelligence} com Intelligence Index · ${guiaVariantes} variantes · ` +
+    `${guiaComTempo} com tempo de 1ª resposta`);
   console.log(`Modelos: ${models.length} · Benchmarks: ${benchmarks.length} · Tier: ${r.tier} · Data: ${fetchedAt.slice(0, 10)}`);
   console.log(`Intelligence Index: versão ${versaoIndice ?? '?'} · Escada de esforço: ${escada.length} famílias`);
   console.log(`Preço: ${comPreco}/${nTop} linhas · Velocidade: ${comVeloc}/${nTop} linhas`);
