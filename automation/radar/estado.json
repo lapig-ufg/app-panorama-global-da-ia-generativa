@@ -470,6 +470,7 @@
   "Google|lyria3clip": "rd-3b2a6860df",
   "Google|lyria3pro": "rd-117174c331",
   "Google|magentarealtime2": "rd-b1016a3dee",
+  "Google|magentarealtime3": "rd-8804c0f94d",
   "Google|medasr": "rd-addeb5c01d",
   "Google|medgemma154b": "rd-77dc765550",
   "Google|medgemma2": "rd-315e10b8d2",
@@ -478,6 +479,7 @@
   "Google|nanobanana2": "rd-af02b3fb2e",
   "Google|nanobanana21": "rd-954937b422",
   "Google|nanobanana2lite": "rd-28e39f981c",
+  "Google|nanobanana3": "rd-0aa14d02c0",
   "Google|nanobananapro": "rd-e84948d985",
   "Google|pillowfort": "rd-070bb124aa",
   "Google|t5gemma24b4b": "rd-f60955890d",
@@ -1510,6 +1512,7 @@
   "rd-0a485b76a3": "2026-12-02T22:14:29.862Z",
   "rd-0a4e8f9785": "2026-12-02T22:14:29.862Z",
   "rd-0a6667e29b": "2026-12-02T22:14:29.862Z",
+  "rd-0aa14d02c0": "2026-12-08T18:22:33.699Z",
   "rd-0aa364486d": "2026-12-02T22:14:29.862Z",
   "rd-0ad83fcdf2": "2026-08-06T00:00:00.000Z",
   "rd-0aeb13c997": "2026-11-17T00:00:00.000Z",
@@ -2191,6 +2194,7 @@
   "rd-87c6c68fb3": "2026-09-14T00:00:00.000Z",
   "rd-87d755fb61": "2026-12-02T22:14:29.862Z",
   "rd-87da5c32a1": "2026-12-04T21:22:36.986Z",
+  "rd-8804c0f94d": "2026-12-08T18:22:33.699Z",
   "rd-8810db8179": "2026-08-26T00:00:00.000Z",
   "rd-88154656f8": "2026-12-02T22:14:29.862Z",
   "rd-88a15f8104": "2026-12-02T22:14:29.862Z",
@@ -2797,6 +2801,12 @@
    "hash": "610e6fe66a6f",
    "destino": "inserido"
   },
+  "rd-0aa14d02c0": {
+   "em": "2026-12-08T18:22:33.699Z",
+   "nivel": "destaque",
+   "hash": "f053a2e3dbdc",
+   "destino": "inserido"
+  },
   "rd-0aeb13c997": {
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "ignorar",
@@ -3274,6 +3284,20 @@
    "fonte_oficial": "https://mistral.ai/news/leanstral-1-5/",
    "empresa_pais": "",
    "confianca": 0.85
+  },
+  "rd-0aa14d02c0": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "2026-12-08",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "imagem",
+    "texto"
+   ],
+   "pesos_abertos": "desconhecido",
+   "impacto": "Nano Banana 3 é o modelo de geração e edição de imagens do Google, sucessor do Nano Banana 2.1. Ele permite isolar objetos, dividir imagens em camadas editáveis, criar fundos transparentes e fazer upscaling até 8K, além de manter consistência de personagens em múltiplos turnos.",
+   "fonte_oficial": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "empresa_pais": "",
+   "confianca": 0.95
   },
   "rd-0b50a7e99b": {
    "eh_lancamento_publico": false,
