@@ -660,6 +660,7 @@
   "Meta|eupevits": "rd-cebe31f90d",
   "Meta|eupevitt": "rd-addaaa5e01",
   "Meta|evaflow": "rd-2fdf9b669f",
+  "Meta|grog3d": "rd-b3879eb78c",
   "Meta|hydenmogev2surfacenormal": "rd-45dbd866c2",
   "Meta|jepawms": "rd-c8046f39ea",
   "Meta|lagernvsdl3dv26256": "rd-8443acaf90",
@@ -2430,6 +2431,7 @@
   "rd-b303a7bcd5": "2026-11-26T00:00:00.000Z",
   "rd-b312b962c1": "2026-12-02T22:14:29.862Z",
   "rd-b357f28519": "2026-11-20T00:00:00.000Z",
+  "rd-b3879eb78c": "2026-12-09T15:22:33.652Z",
   "rd-b3f747496f": "2026-11-24T00:00:00.000Z",
   "rd-b44d7cd1b5": "2026-12-02T22:14:29.862Z",
   "rd-b453a358b5": "2026-12-02T22:14:29.862Z",
@@ -6868,6 +6870,10 @@
   },
   "50812001": {
    "em": "2026-12-08T21:22:31.668Z",
+   "resultado": []
+  },
+  "50812260": {
+   "em": "2026-12-09T15:22:33.652Z",
    "resultado": []
   },
   "50813672": {
