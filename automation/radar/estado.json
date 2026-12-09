@@ -1338,6 +1338,7 @@
   "Upstage|solarpro3": "rd-83b10dc89c",
   "Upstage|solarpro4": "rd-0ad83fcdf2",
   "Upstage|solarpro4contributor": "rd-dcbc72cead",
+  "WeightSpace Labs|theta": "rd-d3221e889e",
   "Writer|palmyrax5": "rd-59dcb74a47",
   "Xiaomi|mimo25": "rd-ef578f5a95",
   "Xiaomi|mimo25asr": "rd-f86d611e19",
@@ -2596,6 +2597,7 @@
   "rd-d30005c4b0": "2026-11-17T00:00:00.000Z",
   "rd-d3151b2c4b": "2026-12-02T22:14:29.862Z",
   "rd-d31fa275a7": "2026-12-04T21:22:36.986Z",
+  "rd-d3221e889e": "2026-12-09T19:23:20.317Z",
   "rd-d324a28524": "2026-12-02T22:14:29.862Z",
   "rd-d34617e844": "2026-09-10T00:00:00.000Z",
   "rd-d37100fc1d": "2026-12-02T22:14:29.862Z",
@@ -3202,6 +3204,12 @@
    "nivel": "registro",
    "hash": "51a2bf406505",
    "destino": "anotado"
+  },
+  "rd-d3221e889e": {
+   "em": "2026-12-09T19:23:20.317Z",
+   "nivel": "destaque",
+   "hash": "889d5d75e4a5",
+   "destino": "inserido"
   },
   "rd-d631de1514": {
    "em": "2026-12-02T22:40:44.148Z",
@@ -3868,6 +3876,17 @@
    "fonte_oficial": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
    "empresa_pais": "",
    "confianca": 0.85
+  },
+  "rd-d3221e889e": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "2026-12-08",
+   "tipo": "modelo",
+   "modalidades_saida": [],
+   "pesos_abertos": "sim",
+   "impacto": "Theta é um modelo fundacional de 3B de parâmetros treinado diretamente sobre pesos de redes neurais, a partir de 50.000 modelos curados de um conjunto de mais de 3,2 milhões de modelos do Hugging Face. Ele codifica redes em embeddings latentes e decodifica embeddings de volta em pesos funcionais, permitindo reconstrução, refinamento e otimização no espaço latente.",
+   "fonte_oficial": "https://weightspacelabs.ai/theta/",
+   "empresa_pais": "",
+   "confianca": 0.9
   },
   "rd-d631de1514": {
    "eh_lancamento_publico": true,
@@ -6887,6 +6906,16 @@
   "50822944": {
    "em": "2026-12-09T18:22:33.624Z",
    "resultado": []
+  },
+  "50823377": {
+   "em": "2026-12-09T19:23:20.317Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "WeightSpace Labs",
+     "nome": "Theta"
+    }
+   ]
   }
  },
  "empresas": {
@@ -7410,6 +7439,16 @@
    "pais_fonte": "cadastro manual da revisão 2026-12-05",
    "apelidos": [],
    "cadastrada_em": "2026-12-05"
+  },
+  "WeightSpace Labs": {
+   "nome": "WeightSpace Labs",
+   "cor": "#8a5a2b",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "",
+   "pais_fonte": "não encontrado: a IA precisa confirmar",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-09"
   },
   "XVERSE": {
    "nome": "XVERSE",
