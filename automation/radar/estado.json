@@ -101,6 +101,7 @@
   "Alibaba|qwenimageedit2511": "rd-b0b395419d",
   "Alibaba|qwenimagelayered": "rd-7fecd3e31e",
   "Alibaba|qwenplus": "rd-ac5abe4205",
+  "Alibaba|qwensvg": "rd-53b76b6ba0",
   "Alibaba|qwq32b": "rd-9453fa86fd",
   "Alibaba|saeresqwen317bw32kl0100": "rd-5054003308",
   "Alibaba|saeresqwen330ba3bw128kl0100": "rd-fd59ef8506",
@@ -1916,6 +1917,7 @@
   "rd-52f7860c99": "2026-12-02T22:14:29.862Z",
   "rd-5307edc71d": "2026-12-01T00:00:00.000Z",
   "rd-53913ea825": "2026-12-02T22:14:29.862Z",
+  "rd-53b76b6ba0": "2026-12-10T18:22:31.866Z",
   "rd-53bd788a7f": "2026-09-14T00:00:00.000Z",
   "rd-53c7b5823d": "2026-12-02T22:14:29.862Z",
   "rd-53d8a1db59": "2026-12-02T22:14:29.862Z",
@@ -3572,6 +3574,24 @@
    "fonte_oficial": "https://thinkingmachines.ai/news/introducing-inkling/",
    "empresa_pais": "",
    "confianca": 0.9
+  },
+  "rd-53b76b6ba0": {
+   "eh_lancamento_publico": false,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "texto",
+    "codigo",
+    "imagem",
+    "video",
+    "voz",
+    "musica"
+   ],
+   "pesos_abertos": "desconhecido",
+   "impacto": "O Qwen-SVG gera visão, linguagem e áudio por meio de uma representação compartilhada escrita em código, incluindo imagens, vídeos, texto e som em um único arquivo SVG. O material descreve um decodificador JavaScript para reconstruir fala, efeitos sonoros e música.",
+   "fonte_oficial": "https://github.com/QwenLM/Qwen-SVG",
+   "empresa_pais": "",
+   "confianca": 0.75
   },
   "rd-595555da50": {
    "eh_lancamento_publico": true,
@@ -6955,6 +6975,16 @@
   "50837118": {
    "em": "2026-12-10T15:22:31.645Z",
    "resultado": []
+  },
+  "50837516": {
+   "em": "2026-12-10T18:22:31.866Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "Alibaba",
+     "nome": "Qwen-SVG"
+    }
+   ]
   }
  },
  "empresas": {
