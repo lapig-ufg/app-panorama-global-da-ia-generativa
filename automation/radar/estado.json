@@ -737,6 +737,7 @@
   "Meta|scale4d": "rd-9cfbba28b7",
   "Meta|shaper": "rd-b6466248c6",
   "Meta|stereosplat": "rd-964b5d5fc3",
+  "Meta|surround": "rd-ee25f5b9a3",
   "Meta|tribev2": "rd-600b764fef",
   "Meta|tribev2mini": "rd-8618b977ac",
   "Meta|tribev2subcortical": "rd-a6dce24f8c",
@@ -2706,6 +2707,7 @@
   "rd-edb8c7ae79": "2026-12-02T22:14:29.862Z",
   "rd-edcabacd7d": "2026-12-02T22:14:29.862Z",
   "rd-ee1db64a84": "2026-12-02T22:14:29.862Z",
+  "rd-ee25f5b9a3": "2026-12-10T06:22:44.923Z",
   "rd-ee3bfdc799": "2026-08-05T00:00:00.000Z",
   "rd-ee5c0ae95b": "2026-12-02T22:14:29.862Z",
   "rd-ee7fd9740e": "2026-12-02T22:14:29.862Z",
@@ -2813,6 +2815,12 @@
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "destaque",
    "hash": "610e6fe66a6f",
+   "destino": "inserido"
+  },
+  "rd-08e49861bd": {
+   "em": "2026-12-10T06:22:44.923Z",
+   "nivel": "destaque",
+   "hash": "d372b9764c71",
    "destino": "inserido"
   },
   "rd-0aa14d02c0": {
@@ -3302,6 +3310,17 @@
    "pesos_abertos": "sim",
    "impacto": "Modelo de agente de código open-source (Apache-2.0) para o assistente de provas Lean 4, com 119B de parâmetros totais e cerca de 6B ativos por token. Segundo a empresa, resolve 587 de 672 problemas do PutnamBench e atinge 87% no FATE-H e 34% no FATE-X.",
    "fonte_oficial": "https://mistral.ai/news/leanstral-1-5/",
+   "empresa_pais": "",
+   "confianca": 0.85
+  },
+  "rd-08e49861bd": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [],
+   "pesos_abertos": "sim",
+   "impacto": "O Universal Brain Model (Base) é um modelo fundacional treinado conjuntamente em cinco dispositivos de registro de atividade cerebral: EEG, MEG, iEEG, fMRI e fNIRS. O checkpoint Base contém o encoder de 12 camadas e largura 768, com 85M parâmetros (130M com projeção de entrada), para gerar embeddings de registros cerebrais usados em decodificação.",
+   "fonte_oficial": "https://huggingface.co/facebook/universal-brain-base",
    "empresa_pais": "",
    "confianca": 0.85
   },
@@ -6901,6 +6920,10 @@
   },
   "50818064": {
    "em": "2026-12-09T12:22:31.101Z",
+   "resultado": []
+  },
+  "50820868": {
+   "em": "2026-12-10T06:22:44.923Z",
    "resultado": []
   },
   "50822944": {
