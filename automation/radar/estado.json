@@ -1123,6 +1123,7 @@
   "OpenAI|gpt62astrapro": "rd-20f07a4e56",
   "OpenAI|gpt62sol": "rd-1915afa02e",
   "OpenAI|gpt62solpro": "rd-3f9cf5e684",
+  "OpenAI|gpt63astra": "rd-2b6f459b8e",
   "OpenAI|gpt6astra": "rd-fc900f16fb",
   "OpenAI|gpt6astrapro": "rd-09acaaffc4",
   "OpenAI|gpt6cyber": "rd-33d07128cf",
@@ -1704,6 +1705,7 @@
   "rd-2af3baffc5": "2026-12-02T22:14:29.862Z",
   "rd-2b0cb1460b": "2026-12-02T22:14:29.862Z",
   "rd-2b440f2cdd": "2026-12-02T22:14:29.862Z",
+  "rd-2b6f459b8e": "2026-12-11T21:22:40.861Z",
   "rd-2c189f969c": "2026-12-02T22:14:29.862Z",
   "rd-2c1eb2e90f": "2026-12-02T22:14:29.862Z",
   "rd-2c31037612": "2026-12-02T22:14:29.862Z",
@@ -2933,6 +2935,12 @@
    "hash": "51a2bf406505",
    "destino": "anotado"
   },
+  "rd-2b6f459b8e": {
+   "em": "2026-12-11T21:22:40.861Z",
+   "nivel": "destaque",
+   "hash": "e8d3d9aadb50",
+   "destino": "inserido"
+  },
   "rd-2dc5c80aa4": {
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "destaque",
@@ -3452,6 +3460,20 @@
    "pesos_abertos": "desconhecido",
    "impacto": "Modelo de geração e edição de imagens do Google, apresentado como o mais rápido e de menor custo da linha Gemini Image. Segundo a página oficial, mantém consistência de personagens, permite edições precisas e usa conhecimento do mundo real.",
    "fonte_oficial": "https://deepmind.google/models/gemini-image/flash-lite/",
+   "empresa_pais": "",
+   "confianca": 0.8
+  },
+  "rd-2b6f459b8e": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "texto",
+    "codigo"
+   ],
+   "pesos_abertos": "desconhecido",
+   "impacto": "É o modelo principal da série GPT-6.3 da OpenAI, voltado a codificação agêntica, design visual e trabalho profissional. O material relata 89,6% no Vals AI Code Migration e 67,3% no Terminal-Bench 4.1, além de percepção direta de movimento e som.",
+   "fonte_oficial": "https://openai.com/index/introducing-gpt-6-3-astra/",
    "empresa_pais": "",
    "confianca": 0.8
   },
