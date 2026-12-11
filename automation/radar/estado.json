@@ -442,6 +442,7 @@
   "Google|geminiomni11flash": "rd-823f78ba13",
   "Google|geminiomni12flash": "rd-0ebd4fe528",
   "Google|geminirobotics2": "rd-b4d086257d",
+  "Google|geminitranscribe1": "rd-a73c6f295a",
   "Google|gemma227b": "rd-19fa2b46e4",
   "Google|gemma312b": "rd-1968c9fd9f",
   "Google|gemma31b": "rd-5563aa9565",
@@ -2377,6 +2378,7 @@
   "rd-a680364dab": "2026-09-01T00:00:00.000Z",
   "rd-a6dce24f8c": "2026-12-02T22:14:29.862Z",
   "rd-a70542166d": "2026-11-04T00:00:00.000Z",
+  "rd-a73c6f295a": "2026-12-11T00:22:31.378Z",
   "rd-a7b09681b8": "2026-12-02T22:14:29.862Z",
   "rd-a7b8468fdc": "2026-08-12T00:00:00.000Z",
   "rd-a860af9b74": "2026-12-02T22:14:29.862Z",
@@ -3161,6 +3163,12 @@
    "hash": "7582e93aee23",
    "destino": "anotado"
   },
+  "rd-a73c6f295a": {
+   "em": "2026-12-11T00:22:31.378Z",
+   "nivel": "destaque",
+   "hash": "c5598015a28f",
+   "destino": "inserido"
+  },
   "rd-a8f543763c": {
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "destaque",
@@ -3850,6 +3858,19 @@
    "fonte_oficial": "https://github.com/baidu/Unlimited-OCR",
    "empresa_pais": "",
    "confianca": 0.7
+  },
+  "rd-a73c6f295a": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "2026-12-10",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "texto"
+   ],
+   "pesos_abertos": "desconhecido",
+   "impacto": "Gemini Transcribe 1 é um modelo de transcrição de fala para texto que processa áudio pré-gravado de até oito horas, com timestamps e separação de múltiplos falantes. Ele aceita até 1.000 termos personalizados para vocabulário especializado e está disponível para desenvolvedores e empresas via Google AI Studio e Gemini API.",
+   "fonte_oficial": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "empresa_pais": "",
+   "confianca": 0.95
   },
   "rd-a8f543763c": {
    "eh_lancamento_publico": true,
@@ -6985,6 +7006,24 @@
      "nome": "Qwen-SVG"
     }
    ]
+  },
+  "50841026": {
+   "em": "2026-12-11T00:22:31.378Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "Google",
+     "nome": "Gemini Transcribe 1"
+    }
+   ]
+  },
+  "50842707": {
+   "em": "2026-12-11T00:22:31.378Z",
+   "resultado": []
+  },
+  "50843712": {
+   "em": "2026-12-11T00:22:31.378Z",
+   "resultado": []
   }
  },
  "empresas": {
