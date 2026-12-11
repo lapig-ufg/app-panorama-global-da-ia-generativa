@@ -819,6 +819,7 @@
   "Microsoft|maitranscribe1": "rd-2c379f40e2",
   "Microsoft|maitranscribe25": "rd-d9bd5243af",
   "Microsoft|maivoice1": "rd-71bf74dfe2",
+  "Microsoft|moge2vitl": "rd-90b97b1ad4",
   "Microsoft|musevla": "rd-21d8230e42",
   "Microsoft|novocopilot": "rd-4d254156ae",
   "Microsoft|optimindrl": "rd-9adf1ee6f0",
@@ -2256,6 +2257,7 @@
   "rd-906c365697": "2026-12-02T22:14:29.862Z",
   "rd-909e214021": "2026-12-02T22:14:29.862Z",
   "rd-90ac823d3f": "2026-12-02T22:14:29.862Z",
+  "rd-90b97b1ad4": "2026-12-11T06:22:34.125Z",
   "rd-910ba2985b": "2026-12-02T22:14:29.862Z",
   "rd-914f7c3082": "2026-10-13T00:00:00.000Z",
   "rd-91685e460f": "2026-12-02T22:14:29.862Z",
@@ -7023,6 +7025,10 @@
   },
   "50843712": {
    "em": "2026-12-11T00:22:31.378Z",
+   "resultado": []
+  },
+  "50847856": {
+   "em": "2026-12-11T06:22:34.125Z",
    "resultado": []
   }
  },
