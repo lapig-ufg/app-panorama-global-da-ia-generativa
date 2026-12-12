@@ -1032,6 +1032,7 @@
   "NVIDIA|nemotron35bolte4b4gbdflash": "rd-b75406a9a8",
   "NVIDIA|nemotron35lightning": "rd-76adc407ba",
   "NVIDIA|nemotron35lightning30ba3b": "rd-76adc407ba",
+  "NVIDIA|nemotron35lightning30ba3bsolospec": "rd-c379c47caa",
   "NVIDIA|nemotron35supervl": "rd-9991837f71",
   "NVIDIA|nemotron35supervl120ba12b": "rd-9991837f71",
   "NVIDIA|nemotron35transcribe30ba4b": "rd-cf9480ae26",
@@ -2521,6 +2522,7 @@
   "rd-c2ca5eeb59": "2026-12-02T22:14:29.862Z",
   "rd-c319330c1d": "2026-12-02T22:14:29.862Z",
   "rd-c33640a2bb": "2026-12-02T22:14:29.862Z",
+  "rd-c379c47caa": "2026-12-12T18:22:31.784Z",
   "rd-c3966f67ed": "2026-12-02T22:14:29.862Z",
   "rd-c3e5f2d4ae": "2026-11-11T00:00:00.000Z",
   "rd-c3eeff5f2c": "2026-12-04T21:22:36.986Z",
@@ -7091,6 +7093,10 @@
   },
   "50852427": {
    "em": "2026-12-12T00:22:32.755Z",
+   "resultado": []
+  },
+  "50854831": {
+   "em": "2026-12-12T18:22:31.784Z",
    "resultado": []
   },
   "50855390": {
