@@ -3,8 +3,8 @@
   "source_url": "https://artificialanalysis.ai/",
   "attribution": "Dados: Artificial Analysis — artificialanalysis.ai",
   "api_tier": "free",
-  "fetched_at": "2026-12-08T15:46:28.973Z",
-  "familias_total": 526,
+  "fetched_at": "2026-12-13T23:33:40.569Z",
+  "familias_total": 534,
   "descartados": {
     "entradas_sem_data": 0,
     "anteriores_ao_marco": 0
@@ -2791,7 +2791,7 @@
     },
     {
       "mod": "Nex-N2-Pro",
-      "emp": "Nex AGI",
+      "emp": "Shanghai Innovation Institute",
       "date": "2026-06-02",
       "score": null,
       "open_weights": null
@@ -3581,6 +3581,13 @@
       "open_weights": null
     },
     {
+      "mod": "MAI Code 2",
+      "emp": "Microsoft",
+      "date": "2026-11-17",
+      "score": null,
+      "open_weights": null
+    },
+    {
       "mod": "Astra for Law 6.2",
       "emp": "OpenAI",
       "date": "2026-11-17",
@@ -3690,6 +3697,55 @@
       "emp": "InclusionAI",
       "date": "2026-12-05",
       "score": 33,
+      "open_weights": null
+    },
+    {
+      "mod": "Muse Ember 1.1",
+      "emp": "Meta",
+      "date": "2026-12-08",
+      "score": 41,
+      "open_weights": null
+    },
+    {
+      "mod": "Solar Mini 4.5",
+      "emp": "Upstage",
+      "date": "2026-12-08",
+      "score": 24,
+      "open_weights": null
+    },
+    {
+      "mod": "MAI Code 2.1",
+      "emp": "Microsoft",
+      "date": "2026-12-10",
+      "score": null,
+      "open_weights": null
+    },
+    {
+      "mod": "Nanbeige4.3-3B",
+      "emp": "Nanbeige",
+      "date": "2026-12-10",
+      "score": 15,
+      "open_weights": null
+    },
+    {
+      "mod": "GPT-6.3 Astra",
+      "emp": "OpenAI",
+      "date": "2026-12-11",
+      "score": 64,
+      "open_weights": null
+    },
+    {
+      "mod": "Beam 2.0",
+      "emp": "Reflection",
+      "date": "2026-12-11",
+      "score": 31,
+      "open_weights": null
+    },
+    {
+      "mod": "Nex N3-Flash-Preview",
+      "emp": "Shanghai Innovation Institute",
+      "date": "2026-12-11",
+      "score": 30,
       "open_weights": null
     }
   ]
