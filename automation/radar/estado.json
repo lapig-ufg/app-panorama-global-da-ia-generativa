@@ -7180,6 +7180,20 @@
   "50883914": {
    "em": "2026-12-14T06:22:32.056Z",
    "resultado": []
+  },
+  "50888574": {
+   "em": "2026-12-14T15:22:32.510Z",
+   "resultado": []
+  },
+  "50889013": {
+   "em": "2026-12-14T15:22:32.510Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "DeepSeek",
+     "nome": "DeepSeek-v4.1-Flash-1214"
+    }
+   ]
   }
  },
  "empresas": {
