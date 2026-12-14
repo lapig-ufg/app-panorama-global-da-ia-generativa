@@ -707,6 +707,7 @@
   "Meta|mobilemoesqat": "rd-9676236339",
   "Meta|muse": "rd-16f08605b0",
   "Meta|museember": "rd-9c179c2690",
+  "Meta|museember11": "rd-6d0865c4e5",
   "Meta|museglimmer": "rd-c0d121a2a0",
   "Meta|museglimmer30b": "rd-c0d121a2a0",
   "Meta|museimage": "rd-f185f0c569",
@@ -810,6 +811,7 @@
   "Microsoft|mai1": "rd-2f6dc1c968",
   "Microsoft|maicode1": "rd-17e281a10e",
   "Microsoft|maicode2": "rd-e2d92c49e0",
+  "Microsoft|maicode21": "rd-7305ec4680",
   "Microsoft|maicode2flash": "rd-5d04ba8e05",
   "Microsoft|maicyber1flash": "rd-b12338991a",
   "Microsoft|maicyber2flash": "rd-123e573ecf",
@@ -1066,6 +1068,7 @@
   "NVIDIA|switchyard": "rd-cd0153bbf4",
   "Nanbeige|413b": "rd-9006de924e",
   "Nanbeige|4333b": "rd-445fe489ed",
+  "Nanbeige|433b": "rd-3337cff662",
   "Naver|hyperclovaxseedthink": "rd-3d65e3c42f",
   "Nex AGI|nexn2pro": "rd-817ef1aefb",
   "Notion|notetaker": "rd-99af154278",
@@ -1176,6 +1179,7 @@
   "Reflection AI|beam": "rd-aed061d61c",
   "Reflection AI|beam10": "rd-aed061d61c",
   "Reflection AI|beam10501ba23b": "rd-aed061d61c",
+  "Reflection AI|beam20": "rd-6d931cbacf",
   "Reflection|beam10": "rd-a23da81b04",
   "Reflection|beam10501ba23b": "rd-a23da81b04",
   "Reka AI|flash": "rd-1abe01d240",
@@ -1244,6 +1248,7 @@
   "ServiceNow|apriel1615bthinker": "rd-e1693d9032",
   "Shanghai AI Laboratory|atriadawn": "rd-9adb327dc6",
   "Shanghai AI Laboratory|sages21flash": "rd-10f532a950",
+  "Shanghai Innovation Institute|nexn3flash": "rd-834d78a035",
   "Snowflake|arctic": "rd-338c73e565",
   "StepFun|formalizer32b": "rd-8704d101f3",
   "StepFun|gelabzero4b": "rd-5224afbe60",
@@ -1758,6 +1763,7 @@
   "rd-32c3236cac": "2026-12-02T22:14:29.862Z",
   "rd-32c3cca136": "2026-09-21T00:00:00.000Z",
   "rd-32f5b3f321": "2026-12-02T22:14:29.862Z",
+  "rd-3337cff662": "2026-12-14T00:22:34.705Z",
   "rd-33558f1d2d": "2026-09-14T00:00:00.000Z",
   "rd-335a183ec9": "2026-12-02T22:14:29.862Z",
   "rd-335f4ded1e": "2026-12-02T22:14:29.862Z",
@@ -2071,8 +2077,10 @@
   "rd-6c1b4e82ae": "2026-12-02T22:14:29.862Z",
   "rd-6c819707bc": "2026-12-02T22:14:29.862Z",
   "rd-6c89607419": "2026-12-02T22:14:29.862Z",
+  "rd-6d0865c4e5": "2026-12-14T00:22:34.705Z",
   "rd-6d58d484c5": "2026-10-13T00:00:00.000Z",
   "rd-6d6591e3c7": "2026-12-04T21:22:36.986Z",
+  "rd-6d931cbacf": "2026-12-14T00:22:34.705Z",
   "rd-6dc9198b52": "2026-12-02T22:14:29.862Z",
   "rd-6ddd3b23da": "2026-12-02T22:14:29.862Z",
   "rd-6df0bc7d22": "2026-12-02T22:14:29.862Z",
@@ -2108,6 +2116,7 @@
   "rd-72b36c2c86": "2026-08-25T00:00:00.000Z",
   "rd-72d5dfdc48": "2026-12-02T22:14:29.862Z",
   "rd-72e67ef5a7": "2026-12-02T22:14:29.862Z",
+  "rd-7305ec4680": "2026-12-14T00:22:34.705Z",
   "rd-730fa98c3d": "2026-12-02T22:14:29.862Z",
   "rd-7330dbc7d9": "2026-12-02T22:14:29.862Z",
   "rd-734812d1f8": "2026-10-08T00:00:00.000Z",
@@ -2184,6 +2193,7 @@
   "rd-82d9295a71": "2026-12-04T21:22:36.986Z",
   "rd-82e5bc79b9": "2026-12-02T22:14:29.862Z",
   "rd-82f1cd42f6": "2026-12-04T21:22:36.986Z",
+  "rd-834d78a035": "2026-12-14T00:22:34.705Z",
   "rd-8358825303": "2026-12-02T22:14:29.862Z",
   "rd-83635e2d5e": "2026-09-10T00:00:00.000Z",
   "rd-836b8237e4": "2026-12-02T22:14:29.862Z",
@@ -6819,6 +6829,16 @@
    "em": "2026-12-04T06:22:45.899Z",
    "resultado": []
   },
+  "50755448": {
+   "em": "2026-12-14T00:22:34.705Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "Alibaba",
+     "nome": "Qwen4-35B-A3B"
+    }
+   ]
+  },
   "50756365": {
    "em": "2026-12-04T15:22:31.585Z",
    "resultado": []
@@ -6899,6 +6919,10 @@
   },
   "50779419": {
    "em": "2026-12-06T09:22:32.092Z",
+   "resultado": []
+  },
+  "50780836": {
+   "em": "2026-12-14T00:22:34.705Z",
    "resultado": []
   },
   "50781297": {
@@ -7127,12 +7151,20 @@
    "em": "2026-12-12T21:00:05.446Z",
    "resultado": []
   },
+  "50869724": {
+   "em": "2026-12-14T00:22:34.705Z",
+   "resultado": []
+  },
   "50872798": {
    "em": "2026-12-13T15:22:41.903Z",
    "resultado": []
   },
   "50873078": {
    "em": "2026-12-13T18:22:30.825Z",
+   "resultado": []
+  },
+  "50879862": {
+   "em": "2026-12-14T00:22:34.705Z",
    "resultado": []
   }
  },
