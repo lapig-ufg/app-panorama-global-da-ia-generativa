@@ -441,6 +441,7 @@
   "Google|gemini4live": "rd-82f1cd42f6",
   "Google|gemini4livetranslate": "rd-cd402a0f76",
   "Google|gemini4neon": "rd-f8edd302b1",
+  "Google|geminiagent": "rd-38f738722f",
   "Google|geminiomni11flash": "rd-823f78ba13",
   "Google|geminiomni12flash": "rd-0ebd4fe528",
   "Google|geminirobotics2": "rd-b4d086257d",
@@ -977,6 +978,7 @@
   "Multiverse Computing|quasar12358b": "rd-00149bcf8f",
   "Multiverse Computing|quasar438b": "rd-f550c255f1",
   "NVIDIA|aerialisacneuralmti": "rd-f7005364df",
+  "NVIDIA|alpamayo2edgedflash2": "rd-4f08774113",
   "NVIDIA|alpamayo2edgerobotics": "rd-e774679888",
   "NVIDIA|ardysomarp30fpskimodorephorizon60": "rd-6c006a8f77",
   "NVIDIA|asenavln4b": "rd-a0113bbf6e",
@@ -1789,6 +1791,7 @@
   "rd-36eb63e71b": "2026-12-02T22:14:29.862Z",
   "rd-3782c6f3a3": "2026-12-02T22:14:29.862Z",
   "rd-37b07aaef1": "2026-11-09T00:00:00.000Z",
+  "rd-38f738722f": "2026-12-14T23:18:47.810Z",
   "rd-3915807422": "2026-12-02T22:14:29.862Z",
   "rd-391b7ddcdd": "2026-11-14T00:00:00.000Z",
   "rd-399c9b3028": "2026-09-25T00:00:00.000Z",
@@ -1901,6 +1904,7 @@
   "rd-4e4724cc34": "2026-12-02T22:14:29.862Z",
   "rd-4e6b420e92": "2026-12-04T21:22:36.986Z",
   "rd-4f02c29320": "2026-12-02T22:14:29.862Z",
+  "rd-4f08774113": "2026-12-14T23:18:47.810Z",
   "rd-4f314f7ed5": "2026-11-12T00:00:00.000Z",
   "rd-4f4713df03": "2026-12-02T22:14:29.862Z",
   "rd-4f579feebf": "2026-12-02T22:14:29.862Z",
@@ -2987,6 +2991,12 @@
    "hash": "28adf2b61253",
    "destino": "inserido"
   },
+  "rd-38f738722f": {
+   "em": "2026-12-14T23:18:47.810Z",
+   "nivel": "destaque",
+   "hash": "f4a326419be6",
+   "destino": "inserido"
+  },
   "rd-3d7e96ab18": {
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "destaque",
@@ -3532,6 +3542,19 @@
    "fonte_oficial": "https://www.krea.ai/krea-3",
    "empresa_pais": "",
    "confianca": 0.6
+  },
+  "rd-38f738722f": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "ferramenta",
+   "modalidades_saida": [
+    "texto"
+   ],
+   "pesos_abertos": "desconhecido",
+   "impacto": "O Gemini Agent é um assistente de chat proativo do Google que reúne perguntas rápidas, planos em andamento e tarefas em segundo plano em uma conversa contínua. Ele pode executar tarefas em apps Google e na web, com confirmação antes de enviar mensagens, editar a agenda, reservar ou pagar.",
+   "fonte_oficial": "https://gemini.google/overview/agent/",
+   "empresa_pais": "",
+   "confianca": 0.85
   },
   "rd-3d7e96ab18": {
    "eh_lancamento_publico": true,
@@ -7202,6 +7225,20 @@
   "50890747": {
    "em": "2026-12-14T18:22:32.938Z",
    "resultado": []
+  },
+  "50892409": {
+   "em": "2026-12-14T23:18:47.810Z",
+   "resultado": []
+  },
+  "50893169": {
+   "em": "2026-12-14T23:18:47.810Z",
+   "resultado": [
+    {
+     "tipo": "ferramenta",
+     "empresa": "Google",
+     "nome": "Gemini Agent"
+    }
+   ]
   }
  },
  "empresas": {
