@@ -5,7 +5,7 @@
   "api_tier": "free",
   "intelligence_index_version": 5,
   "models_total": 800,
-  "fetched_at": "2026-12-13T23:33:40.569Z",
+  "fetched_at": "2026-12-15T05:57:46.280Z",
   "has_open_weights": false,
   "benchmarks": [
     {
@@ -15,8 +15,8 @@
       "description": "Índice composto da AA — média de quatro blocos de 25%: trabalho de conhecimento, código, ciência e geral (v5)",
       "unit": "índice (0–100)",
       "is_fraction": false,
-      "models_evaluated": 187,
-      "families_evaluated": 101,
+      "models_evaluated": 188,
+      "families_evaluated": 102,
       "top": [
         {
           "model": "Claude Fable 5.2",
@@ -26,7 +26,7 @@
           "release_date": "2026-11-09",
           "price_1m_blended": 16,
           "cost_per_task": 26.54,
-          "tok_per_sec": 109,
+          "tok_per_sec": 108,
           "open_weights": null
         },
         {
@@ -37,7 +37,7 @@
           "release_date": "2026-12-11",
           "price_1m_blended": 16,
           "cost_per_task": 6.13,
-          "tok_per_sec": 60,
+          "tok_per_sec": 62,
           "open_weights": null
         },
         {
@@ -48,7 +48,7 @@
           "release_date": "2026-11-18",
           "price_1m_blended": 6,
           "cost_per_task": 6.44,
-          "tok_per_sec": 114,
+          "tok_per_sec": 110,
           "open_weights": null
         },
         {
@@ -59,7 +59,7 @@
           "release_date": "2026-11-17",
           "price_1m_blended": 16,
           "cost_per_task": 2.52,
-          "tok_per_sec": 39,
+          "tok_per_sec": 42,
           "open_weights": null
         },
         {
@@ -70,7 +70,7 @@
           "release_date": "2026-10-28",
           "price_1m_blended": 8,
           "cost_per_task": 7.76,
-          "tok_per_sec": 80,
+          "tok_per_sec": 77,
           "open_weights": null
         },
         {
@@ -81,7 +81,7 @@
           "release_date": "2026-09-22",
           "price_1m_blended": 8,
           "cost_per_task": 10.04,
-          "tok_per_sec": 117,
+          "tok_per_sec": 111,
           "open_weights": null
         },
         {
@@ -92,7 +92,7 @@
           "release_date": "2026-09-03",
           "price_1m_blended": 20,
           "cost_per_task": 7.09,
-          "tok_per_sec": 49,
+          "tok_per_sec": 56,
           "open_weights": null
         },
         {
@@ -103,7 +103,7 @@
           "release_date": "2026-11-17",
           "price_1m_blended": 4,
           "cost_per_task": 1.01,
-          "tok_per_sec": 64,
+          "tok_per_sec": 69,
           "open_weights": null
         },
         {
@@ -114,7 +114,7 @@
           "release_date": "2026-09-28",
           "price_1m_blended": 4,
           "cost_per_task": 10.02,
-          "tok_per_sec": 148,
+          "tok_per_sec": 151,
           "open_weights": null
         },
         {
@@ -136,7 +136,7 @@
           "release_date": "2026-11-12",
           "price_1m_blended": 3,
           "cost_per_task": 3.16,
-          "tok_per_sec": 194,
+          "tok_per_sec": 205,
           "open_weights": null
         },
         {
@@ -147,7 +147,7 @@
           "release_date": "2026-10-26",
           "price_1m_blended": 2,
           "cost_per_task": 0.96,
-          "tok_per_sec": 65,
+          "tok_per_sec": 67,
           "open_weights": null
         },
         {
@@ -158,7 +158,7 @@
           "release_date": "2026-09-30",
           "price_1m_blended": 8,
           "cost_per_task": 7.06,
-          "tok_per_sec": 61,
+          "tok_per_sec": 66,
           "open_weights": null
         },
         {
@@ -169,7 +169,7 @@
           "release_date": "2026-09-01",
           "price_1m_blended": 20,
           "cost_per_task": 10.85,
-          "tok_per_sec": 86,
+          "tok_per_sec": 89,
           "open_weights": null
         },
         {
@@ -191,7 +191,7 @@
           "release_date": "2026-12-03",
           "price_1m_blended": 1.375,
           "cost_per_task": 1.74,
-          "tok_per_sec": 77,
+          "tok_per_sec": 78,
           "open_weights": null
         },
         {
@@ -202,7 +202,7 @@
           "release_date": "2026-10-23",
           "price_1m_blended": 4,
           "cost_per_task": 3.68,
-          "tok_per_sec": 29,
+          "tok_per_sec": 30,
           "open_weights": null
         },
         {
@@ -213,7 +213,7 @@
           "release_date": "2026-10-12",
           "price_1m_blended": 8,
           "cost_per_task": 6.95,
-          "tok_per_sec": 113,
+          "tok_per_sec": 126,
           "open_weights": null
         },
         {
@@ -224,7 +224,7 @@
           "release_date": "2026-07-24",
           "price_1m_blended": 10,
           "cost_per_task": 11.82,
-          "tok_per_sec": 75,
+          "tok_per_sec": 81,
           "open_weights": null
         },
         {
@@ -235,7 +235,7 @@
           "release_date": "2026-09-22",
           "price_1m_blended": 4,
           "cost_per_task": 3.28,
-          "tok_per_sec": 125,
+          "tok_per_sec": 137,
           "open_weights": null
         }
       ],
@@ -736,6 +736,11 @@
           "score": 3
         },
         {
+          "model": "Gemma 4 12B",
+          "creator": "Google",
+          "score": 3
+        },
+        {
           "model": "LFM3-VL-2B",
           "creator": "Liquid AI",
           "score": 2
@@ -754,8 +759,8 @@
       "description": "Índice de domínio da AA para finanças e contabilidade",
       "unit": "índice (0–100)",
       "is_fraction": false,
-      "models_evaluated": 198,
-      "families_evaluated": 106,
+      "models_evaluated": 199,
+      "families_evaluated": 107,
       "top": [
         {
           "model": "Gemini 4 Neon",
@@ -765,7 +770,7 @@
           "release_date": "2026-11-18",
           "price_1m_blended": 6,
           "cost_per_task": 6.44,
-          "tok_per_sec": 114,
+          "tok_per_sec": 110,
           "open_weights": null
         },
         {
@@ -776,7 +781,7 @@
           "release_date": "2026-11-09",
           "price_1m_blended": 16,
           "cost_per_task": 26.54,
-          "tok_per_sec": 109,
+          "tok_per_sec": 108,
           "open_weights": null
         },
         {
@@ -787,7 +792,7 @@
           "release_date": "2026-10-28",
           "price_1m_blended": 8,
           "cost_per_task": 7.76,
-          "tok_per_sec": 80,
+          "tok_per_sec": 77,
           "open_weights": null
         },
         {
@@ -798,7 +803,7 @@
           "release_date": "2026-12-11",
           "price_1m_blended": 16,
           "cost_per_task": 6.13,
-          "tok_per_sec": 60,
+          "tok_per_sec": 62,
           "open_weights": null
         },
         {
@@ -809,7 +814,7 @@
           "release_date": "2026-11-17",
           "price_1m_blended": 16,
           "cost_per_task": 4,
-          "tok_per_sec": 40,
+          "tok_per_sec": 42,
           "open_weights": null
         },
         {
@@ -820,7 +825,7 @@
           "release_date": "2026-09-22",
           "price_1m_blended": 8,
           "cost_per_task": 10.04,
-          "tok_per_sec": 117,
+          "tok_per_sec": 111,
           "open_weights": null
         },
         {
@@ -831,7 +836,7 @@
           "release_date": "2026-11-12",
           "price_1m_blended": 3,
           "cost_per_task": 3.16,
-          "tok_per_sec": 194,
+          "tok_per_sec": 205,
           "open_weights": null
         },
         {
@@ -842,7 +847,7 @@
           "release_date": "2026-09-03",
           "price_1m_blended": 20,
           "cost_per_task": 3.91,
-          "tok_per_sec": 49,
+          "tok_per_sec": 57,
           "open_weights": null
         },
         {
@@ -853,7 +858,7 @@
           "release_date": "2026-11-17",
           "price_1m_blended": 4,
           "cost_per_task": 1.01,
-          "tok_per_sec": 64,
+          "tok_per_sec": 69,
           "open_weights": null
         },
         {
@@ -864,7 +869,7 @@
           "release_date": "2026-09-28",
           "price_1m_blended": 4,
           "cost_per_task": 10.02,
-          "tok_per_sec": 148,
+          "tok_per_sec": 151,
           "open_weights": null
         },
         {
@@ -886,7 +891,7 @@
           "release_date": "2026-09-30",
           "price_1m_blended": 8,
           "cost_per_task": 7.06,
-          "tok_per_sec": 61,
+          "tok_per_sec": 66,
           "open_weights": null
         },
         {
@@ -908,7 +913,7 @@
           "release_date": "2026-09-01",
           "price_1m_blended": 20,
           "cost_per_task": 12.99,
-          "tok_per_sec": 83,
+          "tok_per_sec": 88,
           "open_weights": null
         },
         {
@@ -919,7 +924,7 @@
           "release_date": "2026-11-16",
           "price_1m_blended": 2.25,
           "cost_per_task": 3.27,
-          "tok_per_sec": 95,
+          "tok_per_sec": 94,
           "open_weights": null
         },
         {
@@ -930,7 +935,7 @@
           "release_date": "2026-12-03",
           "price_1m_blended": 1.375,
           "cost_per_task": 1.74,
-          "tok_per_sec": 77,
+          "tok_per_sec": 78,
           "open_weights": null
         },
         {
@@ -941,7 +946,7 @@
           "release_date": "2026-10-23",
           "price_1m_blended": 4,
           "cost_per_task": 3.68,
-          "tok_per_sec": 29,
+          "tok_per_sec": 30,
           "open_weights": null
         },
         {
@@ -952,7 +957,7 @@
           "release_date": "2026-11-30",
           "price_1m_blended": 1.425,
           "cost_per_task": 1.48,
-          "tok_per_sec": 129,
+          "tok_per_sec": 130,
           "open_weights": null
         },
         {
@@ -963,7 +968,7 @@
           "release_date": "2026-09-21",
           "price_1m_blended": 3,
           "cost_per_task": 12.43,
-          "tok_per_sec": 99,
+          "tok_per_sec": 100,
           "open_weights": null
         },
         {
@@ -1495,6 +1500,11 @@
           "score": 8
         },
         {
+          "model": "Gemma 4 12B",
+          "creator": "Google",
+          "score": 8
+        },
+        {
           "model": "Gemma 4 26B A4B",
           "creator": "Google",
           "score": 7
@@ -1529,7 +1539,7 @@
           "release_date": "2026-11-09",
           "price_1m_blended": 16,
           "cost_per_task": 26.54,
-          "tok_per_sec": 109,
+          "tok_per_sec": 108,
           "open_weights": null
         },
         {
@@ -1540,7 +1550,7 @@
           "release_date": "2026-11-18",
           "price_1m_blended": 6,
           "cost_per_task": 6.44,
-          "tok_per_sec": 114,
+          "tok_per_sec": 110,
           "open_weights": null
         },
         {
@@ -1551,7 +1561,7 @@
           "release_date": "2026-12-11",
           "price_1m_blended": 16,
           "cost_per_task": 6.13,
-          "tok_per_sec": 60,
+          "tok_per_sec": 62,
           "open_weights": null
         },
         {
@@ -1562,7 +1572,7 @@
           "release_date": "2026-11-17",
           "price_1m_blended": 16,
           "cost_per_task": 4,
-          "tok_per_sec": 40,
+          "tok_per_sec": 42,
           "open_weights": null
         },
         {
@@ -1573,7 +1583,7 @@
           "release_date": "2026-10-28",
           "price_1m_blended": 8,
           "cost_per_task": 7.76,
-          "tok_per_sec": 80,
+          "tok_per_sec": 77,
           "open_weights": null
         },
         {
@@ -1584,7 +1594,7 @@
           "release_date": "2026-09-22",
           "price_1m_blended": 8,
           "cost_per_task": 10.04,
-          "tok_per_sec": 117,
+          "tok_per_sec": 111,
           "open_weights": null
         },
         {
@@ -1595,7 +1605,7 @@
           "release_date": "2026-11-17",
           "price_1m_blended": 4,
           "cost_per_task": 1.01,
-          "tok_per_sec": 64,
+          "tok_per_sec": 69,
           "open_weights": null
         },
         {
@@ -1606,7 +1616,7 @@
           "release_date": "2026-09-28",
           "price_1m_blended": 4,
           "cost_per_task": 10.02,
-          "tok_per_sec": 148,
+          "tok_per_sec": 151,
           "open_weights": null
         },
         {
@@ -1617,7 +1627,7 @@
           "release_date": "2026-09-01",
           "price_1m_blended": 20,
           "cost_per_task": 12.99,
-          "tok_per_sec": 83,
+          "tok_per_sec": 88,
           "open_weights": null
         },
         {
@@ -1639,7 +1649,7 @@
           "release_date": "2026-09-03",
           "price_1m_blended": 20,
           "cost_per_task": 3.91,
-          "tok_per_sec": 49,
+          "tok_per_sec": 57,
           "open_weights": null
         },
         {
@@ -1650,7 +1660,7 @@
           "release_date": "2026-10-23",
           "price_1m_blended": 4,
           "cost_per_task": 3.68,
-          "tok_per_sec": 29,
+          "tok_per_sec": 30,
           "open_weights": null
         },
         {
@@ -1661,7 +1671,7 @@
           "release_date": "2026-11-12",
           "price_1m_blended": 3,
           "cost_per_task": 3.16,
-          "tok_per_sec": 194,
+          "tok_per_sec": 205,
           "open_weights": null
         },
         {
@@ -1683,7 +1693,7 @@
           "release_date": "2026-09-30",
           "price_1m_blended": 8,
           "cost_per_task": 7.06,
-          "tok_per_sec": 61,
+          "tok_per_sec": 66,
           "open_weights": null
         },
         {
@@ -1694,7 +1704,7 @@
           "release_date": "2026-11-16",
           "price_1m_blended": 2.25,
           "cost_per_task": 3.27,
-          "tok_per_sec": 95,
+          "tok_per_sec": 94,
           "open_weights": null
         },
         {
@@ -1705,7 +1715,7 @@
           "release_date": "2026-12-03",
           "price_1m_blended": 1.375,
           "cost_per_task": 1.74,
-          "tok_per_sec": 77,
+          "tok_per_sec": 78,
           "open_weights": null
         },
         {
@@ -1716,7 +1726,7 @@
           "release_date": "2026-09-21",
           "price_1m_blended": 3,
           "cost_per_task": 12.43,
-          "tok_per_sec": 99,
+          "tok_per_sec": 100,
           "open_weights": null
         },
         {
@@ -1727,7 +1737,7 @@
           "release_date": "2026-10-12",
           "price_1m_blended": 8,
           "cost_per_task": 4.56,
-          "tok_per_sec": 110,
+          "tok_per_sec": 123,
           "open_weights": null
         },
         {
@@ -1738,7 +1748,7 @@
           "release_date": "2026-07-24",
           "price_1m_blended": 10,
           "cost_per_task": 11.82,
-          "tok_per_sec": 75,
+          "tok_per_sec": 81,
           "open_weights": null
         }
       ],
@@ -2307,8 +2317,8 @@
       "description": "Índice de domínio da AA para direito",
       "unit": "índice (0–100)",
       "is_fraction": false,
-      "models_evaluated": 198,
-      "families_evaluated": 106,
+      "models_evaluated": 199,
+      "families_evaluated": 107,
       "top": [
         {
           "model": "Gemini 4 Neon",
@@ -2318,7 +2328,7 @@
           "release_date": "2026-11-18",
           "price_1m_blended": 6,
           "cost_per_task": 6.44,
-          "tok_per_sec": 114,
+          "tok_per_sec": 110,
           "open_weights": null
         },
         {
@@ -2329,7 +2339,7 @@
           "release_date": "2026-11-09",
           "price_1m_blended": 16,
           "cost_per_task": 26.54,
-          "tok_per_sec": 109,
+          "tok_per_sec": 108,
           "open_weights": null
         },
         {
@@ -2340,7 +2350,7 @@
           "release_date": "2026-10-28",
           "price_1m_blended": 8,
           "cost_per_task": 7.76,
-          "tok_per_sec": 80,
+          "tok_per_sec": 77,
           "open_weights": null
         },
         {
@@ -2351,7 +2361,7 @@
           "release_date": "2026-12-11",
           "price_1m_blended": 16,
           "cost_per_task": 18.53,
-          "tok_per_sec": 57,
+          "tok_per_sec": 61,
           "open_weights": null
         },
         {
@@ -2362,7 +2372,7 @@
           "release_date": "2026-11-17",
           "price_1m_blended": 16,
           "cost_per_task": 4,
-          "tok_per_sec": 40,
+          "tok_per_sec": 42,
           "open_weights": null
         },
         {
@@ -2373,7 +2383,7 @@
           "release_date": "2026-09-22",
           "price_1m_blended": 8,
           "cost_per_task": 10.04,
-          "tok_per_sec": 117,
+          "tok_per_sec": 111,
           "open_weights": null
         },
         {
@@ -2384,7 +2394,7 @@
           "release_date": "2026-11-12",
           "price_1m_blended": 3,
           "cost_per_task": 3.16,
-          "tok_per_sec": 194,
+          "tok_per_sec": 205,
           "open_weights": null
         },
         {
@@ -2395,7 +2405,7 @@
           "release_date": "2026-09-03",
           "price_1m_blended": 20,
           "cost_per_task": 3.91,
-          "tok_per_sec": 49,
+          "tok_per_sec": 57,
           "open_weights": null
         },
         {
@@ -2406,7 +2416,7 @@
           "release_date": "2026-11-17",
           "price_1m_blended": 4,
           "cost_per_task": 1.01,
-          "tok_per_sec": 64,
+          "tok_per_sec": 69,
           "open_weights": null
         },
         {
@@ -2417,7 +2427,7 @@
           "release_date": "2026-09-30",
           "price_1m_blended": 8,
           "cost_per_task": 7.06,
-          "tok_per_sec": 61,
+          "tok_per_sec": 66,
           "open_weights": null
         },
         {
@@ -2428,7 +2438,7 @@
           "release_date": "2026-09-01",
           "price_1m_blended": 20,
           "cost_per_task": 12.99,
-          "tok_per_sec": 83,
+          "tok_per_sec": 88,
           "open_weights": null
         },
         {
@@ -2439,7 +2449,7 @@
           "release_date": "2026-09-29",
           "price_1m_blended": 4,
           "cost_per_task": 0.85,
-          "tok_per_sec": 44,
+          "tok_per_sec": 49,
           "open_weights": null
         },
         {
@@ -2450,7 +2460,7 @@
           "release_date": "2026-09-28",
           "price_1m_blended": 4,
           "cost_per_task": 10.02,
-          "tok_per_sec": 148,
+          "tok_per_sec": 151,
           "open_weights": null
         },
         {
@@ -2461,7 +2471,7 @@
           "release_date": "2026-07-24",
           "price_1m_blended": 10,
           "cost_per_task": 11.82,
-          "tok_per_sec": 75,
+          "tok_per_sec": 81,
           "open_weights": null
         },
         {
@@ -2483,7 +2493,7 @@
           "release_date": "2026-11-16",
           "price_1m_blended": 2.25,
           "cost_per_task": 3.27,
-          "tok_per_sec": 95,
+          "tok_per_sec": 94,
           "open_weights": null
         },
         {
@@ -2494,7 +2504,7 @@
           "release_date": "2026-10-23",
           "price_1m_blended": 4,
           "cost_per_task": 3.68,
-          "tok_per_sec": 29,
+          "tok_per_sec": 30,
           "open_weights": null
         },
         {
@@ -2505,7 +2515,7 @@
           "release_date": "2026-11-30",
           "price_1m_blended": 1.425,
           "cost_per_task": 1.48,
-          "tok_per_sec": 129,
+          "tok_per_sec": 130,
           "open_weights": null
         },
         {
@@ -2516,7 +2526,7 @@
           "release_date": "2026-09-21",
           "price_1m_blended": 3,
           "cost_per_task": 9.39,
-          "tok_per_sec": 96,
+          "tok_per_sec": 102,
           "open_weights": null
         },
         {
@@ -2527,7 +2537,7 @@
           "release_date": "2026-10-12",
           "price_1m_blended": 8,
           "cost_per_task": 6.95,
-          "tok_per_sec": 113,
+          "tok_per_sec": 126,
           "open_weights": null
         }
       ],
@@ -3053,6 +3063,11 @@
           "score": 7
         },
         {
+          "model": "Gemma 4 12B",
+          "creator": "Google",
+          "score": 7
+        },
+        {
           "model": "LFM3-VL-2B",
           "creator": "Liquid AI",
           "score": 5
@@ -3071,8 +3086,8 @@
       "description": "Índice de domínio da AA para saúde e medicina; inclui o MLCR-AA, de raciocínio sobre registros médicos longos",
       "unit": "índice (0–100)",
       "is_fraction": false,
-      "models_evaluated": 132,
-      "families_evaluated": 73,
+      "models_evaluated": 133,
+      "families_evaluated": 74,
       "top": [
         {
           "model": "Claude Fable 5.2",
@@ -3082,7 +3097,7 @@
           "release_date": "2026-11-09",
           "price_1m_blended": 16,
           "cost_per_task": 26.54,
-          "tok_per_sec": 109,
+          "tok_per_sec": 108,
           "open_weights": null
         },
         {
@@ -3093,7 +3108,18 @@
           "release_date": "2026-11-18",
           "price_1m_blended": 6,
           "cost_per_task": 6.44,
-          "tok_per_sec": 114,
+          "tok_per_sec": 110,
+          "open_weights": null
+        },
+        {
+          "model": "GPT-6.3 Astra",
+          "variant": "Max",
+          "creator": "OpenAI",
+          "score": 58,
+          "release_date": "2026-12-11",
+          "price_1m_blended": 16,
+          "cost_per_task": 6.13,
+          "tok_per_sec": 62,
           "open_weights": null
         },
         {
@@ -3104,7 +3130,7 @@
           "release_date": "2026-09-22",
           "price_1m_blended": 8,
           "cost_per_task": 10.04,
-          "tok_per_sec": 117,
+          "tok_per_sec": 111,
           "open_weights": null
         },
         {
@@ -3115,7 +3141,7 @@
           "release_date": "2026-10-28",
           "price_1m_blended": 8,
           "cost_per_task": 7.76,
-          "tok_per_sec": 80,
+          "tok_per_sec": 77,
           "open_weights": null
         },
         {
@@ -3126,7 +3152,7 @@
           "release_date": "2026-11-17",
           "price_1m_blended": 16,
           "cost_per_task": 4,
-          "tok_per_sec": 40,
+          "tok_per_sec": 42,
           "open_weights": null
         },
         {
@@ -3137,7 +3163,7 @@
           "release_date": "2026-09-28",
           "price_1m_blended": 4,
           "cost_per_task": 10.02,
-          "tok_per_sec": 148,
+          "tok_per_sec": 151,
           "open_weights": null
         },
         {
@@ -3148,7 +3174,7 @@
           "release_date": "2026-09-03",
           "price_1m_blended": 20,
           "cost_per_task": 7.09,
-          "tok_per_sec": 49,
+          "tok_per_sec": 56,
           "open_weights": null
         },
         {
@@ -3159,7 +3185,7 @@
           "release_date": "2026-11-17",
           "price_1m_blended": 4,
           "cost_per_task": 1.01,
-          "tok_per_sec": 64,
+          "tok_per_sec": 69,
           "open_weights": null
         },
         {
@@ -3170,7 +3196,7 @@
           "release_date": "2026-11-12",
           "price_1m_blended": 3,
           "cost_per_task": 3.16,
-          "tok_per_sec": 194,
+          "tok_per_sec": 205,
           "open_weights": null
         },
         {
@@ -3192,7 +3218,7 @@
           "release_date": "2026-10-23",
           "price_1m_blended": 4,
           "cost_per_task": 3.68,
-          "tok_per_sec": 29,
+          "tok_per_sec": 30,
           "open_weights": null
         },
         {
@@ -3214,7 +3240,7 @@
           "release_date": "2026-09-01",
           "price_1m_blended": 20,
           "cost_per_task": 12.99,
-          "tok_per_sec": 83,
+          "tok_per_sec": 88,
           "open_weights": null
         },
         {
@@ -3225,7 +3251,7 @@
           "release_date": "2026-09-30",
           "price_1m_blended": 8,
           "cost_per_task": 7.06,
-          "tok_per_sec": 61,
+          "tok_per_sec": 66,
           "open_weights": null
         },
         {
@@ -3236,7 +3262,7 @@
           "release_date": "2026-10-12",
           "price_1m_blended": 8,
           "cost_per_task": 6.95,
-          "tok_per_sec": 113,
+          "tok_per_sec": 126,
           "open_weights": null
         },
         {
@@ -3247,7 +3273,7 @@
           "release_date": "2026-11-16",
           "price_1m_blended": 2.25,
           "cost_per_task": 3.27,
-          "tok_per_sec": 95,
+          "tok_per_sec": 94,
           "open_weights": null
         },
         {
@@ -3258,7 +3284,7 @@
           "release_date": "2026-12-03",
           "price_1m_blended": 1.375,
           "cost_per_task": 1.74,
-          "tok_per_sec": 77,
+          "tok_per_sec": 78,
           "open_weights": null
         },
         {
@@ -3269,7 +3295,7 @@
           "release_date": "2026-11-30",
           "price_1m_blended": 1.425,
           "cost_per_task": 1.48,
-          "tok_per_sec": 129,
+          "tok_per_sec": 130,
           "open_weights": null
         },
         {
@@ -3280,18 +3306,7 @@
           "release_date": "2026-09-21",
           "price_1m_blended": 3,
           "cost_per_task": 12.43,
-          "tok_per_sec": 99,
-          "open_weights": null
-        },
-        {
-          "model": "Claude Opus 5",
-          "variant": "Max",
-          "creator": "Anthropic",
-          "score": 47,
-          "release_date": "2026-07-24",
-          "price_1m_blended": 10,
-          "cost_per_task": 11.82,
-          "tok_per_sec": 75,
+          "tok_per_sec": 100,
           "open_weights": null
         }
       ],
@@ -3305,6 +3320,11 @@
           "model": "Gemini 4 Neon",
           "creator": "Google",
           "score": 60
+        },
+        {
+          "model": "GPT-6.3 Astra",
+          "creator": "OpenAI",
+          "score": 58
         },
         {
           "model": "Claude Opus 5.5",
@@ -3670,8 +3690,8 @@
       "description": "Índice de domínio da AA para engenharia",
       "unit": "índice (0–100)",
       "is_fraction": false,
-      "models_evaluated": 187,
-      "families_evaluated": 101,
+      "models_evaluated": 188,
+      "families_evaluated": 102,
       "top": [
         {
           "model": "Claude Fable 5.2",
@@ -3681,7 +3701,7 @@
           "release_date": "2026-11-09",
           "price_1m_blended": 16,
           "cost_per_task": 26.54,
-          "tok_per_sec": 109,
+          "tok_per_sec": 108,
           "open_weights": null
         },
         {
@@ -3692,7 +3712,7 @@
           "release_date": "2026-12-11",
           "price_1m_blended": 16,
           "cost_per_task": 6.13,
-          "tok_per_sec": 60,
+          "tok_per_sec": 62,
           "open_weights": null
         },
         {
@@ -3703,7 +3723,7 @@
           "release_date": "2026-11-18",
           "price_1m_blended": 6,
           "cost_per_task": 6.44,
-          "tok_per_sec": 114,
+          "tok_per_sec": 110,
           "open_weights": null
         },
         {
@@ -3714,7 +3734,7 @@
           "release_date": "2026-11-17",
           "price_1m_blended": 16,
           "cost_per_task": 4,
-          "tok_per_sec": 40,
+          "tok_per_sec": 42,
           "open_weights": null
         },
         {
@@ -3725,7 +3745,7 @@
           "release_date": "2026-10-28",
           "price_1m_blended": 8,
           "cost_per_task": 7.76,
-          "tok_per_sec": 80,
+          "tok_per_sec": 77,
           "open_weights": null
         },
         {
@@ -3736,7 +3756,7 @@
           "release_date": "2026-09-22",
           "price_1m_blended": 8,
           "cost_per_task": 10.04,
-          "tok_per_sec": 117,
+          "tok_per_sec": 111,
           "open_weights": null
         },
         {
@@ -3747,7 +3767,7 @@
           "release_date": "2026-09-03",
           "price_1m_blended": 20,
           "cost_per_task": 7.09,
-          "tok_per_sec": 49,
+          "tok_per_sec": 56,
           "open_weights": null
         },
         {
@@ -3758,7 +3778,7 @@
           "release_date": "2026-11-17",
           "price_1m_blended": 4,
           "cost_per_task": 1.01,
-          "tok_per_sec": 64,
+          "tok_per_sec": 69,
           "open_weights": null
         },
         {
@@ -3769,7 +3789,7 @@
           "release_date": "2026-11-12",
           "price_1m_blended": 3,
           "cost_per_task": 3.16,
-          "tok_per_sec": 194,
+          "tok_per_sec": 205,
           "open_weights": null
         },
         {
@@ -3780,7 +3800,7 @@
           "release_date": "2026-09-28",
           "price_1m_blended": 4,
           "cost_per_task": 10.02,
-          "tok_per_sec": 148,
+          "tok_per_sec": 151,
           "open_weights": null
         },
         {
@@ -3802,7 +3822,7 @@
           "release_date": "2026-09-01",
           "price_1m_blended": 20,
           "cost_per_task": 12.99,
-          "tok_per_sec": 83,
+          "tok_per_sec": 88,
           "open_weights": null
         },
         {
@@ -3813,7 +3833,7 @@
           "release_date": "2026-09-30",
           "price_1m_blended": 8,
           "cost_per_task": 7.06,
-          "tok_per_sec": 61,
+          "tok_per_sec": 66,
           "open_weights": null
         },
         {
@@ -3824,7 +3844,7 @@
           "release_date": "2026-10-26",
           "price_1m_blended": 2,
           "cost_per_task": 0.96,
-          "tok_per_sec": 65,
+          "tok_per_sec": 67,
           "open_weights": null
         },
         {
@@ -3846,7 +3866,7 @@
           "release_date": "2026-12-03",
           "price_1m_blended": 1.375,
           "cost_per_task": 1.74,
-          "tok_per_sec": 77,
+          "tok_per_sec": 78,
           "open_weights": null
         },
         {
@@ -3857,7 +3877,7 @@
           "release_date": "2026-10-23",
           "price_1m_blended": 4,
           "cost_per_task": 3.68,
-          "tok_per_sec": 29,
+          "tok_per_sec": 30,
           "open_weights": null
         },
         {
@@ -3868,7 +3888,7 @@
           "release_date": "2026-07-24",
           "price_1m_blended": 10,
           "cost_per_task": 11.82,
-          "tok_per_sec": 75,
+          "tok_per_sec": 81,
           "open_weights": null
         },
         {
@@ -3879,7 +3899,7 @@
           "release_date": "2026-10-12",
           "price_1m_blended": 8,
           "cost_per_task": 6.95,
-          "tok_per_sec": 113,
+          "tok_per_sec": 126,
           "open_weights": null
         },
         {
@@ -3890,7 +3910,7 @@
           "release_date": "2026-11-16",
           "price_1m_blended": 2.25,
           "cost_per_task": 3.27,
-          "tok_per_sec": 95,
+          "tok_per_sec": 94,
           "open_weights": null
         }
       ],
@@ -4386,6 +4406,11 @@
           "score": 10
         },
         {
+          "model": "Gemma 4 12B",
+          "creator": "Google",
+          "score": 10
+        },
+        {
           "model": "K2 Horizon 0.9B",
           "creator": "Institute of Foundation Models",
           "score": 8
@@ -4409,8 +4434,8 @@
       "description": "Índice de domínio da AA para economia",
       "unit": "índice (0–100)",
       "is_fraction": false,
-      "models_evaluated": 198,
-      "families_evaluated": 106,
+      "models_evaluated": 199,
+      "families_evaluated": 107,
       "top": [
         {
           "model": "Claude Fable 5.2",
@@ -4420,7 +4445,7 @@
           "release_date": "2026-11-09",
           "price_1m_blended": 16,
           "cost_per_task": 26.54,
-          "tok_per_sec": 109,
+          "tok_per_sec": 108,
           "open_weights": null
         },
         {
@@ -4431,7 +4456,7 @@
           "release_date": "2026-11-18",
           "price_1m_blended": 6,
           "cost_per_task": 6.44,
-          "tok_per_sec": 114,
+          "tok_per_sec": 110,
           "open_weights": null
         },
         {
@@ -4442,7 +4467,7 @@
           "release_date": "2026-12-11",
           "price_1m_blended": 16,
           "cost_per_task": 6.13,
-          "tok_per_sec": 60,
+          "tok_per_sec": 62,
           "open_weights": null
         },
         {
@@ -4453,7 +4478,7 @@
           "release_date": "2026-11-17",
           "price_1m_blended": 16,
           "cost_per_task": 4,
-          "tok_per_sec": 40,
+          "tok_per_sec": 42,
           "open_weights": null
         },
         {
@@ -4464,7 +4489,7 @@
           "release_date": "2026-10-28",
           "price_1m_blended": 8,
           "cost_per_task": 7.76,
-          "tok_per_sec": 80,
+          "tok_per_sec": 77,
           "open_weights": null
         },
         {
@@ -4475,7 +4500,7 @@
           "release_date": "2026-09-22",
           "price_1m_blended": 8,
           "cost_per_task": 10.04,
-          "tok_per_sec": 117,
+          "tok_per_sec": 111,
           "open_weights": null
         },
         {
@@ -4486,7 +4511,7 @@
           "release_date": "2026-09-01",
           "price_1m_blended": 20,
           "cost_per_task": 12.99,
-          "tok_per_sec": 83,
+          "tok_per_sec": 88,
           "open_weights": null
         },
         {
@@ -4497,7 +4522,7 @@
           "release_date": "2026-09-03",
           "price_1m_blended": 20,
           "cost_per_task": 3.91,
-          "tok_per_sec": 49,
+          "tok_per_sec": 57,
           "open_weights": null
         },
         {
@@ -4508,7 +4533,7 @@
           "release_date": "2026-11-17",
           "price_1m_blended": 4,
           "cost_per_task": 1.01,
-          "tok_per_sec": 64,
+          "tok_per_sec": 69,
           "open_weights": null
         },
         {
@@ -4530,7 +4555,7 @@
           "release_date": "2026-11-12",
           "price_1m_blended": 3,
           "cost_per_task": 3.16,
-          "tok_per_sec": 194,
+          "tok_per_sec": 205,
           "open_weights": null
         },
         {
@@ -4541,7 +4566,7 @@
           "release_date": "2026-09-28",
           "price_1m_blended": 4,
           "cost_per_task": 10.02,
-          "tok_per_sec": 148,
+          "tok_per_sec": 151,
           "open_weights": null
         },
         {
@@ -4563,7 +4588,7 @@
           "release_date": "2026-09-30",
           "price_1m_blended": 8,
           "cost_per_task": 7.06,
-          "tok_per_sec": 61,
+          "tok_per_sec": 66,
           "open_weights": null
         },
         {
@@ -4574,7 +4599,7 @@
           "release_date": "2026-11-16",
           "price_1m_blended": 2.25,
           "cost_per_task": 3.27,
-          "tok_per_sec": 95,
+          "tok_per_sec": 94,
           "open_weights": null
         },
         {
@@ -4585,7 +4610,7 @@
           "release_date": "2026-12-03",
           "price_1m_blended": 1.375,
           "cost_per_task": 1.74,
-          "tok_per_sec": 77,
+          "tok_per_sec": 78,
           "open_weights": null
         },
         {
@@ -4596,7 +4621,7 @@
           "release_date": "2026-10-12",
           "price_1m_blended": 8,
           "cost_per_task": 6.95,
-          "tok_per_sec": 113,
+          "tok_per_sec": 126,
           "open_weights": null
         },
         {
@@ -4607,7 +4632,7 @@
           "release_date": "2026-10-23",
           "price_1m_blended": 4,
           "cost_per_task": 3.68,
-          "tok_per_sec": 29,
+          "tok_per_sec": 30,
           "open_weights": null
         },
         {
@@ -4618,7 +4643,7 @@
           "release_date": "2026-07-24",
           "price_1m_blended": 10,
           "cost_per_task": 11.82,
-          "tok_per_sec": 75,
+          "tok_per_sec": 81,
           "open_weights": null
         },
         {
@@ -4629,7 +4654,7 @@
           "release_date": "2026-10-26",
           "price_1m_blended": 2,
           "cost_per_task": 0.96,
-          "tok_per_sec": 65,
+          "tok_per_sec": 67,
           "open_weights": null
         }
       ],
@@ -5155,6 +5180,11 @@
           "score": 8
         },
         {
+          "model": "Gemma 4 12B",
+          "creator": "Google",
+          "score": 8
+        },
+        {
           "model": "LFM3-VL-2B",
           "creator": "Liquid AI",
           "score": 5
@@ -5176,7 +5206,7 @@
           "variant": "low",
           "intelligence": 54,
           "cost_per_task": 3.1,
-          "tok_per_sec": 107
+          "tok_per_sec": 108
         },
         {
           "variant": "medium",
@@ -5194,13 +5224,13 @@
           "variant": "xhigh",
           "intelligence": 62,
           "cost_per_task": 14.83,
-          "tok_per_sec": 108
+          "tok_per_sec": 107
         },
         {
           "variant": "max",
           "intelligence": 65,
           "cost_per_task": 26.54,
-          "tok_per_sec": 109
+          "tok_per_sec": 108
         }
       ]
     },
@@ -5212,37 +5242,37 @@
           "variant": "low",
           "intelligence": 43,
           "cost_per_task": 0.39,
-          "tok_per_sec": 56
+          "tok_per_sec": 57
         },
         {
           "variant": "medium",
           "intelligence": 57,
           "cost_per_task": 1.01,
-          "tok_per_sec": 59
+          "tok_per_sec": 60
         },
         {
           "variant": "high",
           "intelligence": 61,
           "cost_per_task": 1.95,
-          "tok_per_sec": 57
+          "tok_per_sec": 59
         },
         {
           "variant": "xhigh",
           "intelligence": 62,
           "cost_per_task": 2.74,
-          "tok_per_sec": 59
+          "tok_per_sec": 61
         },
         {
           "variant": "max",
           "intelligence": 64,
           "cost_per_task": 6.13,
-          "tok_per_sec": 60
+          "tok_per_sec": 62
         },
         {
           "variant": "persistent",
           "intelligence": 63,
           "cost_per_task": 18.53,
-          "tok_per_sec": 57
+          "tok_per_sec": 61
         }
       ]
     },
@@ -5254,25 +5284,25 @@
           "variant": "low",
           "intelligence": 44,
           "cost_per_task": 0.88,
-          "tok_per_sec": 122
+          "tok_per_sec": 127
         },
         {
           "variant": "medium",
           "intelligence": 55,
           "cost_per_task": 1.9,
-          "tok_per_sec": 128
+          "tok_per_sec": 133
         },
         {
           "variant": "high",
           "intelligence": 60,
           "cost_per_task": 3.74,
-          "tok_per_sec": 126
+          "tok_per_sec": 131
         },
         {
           "variant": "xhigh",
           "intelligence": 62,
           "cost_per_task": 6.44,
-          "tok_per_sec": 114
+          "tok_per_sec": 110
         }
       ]
     },
@@ -5284,31 +5314,31 @@
           "variant": "low",
           "intelligence": 46,
           "cost_per_task": 0.66,
-          "tok_per_sec": 37
+          "tok_per_sec": 41
         },
         {
           "variant": "medium",
           "intelligence": 57,
           "cost_per_task": 1.62,
-          "tok_per_sec": 40
+          "tok_per_sec": 45
         },
         {
           "variant": "high",
           "intelligence": 60,
           "cost_per_task": 2.07,
-          "tok_per_sec": 38
+          "tok_per_sec": 41
         },
         {
           "variant": "xhigh",
           "intelligence": 62,
           "cost_per_task": 2.52,
-          "tok_per_sec": 39
+          "tok_per_sec": 42
         },
         {
           "variant": "max",
           "intelligence": 62,
           "cost_per_task": 4,
-          "tok_per_sec": 40
+          "tok_per_sec": 42
         }
       ]
     },
@@ -5320,19 +5350,19 @@
           "variant": "low",
           "intelligence": 54,
           "cost_per_task": 7.19,
-          "tok_per_sec": 75
+          "tok_per_sec": 80
         },
         {
           "variant": "medium",
           "intelligence": 58,
           "cost_per_task": 6.59,
-          "tok_per_sec": 83
+          "tok_per_sec": 84
         },
         {
           "variant": "high",
           "intelligence": 60,
           "cost_per_task": 7.76,
-          "tok_per_sec": 80
+          "tok_per_sec": 77
         }
       ]
     },
@@ -5344,7 +5374,7 @@
           "variant": "low",
           "intelligence": 35,
           "cost_per_task": 0.98,
-          "tok_per_sec": 109
+          "tok_per_sec": 108
         },
         {
           "variant": "medium",
@@ -5356,19 +5386,19 @@
           "variant": "high",
           "intelligence": 52,
           "cost_per_task": 3.46,
-          "tok_per_sec": 111
+          "tok_per_sec": 112
         },
         {
           "variant": "xhigh",
           "intelligence": 58,
           "cost_per_task": 6.05,
-          "tok_per_sec": 112
+          "tok_per_sec": 113
         },
         {
           "variant": "max",
           "intelligence": 59,
           "cost_per_task": 10.04,
-          "tok_per_sec": 117
+          "tok_per_sec": 111
         }
       ]
     },
@@ -5380,31 +5410,31 @@
           "variant": "low",
           "intelligence": 43,
           "cost_per_task": 1.54,
-          "tok_per_sec": 54
+          "tok_per_sec": 64
         },
         {
           "variant": "medium",
           "intelligence": 52,
           "cost_per_task": 3,
-          "tok_per_sec": 52
+          "tok_per_sec": 59
         },
         {
           "variant": "high",
           "intelligence": 55,
           "cost_per_task": 3.45,
-          "tok_per_sec": 50
+          "tok_per_sec": 58
         },
         {
           "variant": "xhigh",
           "intelligence": 55,
           "cost_per_task": 3.91,
-          "tok_per_sec": 49
+          "tok_per_sec": 57
         },
         {
           "variant": "max",
           "intelligence": 57,
           "cost_per_task": 7.09,
-          "tok_per_sec": 49
+          "tok_per_sec": 56
         }
       ]
     },
@@ -5416,31 +5446,31 @@
           "variant": "low",
           "intelligence": 41,
           "cost_per_task": 0.18,
-          "tok_per_sec": 62
+          "tok_per_sec": 65
         },
         {
           "variant": "medium",
           "intelligence": 52,
           "cost_per_task": 0.41,
-          "tok_per_sec": 65
+          "tok_per_sec": 68
         },
         {
           "variant": "high",
           "intelligence": 55,
           "cost_per_task": 0.56,
-          "tok_per_sec": 62
+          "tok_per_sec": 68
         },
         {
           "variant": "xhigh",
           "intelligence": 56,
           "cost_per_task": 0.65,
-          "tok_per_sec": 64
+          "tok_per_sec": 68
         },
         {
           "variant": "max",
           "intelligence": 57,
           "cost_per_task": 1.01,
-          "tok_per_sec": 64
+          "tok_per_sec": 69
         }
       ]
     },
@@ -5452,31 +5482,31 @@
           "variant": "low",
           "intelligence": 26,
           "cost_per_task": 0.51,
-          "tok_per_sec": 138
+          "tok_per_sec": 137
         },
         {
           "variant": "medium",
           "intelligence": 31,
           "cost_per_task": 0.78,
-          "tok_per_sec": 141
+          "tok_per_sec": 142
         },
         {
           "variant": "high",
           "intelligence": 41,
           "cost_per_task": 1.64,
-          "tok_per_sec": 142
+          "tok_per_sec": 149
         },
         {
           "variant": "xhigh",
           "intelligence": 50,
           "cost_per_task": 4.09,
-          "tok_per_sec": 144
+          "tok_per_sec": 145
         },
         {
           "variant": "max",
           "intelligence": 55,
           "cost_per_task": 10.02,
-          "tok_per_sec": 148
+          "tok_per_sec": 151
         }
       ]
     },
@@ -5488,25 +5518,25 @@
           "variant": "low",
           "intelligence": 35,
           "cost_per_task": 0.17,
-          "tok_per_sec": 47
+          "tok_per_sec": 51
         },
         {
           "variant": "medium",
           "intelligence": 46,
           "cost_per_task": 0.38,
-          "tok_per_sec": 46
+          "tok_per_sec": 51
         },
         {
           "variant": "high",
           "intelligence": 50,
           "cost_per_task": 0.64,
-          "tok_per_sec": 45
+          "tok_per_sec": 49
         },
         {
           "variant": "xhigh",
           "intelligence": 52,
           "cost_per_task": 0.85,
-          "tok_per_sec": 44
+          "tok_per_sec": 49
         },
         {
           "variant": "max",
@@ -5524,25 +5554,25 @@
           "variant": "low",
           "intelligence": 27,
           "cost_per_task": 0.37,
-          "tok_per_sec": 181
+          "tok_per_sec": 179
         },
         {
           "variant": "medium",
           "intelligence": 41,
           "cost_per_task": 0.8,
-          "tok_per_sec": 196
+          "tok_per_sec": 192
         },
         {
           "variant": "high",
           "intelligence": 51,
           "cost_per_task": 1.87,
-          "tok_per_sec": 190
+          "tok_per_sec": 203
         },
         {
           "variant": "xhigh",
           "intelligence": 54,
           "cost_per_task": 3.16,
-          "tok_per_sec": 194
+          "tok_per_sec": 205
         }
       ]
     },
@@ -5554,13 +5584,13 @@
           "variant": "medium",
           "intelligence": 48,
           "cost_per_task": 8.63,
-          "tok_per_sec": 61
+          "tok_per_sec": 63
         },
         {
           "variant": "high",
           "intelligence": 51,
           "cost_per_task": 7.06,
-          "tok_per_sec": 61
+          "tok_per_sec": 66
         }
       ]
     },
@@ -5572,37 +5602,37 @@
           "variant": "non-reasoning",
           "intelligence": 30,
           "cost_per_task": 0.23,
-          "tok_per_sec": 62
+          "tok_per_sec": 66
         },
         {
           "variant": "low",
           "intelligence": 29,
           "cost_per_task": 0.0713,
-          "tok_per_sec": 61
+          "tok_per_sec": 63
         },
         {
           "variant": "medium",
           "intelligence": 38,
           "cost_per_task": 0.17,
-          "tok_per_sec": 62
+          "tok_per_sec": 65
         },
         {
           "variant": "high",
           "intelligence": 43,
           "cost_per_task": 0.26,
-          "tok_per_sec": 65
+          "tok_per_sec": 67
         },
         {
           "variant": "xhigh",
           "intelligence": 45,
           "cost_per_task": 0.4,
-          "tok_per_sec": 65
+          "tok_per_sec": 64
         },
         {
           "variant": "max",
           "intelligence": 51,
           "cost_per_task": 0.96,
-          "tok_per_sec": 65
+          "tok_per_sec": 67
         }
       ]
     },
@@ -5614,31 +5644,31 @@
           "variant": "low",
           "intelligence": 39,
           "cost_per_task": 4.47,
-          "tok_per_sec": 86
+          "tok_per_sec": 89
         },
         {
           "variant": "medium",
           "intelligence": 43,
           "cost_per_task": 5.56,
-          "tok_per_sec": 85
+          "tok_per_sec": 90
         },
         {
           "variant": "high",
           "intelligence": 47,
           "cost_per_task": 7.54,
-          "tok_per_sec": 85
+          "tok_per_sec": 89
         },
         {
           "variant": "xhigh",
           "intelligence": 50,
           "cost_per_task": 10.85,
-          "tok_per_sec": 86
+          "tok_per_sec": 89
         },
         {
           "variant": "max",
           "intelligence": 49,
           "cost_per_task": 12.99,
-          "tok_per_sec": 83
+          "tok_per_sec": 88
         }
       ]
     },
@@ -5650,7 +5680,7 @@
           "variant": "low",
           "intelligence": 40,
           "cost_per_task": 1.32,
-          "tok_per_sec": 77
+          "tok_per_sec": 78
         },
         {
           "variant": "medium",
@@ -5662,19 +5692,19 @@
           "variant": "high",
           "intelligence": 40,
           "cost_per_task": 1.57,
-          "tok_per_sec": 79
+          "tok_per_sec": 80
         },
         {
           "variant": "xhigh",
           "intelligence": 42,
           "cost_per_task": 1.81,
-          "tok_per_sec": 81
+          "tok_per_sec": 74
         },
         {
           "variant": "max",
           "intelligence": 47,
           "cost_per_task": 1.74,
-          "tok_per_sec": 77
+          "tok_per_sec": 78
         }
       ]
     },
@@ -5686,13 +5716,13 @@
           "variant": "high",
           "intelligence": 41,
           "cost_per_task": 4.56,
-          "tok_per_sec": 110
+          "tok_per_sec": 123
         },
         {
           "variant": "max",
           "intelligence": 44,
           "cost_per_task": 6.95,
-          "tok_per_sec": 113
+          "tok_per_sec": 126
         }
       ]
     },
@@ -5704,13 +5734,13 @@
           "variant": "low",
           "intelligence": 31,
           "cost_per_task": 2.71,
-          "tok_per_sec": 86
+          "tok_per_sec": 91
         },
         {
           "variant": "high",
           "intelligence": 36,
           "cost_per_task": 3.3,
-          "tok_per_sec": 96
+          "tok_per_sec": 94
         },
         {
           "variant": "max",
@@ -5728,31 +5758,31 @@
           "variant": "low",
           "intelligence": 19,
           "cost_per_task": 0.12,
-          "tok_per_sec": 220
+          "tok_per_sec": 226
         },
         {
           "variant": "medium",
           "intelligence": 25,
           "cost_per_task": 0.34,
-          "tok_per_sec": 221
+          "tok_per_sec": 224
         },
         {
           "variant": "high",
           "intelligence": 30,
           "cost_per_task": 0.66,
-          "tok_per_sec": 228
+          "tok_per_sec": 234
         },
         {
           "variant": "xhigh",
           "intelligence": 35,
           "cost_per_task": 1.09,
-          "tok_per_sec": 239
+          "tok_per_sec": 242
         },
         {
           "variant": "max",
           "intelligence": 37,
           "cost_per_task": 1.87,
-          "tok_per_sec": 258
+          "tok_per_sec": 255
         }
       ]
     },
@@ -5764,13 +5794,13 @@
           "variant": "xhigh",
           "intelligence": 34,
           "cost_per_task": 0.15,
-          "tok_per_sec": 309
+          "tok_per_sec": 336
         },
         {
           "variant": "max",
           "intelligence": 36,
           "cost_per_task": 0.18,
-          "tok_per_sec": 312
+          "tok_per_sec": 316
         }
       ]
     },
@@ -5782,19 +5812,19 @@
           "variant": "low",
           "intelligence": 31,
           "cost_per_task": 3.72,
-          "tok_per_sec": 100
+          "tok_per_sec": 99
         },
         {
           "variant": "high",
           "intelligence": 35,
           "cost_per_task": 9.39,
-          "tok_per_sec": 96
+          "tok_per_sec": 102
         },
         {
           "variant": "xhigh",
           "intelligence": 35,
           "cost_per_task": 12.43,
-          "tok_per_sec": 99
+          "tok_per_sec": 100
         }
       ]
     },
@@ -5806,19 +5836,19 @@
           "variant": "non-reasoning",
           "intelligence": 19,
           "cost_per_task": 0.43,
-          "tok_per_sec": 198
+          "tok_per_sec": 214
         },
         {
           "variant": "high",
           "intelligence": 29,
           "cost_per_task": 0.46,
-          "tok_per_sec": 218
+          "tok_per_sec": 230
         },
         {
           "variant": "max",
           "intelligence": 32,
           "cost_per_task": 0.6,
-          "tok_per_sec": 211
+          "tok_per_sec": 223
         }
       ]
     },
@@ -5830,13 +5860,13 @@
           "variant": "low",
           "intelligence": 23,
           "cost_per_task": 1.57,
-          "tok_per_sec": 73
+          "tok_per_sec": 79
         },
         {
           "variant": "max",
           "intelligence": 32,
           "cost_per_task": 5.01,
-          "tok_per_sec": 86
+          "tok_per_sec": 91
         }
       ]
     },
@@ -5848,19 +5878,19 @@
           "variant": "low",
           "intelligence": 22,
           "cost_per_task": null,
-          "tok_per_sec": 107
+          "tok_per_sec": 113
         },
         {
           "variant": "medium",
           "intelligence": 30,
           "cost_per_task": 2.61,
-          "tok_per_sec": 113
+          "tok_per_sec": 120
         },
         {
           "variant": "high",
           "intelligence": 31,
           "cost_per_task": 3.02,
-          "tok_per_sec": 115
+          "tok_per_sec": 127
         }
       ]
     },
@@ -5872,37 +5902,37 @@
           "variant": "non-reasoning",
           "intelligence": 9,
           "cost_per_task": 0.0985,
-          "tok_per_sec": 125
+          "tok_per_sec": 126
         },
         {
           "variant": "low",
           "intelligence": 10,
           "cost_per_task": 0.0056,
-          "tok_per_sec": 124
+          "tok_per_sec": 128
         },
         {
           "variant": "medium",
           "intelligence": 18,
           "cost_per_task": 0.0459,
-          "tok_per_sec": 136
+          "tok_per_sec": 139
         },
         {
           "variant": "high",
           "intelligence": 21,
           "cost_per_task": 0.0845,
-          "tok_per_sec": 136
+          "tok_per_sec": 140
         },
         {
           "variant": "xhigh",
           "intelligence": 23,
           "cost_per_task": 0.14,
-          "tok_per_sec": 147
+          "tok_per_sec": 149
         },
         {
           "variant": "max",
           "intelligence": 28,
           "cost_per_task": 0.2,
-          "tok_per_sec": 152
+          "tok_per_sec": 153
         }
       ]
     },
@@ -5914,13 +5944,13 @@
           "variant": "medium",
           "intelligence": 23,
           "cost_per_task": 1.41,
-          "tok_per_sec": 82
+          "tok_per_sec": 93
         },
         {
           "variant": "high",
           "intelligence": 26,
           "cost_per_task": 2.06,
-          "tok_per_sec": 82
+          "tok_per_sec": 92
         }
       ]
     },
@@ -5938,13 +5968,13 @@
           "variant": "low",
           "intelligence": 23,
           "cost_per_task": 0.39,
-          "tok_per_sec": 115
+          "tok_per_sec": 113
         },
         {
           "variant": "high",
           "intelligence": 23,
           "cost_per_task": 0.41,
-          "tok_per_sec": 120
+          "tok_per_sec": 116
         },
         {
           "variant": "xhigh",
@@ -5962,19 +5992,19 @@
           "variant": "non-reasoning",
           "intelligence": 13,
           "cost_per_task": 0.98,
-          "tok_per_sec": 90
+          "tok_per_sec": 94
         },
         {
           "variant": "high",
           "intelligence": 21,
           "cost_per_task": 0.85,
-          "tok_per_sec": 90
+          "tok_per_sec": 94
         },
         {
           "variant": "max",
           "intelligence": 23,
           "cost_per_task": 1.77,
-          "tok_per_sec": 95
+          "tok_per_sec": 97
         }
       ]
     },
@@ -5986,25 +6016,25 @@
           "variant": "non-reasoning",
           "intelligence": 10,
           "cost_per_task": 4.63,
-          "tok_per_sec": 57
+          "tok_per_sec": 65
         },
         {
           "variant": "low",
           "intelligence": 16,
           "cost_per_task": 1.91,
-          "tok_per_sec": 64
+          "tok_per_sec": 78
         },
         {
           "variant": "medium",
           "intelligence": 18,
           "cost_per_task": 2.51,
-          "tok_per_sec": 62
+          "tok_per_sec": 79
         },
         {
           "variant": "xhigh",
           "intelligence": 20,
           "cost_per_task": 3.53,
-          "tok_per_sec": 65
+          "tok_per_sec": 66
         }
       ]
     },
@@ -6016,13 +6046,13 @@
           "variant": "high",
           "intelligence": 11,
           "cost_per_task": 0.62,
-          "tok_per_sec": 74
+          "tok_per_sec": 63
         },
         {
           "variant": "xhigh",
           "intelligence": 13,
           "cost_per_task": 1.35,
-          "tok_per_sec": 70
+          "tok_per_sec": 69
         }
       ]
     }
