@@ -446,6 +446,7 @@
   "Google|geminiomni11flash": "rd-823f78ba13",
   "Google|geminiomni12flash": "rd-0ebd4fe528",
   "Google|geminirobotics2": "rd-b4d086257d",
+  "Google|geminititanium": "rd-8bfc84bf9a",
   "Google|geminitranscribe1": "rd-a73c6f295a",
   "Google|gemma227b": "rd-19fa2b46e4",
   "Google|gemma312b": "rd-1968c9fd9f",
@@ -701,6 +702,7 @@
   "Meta|mapanythingapache1": "rd-620e02ae6b",
   "Meta|memor": "rd-df93124e16",
   "Meta|meshflow": "rd-0d4a21a80a",
+  "Meta|metatextrecommender": "rd-01041fc548",
   "Meta|mobilellmr225b": "rd-0fce7b3a44",
   "Meta|mobilemoel": "rd-c0b2bdc5d7",
   "Meta|mobilemoelpte": "rd-6e79f8407c",
@@ -1483,6 +1485,7 @@
   "rd-004688d28c": "2026-12-02T22:14:29.862Z",
   "rd-008bd406e7": "2026-12-02T22:14:29.862Z",
   "rd-00b25d6eee": "2026-12-02T22:14:29.862Z",
+  "rd-01041fc548": "2026-12-16T18:22:31.623Z",
   "rd-0121a9bcab": "2026-12-02T22:14:29.862Z",
   "rd-01225784c4": "2026-12-04T21:22:36.986Z",
   "rd-015a65e5b6": "2026-10-12T00:00:00.000Z",
@@ -2262,6 +2265,7 @@
   "rd-8b09c4e5c3": "2026-12-02T22:14:29.862Z",
   "rd-8b14c727c7": "2026-12-02T22:14:29.862Z",
   "rd-8bf3b42982": "2026-09-20T00:00:00.000Z",
+  "rd-8bfc84bf9a": "2026-12-16T18:22:31.623Z",
   "rd-8c12b960eb": "2026-09-11T00:00:00.000Z",
   "rd-8c328b5e3c": "2026-12-02T22:14:29.862Z",
   "rd-8c66fa99b4": "2026-12-02T22:14:29.862Z",
@@ -3874,6 +3878,17 @@
    "fonte_oficial": "https://www.krea.ai/blog/krea-2-technical-report",
    "empresa_pais": "",
    "confianca": 0.8
+  },
+  "rd-8bfc84bf9a": {
+   "eh_lancamento_publico": false,
+   "data_lancamento": "2026-12-16",
+   "tipo": "modelo",
+   "modalidades_saida": [],
+   "pesos_abertos": "desconhecido",
+   "impacto": "O Gemini Titanium é um modelo de cibersegurança de fronteira do Google, voltado à defesa cibernética e a fluxos de teste de segurança. Ele é disponibilizado a parceiros aprovados por meio do nível Fairwind Beacon, que exige verificação adicional e controles de segurança mais fortes.",
+   "fonte_oficial": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "empresa_pais": "",
+   "confianca": 0.87
   },
   "rd-8ed5087ab0": {
    "eh_lancamento_publico": true,
@@ -7347,6 +7362,16 @@
   "50917761": {
    "em": "2026-12-16T15:22:38.578Z",
    "resultado": []
+  },
+  "50921547": {
+   "em": "2026-12-16T18:22:31.623Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "Google",
+     "nome": "Gemini Titanium"
+    }
+   ]
   }
  },
  "empresas": {
