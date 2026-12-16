@@ -1455,6 +1455,7 @@
   "rekaai|rekaedge": "rd-bf46847f24",
   "rekaai|rekaedge2603": "rd-bf46847f24",
   "rekaai|rekaflash3": "rd-3c193113a5",
+  "saadkamal|opensky": "rd-d24988a3f1",
   "stealth|tinselalpha": "rd-b87760750a",
   "xAI|grok": "rd-8c66fa99b4",
   "xAI|grok1": "rd-f5baff38b8",
@@ -2633,6 +2634,7 @@
   "rd-d198a048d5": "2026-12-02T22:14:29.862Z",
   "rd-d1d8a0b870": "2026-12-02T22:14:29.862Z",
   "rd-d22e08126b": "2026-12-02T22:14:29.862Z",
+  "rd-d24988a3f1": "2026-12-16T21:22:35.745Z",
   "rd-d293f779c7": "2026-12-02T22:14:29.862Z",
   "rd-d2ba5bb5fc": "2026-12-02T22:14:29.862Z",
   "rd-d2cb777d58": "2026-10-15T00:00:00.000Z",
@@ -3286,6 +3288,12 @@
    "nivel": "registro",
    "hash": "51a2bf406505",
    "destino": "anotado"
+  },
+  "rd-d24988a3f1": {
+   "em": "2026-12-16T21:22:35.745Z",
+   "nivel": "destaque",
+   "hash": "76482f850267",
+   "destino": "inserido"
   },
   "rd-d3221e889e": {
    "em": "2026-12-09T19:23:20.317Z",
@@ -4060,6 +4068,17 @@
    "pesos_abertos": "sim",
    "impacto": "Modelo de 145 bilhões de parâmetros, derivado do Qwen3.8-Flash-Next, com arquitetura de especialistas redesenhada e pós-treinamento para inferência local em computadores pessoais compatíveis com NVIDIA e Apple Silicon. Traz execução offline de tarefas de código, raciocínio e fluxos de agente, com contexto de até 256K, sem taxas de API por token.",
    "fonte_oficial": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
+   "empresa_pais": "",
+   "confianca": 0.85
+  },
+  "rd-d24988a3f1": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "ferramenta",
+   "modalidades_saida": [],
+   "pesos_abertos": "desconhecido",
+   "impacto": "Opensky é uma ferramenta de código aberto para macOS, Windows e Linux apresentada como alternativa ao OpenAI Skydive; controla o desktop por voz ou texto com ChatGPT via Codex, Gemini Live ou, offline, Ollama e Whisper. Ela abre aplicativos, aponta para botões, clica, rola e digita em janelas.",
+   "fonte_oficial": "https://github.com/saadkamal/opensky",
    "empresa_pais": "",
    "confianca": 0.85
   },
@@ -7363,6 +7382,20 @@
    "em": "2026-12-16T15:22:38.578Z",
    "resultado": []
   },
+  "50920909": {
+   "em": "2026-12-16T21:22:35.745Z",
+   "resultado": [
+    {
+     "tipo": "ferramenta",
+     "empresa": "saadkamal",
+     "nome": "Opensky"
+    }
+   ]
+  },
+  "50921426": {
+   "em": "2026-12-16T21:22:35.745Z",
+   "resultado": []
+  },
   "50921547": {
    "em": "2026-12-16T18:22:31.623Z",
    "resultado": [
@@ -7372,6 +7405,10 @@
      "nome": "Gemini Titanium"
     }
    ]
+  },
+  "50921788": {
+   "em": "2026-12-16T21:22:35.745Z",
+   "resultado": []
   }
  },
  "empresas": {
@@ -7935,6 +7972,16 @@
    "pais_fonte": "não encontrado: a IA precisa confirmar",
    "apelidos": [],
    "cadastrada_em": "2026-12-05"
+  },
+  "saadkamal": {
+   "nome": "saadkamal",
+   "cor": "#7a4fb3",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "",
+   "pais_fonte": "não encontrado: a IA precisa confirmar",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-16"
   }
  }
 }
