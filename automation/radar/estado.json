@@ -649,6 +649,7 @@
   "MBZUAI Institute of Foundation Models|k2horizon7b": "rd-1e2b0726ea",
   "MBZUAI Institute of Foundation Models|k2horizonmova36ba4b": "rd-59faa74245",
   "MBZUAI Institute of Foundation Models|k2think2": "rd-9be628ff16",
+  "MagicPath|juice1": "rd-56b881490b",
   "Marin|snowball67ba2b01": "rd-35d0d1bf51",
   "Meituan|longcatvideoavatar16": "rd-dc1deecf8d",
   "Meta|actionmesh": "rd-edcabacd7d",
@@ -1964,6 +1965,7 @@
   "rd-564ec60968": "2026-09-03T00:00:00.000Z",
   "rd-566d2c6ddd": "2026-08-28T00:00:00.000Z",
   "rd-5676e79ace": "2026-12-02T22:14:29.862Z",
+  "rd-56b881490b": "2026-12-16T00:22:35.707Z",
   "rd-56fd1abfba": "2026-12-02T22:14:29.862Z",
   "rd-577d04109d": "2026-12-02T22:14:29.862Z",
   "rd-5788e13b59": "2026-12-02T22:14:29.862Z",
@@ -7270,6 +7272,10 @@
   },
   "50906571": {
    "em": "2026-12-15T18:22:32.471Z",
+   "resultado": []
+  },
+  "50909348": {
+   "em": "2026-12-16T00:22:35.707Z",
    "resultado": []
   }
  },
