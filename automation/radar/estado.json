@@ -3079,6 +3079,12 @@
    "hash": "5f5960c8d1c9",
    "destino": "inserido"
   },
+  "rd-5b2fd54c63": {
+   "em": "2026-12-16T09:29:06.427Z",
+   "nivel": "destaque",
+   "hash": "4bece79073ef",
+   "destino": "inserido"
+  },
   "rd-5d04ba8e05": {
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "destaque",
@@ -3721,6 +3727,19 @@
    "fonte_oficial": "https://openai.com/index/introducing-dots/",
    "empresa_pais": "",
    "confianca": 0.8
+  },
+  "rd-5b2fd54c63": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "2026-12-15",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "musica"
+   ],
+   "pesos_abertos": "desconhecido",
+   "impacto": "Lyria 4 é o modelo de geração de música do Google, disponível pelo Gemini API, Google AI Studio, Google Flow Music e app Gemini. Ele gera músicas completas de 45 segundos a 5 minutos e permite construir a partir de gravações próprias, reescrever seções e trocar stems sem recomeçar.",
+   "fonte_oficial": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+   "empresa_pais": "",
+   "confianca": 0.95
   },
   "rd-5d04ba8e05": {
    "eh_lancamento_publico": false,
