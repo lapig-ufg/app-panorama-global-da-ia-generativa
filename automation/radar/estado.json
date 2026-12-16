@@ -442,6 +442,7 @@
   "Google|gemini4livetranslate": "rd-cd402a0f76",
   "Google|gemini4neon": "rd-f8edd302b1",
   "Google|geminiagent": "rd-38f738722f",
+  "Google|geminidecision2": "rd-17d15ac3c3",
   "Google|geminiomni11flash": "rd-823f78ba13",
   "Google|geminiomni12flash": "rd-0ebd4fe528",
   "Google|geminirobotics2": "rd-b4d086257d",
@@ -1614,6 +1615,7 @@
   "rd-170169a303": "2026-12-02T22:14:29.862Z",
   "rd-1732c4710d": "2026-12-02T22:14:29.862Z",
   "rd-177972dcc9": "2026-12-02T22:14:29.862Z",
+  "rd-17d15ac3c3": "2026-12-16T06:22:40.272Z",
   "rd-17e281a10e": "2026-12-02T22:14:29.862Z",
   "rd-1879c1630d": "2026-12-02T22:14:29.862Z",
   "rd-1883b9a7a7": "2026-10-07T00:00:00.000Z",
@@ -2927,6 +2929,12 @@
    "hash": "7582e93aee23",
    "destino": "anotado"
   },
+  "rd-17d15ac3c3": {
+   "em": "2026-12-16T06:22:40.272Z",
+   "nivel": "destaque",
+   "hash": "b0e56ec2eb6e",
+   "destino": "inserido"
+  },
   "rd-1a907642b7": {
    "em": "2026-12-04T06:22:45.899Z",
    "nivel": "destaque",
@@ -3444,6 +3452,17 @@
    "fonte_oficial": "https://claude.com/product/claude-duet",
    "empresa_pais": "",
    "confianca": 0.6
+  },
+  "rd-17d15ac3c3": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "2026-12-15",
+   "tipo": "modelo",
+   "modalidades_saida": [],
+   "pesos_abertos": "desconhecido",
+   "impacto": "Gemini Decision 2 é um modelo de decisão que recebe texto, imagens, áudio, vídeo ou PDFs com perguntas fixas e retorna pontuações de probabilidade para cada opção em uma etapa. Está disponível pela Gemini Decisions API no Google AI Studio e em prévia pública no Gemini for business, ao preço de US$ 0,10 por 1 milhão de tokens de entrada e US$ 0 por tokens de saída.",
+   "fonte_oficial": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "empresa_pais": "",
+   "confianca": 0.95
   },
   "rd-1a907642b7": {
    "eh_lancamento_publico": true,
@@ -7283,6 +7302,16 @@
   "50909348": {
    "em": "2026-12-16T00:22:35.707Z",
    "resultado": []
+  },
+  "50911482": {
+   "em": "2026-12-16T06:22:40.272Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "Google",
+     "nome": "Gemini Decision 2"
+    }
+   ]
   },
   "50913048": {
    "em": "2026-12-16T03:22:31.605Z",
