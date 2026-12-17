@@ -536,6 +536,7 @@
   "IBM|granitespeech50470mturboctcnc": "rd-607a2a5684",
   "IBM|graniteswash3ba600m": "rd-98c2aa78ad",
   "IBM|graniteswitch4130b": "rd-008bd406e7",
+  "IBM|graniteswitch42": "rd-70d79ec0a0",
   "IBM|granitevision332bchart2csv": "rd-dcc51b70c7",
   "IBM|granitevision414b": "rd-0a485b76a3",
   "IBM|granitevision50": "rd-65ae149eb6",
@@ -897,6 +898,8 @@
   "MiniMax|vtpf16d64": "rd-f4aa2e6d18",
   "MiniMax|vtplargef16d64": "rd-22f541df58",
   "MiniMax|vtpsmallf16d64": "rd-fd9affb3b0",
+  "Mistral|5flash": "rd-3954dc41b1",
+  "Mistral|5nano": "rd-7908521232",
   "Mistral|7b02": "rd-890a2b6345",
   "Mistral|7b03": "rd-a8dd0b10d5",
   "Mistral|codestral22b01": "rd-a9b057b7a7",
@@ -942,6 +945,8 @@
   "Mistral|mixtral8x7b01": "rd-24917ebd01",
   "Mistral|nemo": "rd-f28a6be9dd",
   "Mistral|nemo2407": "rd-f28a6be9dd",
+  "Mistral|nemochonkflash422ba24b": "rd-212d748479",
+  "Mistral|nemochonknano95ba7b": "rd-7d07eed7b6",
   "Mistral|pixtral12b2409": "rd-12bb8f36ad",
   "Mistral|pixtrallarge": "rd-6f6dc6280f",
   "Mistral|pixtrallarge2411": "rd-6f6dc6280f",
@@ -1674,6 +1679,7 @@
   "rd-20f07a4e56": "2026-11-17T00:00:00.000Z",
   "rd-20f21c1af8": "2026-12-02T22:14:29.862Z",
   "rd-211382db7e": "2026-09-27T00:00:00.000Z",
+  "rd-212d748479": "2026-12-17T18:22:35.857Z",
   "rd-216cafa8be": "2026-12-02T22:14:29.862Z",
   "rd-216e09a5e9": "2026-12-02T22:14:29.862Z",
   "rd-218040da4d": "2026-12-02T22:14:29.862Z",
@@ -1811,6 +1817,7 @@
   "rd-38f738722f": "2026-12-14T23:18:47.810Z",
   "rd-3915807422": "2026-12-02T22:14:29.862Z",
   "rd-391b7ddcdd": "2026-11-14T00:00:00.000Z",
+  "rd-3954dc41b1": "2026-12-17T18:22:35.857Z",
   "rd-399c9b3028": "2026-09-25T00:00:00.000Z",
   "rd-39ccee652d": "2026-12-17T09:22:31.971Z",
   "rd-39d8b930a2": "2026-12-02T22:14:29.862Z",
@@ -2136,6 +2143,7 @@
   "rd-70a7f2d204": "2026-12-02T22:14:29.862Z",
   "rd-70bd384337": "2026-12-02T22:14:29.862Z",
   "rd-70c4ccca9d": "2026-11-09T00:00:00.000Z",
+  "rd-70d79ec0a0": "2026-12-17T18:22:35.857Z",
   "rd-70f0e300ab": "2026-12-02T22:14:29.862Z",
   "rd-714e5dd915": "2026-12-02T22:14:29.862Z",
   "rd-715e9e7452": "2026-09-01T00:00:00.000Z",
@@ -2178,6 +2186,7 @@
   "rd-7893af0f5b": "2026-09-14T00:00:00.000Z",
   "rd-78a3a4e75f": "2026-12-02T22:14:29.862Z",
   "rd-78a9b71f78": "2026-12-02T22:14:29.862Z",
+  "rd-7908521232": "2026-12-17T18:22:35.857Z",
   "rd-7926bc0dc0": "2026-12-02T22:14:29.862Z",
   "rd-7942081fe5": "2026-12-02T22:14:29.862Z",
   "rd-7962b87918": "2026-12-02T22:14:29.862Z",
@@ -2199,6 +2208,7 @@
   "rd-7c9a6f2e88": "2026-12-02T22:14:29.862Z",
   "rd-7ca08bed01": "2026-12-02T22:14:29.862Z",
   "rd-7cb8fd1a62": "2026-12-04T21:22:36.986Z",
+  "rd-7d07eed7b6": "2026-12-17T18:22:35.857Z",
   "rd-7db81379cd": "2026-12-02T22:14:29.862Z",
   "rd-7dc6321960": "2026-11-22T00:00:00.000Z",
   "rd-7df7bfbc78": "2026-08-26T00:00:00.000Z",
@@ -3037,6 +3047,12 @@
    "hash": "f4a326419be6",
    "destino": "inserido"
   },
+  "rd-3954dc41b1": {
+   "em": "2026-12-17T18:22:35.857Z",
+   "nivel": "destaque",
+   "hash": "c2ad92e7ccf1",
+   "destino": "inserido"
+  },
   "rd-3d7e96ab18": {
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "destaque",
@@ -3174,6 +3190,12 @@
    "nivel": "ignorar",
    "hash": "7582e93aee23",
    "destino": "anotado"
+  },
+  "rd-7908521232": {
+   "em": "2026-12-17T18:22:35.857Z",
+   "nivel": "destaque",
+   "hash": "6ea62bf2e62e",
+   "destino": "inserido"
   },
   "rd-80a9adf90c": {
    "em": "2026-12-02T22:40:44.148Z",
@@ -3644,6 +3666,17 @@
    "empresa_pais": "",
    "confianca": 0.85
   },
+  "rd-3954dc41b1": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [],
+   "pesos_abertos": "desconhecido",
+   "impacto": "O Mistral 5 Flash é um modelo multimodal da Mistral AI voltado a raciocínio, programação e cargas de trabalho agênticas. Segundo o material, aceita texto e imagem como entrada e tem janela de contexto de 1 milhão de tokens.",
+   "fonte_oficial": "https://openrouter.ai/mistralai/mistral-5-flash",
+   "empresa_pais": "",
+   "confianca": 0.7
+  },
   "rd-3d7e96ab18": {
    "eh_lancamento_publico": true,
    "data_lancamento": "2026-10-03",
@@ -3904,6 +3937,17 @@
    "fonte_oficial": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
    "empresa_pais": "",
    "confianca": 0.8
+  },
+  "rd-7908521232": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [],
+   "pesos_abertos": "desconhecido",
+   "impacto": "É um modelo multimodal da Mistral AI com entrada de texto e imagem, voltado para raciocínio, programação e cargas de trabalho agênticas em cenários sensíveis à latência.",
+   "fonte_oficial": "https://openrouter.ai/mistralai/mistral-5-nano",
+   "empresa_pais": "",
+   "confianca": 0.6
   },
   "rd-7b4efd6acf": {
    "eh_lancamento_publico": false,
@@ -7513,6 +7557,14 @@
   },
   "50933107": {
    "em": "2026-12-17T15:22:34.225Z",
+   "resultado": []
+  },
+  "50936177": {
+   "em": "2026-12-17T18:22:35.857Z",
+   "resultado": []
+  },
+  "50936753": {
+   "em": "2026-12-17T18:22:35.857Z",
    "resultado": []
   }
  },
