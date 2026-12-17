@@ -3127,6 +3127,12 @@
    "hash": "7582e93aee23",
    "destino": "anotado"
   },
+  "rd-6d0865c4e5": {
+   "em": "2026-12-17T00:22:38.364Z",
+   "nivel": "destaque",
+   "hash": "a212d4ff3cd6",
+   "destino": "inserido"
+  },
   "rd-6ddd3b23da": {
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "destaque",
@@ -3806,6 +3812,20 @@
    "fonte_oficial": "https://block.xyz/dessa",
    "empresa_pais": "",
    "confianca": 0.6
+  },
+  "rd-6d0865c4e5": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "texto",
+    "codigo"
+   ],
+   "pesos_abertos": "desconhecido",
+   "impacto": "Muse Ember 1.1 é apresentado como o menor modelo multimodal da Meta e sucessor do Muse Ember, voltado à execução de fluxos agênticos de alto volume, incluindo subtarefas de código, chamadas de ferramenta e extração de documentos. O material relata desempenho no Agent Arena Index de 1.125 e latência p95 de 2,2 s em teste da You.com.",
+   "fonte_oficial": "https://dev.meta.ai/models/muse-ember",
+   "empresa_pais": "",
+   "confianca": 0.85
   },
   "rd-6ddd3b23da": {
    "eh_lancamento_publico": true,
@@ -7412,6 +7432,10 @@
   },
   "50921804": {
    "em": "2026-12-16T23:32:45.575Z",
+   "resultado": []
+  },
+  "50927814": {
+   "em": "2026-12-17T00:22:38.364Z",
    "resultado": []
   }
  },
