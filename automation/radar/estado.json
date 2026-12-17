@@ -443,6 +443,8 @@
   "Google|gemini4neon": "rd-f8edd302b1",
   "Google|geminiagent": "rd-38f738722f",
   "Google|geminidecision2": "rd-17d15ac3c3",
+  "Google|geminilive1": "rd-15685d0343",
+  "Google|geminiliveduplex1": "rd-591ae84290",
   "Google|geminiomni11flash": "rd-823f78ba13",
   "Google|geminiomni12flash": "rd-0ebd4fe528",
   "Google|geminirobotics2": "rd-b4d086257d",
@@ -472,7 +474,10 @@
   "Google|gemmascope2": "rd-25855467b5",
   "Google|gemmascope2270mpt": "rd-7942081fe5",
   "Google|genie4": "rd-f0394533d3",
+  "Google|glr4": "rd-601a17eaeb",
+  "Google|gmr4": "rd-39ccee652d",
   "Google|gnm3": "rd-a680364dab",
+  "Google|gnmexpressionmapper4": "rd-3f07879548",
   "Google|lyria35": "rd-730fa98c3d",
   "Google|lyria3clip": "rd-3b2a6860df",
   "Google|lyria3pro": "rd-117174c331",
@@ -1613,6 +1618,7 @@
   "rd-14b675d43e": "2026-12-02T22:14:29.862Z",
   "rd-151701e16a": "2026-12-02T22:14:29.862Z",
   "rd-151a04d004": "2026-12-02T22:14:29.862Z",
+  "rd-15685d0343": "2026-12-17T09:22:31.971Z",
   "rd-1586f02bf5": "2026-12-02T22:14:29.862Z",
   "rd-16787ae60a": "2026-12-02T22:14:29.862Z",
   "rd-16f08605b0": "2026-12-02T22:14:29.862Z",
@@ -1805,6 +1811,7 @@
   "rd-3915807422": "2026-12-02T22:14:29.862Z",
   "rd-391b7ddcdd": "2026-11-14T00:00:00.000Z",
   "rd-399c9b3028": "2026-09-25T00:00:00.000Z",
+  "rd-39ccee652d": "2026-12-17T09:22:31.971Z",
   "rd-39d8b930a2": "2026-12-02T22:14:29.862Z",
   "rd-39fbbd8de2": "2026-12-02T22:14:29.862Z",
   "rd-3a03e4c219": "2026-09-15T00:00:00.000Z",
@@ -1843,6 +1850,7 @@
   "rd-3eee2dd8f7": "2026-09-02T00:00:00.000Z",
   "rd-3eee4fdb8f": "2026-12-02T22:14:29.862Z",
   "rd-3ef6e20e6d": "2026-12-02T22:14:29.862Z",
+  "rd-3f07879548": "2026-12-17T09:22:31.971Z",
   "rd-3f2db371f6": "2026-12-02T22:14:29.862Z",
   "rd-3f50beadae": "2026-10-15T00:00:00.000Z",
   "rd-3f9cf5e684": "2026-11-17T00:00:00.000Z",
@@ -1989,6 +1997,7 @@
   "rd-58f73f9f19": "2026-12-02T22:14:29.862Z",
   "rd-58f9369936": "2026-12-02T22:14:29.862Z",
   "rd-58f97a1d3d": "2026-08-12T00:00:00.000Z",
+  "rd-591ae84290": "2026-12-17T09:22:31.971Z",
   "rd-595555da50": "2026-12-02T22:14:29.862Z",
   "rd-598cef4ed3": "2026-11-16T00:00:00.000Z",
   "rd-5994d474e1": "2026-12-02T22:14:29.862Z",
@@ -2029,6 +2038,7 @@
   "rd-5ffd6a6a89": "2026-12-02T22:14:29.862Z",
   "rd-600b764fef": "2026-12-02T22:14:29.862Z",
   "rd-600f744d79": "2026-08-28T00:00:00.000Z",
+  "rd-601a17eaeb": "2026-12-17T09:22:31.971Z",
   "rd-60272f3b9d": "2026-09-22T00:00:00.000Z",
   "rd-6045e92f7d": "2026-11-30T00:00:00.000Z",
   "rd-60717734f4": "2026-12-02T22:14:29.862Z",
@@ -2935,6 +2945,12 @@
    "hash": "7582e93aee23",
    "destino": "anotado"
   },
+  "rd-15685d0343": {
+   "em": "2026-12-17T09:22:31.971Z",
+   "nivel": "destaque",
+   "hash": "30d462d05b99",
+   "destino": "inserido"
+  },
   "rd-17d15ac3c3": {
    "em": "2026-12-16T06:22:40.272Z",
    "nivel": "destaque",
@@ -3072,6 +3088,12 @@
    "nivel": "marco_sugerido",
    "hash": "46b01361a2dd",
    "destino": "anotado"
+  },
+  "rd-591ae84290": {
+   "em": "2026-12-17T09:22:31.971Z",
+   "nivel": "destaque",
+   "hash": "df59fd49dc64",
+   "destino": "inserido"
   },
   "rd-595555da50": {
    "em": "2026-12-02T22:40:44.148Z",
@@ -3477,6 +3499,19 @@
    "empresa_pais": "",
    "confianca": 0.6
   },
+  "rd-15685d0343": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "2026-12-16",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "voz"
+   ],
+   "pesos_abertos": "desconhecido",
+   "impacto": "Gemini Live 1 é um modelo do Google para conversa em tempo real por áudio e vídeo. O material diz que ele atualiza o motor de produção para escala global e pode ser usado no app Gemini em celular.",
+   "fonte_oficial": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "empresa_pais": "",
+   "confianca": 0.9
+  },
   "rd-17d15ac3c3": {
    "eh_lancamento_publico": true,
    "data_lancamento": "2026-12-15",
@@ -3716,6 +3751,19 @@
    "fonte_oficial": "https://github.com/QwenLM/Qwen-SVG",
    "empresa_pais": "",
    "confianca": 0.75
+  },
+  "rd-591ae84290": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "2026-12-16",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "voz"
+   ],
+   "pesos_abertos": "desconhecido",
+   "impacto": "Gemini Live Duplex 1 é um modelo full-duplex que pode ver, ouvir e falar ao mesmo tempo, permitindo conversas naturais sem esperar a vez de falar. Ele é anunciado junto com o Gemini Live 1 e pode ser experimentado no Google AI Studio.",
+   "fonte_oficial": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "empresa_pais": "",
+   "confianca": 0.9
   },
   "rd-595555da50": {
    "eh_lancamento_publico": true,
@@ -7433,6 +7481,21 @@
   "50921804": {
    "em": "2026-12-16T23:32:45.575Z",
    "resultado": []
+  },
+  "50925298": {
+   "em": "2026-12-17T09:22:31.971Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "Google",
+     "nome": "Gemini Live 1"
+    },
+    {
+     "tipo": "modelo",
+     "empresa": "Google",
+     "nome": "Gemini Live Duplex 1"
+    }
+   ]
   },
   "50927814": {
    "em": "2026-12-17T00:22:38.364Z",
