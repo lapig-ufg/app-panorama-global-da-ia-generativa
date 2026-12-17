@@ -3048,10 +3048,10 @@
    "destino": "inserido"
   },
   "rd-3954dc41b1": {
-   "em": "2026-12-17T18:22:35.857Z",
-   "nivel": "destaque",
-   "hash": "c2ad92e7ccf1",
-   "destino": "inserido"
+   "em": "2026-12-17T21:22:37.256Z",
+   "nivel": "marco_sugerido",
+   "hash": "6ddd0c56e14b",
+   "destino": "atualizado"
   },
   "rd-3d7e96ab18": {
    "em": "2026-12-02T22:40:44.148Z",
@@ -3192,10 +3192,10 @@
    "destino": "anotado"
   },
   "rd-7908521232": {
-   "em": "2026-12-17T18:22:35.857Z",
-   "nivel": "destaque",
-   "hash": "6ea62bf2e62e",
-   "destino": "inserido"
+   "em": "2026-12-17T21:22:37.256Z",
+   "nivel": "marco_sugerido",
+   "hash": "35bf3dfcaae9",
+   "destino": "atualizado"
   },
   "rd-80a9adf90c": {
    "em": "2026-12-02T22:40:44.148Z",
@@ -7462,6 +7462,10 @@
    "em": "2026-12-15T21:22:33.798Z",
    "resultado": []
   },
+  "50906148": {
+   "em": "2026-12-17T21:22:37.256Z",
+   "resultado": []
+  },
   "50906571": {
    "em": "2026-12-15T18:22:32.471Z",
    "resultado": []
@@ -7565,6 +7569,14 @@
   },
   "50936753": {
    "em": "2026-12-17T18:22:35.857Z",
+   "resultado": []
+  },
+  "50938539": {
+   "em": "2026-12-17T21:22:37.256Z",
+   "resultado": []
+  },
+  "50938868": {
+   "em": "2026-12-17T21:22:37.256Z",
    "resultado": []
   }
  },
