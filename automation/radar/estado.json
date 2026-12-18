@@ -1344,6 +1344,7 @@
   "Tencent|livoicesimul4b": "rd-bbbf0b014e",
   "Tencent|qwen3827bdspineb16": "rd-3361f6112c",
   "Tencent|qwen38bdspineb16": "rd-e80a7602ef",
+  "Tencent|qwen435ba3bdspine2b8": "rd-9d647d3253",
   "Tencent|simpleattentionsparsification": "rd-ce94f8c555",
   "Tencent|timihokgametranslator": "rd-598cef4ed3",
   "Tencent|wemmdecision35ba3b": "rd-7af29a0a8f",
@@ -2389,6 +2390,7 @@
   "rd-9cfbba28b7": "2026-11-06T00:00:00.000Z",
   "rd-9d047af7c3": "2026-12-02T22:14:29.862Z",
   "rd-9d107b1204": "2026-12-02T22:14:29.862Z",
+  "rd-9d647d3253": "2026-12-18T09:22:38.675Z",
   "rd-9d6b646799": "2026-12-02T22:14:29.862Z",
   "rd-9d6f1447e3": "2026-12-02T22:14:29.862Z",
   "rd-9d887820ef": "2026-12-04T21:22:36.986Z",
@@ -3197,6 +3199,12 @@
    "hash": "35bf3dfcaae9",
    "destino": "atualizado"
   },
+  "rd-7d07eed7b6": {
+   "em": "2026-12-18T09:22:38.675Z",
+   "nivel": "destaque",
+   "hash": "43a94d5c3d6f",
+   "destino": "inserido"
+  },
   "rd-80a9adf90c": {
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "destaque",
@@ -3961,6 +3969,19 @@
    "fonte_oficial": "https://hustvl.github.io/Moebius/",
    "empresa_pais": "",
    "confianca": 0.6
+  },
+  "rd-7d07eed7b6": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "texto"
+   ],
+   "pesos_abertos": "sim",
+   "impacto": "O NemoChonk-Nano-95B-A7B-Preview (Mistral 5 Nano Preview) é um modelo de mistura de especialistas com 95,2B parâmetros totais e 6,7B ativos, contexto de 1M tokens e entrada de texto e imagem com saída de texto. Foi o primeiro modelo pré-treinado em conjunto com a NVIDIA por meio da Nemotron Coalition.",
+   "fonte_oficial": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "empresa_pais": "",
+   "confianca": 0.9
   },
   "rd-80a9adf90c": {
    "eh_lancamento_publico": true,
