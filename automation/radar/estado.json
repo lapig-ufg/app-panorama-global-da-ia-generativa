@@ -443,6 +443,7 @@
   "Google|gemini4neon": "rd-f8edd302b1",
   "Google|geminiagent": "rd-38f738722f",
   "Google|geminidecision2": "rd-17d15ac3c3",
+  "Google|geminihelium": "rd-c7f6e58e9c",
   "Google|geminilive1": "rd-15685d0343",
   "Google|geminiliveduplex1": "rd-591ae84290",
   "Google|geminiomni11flash": "rd-823f78ba13",
@@ -1090,6 +1091,7 @@
   "Nanbeige|4333b": "rd-445fe489ed",
   "Nanbeige|433b": "rd-3337cff662",
   "Naver|hyperclovaxseedthink": "rd-3d65e3c42f",
+  "Nex AGI|nexic": "rd-af67bc18ee",
   "Nex AGI|nexn2pro": "rd-817ef1aefb",
   "Notion|notetaker": "rd-99af154278",
   "Nous Research|deephermes3llama318b": "rd-e1a3eda472",
@@ -2477,6 +2479,7 @@
   "rd-af1528538d": "2026-12-02T22:14:29.862Z",
   "rd-af3495cf2e": "2026-12-02T22:14:29.862Z",
   "rd-af5187e17c": "2026-12-02T22:14:29.862Z",
+  "rd-af67bc18ee": "2026-12-18T18:22:36.884Z",
   "rd-afba8b3cb4": "2026-12-02T22:14:29.862Z",
   "rd-afdf4d4afb": "2026-10-12T00:00:00.000Z",
   "rd-b086d3983f": "2026-09-11T00:00:00.000Z",
@@ -2591,6 +2594,7 @@
   "rd-c769e3198a": "2026-12-02T22:14:29.862Z",
   "rd-c7e0aa60a3": "2026-12-02T22:14:29.862Z",
   "rd-c7e26a5f23": "2026-12-04T21:22:36.986Z",
+  "rd-c7f6e58e9c": "2026-12-18T18:22:36.884Z",
   "rd-c8046f39ea": "2026-12-02T22:14:29.862Z",
   "rd-c8126e8b3b": "2026-12-02T22:14:29.862Z",
   "rd-c8288744e6": "2026-12-02T22:14:29.862Z",
@@ -3336,6 +3340,12 @@
    "nivel": "ignorar",
    "hash": "7582e93aee23",
    "destino": "anotado"
+  },
+  "rd-c7f6e58e9c": {
+   "em": "2026-12-18T18:22:36.884Z",
+   "nivel": "destaque",
+   "hash": "18e123c2e801",
+   "destino": "inserido"
   },
   "rd-c8126e8b3b": {
    "em": "2026-12-02T22:40:44.148Z",
@@ -4205,6 +4215,20 @@
    "fonte_oficial": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
    "empresa_pais": "",
    "confianca": 0.85
+  },
+  "rd-c7f6e58e9c": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "2026-12-18",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "texto",
+    "codigo"
+   ],
+   "pesos_abertos": "desconhecido",
+   "impacto": "O Gemini Helium é um modelo do Google para tarefas de alto volume, com suporte a raciocínio, chamada de funções, saídas em JSON Schema e Google Search. O material afirma que ele usa mais de 40% menos tokens de saída que o Gemini Hydrogen e reduz custos de codificação ao vivo em até 30%.",
+   "fonte_oficial": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "empresa_pais": "",
+   "confianca": 0.95
   },
   "rd-d24988a3f1": {
    "eh_lancamento_publico": true,
@@ -7606,6 +7630,10 @@
   },
   "50947421": {
    "em": "2026-12-18T12:22:54.418Z",
+   "resultado": []
+  },
+  "50948647": {
+   "em": "2026-12-18T18:22:36.884Z",
    "resultado": []
   }
  },
