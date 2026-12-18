@@ -679,6 +679,7 @@
   "Meta|eupevitt": "rd-addaaa5e01",
   "Meta|evaflow": "rd-2fdf9b669f",
   "Meta|grog3d": "rd-b3879eb78c",
+  "Meta|gslm265b": "rd-a9a61a43eb",
   "Meta|hydenmogev2surfacenormal": "rd-45dbd866c2",
   "Meta|jepawms": "rd-c8046f39ea",
   "Meta|lagernvsdl3dv26256": "rd-8443acaf90",
@@ -756,6 +757,7 @@
   "Meta|sapiens2pretrain5b": "rd-25126c70e5",
   "Meta|scale4d": "rd-9cfbba28b7",
   "Meta|shaper": "rd-b6466248c6",
+  "Meta|spidr20": "rd-8b331e6b30",
   "Meta|stereosplat": "rd-964b5d5fc3",
   "Meta|surround": "rd-ee25f5b9a3",
   "Meta|tribev2": "rd-600b764fef",
@@ -1163,6 +1165,7 @@
   "OpenAI|gptimage20": "rd-8e8943489f",
   "OpenAI|gptimage26flare": "rd-5f949a3adb",
   "OpenAI|gptimage26sunburst": "rd-f8f33d1fdf",
+  "OpenAI|gptlive12": "rd-f68ac9f421",
   "OpenAI|gptlive1gptlive1mini": "rd-141fc10ec6",
   "OpenAI|gptoss120b": "rd-4dbefbca56",
   "OpenAI|gptoss20b": "rd-4dbefbca56",
@@ -2289,6 +2292,7 @@
   "rd-8ae197c5d4": "2026-12-02T22:14:29.862Z",
   "rd-8b09c4e5c3": "2026-12-02T22:14:29.862Z",
   "rd-8b14c727c7": "2026-12-02T22:14:29.862Z",
+  "rd-8b331e6b30": "2026-12-18T21:17:53.818Z",
   "rd-8bf3b42982": "2026-09-20T00:00:00.000Z",
   "rd-8bfc84bf9a": "2026-12-16T18:22:31.623Z",
   "rd-8c12b960eb": "2026-09-11T00:00:00.000Z",
@@ -2446,6 +2450,7 @@
   "rd-a8dd0b10d5": "2026-12-02T22:14:29.862Z",
   "rd-a8f543763c": "2026-10-09T00:00:00.000Z",
   "rd-a8fa61dd1d": "2026-12-02T22:14:29.862Z",
+  "rd-a9a61a43eb": "2026-12-18T21:17:53.818Z",
   "rd-a9b057b7a7": "2026-12-02T22:14:29.862Z",
   "rd-aaa7eba521": "2026-12-02T22:14:29.862Z",
   "rd-ab0e6857e6": "2026-12-02T22:14:29.862Z",
@@ -2831,6 +2836,7 @@
   "rd-f64327da72": "2026-08-19T00:00:00.000Z",
   "rd-f648948ddc": "2026-12-02T22:14:29.862Z",
   "rd-f667d5c8a6": "2026-09-21T00:00:00.000Z",
+  "rd-f68ac9f421": "2026-12-18T21:17:53.818Z",
   "rd-f68c3857ee": "2026-12-02T22:14:29.862Z",
   "rd-f68c8d406f": "2026-12-17T15:22:34.225Z",
   "rd-f7005364df": "2026-11-11T00:00:00.000Z",
@@ -3411,6 +3417,12 @@
    "em": "2026-12-02T22:44:02.268Z",
    "nivel": "destaque",
    "hash": "8e17d6ec6350",
+   "destino": "inserido"
+  },
+  "rd-f68ac9f421": {
+   "em": "2026-12-18T21:17:53.818Z",
+   "nivel": "destaque",
+   "hash": "adc364fa9d9e",
    "destino": "inserido"
   },
   "rd-f8f33d1fdf": {
@@ -4344,6 +4356,19 @@
    "fonte_oficial": "https://deepmind.google/models/gemma/cellgemma/",
    "empresa_pais": "",
    "confianca": 0.6
+  },
+  "rd-f68ac9f421": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "2026-12-18",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "voz"
+   ],
+   "pesos_abertos": "desconhecido",
+   "impacto": "O GPT-Live-1.2 é um modelo de voz com suporte nativo a vídeo full-duplex, que permite ouvir, falar e ver ao mesmo tempo. Ele é o modelo padrão de voz para usuários Plus, Pro, Business e Enterprise no ChatGPT e está disponível na OpenAI API.",
+   "fonte_oficial": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "empresa_pais": "",
+   "confianca": 0.95
   },
   "rd-f98565bd43": {
    "eh_lancamento_publico": true,
@@ -7634,6 +7659,24 @@
   },
   "50948647": {
    "em": "2026-12-18T18:22:36.884Z",
+   "resultado": []
+  },
+  "50953208": {
+   "em": "2026-12-18T21:17:53.818Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "OpenAI",
+     "nome": "GPT-Live-1.2"
+    }
+   ]
+  },
+  "50953345": {
+   "em": "2026-12-18T21:17:53.818Z",
+   "resultado": []
+  },
+  "50955002": {
+   "em": "2026-12-18T21:17:53.818Z",
    "resultado": []
   }
  },
