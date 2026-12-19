@@ -726,6 +726,8 @@
   "Meta|museember": "rd-9c179c2690",
   "Meta|museember11": "rd-6d0865c4e5",
   "Meta|museglimmer": "rd-c0d121a2a0",
+  "Meta|museglimmer15": "rd-3e6819d319",
+  "Meta|museglimmer1530b": "rd-3e6819d319",
   "Meta|museglimmer30b": "rd-c0d121a2a0",
   "Meta|museimage": "rd-f185f0c569",
   "Meta|muserealtimeavatar": "rd-c7e26a5f23",
@@ -1859,6 +1861,7 @@
   "rd-3dbd1b68da": "2026-12-02T22:14:29.862Z",
   "rd-3e07ad4c54": "2026-12-02T22:14:29.862Z",
   "rd-3e12e2ad61": "2026-12-04T21:22:36.986Z",
+  "rd-3e6819d319": "2026-12-19T09:22:37.043Z",
   "rd-3e689b8f11": "2026-12-02T22:14:29.862Z",
   "rd-3e6eacfd2b": "2026-12-02T22:14:29.862Z",
   "rd-3e71945ae7": "2026-12-02T22:14:29.862Z",
@@ -3081,6 +3084,12 @@
    "hash": "46b01361a2dd",
    "destino": "anotado"
   },
+  "rd-3e6819d319": {
+   "em": "2026-12-19T09:22:37.043Z",
+   "nivel": "destaque",
+   "hash": "618257c724f1",
+   "destino": "inserido"
+  },
   "rd-45e496eef6": {
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "destaque",
@@ -3737,6 +3746,19 @@
    "fonte_oficial": "https://mistral.ai/news/robostral-navigate/",
    "empresa_pais": "",
    "confianca": 0.45
+  },
+  "rd-3e6819d319": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "texto"
+   ],
+   "pesos_abertos": "sim",
+   "impacto": "Muse Glimmer 1.5 é um modelo de linguagem multimodal denso de 30 bilhões de parâmetros da Meta Superintelligence Labs, com pesos abertos e licença Apache 2.0. Ele é voltado a fluxos agênticos e de programação, suporta entradas de texto, imagem e vídeo com saída de texto e contexto de 1M+ tokens.",
+   "fonte_oficial": "https://dev.meta.ai/models/muse-glimmer",
+   "empresa_pais": "",
+   "confianca": 0.95
   },
   "rd-45e496eef6": {
    "eh_lancamento_publico": true,
