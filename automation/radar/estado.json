@@ -1198,6 +1198,7 @@
   "Perplexity|sonarprosearch": "rd-24cbe6f546",
   "Poolside|lagunas21": "rd-91d36407ab",
   "Prime Intellect|intellect3": "rd-084bb4d2a2",
+  "Prime Intellect|intellect4": "rd-90cc4db903",
   "PrismML|bonsai27b": "rd-5f0382d890",
   "PrismML|ternarybonsai227b": "rd-b6a04bb35d",
   "PrismML|ternarybonsai29b": "rd-476fb42ff8",
@@ -2322,6 +2323,7 @@
   "rd-909e214021": "2026-12-02T22:14:29.862Z",
   "rd-90ac823d3f": "2026-12-02T22:14:29.862Z",
   "rd-90b97b1ad4": "2026-12-11T06:22:34.125Z",
+  "rd-90cc4db903": "2026-12-19T06:22:52.439Z",
   "rd-910ba2985b": "2026-12-02T22:14:29.862Z",
   "rd-914f7c3082": "2026-10-13T00:00:00.000Z",
   "rd-91685e460f": "2026-12-02T22:14:29.862Z",
@@ -7693,8 +7695,16 @@
    "em": "2026-12-19T00:22:57.047Z",
    "resultado": []
   },
+  "50957790": {
+   "em": "2026-12-19T06:22:52.439Z",
+   "resultado": []
+  },
   "50958822": {
    "em": "2026-12-19T03:22:46.517Z",
+   "resultado": []
+  },
+  "50960304": {
+   "em": "2026-12-19T06:22:52.439Z",
    "resultado": []
   }
  },
