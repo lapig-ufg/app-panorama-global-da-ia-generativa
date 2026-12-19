@@ -1072,6 +1072,7 @@
   "NVIDIA|nemotron3ultra": "rd-335f4ded1e",
   "NVIDIA|nemotron4340b": "rd-72e67ef5a7",
   "NVIDIA|nemotroncascade230ba3b": "rd-d01d9524e8",
+  "NVIDIA|nemotronlabscascade330ba3b": "rd-3c25f87bca",
   "NVIDIA|nemotronlabsdory104b": "rd-781d28c144",
   "NVIDIA|nemotronlabsimage30ba3b": "rd-8f1b624878",
   "NVIDIA|nemotronlabssigma8b": "rd-803ec11ebd",
@@ -1842,6 +1843,7 @@
   "rd-3bbe051ba0": "2026-12-02T22:14:29.862Z",
   "rd-3bbfc5de47": "2026-12-02T22:14:29.862Z",
   "rd-3c193113a5": "2026-12-02T22:14:29.862Z",
+  "rd-3c25f87bca": "2026-12-19T00:22:57.047Z",
   "rd-3c27758b56": "2026-12-02T22:14:29.862Z",
   "rd-3c446a297e": "2026-12-02T22:14:29.862Z",
   "rd-3c74270edd": "2026-12-02T22:14:29.862Z",
@@ -7661,6 +7663,14 @@
    "em": "2026-12-18T18:22:36.884Z",
    "resultado": []
   },
+  "50950472": {
+   "em": "2026-12-19T00:22:57.047Z",
+   "resultado": []
+  },
+  "50951711": {
+   "em": "2026-12-19T00:22:57.047Z",
+   "resultado": []
+  },
   "50953208": {
    "em": "2026-12-18T21:17:53.818Z",
    "resultado": [
@@ -7677,6 +7687,10 @@
   },
   "50955002": {
    "em": "2026-12-18T21:17:53.818Z",
+   "resultado": []
+  },
+  "50955223": {
+   "em": "2026-12-19T00:22:57.047Z",
    "resultado": []
   }
  },
