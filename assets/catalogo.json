@@ -3,8 +3,8 @@
   "source_url": "https://artificialanalysis.ai/",
   "attribution": "Dados: Artificial Analysis — artificialanalysis.ai",
   "api_tier": "free",
-  "fetched_at": "2026-12-15T05:57:46.280Z",
-  "familias_total": 534,
+  "fetched_at": "2026-12-21T18:29:01.089Z",
+  "familias_total": 540,
   "descartados": {
     "entradas_sem_data": 0,
     "anteriores_ao_marco": 0
@@ -1286,14 +1286,14 @@
     },
     {
       "mod": "GLM-4.5",
-      "emp": "Zhipu AI",
+      "emp": "Z.ai",
       "date": "2025-07-28",
       "score": null,
       "open_weights": null
     },
     {
       "mod": "GLM-4.5-Air",
-      "emp": "Zhipu AI",
+      "emp": "Z.ai",
       "date": "2025-07-28",
       "score": null,
       "open_weights": null
@@ -1330,7 +1330,7 @@
       "mod": "gpt-oss-120b",
       "emp": "OpenAI",
       "date": "2025-08-05",
-      "score": 4,
+      "score": null,
       "open_weights": null
     },
     {
@@ -1377,7 +1377,7 @@
     },
     {
       "mod": "GLM-4.5V",
-      "emp": "Zhipu AI",
+      "emp": "Z.ai",
       "date": "2025-08-11",
       "score": null,
       "open_weights": null
@@ -1622,7 +1622,7 @@
     },
     {
       "mod": "GLM-4.6",
-      "emp": "Zhipu AI",
+      "emp": "Z.ai",
       "date": "2025-09-30",
       "score": null,
       "open_weights": null
@@ -1701,7 +1701,7 @@
       "mod": "Claude 4.5 Haiku",
       "emp": "Anthropic",
       "date": "2025-10-15",
-      "score": 7,
+      "score": null,
       "open_weights": null
     },
     {
@@ -1965,7 +1965,7 @@
     },
     {
       "mod": "GLM-4.6V",
-      "emp": "Zhipu AI",
+      "emp": "Z.ai",
       "date": "2025-12-08",
       "score": null,
       "open_weights": null
@@ -2063,7 +2063,7 @@
     },
     {
       "mod": "GLM-4.7",
-      "emp": "Zhipu AI",
+      "emp": "Z.ai",
       "date": "2025-12-22",
       "score": null,
       "open_weights": null
@@ -2119,7 +2119,7 @@
     },
     {
       "mod": "GLM-4.7-Flash",
-      "emp": "Zhipu AI",
+      "emp": "Z.ai",
       "date": "2026-01-19",
       "score": null,
       "open_weights": null
@@ -2210,7 +2210,7 @@
     },
     {
       "mod": "GLM-5",
-      "emp": "Zhipu AI",
+      "emp": "Z.ai",
       "date": "2026-02-11",
       "score": null,
       "open_weights": null
@@ -2317,7 +2317,7 @@
       "mod": "Gemini 3.1 Flash-Lite",
       "emp": "Google",
       "date": "2026-03-03",
-      "score": 6,
+      "score": null,
       "open_weights": null
     },
     {
@@ -2364,7 +2364,7 @@
     },
     {
       "mod": "GLM-5-Turbo",
-      "emp": "Zhipu AI",
+      "emp": "Z.ai",
       "date": "2026-03-15",
       "score": null,
       "open_weights": null
@@ -2373,14 +2373,14 @@
       "mod": "Mistral Small 4",
       "emp": "Mistral",
       "date": "2026-03-16",
-      "score": 4,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "NVIDIA Nemotron 3 Nano 4B",
       "emp": "NVIDIA",
       "date": "2026-03-16",
-      "score": 2,
+      "score": null,
       "open_weights": null
     },
     {
@@ -2462,7 +2462,7 @@
     },
     {
       "mod": "GLM 5V Turbo",
-      "emp": "Zhipu AI",
+      "emp": "Z.ai",
       "date": "2026-04-01",
       "score": null,
       "open_weights": null
@@ -2478,14 +2478,14 @@
       "mod": "Gemma 4 26B A4B",
       "emp": "Google",
       "date": "2026-04-02",
-      "score": 4,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Gemma 4 31B",
       "emp": "Google",
       "date": "2026-04-02",
-      "score": 4,
+      "score": null,
       "open_weights": null
     },
     {
@@ -2506,7 +2506,7 @@
       "mod": "Gemma 4 E4B",
       "emp": "Google",
       "date": "2026-04-03",
-      "score": 5,
+      "score": null,
       "open_weights": null
     },
     {
@@ -2525,7 +2525,7 @@
     },
     {
       "mod": "GLM-5.1",
-      "emp": "Zhipu AI",
+      "emp": "Z.ai",
       "date": "2026-04-07",
       "score": null,
       "open_weights": null
@@ -2674,7 +2674,7 @@
       "mod": "Mistral Medium 3.5",
       "emp": "Mistral",
       "date": "2026-04-29",
-      "score": 5,
+      "score": null,
       "open_weights": null
     },
     {
@@ -2786,7 +2786,7 @@
       "mod": "MiniMax-M3",
       "emp": "MiniMax",
       "date": "2026-06-01",
-      "score": 19,
+      "score": null,
       "open_weights": null
     },
     {
@@ -2800,14 +2800,14 @@
       "mod": "Gemma 4 12B",
       "emp": "Google",
       "date": "2026-06-03",
-      "score": 3,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Nemotron 3 Ultra 550B A55B",
       "emp": "NVIDIA",
       "date": "2026-06-04",
-      "score": 12,
+      "score": null,
       "open_weights": null
     },
     {
@@ -2847,7 +2847,7 @@
     },
     {
       "mod": "GLM-5.2",
-      "emp": "Zhipu AI",
+      "emp": "Z.ai",
       "date": "2026-06-16",
       "score": null,
       "open_weights": null
@@ -2898,7 +2898,7 @@
       "mod": "GPT-5.6 Luna",
       "emp": "OpenAI",
       "date": "2026-07-09",
-      "score": 24,
+      "score": null,
       "open_weights": null
     },
     {
@@ -2912,7 +2912,7 @@
       "mod": "GPT-5.6 Terra",
       "emp": "OpenAI",
       "date": "2026-07-09",
-      "score": 32,
+      "score": null,
       "open_weights": null
     },
     {
@@ -2926,21 +2926,21 @@
       "mod": "Inkling",
       "emp": "Thinking Machines",
       "date": "2026-07-15",
-      "score": 13,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Kimi K3",
       "emp": "Moonshot AI",
       "date": "2026-07-16",
-      "score": 17,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Gemini 3.5 Flash-Lite",
       "emp": "Google",
       "date": "2026-07-21",
-      "score": 12,
+      "score": null,
       "open_weights": null
     },
     {
@@ -2961,7 +2961,7 @@
       "mod": "Claude Opus 5",
       "emp": "Anthropic",
       "date": "2026-07-24",
-      "score": 44,
+      "score": null,
       "open_weights": null
     },
     {
@@ -2975,7 +2975,7 @@
       "mod": "Inkling Small",
       "emp": "Thinking Machines",
       "date": "2026-07-30",
-      "score": 13,
+      "score": null,
       "open_weights": null
     },
     {
@@ -2989,7 +2989,7 @@
       "mod": "Qwen3.8 Max",
       "emp": "Alibaba",
       "date": "2026-08-03",
-      "score": 34,
+      "score": null,
       "open_weights": null
     },
     {
@@ -3024,7 +3024,7 @@
       "mod": "Solar Pro 4",
       "emp": "Upstage",
       "date": "2026-08-06",
-      "score": 14,
+      "score": null,
       "open_weights": null
     },
     {
@@ -3045,7 +3045,7 @@
       "mod": "Nemotron 3.5 Lightning",
       "emp": "NVIDIA",
       "date": "2026-08-11",
-      "score": 6,
+      "score": null,
       "open_weights": null
     },
     {
@@ -3059,14 +3059,14 @@
       "mod": "K-EXAONE 2.0",
       "emp": "LG AI Research",
       "date": "2026-08-12",
-      "score": 8,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "A.X-K2",
       "emp": "SK Telecom",
       "date": "2026-08-12",
-      "score": 9,
+      "score": null,
       "open_weights": null
     },
     {
@@ -3080,14 +3080,14 @@
       "mod": "Grok 4.6",
       "emp": "xAI",
       "date": "2026-08-12",
-      "score": 31,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "DeepSeek V4 Pro 0813",
       "emp": "DeepSeek",
       "date": "2026-08-13",
-      "score": 23,
+      "score": null,
       "open_weights": null
     },
     {
@@ -3101,14 +3101,14 @@
       "mod": "Qwen3.8 27B",
       "emp": "Alibaba",
       "date": "2026-08-14",
-      "score": 20,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "GLM-5.3",
-      "emp": "Zhipu AI",
+      "emp": "Z.ai",
       "date": "2026-08-18",
-      "score": 32,
+      "score": null,
       "open_weights": null
     },
     {
@@ -3150,7 +3150,7 @@
       "mod": "Qwen3.8-Flash-Next",
       "emp": "Alibaba",
       "date": "2026-08-26",
-      "score": 28,
+      "score": null,
       "open_weights": null
     },
     {
@@ -3162,86 +3162,86 @@
     },
     {
       "mod": "GLM-5.3-Flash",
-      "emp": "Zhipu AI",
+      "emp": "Z.ai",
       "date": "2026-08-26",
-      "score": 28,
+      "score": 26,
       "open_weights": null
     },
     {
       "mod": "Apodex 1.1",
       "emp": "Apodex",
       "date": "2026-08-30",
-      "score": 14,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Claude Fable 5.1",
       "emp": "Anthropic",
       "date": "2026-09-01",
-      "score": 50,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Gemini 3.8 Flash",
       "emp": "Google",
       "date": "2026-09-02",
-      "score": 31,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Muse Spark 1.3",
       "emp": "Meta",
       "date": "2026-09-02",
-      "score": 37,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "K2 Horizon 0.9B",
       "emp": "Institute of Foundation Models",
       "date": "2026-09-03",
-      "score": 3,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "K2 Horizon 3.7B",
       "emp": "Institute of Foundation Models",
       "date": "2026-09-03",
-      "score": 8,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "K2 Horizon 32B",
       "emp": "Institute of Foundation Models",
       "date": "2026-09-03",
-      "score": 14,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "K2 Horizon 375B A23B",
       "emp": "Institute of Foundation Models",
       "date": "2026-09-03",
-      "score": 18,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "K2 Horizon 7B",
       "emp": "Institute of Foundation Models",
       "date": "2026-09-03",
-      "score": 11,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "K2 Horizon MoVA 36B A4B",
       "emp": "Institute of Foundation Models",
       "date": "2026-09-03",
-      "score": 14,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "GPT-6 Astra",
       "emp": "OpenAI",
       "date": "2026-09-03",
-      "score": 57,
+      "score": null,
       "open_weights": null
     },
     {
@@ -3283,49 +3283,49 @@
       "mod": "Step 5 Preview",
       "emp": "StepFun",
       "date": "2026-09-18",
-      "score": 29,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Grok 4.7",
       "emp": "xAI",
       "date": "2026-09-21",
-      "score": 35,
+      "score": 34,
       "open_weights": null
     },
     {
       "mod": "MiMo-V2.6-Flash",
       "emp": "Xiaomi",
       "date": "2026-09-21",
-      "score": 27,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "MiMo-V2.6-Pro",
       "emp": "Xiaomi",
       "date": "2026-09-21",
-      "score": 30,
+      "score": 27,
       "open_weights": null
     },
     {
       "mod": "Claude Opus 5.5",
       "emp": "Anthropic",
       "date": "2026-09-22",
-      "score": 59,
+      "score": 55,
       "open_weights": null
     },
     {
       "mod": "GPT-6 Luna",
       "emp": "OpenAI",
       "date": "2026-09-22",
-      "score": 28,
+      "score": 24,
       "open_weights": null
     },
     {
       "mod": "GPT-6 Sol",
       "emp": "OpenAI",
       "date": "2026-09-22",
-      "score": 44,
+      "score": null,
       "open_weights": null
     },
     {
@@ -3339,21 +3339,21 @@
       "mod": "Claude Sonnet 5.5",
       "emp": "Anthropic",
       "date": "2026-09-28",
-      "score": 55,
+      "score": 52,
       "open_weights": null
     },
     {
       "mod": "GPT-6.1 Sol",
       "emp": "OpenAI",
       "date": "2026-09-29",
-      "score": 55,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Gemini 4 Argon",
       "emp": "Google",
       "date": "2026-09-30",
-      "score": 51,
+      "score": null,
       "open_weights": null
     },
     {
@@ -3367,42 +3367,42 @@
       "mod": "Mistral Large 4 Preview",
       "emp": "Mistral",
       "date": "2026-10-06",
-      "score": 25,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Claude Haiku 5.5",
       "emp": "Anthropic",
       "date": "2026-10-07",
-      "score": 37,
+      "score": 34,
       "open_weights": null
     },
     {
       "mod": "Quasar 1.2 358B",
       "emp": "Multiverse Computing",
       "date": "2026-10-07",
-      "score": 23,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Muse Wonder",
       "emp": "Meta",
       "date": "2026-10-12",
-      "score": 44,
+      "score": 40,
       "open_weights": null
     },
     {
       "mod": "Muse Wonder Full",
       "emp": "Meta",
       "date": "2026-10-12",
-      "score": 50,
+      "score": 46,
       "open_weights": null
     },
     {
       "mod": "Muse Spark Open",
       "emp": "Meta",
       "date": "2026-10-15",
-      "score": 25,
+      "score": null,
       "open_weights": null
     },
     {
@@ -3416,42 +3416,42 @@
       "mod": "Nemotron 3.5 Super VL",
       "emp": "NVIDIA",
       "date": "2026-10-15",
-      "score": 14,
+      "score": 13,
       "open_weights": null
     },
     {
       "mod": "Beam 1.0",
       "emp": "Reflection",
       "date": "2026-10-16",
-      "score": 18,
+      "score": 15,
       "open_weights": null
     },
     {
       "mod": "DeepSeek V4.1 Flash 1017",
       "emp": "DeepSeek",
       "date": "2026-10-17",
-      "score": 32,
+      "score": 31,
       "open_weights": null
     },
     {
       "mod": "MiniMax-M3.1-Flash",
       "emp": "MiniMax",
       "date": "2026-10-19",
-      "score": 29,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Ling 3.1 Flash 1019",
       "emp": "InclusionAI",
       "date": "2026-10-22",
-      "score": 30,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Kimi K3.1 Pro",
       "emp": "Moonshot AI",
       "date": "2026-10-23",
-      "score": 47,
+      "score": 43,
       "open_weights": null
     },
     {
@@ -3472,112 +3472,112 @@
       "mod": "Nanbeige4.3-33B",
       "emp": "Nanbeige",
       "date": "2026-10-25",
-      "score": 20,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "GPT-6.1 Terra",
       "emp": "OpenAI",
       "date": "2026-10-26",
-      "score": 51,
+      "score": 47,
       "open_weights": null
     },
     {
       "mod": "LFM3-1.7B",
       "emp": "Liquid AI",
       "date": "2026-10-27",
-      "score": 6,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "LFM3-VL-2B",
       "emp": "Liquid AI",
       "date": "2026-10-27",
-      "score": 2,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Gemini 4 Carbon",
       "emp": "Google",
       "date": "2026-10-28",
-      "score": 60,
+      "score": 55,
       "open_weights": null
     },
     {
       "mod": "Mistral Large 4",
       "emp": "Mistral",
       "date": "2026-10-29",
-      "score": 26,
+      "score": 24,
       "open_weights": null
     },
     {
       "mod": "Tencent Hy4",
       "emp": "Tencent",
       "date": "2026-11-03",
-      "score": 35,
+      "score": 32,
       "open_weights": null
     },
     {
       "mod": "Inkling 2 Small",
       "emp": "Thinking Machines",
       "date": "2026-11-05",
-      "score": 31,
+      "score": 28,
       "open_weights": null
     },
     {
       "mod": "Agnes 2.5 Pro Theta",
       "emp": "Sapiens AI",
       "date": "2026-11-07",
-      "score": 24,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Claude Fable 5.2",
       "emp": "Anthropic",
       "date": "2026-11-09",
-      "score": 65,
+      "score": 62,
       "open_weights": null
     },
     {
       "mod": "Muse Ember",
       "emp": "Meta",
       "date": "2026-11-09",
-      "score": 36,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "JT-4.1 Flash 236B A21B",
       "emp": "China Mobile",
       "date": "2026-11-11",
-      "score": 19,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Gemini 4 Hydrogen",
       "emp": "Google",
       "date": "2026-11-12",
-      "score": 54,
+      "score": 50,
       "open_weights": null
     },
     {
       "mod": "Qwen4 Max",
       "emp": "Alibaba",
       "date": "2026-11-16",
-      "score": 43,
+      "score": 39,
       "open_weights": null
     },
     {
       "mod": "Tencent Hy4 Flash",
       "emp": "Tencent",
       "date": "2026-11-16",
-      "score": 24,
+      "score": 22,
       "open_weights": null
     },
     {
       "mod": "JoyAI-VL-Preview",
       "emp": "Joy Future Academy",
       "date": "2026-11-17",
-      "score": 28,
+      "score": null,
       "open_weights": null
     },
     {
@@ -3598,28 +3598,28 @@
       "mod": "GPT-6.2 Astra",
       "emp": "OpenAI",
       "date": "2026-11-17",
-      "score": 62,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "GPT-6.2 Sol",
       "emp": "OpenAI",
       "date": "2026-11-17",
-      "score": 57,
+      "score": 54,
       "open_weights": null
     },
     {
       "mod": "Gemini 4 Neon",
       "emp": "Google",
       "date": "2026-11-18",
-      "score": 62,
+      "score": 59,
       "open_weights": null
     },
     {
       "mod": "Inkling 2 Mini",
       "emp": "Thinking Machines",
       "date": "2026-11-20",
-      "score": 20,
+      "score": 19,
       "open_weights": null
     },
     {
@@ -3633,84 +3633,84 @@
       "mod": "ERNIE 5.5 Flash Preview",
       "emp": "Baidu",
       "date": "2026-11-23",
-      "score": 31,
+      "score": 29,
       "open_weights": null
     },
     {
       "mod": "Ling-3.2-air",
       "emp": "InclusionAI",
       "date": "2026-11-23",
-      "score": 23,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Mi:dm K 3.0 Pro",
       "emp": "Korea Telecom",
       "date": "2026-11-29",
-      "score": 11,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Step 5",
       "emp": "StepFun",
       "date": "2026-11-30",
-      "score": 40,
+      "score": 36,
       "open_weights": null
     },
     {
       "mod": "Amazon Ergo",
       "emp": "Amazon",
       "date": "2026-12-01",
-      "score": 38,
+      "score": 35,
       "open_weights": null
     },
     {
       "mod": "GLM-5.4",
-      "emp": "Zhipu AI",
+      "emp": "Z.ai",
       "date": "2026-12-02",
-      "score": 42,
+      "score": 37,
       "open_weights": null
     },
     {
       "mod": "MiniMax-M4",
       "emp": "MiniMax",
       "date": "2026-12-03",
-      "score": 47,
+      "score": 43,
       "open_weights": null
     },
     {
       "mod": "MiniCPM5-15B-A2.5B",
       "emp": "OpenBMB",
       "date": "2026-12-03",
-      "score": 11,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Qwen4 35B A3B",
       "emp": "Alibaba",
       "date": "2026-12-04",
-      "score": 25,
+      "score": 24,
       "open_weights": null
     },
     {
       "mod": "Ling 3.2 Flash",
       "emp": "InclusionAI",
       "date": "2026-12-05",
-      "score": 33,
+      "score": 29,
       "open_weights": null
     },
     {
       "mod": "Muse Ember 1.1",
       "emp": "Meta",
       "date": "2026-12-08",
-      "score": 41,
+      "score": 37,
       "open_weights": null
     },
     {
       "mod": "Solar Mini 4.5",
       "emp": "Upstage",
       "date": "2026-12-08",
-      "score": 24,
+      "score": 23,
       "open_weights": null
     },
     {
@@ -3724,28 +3724,70 @@
       "mod": "Nanbeige4.3-3B",
       "emp": "Nanbeige",
       "date": "2026-12-10",
-      "score": 15,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "GPT-6.3 Astra",
       "emp": "OpenAI",
       "date": "2026-12-11",
-      "score": 64,
+      "score": 61,
       "open_weights": null
     },
     {
       "mod": "Beam 2.0",
       "emp": "Reflection",
       "date": "2026-12-11",
-      "score": 31,
+      "score": null,
       "open_weights": null
     },
     {
       "mod": "Nex N3-Flash-Preview",
       "emp": "Shanghai Innovation Institute",
       "date": "2026-12-11",
-      "score": 30,
+      "score": null,
+      "open_weights": null
+    },
+    {
+      "mod": "DeepSeek V4.1 Flash 1214",
+      "emp": "DeepSeek",
+      "date": "2026-12-14",
+      "score": 38,
+      "open_weights": null
+    },
+    {
+      "mod": "Mistral 5 Flash",
+      "emp": "Mistral",
+      "date": "2026-12-17",
+      "score": 37,
+      "open_weights": null
+    },
+    {
+      "mod": "Mistral 5 Nano",
+      "emp": "Mistral",
+      "date": "2026-12-17",
+      "score": 33,
+      "open_weights": null
+    },
+    {
+      "mod": "Inkling Interaction",
+      "emp": "Thinking Machines",
+      "date": "2026-12-17",
+      "score": null,
+      "open_weights": null
+    },
+    {
+      "mod": "Gemini Helium",
+      "emp": "Google",
+      "date": "2026-12-18",
+      "score": 55,
+      "open_weights": null
+    },
+    {
+      "mod": "Muse Glimmer 1.5",
+      "emp": "Meta",
+      "date": "2026-12-18",
+      "score": 31,
       "open_weights": null
     }
   ]
