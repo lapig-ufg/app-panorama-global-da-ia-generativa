@@ -182,11 +182,13 @@
   "Anthropic|claudeopus47": "rd-ba0ff93775",
   "Anthropic|claudeopus5": "rd-a2d1b1f498",
   "Anthropic|claudeopus55": "rd-60272f3b9d",
+  "Anthropic|claudeopus56": "rd-fe3d3256be",
   "Anthropic|claudescience": "rd-fd77df6f52",
   "Anthropic|claudesonnet45": "rd-4e458d813f",
   "Anthropic|claudesonnet46": "rd-f919a64e15",
   "Anthropic|claudesonnet5": "rd-56fd1abfba",
   "Anthropic|claudesonnet55": "rd-9a33947dea",
+  "Anthropic|claudesonnet56": "rd-aae1cf31f3",
   "Anthropic|opus48": "rd-fb35f0dda2",
   "Apodex|11": "rd-29d8232c82",
   "Arcee AI|trinitylarge": "rd-f72c604b68",
@@ -1320,6 +1322,7 @@
   "StepFun|stepvideot2": "rd-b22096b66d",
   "StepFun|stepvideot2turbo": "rd-84ff3dbfd8",
   "StepFun|stepvideoti2": "rd-6272c548c7",
+  "Subquadratic|subqsavant15": "rd-4ce3d080ef",
   "Suno|bridge": "rd-96f7d48bc1",
   "Suno|visuals": "rd-27fe6c0ffd",
   "Swiss AI Initiative|apertus70b": "rd-7051682d28",
@@ -1376,6 +1379,7 @@
   "Thinking Machines|inkling": "rd-53913ea825",
   "Thinking Machines|inkling2mini": "rd-deb5dd5a6a",
   "Thinking Machines|inkling2small": "rd-870f14191b",
+  "Thinking Machines|inklinginteraction": "rd-7babf0e0c8",
   "Thinking Machines|inklingsmall": "rd-9e269cb1a1",
   "Trillion Labs|tri21bthink": "rd-b911011bfe",
   "TypeSafe|jevrouter": "rd-399c9b3028",
@@ -1937,6 +1941,7 @@
   "rd-4c0c6f4298": "2026-12-02T22:14:29.862Z",
   "rd-4c2c1cea57": "2026-12-02T22:14:29.862Z",
   "rd-4c3a597fb6": "2026-12-02T22:14:29.862Z",
+  "rd-4ce3d080ef": "2026-12-21T21:22:34.927Z",
   "rd-4d254156ae": "2026-12-04T21:22:36.986Z",
   "rd-4d30c17f30": "2026-10-15T00:00:00.000Z",
   "rd-4d3726aacb": "2026-10-13T00:00:00.000Z",
@@ -2221,6 +2226,7 @@
   "rd-7b1d324658": "2026-12-02T22:14:29.862Z",
   "rd-7b4efd6acf": "2026-12-02T22:14:29.862Z",
   "rd-7b97e7e503": "2026-12-02T22:14:29.862Z",
+  "rd-7babf0e0c8": "2026-12-21T21:22:34.927Z",
   "rd-7bb1f8d797": "2026-12-02T22:14:29.862Z",
   "rd-7bdacea7ba": "2026-12-02T22:14:29.862Z",
   "rd-7bfe0d0c46": "2026-12-02T22:14:29.862Z",
@@ -2472,6 +2478,7 @@
   "rd-a9a61a43eb": "2026-12-18T21:17:53.818Z",
   "rd-a9b057b7a7": "2026-12-02T22:14:29.862Z",
   "rd-aaa7eba521": "2026-12-02T22:14:29.862Z",
+  "rd-aae1cf31f3": "2026-12-21T21:22:34.927Z",
   "rd-ab0e6857e6": "2026-12-02T22:14:29.862Z",
   "rd-ab3c9f7ca0": "2026-10-01T00:00:00.000Z",
   "rd-ab419bbf95": "2026-12-02T22:14:29.862Z",
@@ -2903,6 +2910,7 @@
   "rd-fdbce10001": "2026-12-02T22:14:29.862Z",
   "rd-fddff8dca7": "2026-12-02T22:14:29.862Z",
   "rd-fe36bddcbc": "2026-11-07T00:00:00.000Z",
+  "rd-fe3d3256be": "2026-12-21T21:22:34.927Z",
   "rd-fe548bdde4": "2026-10-07T00:00:00.000Z",
   "rd-fe5ae03728": "2026-11-16T00:00:00.000Z",
   "rd-fec5a411cf": "2026-12-03T11:59:04.645Z",
@@ -3338,6 +3346,12 @@
    "hash": "a5e89da2de4d",
    "destino": "inserido"
   },
+  "rd-aae1cf31f3": {
+   "em": "2026-12-21T21:22:34.927Z",
+   "nivel": "destaque",
+   "hash": "8e78663e7333",
+   "destino": "inserido"
+  },
   "rd-aed061d61c": {
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "destaque",
@@ -3480,6 +3494,12 @@
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "destaque",
    "hash": "48072020cbbf",
+   "destino": "inserido"
+  },
+  "rd-fe3d3256be": {
+   "em": "2026-12-21T21:22:34.927Z",
+   "nivel": "destaque",
+   "hash": "14f7d42ecce0",
    "destino": "inserido"
   },
   "rd-fe5ae03728": {
@@ -4222,6 +4242,20 @@
    "empresa_pais": "",
    "confianca": 0.8
   },
+  "rd-aae1cf31f3": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "texto",
+    "codigo"
+   ],
+   "pesos_abertos": "desconhecido",
+   "impacto": "Claude Sonnet 5.6 é um modelo da classe Sonnet da Anthropic para codificação de alto volume, uso agêntico e trabalho de conhecimento cotidiano. Ele sucede o Claude Sonnet 5.5 mantendo o mesmo preço por token, e a Anthropic relata que é mais inteligente.",
+   "fonte_oficial": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+   "empresa_pais": "",
+   "confianca": 0.7
+  },
   "rd-aed061d61c": {
    "eh_lancamento_publico": true,
    "data_lancamento": "",
@@ -4469,6 +4503,20 @@
    "pesos_abertos": "desconhecido",
    "impacto": "Claude Science (beta) é um produto da Anthropic para pesquisa científica que executa análises, consulta bases de dados e registra cada etapa, da preparação dos dados à redação de manuscritos. Gera figuras, tabelas e notebooks acompanhados do código e do ambiente que os produziram, e um revisor em segundo plano sinaliza citações incorretas e números que não podem ser rastreados.",
    "fonte_oficial": "https://claude.com/product/claude-science",
+   "empresa_pais": "",
+   "confianca": 0.7
+  },
+  "rd-fe3d3256be": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "texto",
+    "codigo"
+   ],
+   "pesos_abertos": "desconhecido",
+   "impacto": "Claude Opus 5.6 é o modelo principal da Anthropic para raciocínio exigente, codificação e trabalho agêntico de longo horizonte, sucedendo o Claude Opus 5.5 pelo mesmo preço. A Anthropic relata um salto em codificação.",
+   "fonte_oficial": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
    "empresa_pais": "",
    "confianca": 0.7
   },
@@ -7868,6 +7916,25 @@
   "50984235": {
    "em": "2026-12-21T15:22:37.648Z",
    "resultado": []
+  },
+  "50994725": {
+   "em": "2026-12-21T21:22:34.927Z",
+   "resultado": []
+  },
+  "50995718": {
+   "em": "2026-12-21T21:22:34.927Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "Anthropic",
+     "nome": "Claude Opus 5.6"
+    },
+    {
+     "tipo": "modelo",
+     "empresa": "Anthropic",
+     "nome": "Claude Sonnet 5.6"
+    }
+   ]
   }
  },
  "empresas": {
