@@ -1480,6 +1480,7 @@
   "rekaai|rekaflash3": "rd-3c193113a5",
   "saadkamal|opensky": "rd-d24988a3f1",
   "stealth|tinselalpha": "rd-b87760750a",
+  "web-casa|divemakeup": "rd-bf36b10e22",
   "xAI|grok": "rd-8c66fa99b4",
   "xAI|grok1": "rd-f5baff38b8",
   "xAI|grok15": "rd-909e214021",
@@ -2575,6 +2576,7 @@
   "rd-bd952e2453": "2026-12-02T22:14:29.862Z",
   "rd-bdc65a96b8": "2026-12-02T22:14:29.862Z",
   "rd-bee568f2f0": "2026-12-02T22:14:29.862Z",
+  "rd-bf36b10e22": "2026-12-21T03:22:36.495Z",
   "rd-bf46847f24": "2026-12-02T22:14:29.862Z",
   "rd-bf52732bde": "2026-09-14T00:00:00.000Z",
   "rd-bf663093d4": "2026-08-17T00:00:00.000Z",
@@ -3363,6 +3365,12 @@
    "nivel": "ignorar",
    "hash": "7582e93aee23",
    "destino": "anotado"
+  },
+  "rd-bf36b10e22": {
+   "em": "2026-12-21T03:22:36.495Z",
+   "nivel": "destaque",
+   "hash": "52ec93b6dc0b",
+   "destino": "inserido"
   },
   "rd-c7f6e58e9c": {
    "em": "2026-12-18T18:22:36.884Z",
@@ -4257,6 +4265,20 @@
    "fonte_oficial": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
    "empresa_pais": "",
    "confianca": 0.85
+  },
+  "rd-bf36b10e22": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "ferramenta",
+   "modalidades_saida": [
+    "voz",
+    "imagem"
+   ],
+   "pesos_abertos": "desconhecido",
+   "impacto": "O divemakeup é uma ferramenta open-source escrita em Go, alternativa ao OpenAI Skydive, para macOS 14+, Windows 10/11 e Linux. Oferece voz em tempo real, anotação de tela com cliques atravessáveis e suporte a modelos via BYOK (Qwen, Gemini Live, OpenAI, Ollama) e MCP, com binário de cerca de 30 MB.",
+   "fonte_oficial": "https://github.com/web-casa/divemakeup",
+   "empresa_pais": "",
+   "confianca": 0.9
   },
   "rd-c7f6e58e9c": {
    "eh_lancamento_publico": true,
@@ -7683,6 +7705,16 @@
    "em": "2026-12-17T21:22:37.256Z",
    "resultado": []
   },
+  "50947359": {
+   "em": "2026-12-21T03:22:36.495Z",
+   "resultado": [
+    {
+     "tipo": "ferramenta",
+     "empresa": "web-casa",
+     "nome": "divemakeup"
+    }
+   ]
+  },
   "50947421": {
    "em": "2026-12-18T12:22:54.418Z",
    "resultado": []
@@ -8381,6 +8413,16 @@
    "pais_fonte": "não encontrado: a IA precisa confirmar",
    "apelidos": [],
    "cadastrada_em": "2026-12-16"
+  },
+  "web-casa": {
+   "nome": "web-casa",
+   "cor": "#4f5fbf",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "",
+   "pais_fonte": "não encontrado: a IA precisa confirmar",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-21"
   }
  }
 }
