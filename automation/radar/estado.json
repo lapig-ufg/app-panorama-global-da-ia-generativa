@@ -924,6 +924,7 @@
   "Mistral|devstralsmall2": "rd-7f1b4df6e5",
   "Mistral|devstralsmall224b2512": "rd-7f1b4df6e5",
   "Mistral|devstralsmall2505": "rd-f7c6a828b6",
+  "Mistral|discovery": "rd-e21db1556f",
   "Mistral|large": "rd-098e31bb5d",
   "Mistral|large2": "rd-1879c1630d",
   "Mistral|large2407": "rd-934b16f130",
@@ -1039,6 +1040,7 @@
   "NVIDIA|cradiov4hav": "rd-1b32539b0c",
   "NVIDIA|egohand2ea": "rd-d91272b4c3",
   "NVIDIA|failuregenyambimanualinference": "rd-fb6a2da8c2",
+  "NVIDIA|foundationflow": "rd-536f43d296",
   "NVIDIA|g1factorygr00t17": "rd-1dd1210419",
   "NVIDIA|gr00t2": "rd-bb4596ba24",
   "NVIDIA|internvideo2clipanomalydetection": "rd-5d961df754",
@@ -1084,6 +1086,7 @@
   "NVIDIA|nemotroncascade230ba3b": "rd-d01d9524e8",
   "NVIDIA|nemotronlabscascade330ba3b": "rd-3c25f87bca",
   "NVIDIA|nemotronlabsdory104b": "rd-781d28c144",
+  "NVIDIA|nemotronlabsdory204b": "rd-bdd5f6c466",
   "NVIDIA|nemotronlabsimage30ba3b": "rd-8f1b624878",
   "NVIDIA|nemotronlabssigma8b": "rd-803ec11ebd",
   "NVIDIA|nemotronlabssigmadistill8bnfe16": "rd-486a660ec0",
@@ -1991,6 +1994,7 @@
   "rd-52dcddae4c": "2026-12-02T22:14:29.862Z",
   "rd-52f7860c99": "2026-12-02T22:14:29.862Z",
   "rd-5307edc71d": "2026-12-01T00:00:00.000Z",
+  "rd-536f43d296": "2026-12-22T18:22:36.937Z",
   "rd-53913ea825": "2026-12-02T22:14:29.862Z",
   "rd-53b76b6ba0": "2026-12-10T18:22:31.866Z",
   "rd-53bd788a7f": "2026-09-14T00:00:00.000Z",
@@ -2593,6 +2597,7 @@
   "rd-bd8b04d3c0": "2026-12-02T22:14:29.862Z",
   "rd-bd952e2453": "2026-12-02T22:14:29.862Z",
   "rd-bdc65a96b8": "2026-12-02T22:14:29.862Z",
+  "rd-bdd5f6c466": "2026-12-22T18:22:36.937Z",
   "rd-bee568f2f0": "2026-12-02T22:14:29.862Z",
   "rd-bf36b10e22": "2026-12-21T03:22:36.495Z",
   "rd-bf46847f24": "2026-12-02T22:14:29.862Z",
@@ -2772,6 +2777,7 @@
   "rd-e1b11128a5": "2026-12-02T22:14:29.862Z",
   "rd-e1f2a843f4": "2026-10-27T00:00:00.000Z",
   "rd-e2000b3e54": "2026-11-17T00:00:00.000Z",
+  "rd-e21db1556f": "2026-12-22T18:22:36.937Z",
   "rd-e283e5046c": "2026-12-02T22:14:29.862Z",
   "rd-e299ec8300": "2026-12-02T22:14:29.862Z",
   "rd-e2d92c49e0": "2026-11-17T00:00:00.000Z",
@@ -4421,6 +4427,17 @@
    "fonte_oficial": "https://thinkingmachines.ai/news/inkling-2-mini/",
    "empresa_pais": "",
    "confianca": 0.9
+  },
+  "rd-e21db1556f": {
+   "eh_lancamento_publico": false,
+   "data_lancamento": "2026-12-22",
+   "tipo": "",
+   "modalidades_saida": [],
+   "pesos_abertos": "desconhecido",
+   "impacto": "Mistral Discovery é uma nova equipe de pesquisa e parceria da Mistral dedicada à descoberta científica, com cerca de uma dúzia de cientistas. Ela reúne cientistas de domínio, pesquisadores de IA e engenheiros para trabalhar em problemas fundamentais e moldar modelos abertos e ferramentas de IA para cientistas.",
+   "fonte_oficial": "https://mistral.ai/news/mistral-discovery/",
+   "empresa_pais": "",
+   "confianca": 0.78
   },
   "rd-e2d92c49e0": {
    "eh_lancamento_publico": false,
@@ -8017,6 +8034,20 @@
   "51004044": {
    "em": "2026-12-22T12:22:34.833Z",
    "resultado": []
+  },
+  "51004152": {
+   "em": "2026-12-22T18:22:36.937Z",
+   "resultado": []
+  },
+  "51008586": {
+   "em": "2026-12-22T18:22:36.937Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "Mistral",
+     "nome": "Mistral Discovery"
+    }
+   ]
   }
  },
  "empresas": {
