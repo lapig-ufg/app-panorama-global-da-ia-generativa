@@ -995,6 +995,7 @@
   "Moonshot AI|kimik27code": "rd-30bed4007a",
   "Moonshot AI|kimik3": "rd-ab0e6857e6",
   "Moonshot AI|kimik31pro": "rd-727c8c17f5",
+  "Moonshot AI|kimik32flash": "rd-87cf4c009d",
   "Moonshot AI|kimilinear48ba3b": "rd-6c89607419",
   "Moonshot AI|kimivla3b": "rd-2a4ea73fb5",
   "Moonshot AI|moonlight16ba3b": "rd-29c057bc72",
@@ -2292,6 +2293,7 @@
   "rd-870f14191b": "2026-11-05T00:00:00.000Z",
   "rd-87b17dd268": "2026-10-17T00:00:00.000Z",
   "rd-87c6c68fb3": "2026-09-14T00:00:00.000Z",
+  "rd-87cf4c009d": "2026-12-22T06:22:34.597Z",
   "rd-87d755fb61": "2026-12-02T22:14:29.862Z",
   "rd-87da5c32a1": "2026-12-04T21:22:36.986Z",
   "rd-8804c0f94d": "2026-12-08T18:22:33.699Z",
@@ -3264,6 +3266,12 @@
    "hash": "966ca65b2555",
    "destino": "inserido"
   },
+  "rd-87cf4c009d": {
+   "em": "2026-12-22T06:22:34.597Z",
+   "nivel": "destaque",
+   "hash": "baf631ceff3f",
+   "destino": "inserido"
+  },
   "rd-89359e3501": {
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "destaque",
@@ -4098,6 +4106,20 @@
    "fonte_oficial": "https://www.deepseek.com/en/news/deepseek-v4-1-flash/",
    "empresa_pais": "",
    "confianca": 0.85
+  },
+  "rd-87cf4c009d": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "texto",
+    "codigo"
+   ],
+   "pesos_abertos": "nao",
+   "impacto": "Kimi K3.2 Flash é o primeiro modelo Flash da Moonshot AI, descrito como um modelo menor focado em velocidade e eficiência de custo, com janela de contexto de 1M e suporte nativo a entradas de imagem e vídeo. Está disponível no Kimi Work, Kimi Code, Kimi.ai e no app Kimi; acesso via API e abertura dos pesos foram anunciados para as próximas semanas.",
+   "fonte_oficial": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "empresa_pais": "",
+   "confianca": 0.9
   },
   "rd-89359e3501": {
    "eh_lancamento_publico": true,
@@ -7931,6 +7953,10 @@
    "em": "2026-12-21T23:47:09.351Z",
    "resultado": []
   },
+  "50993690": {
+   "em": "2026-12-22T06:22:34.597Z",
+   "resultado": []
+  },
   "50994725": {
    "em": "2026-12-21T21:22:34.927Z",
    "resultado": []
@@ -7956,6 +7982,20 @@
   },
   "50999227": {
    "em": "2026-12-22T03:22:36.881Z",
+   "resultado": []
+  },
+  "51000756": {
+   "em": "2026-12-22T06:22:34.597Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "Moonshot AI",
+     "nome": "Kimi K3.2 Flash"
+    }
+   ]
+  },
+  "51000839": {
+   "em": "2026-12-22T06:22:34.597Z",
    "resultado": []
   }
  },
