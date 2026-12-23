@@ -599,6 +599,7 @@
   "InclusionAI|lladaui": "rd-d4ba75eace",
   "InclusionAI|llama318bsingprobe": "rd-409f4e1576",
   "InclusionAI|llama321bsingprobe": "rd-2fa59a97c9",
+  "InclusionAI|mergebenchvl": "rd-f0b1a1451a",
   "InclusionAI|ming30asrtiny": "rd-c4cb172478",
   "InclusionAI|ming30audioflash": "rd-564ec60968",
   "InclusionAI|ming30audiotiny": "rd-e7d49bb156",
@@ -992,6 +993,7 @@
   "Mistral|voxtralsmall24b2507": "rd-8f043e15fe",
   "Mistral|voxtraltranscribe3": "rd-f470a2473d",
   "Moonshot AI|kimi": "rd-f10c3fd094",
+  "Moonshot AI|kimi32flash": "rd-7cb34498cc",
   "Moonshot AI|kimiaudio7b": "rd-4c3a597fb6",
   "Moonshot AI|kimidev72b": "rd-20c2f753d8",
   "Moonshot AI|kimik15": "rd-06d7bba277",
@@ -2256,6 +2258,7 @@
   "rd-7c93be917b": "2026-10-27T00:00:00.000Z",
   "rd-7c9a6f2e88": "2026-12-02T22:14:29.862Z",
   "rd-7ca08bed01": "2026-12-02T22:14:29.862Z",
+  "rd-7cb34498cc": "2026-12-23T15:22:38.130Z",
   "rd-7cb8fd1a62": "2026-12-04T21:22:36.986Z",
   "rd-7d07eed7b6": "2026-12-17T18:22:35.857Z",
   "rd-7db81379cd": "2026-12-02T22:14:29.862Z",
@@ -2854,6 +2857,7 @@
   "rd-f090c81354": "2026-08-10T00:00:00.000Z",
   "rd-f0a45e6f75": "2026-12-02T22:14:29.862Z",
   "rd-f0aac31b7a": "2026-12-02T22:14:29.862Z",
+  "rd-f0b1a1451a": "2026-12-23T15:22:38.130Z",
   "rd-f0bfdd5528": "2026-12-02T22:14:29.862Z",
   "rd-f109cc507c": "2026-12-02T22:14:29.862Z",
   "rd-f10c3fd094": "2026-12-02T22:14:29.862Z",
@@ -4091,6 +4095,20 @@
    "fonte_oficial": "https://hustvl.github.io/Moebius/",
    "empresa_pais": "",
    "confianca": 0.6
+  },
+  "rd-7cb34498cc": {
+   "eh_lancamento_publico": false,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "texto",
+    "codigo"
+   ],
+   "pesos_abertos": "desconhecido",
+   "impacto": "Kimi K3.2 Flash é o primeiro modelo \"Flash\" da Kimi, descrito como voltado a cargas de alta frequência e baixa latência, com janela de contexto de 1 milhão de tokens e suporte nativo a entradas de imagem e vídeo. A própria documentação informa que o modelo ainda não está disponível na Kimi API Platform, com acesso apenas mediante contato com vendas.",
+   "fonte_oficial": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+   "empresa_pais": "",
+   "confianca": 0.85
   },
   "rd-7d07eed7b6": {
    "eh_lancamento_publico": true,
@@ -8099,8 +8117,22 @@
    "em": "2026-12-23T06:22:37.393Z",
    "resultado": []
   },
+  "51019176": {
+   "em": "2026-12-23T15:22:38.130Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "Moonshot AI",
+     "nome": "Kimi 3.2 Flash"
+    }
+   ]
+  },
   "51019938": {
    "em": "2026-12-23T12:22:35.231Z",
+   "resultado": []
+  },
+  "51020354": {
+   "em": "2026-12-23T15:22:38.130Z",
    "resultado": []
   }
  },
