@@ -165,6 +165,7 @@
   "Anthropic|claude3sonnet": "rd-c93cb46c95",
   "Anthropic|claude4opus": "rd-81364f0f77",
   "Anthropic|claude4sonnet": "rd-6e69371ffe",
+  "Anthropic|claude56": "rd-724fa14e88",
   "Anthropic|claudecode": "rd-36c3ce8ee9",
   "Anthropic|claudeduet": "rd-13b07b12db",
   "Anthropic|claudefable5": "rd-a12ca676f9",
@@ -2198,6 +2199,7 @@
   "rd-715e9e7452": "2026-09-01T00:00:00.000Z",
   "rd-71bf74dfe2": "2026-12-02T22:14:29.862Z",
   "rd-722c74e4b7": "2026-12-02T22:14:29.862Z",
+  "rd-724fa14e88": "2026-12-23T18:22:37.118Z",
   "rd-727c8c17f5": "2026-10-23T00:00:00.000Z",
   "rd-72b36c2c86": "2026-08-25T00:00:00.000Z",
   "rd-72d5dfdc48": "2026-12-02T22:14:29.862Z",
@@ -3264,6 +3266,12 @@
    "hash": "b9ff4ee51048",
    "destino": "inserido"
   },
+  "rd-724fa14e88": {
+   "em": "2026-12-23T18:22:37.118Z",
+   "nivel": "destaque",
+   "hash": "090d2ff34e6f",
+   "destino": "inserido"
+  },
   "rd-730fa98c3d": {
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "ignorar",
@@ -4069,6 +4077,19 @@
    "pesos_abertos": "desconhecido",
    "impacto": "Modelo da Anthropic voltado a programação e trabalho com conhecimento, com ganhos sobre o Claude Fable 5 em programação agêntica e fluxos de trabalho de longa duração. Segundo a empresa, o preço estimado para cargas típicas é 25% menor que o do Fable 5.",
    "fonte_oficial": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+   "empresa_pais": "",
+   "confianca": 0.8
+  },
+  "rd-724fa14e88": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "texto"
+   ],
+   "pesos_abertos": "desconhecido",
+   "impacto": "O Claude 5.6 é um modelo da Anthropic acessível por API que deixa de garantir saídas JSON estruturadas em modelos posteriores ao Claude 5.5, cobra por respostas que falham no esquema e aumenta o limite de ferramentas estritas de 20 para 256 por requisição.",
+   "fonte_oficial": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
    "empresa_pais": "",
    "confianca": 0.8
   },
@@ -8117,6 +8138,10 @@
    "em": "2026-12-23T06:22:37.393Z",
    "resultado": []
   },
+  "51018472": {
+   "em": "2026-12-23T18:22:37.118Z",
+   "resultado": []
+  },
   "51019176": {
    "em": "2026-12-23T15:22:38.130Z",
    "resultado": [
@@ -8134,6 +8159,20 @@
   "51020354": {
    "em": "2026-12-23T15:22:38.130Z",
    "resultado": []
+  },
+  "51022690": {
+   "em": "2026-12-23T18:22:37.118Z",
+   "resultado": []
+  },
+  "51022703": {
+   "em": "2026-12-23T18:22:37.118Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "Anthropic",
+     "nome": "Claude 5.6"
+    }
+   ]
   }
  },
  "empresas": {
