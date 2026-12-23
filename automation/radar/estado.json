@@ -1271,6 +1271,7 @@
   "Sakana AI|llama38bosexpert": "rd-de2247d4d9",
   "Sakana AI|llama3evovlmjp2": "rd-7722748f53",
   "Sakana AI|llama3karamaru1": "rd-7bdacea7ba",
+  "Sakana AI|longtailtts": "rd-82868f2e89",
   "Sakana AI|metom": "rd-a310cf4b9b",
   "Sakana AI|namazu": "rd-58018ec405",
   "Sakana AI|repoolmo21bstage2l5": "rd-0da49e6fb5",
@@ -2273,6 +2274,7 @@
   "rd-818705fc9f": "2026-12-02T22:14:29.862Z",
   "rd-820c4a4e48": "2026-10-23T00:00:00.000Z",
   "rd-823f78ba13": "2026-08-27T00:00:00.000Z",
+  "rd-82868f2e89": "2026-12-23T12:22:35.231Z",
   "rd-82c3a7d732": "2026-12-02T22:14:29.862Z",
   "rd-82d9295a71": "2026-12-04T21:22:36.986Z",
   "rd-82e5bc79b9": "2026-12-02T22:14:29.862Z",
@@ -8091,6 +8093,10 @@
   },
   "51016411": {
    "em": "2026-12-23T06:22:37.393Z",
+   "resultado": []
+  },
+  "51019938": {
+   "em": "2026-12-23T12:22:35.231Z",
    "resultado": []
   }
  },
