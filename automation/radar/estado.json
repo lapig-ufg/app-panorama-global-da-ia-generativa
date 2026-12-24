@@ -3132,6 +3132,12 @@
    "hash": "6ddd0c56e14b",
    "destino": "atualizado"
   },
+  "rd-3c25f87bca": {
+   "em": "2026-12-24T21:22:36.550Z",
+   "nivel": "destaque",
+   "hash": "58793cd02dd8",
+   "destino": "inserido"
+  },
   "rd-3d7e96ab18": {
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "destaque",
@@ -3809,6 +3815,21 @@
    "fonte_oficial": "https://openrouter.ai/mistralai/mistral-5-flash",
    "empresa_pais": "",
    "confianca": 0.7
+  },
+  "rd-3c25f87bca": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "texto",
+    "codigo"
+   ],
+   "pesos_abertos": "sim",
+   "impacto": "É um modelo aberto de 30B parâmetros em Mixture-of-Experts (MoE), com 3B parâmetros ativados, pós-treinado a partir do NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16. O material descreve a escala de quase 1 milhão de ambientes e tarefas para codificação agêntica em engenharia de software, uso de terminal, front-end, cibersegurança e criação 3D.",
+   "fonte_oficial": "",
+   "empresa_pais": "",
+   "confianca": 0.9,
+   "alerta": "fonte fora do material (https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/) — descartada"
   },
   "rd-3d7e96ab18": {
    "eh_lancamento_publico": true,
@@ -8206,6 +8227,10 @@
    "em": "2026-12-24T00:22:59.868Z",
    "resultado": []
   },
+  "51027595": {
+   "em": "2026-12-24T21:22:36.550Z",
+   "resultado": []
+  },
   "51027707": {
    "em": "2026-12-24T00:22:59.868Z",
    "resultado": []
@@ -8228,6 +8253,10 @@
   },
   "51036170": {
    "em": "2026-12-24T15:22:36.270Z",
+   "resultado": []
+  },
+  "51039008": {
+   "em": "2026-12-24T21:22:36.550Z",
    "resultado": []
   }
  },
