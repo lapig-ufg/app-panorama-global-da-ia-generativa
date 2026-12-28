@@ -556,6 +556,7 @@
   "InclusionAI|armorocr": "rd-545ea0963f",
   "InclusionAI|deepseek41flash1017singprobe": "rd-84bf67d988",
   "InclusionAI|deepseek4flash0731singprobe": "rd-7893af0f5b",
+  "InclusionAI|dtocr10": "rd-eb290c6467",
   "InclusionAI|duo10causal": "rd-99f943ab10",
   "InclusionAI|duo10distill": "rd-7c20a3d40f",
   "InclusionAI|duo10distillquant": "rd-d893543bd9",
@@ -2852,6 +2853,7 @@
   "rd-ea7dff3a91": "2026-12-02T22:14:29.862Z",
   "rd-ea8568f829": "2026-12-02T22:14:29.862Z",
   "rd-eaccf9e291": "2026-12-02T22:14:29.862Z",
+  "rd-eb290c6467": "2026-12-28T12:22:36.942Z",
   "rd-ebaffae853": "2026-12-02T22:14:29.862Z",
   "rd-ebcd54896c": "2026-12-02T22:14:29.862Z",
   "rd-ebd8e2f0f0": "2026-11-26T00:00:00.000Z",
@@ -8356,6 +8358,14 @@
   },
   "51080837": {
    "em": "2026-12-28T06:22:34.579Z",
+   "resultado": []
+  },
+  "51080871": {
+   "em": "2026-12-28T12:22:36.942Z",
+   "resultado": []
+  },
+  "51083345": {
+   "em": "2026-12-28T12:22:36.942Z",
    "resultado": []
   }
  },
