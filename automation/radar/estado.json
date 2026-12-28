@@ -1507,6 +1507,7 @@
   "Zhipu AI|webrlllama3170b": "rd-2f70896d3d",
   "Zhipu AI|webrlormllama318b": "rd-6657f7e13d",
   "Zhipu AI|webviaagent": "rd-1ccf6af527",
+  "depthfirst|dfsflash1": "rd-6fc806fbed",
   "fx|fx": "rd-a2ed7c2dfe",
   "hustvl|moebius": "rd-7b4efd6acf",
   "iFlytek|sparkx26": "rd-237e94f7c6",
@@ -2196,6 +2197,7 @@
   "rd-6f6dc6280f": "2026-12-02T22:14:29.862Z",
   "rd-6f800e30ab": "2026-12-02T22:14:29.862Z",
   "rd-6f94264bd7": "2026-12-02T22:14:29.862Z",
+  "rd-6fc806fbed": "2026-12-28T21:22:37.477Z",
   "rd-6fce2517ce": "2026-12-02T22:14:29.862Z",
   "rd-6fed78b2ac": "2026-12-04T21:22:36.986Z",
   "rd-7028a1c238": "2026-12-02T22:14:29.862Z",
@@ -3575,10 +3577,10 @@
    "destino": "inserido"
   },
   "rd-fe3d3256be": {
-   "em": "2026-12-21T21:22:34.927Z",
-   "nivel": "destaque",
-   "hash": "14f7d42ecce0",
-   "destino": "inserido"
+   "em": "2026-12-28T21:22:37.477Z",
+   "nivel": "marco_sugerido",
+   "hash": "5d5abe622a2d",
+   "destino": "atualizado"
   },
   "rd-fe5ae03728": {
    "em": "2026-12-02T22:40:44.148Z",
@@ -8370,8 +8372,16 @@
    "em": "2026-12-28T12:22:36.942Z",
    "resultado": []
   },
+  "51083354": {
+   "em": "2026-12-28T21:22:37.477Z",
+   "resultado": []
+  },
   "51086663": {
    "em": "2026-12-28T18:22:39.320Z",
+   "resultado": []
+  },
+  "51090336": {
+   "em": "2026-12-28T21:22:37.477Z",
    "resultado": []
   }
  },
