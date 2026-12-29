@@ -1516,6 +1516,7 @@
   "rekaai|rekaedge2603": "rd-bf46847f24",
   "rekaai|rekaflash3": "rd-3c193113a5",
   "saadkamal|opensky": "rd-d24988a3f1",
+  "simeronAI|marlin4b": "rd-314f77f0fa",
   "stealth|tinselalpha": "rd-b87760750a",
   "web-casa|divemakeup": "rd-bf36b10e22",
   "xAI|grok": "rd-8c66fa99b4",
@@ -1829,6 +1830,7 @@
   "rd-30c93761ab": "2026-11-11T00:00:00.000Z",
   "rd-30fe6a6296": "2026-12-02T22:14:29.862Z",
   "rd-312560b82d": "2026-12-02T22:14:29.862Z",
+  "rd-314f77f0fa": "2026-12-29T21:22:35.659Z",
   "rd-315e10b8d2": "2026-12-03T18:22:32.846Z",
   "rd-316031403a": "2026-12-02T22:14:29.862Z",
   "rd-31665db427": "2026-12-02T22:14:29.862Z",
@@ -3128,6 +3130,12 @@
    "hash": "51a2bf406505",
    "destino": "anotado"
   },
+  "rd-314f77f0fa": {
+   "em": "2026-12-29T21:22:35.659Z",
+   "nivel": "destaque",
+   "hash": "95b22954308d",
+   "destino": "inserido"
+  },
   "rd-31b3b8a2ff": {
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "destaque",
@@ -3809,6 +3817,20 @@
    "fonte_oficial": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
    "empresa_pais": "",
    "confianca": 0.8
+  },
+  "rd-314f77f0fa": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "texto",
+    "codigo"
+   ],
+   "pesos_abertos": "sim",
+   "impacto": "Marlin-4B é um modelo de linguagem aberto de 4B, treinado a partir do Qwen3.5-4B, com 256K de contexto e memória KV recorrente para modelos de linguagem com loops. No material, atinge 66,0% de média em 6 exames a 114,9 tok/s em Apple M4 Max e tem pesos em 4 bits de 2,6 GB.",
+   "fonte_oficial": "https://github.com/simeronAI/marlin",
+   "empresa_pais": "",
+   "confianca": 0.9
   },
   "rd-31b3b8a2ff": {
    "eh_lancamento_publico": true,
@@ -8457,6 +8479,20 @@
   "51104148": {
    "em": "2026-12-29T18:22:38.089Z",
    "resultado": []
+  },
+  "51105330": {
+   "em": "2026-12-29T21:22:35.659Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "simeronAI",
+     "nome": "Marlin-4B"
+    }
+   ]
+  },
+  "51107845": {
+   "em": "2026-12-29T21:22:35.659Z",
+   "resultado": []
   }
  },
  "empresas": {
@@ -9030,6 +9066,16 @@
    "pais_fonte": "não encontrado: a IA precisa confirmar",
    "apelidos": [],
    "cadastrada_em": "2026-12-16"
+  },
+  "simeronAI": {
+   "nome": "simeronAI",
+   "cor": "#a3434f",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "",
+   "pais_fonte": "não encontrado: a IA precisa confirmar",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-29"
   },
   "web-casa": {
    "nome": "web-casa",
