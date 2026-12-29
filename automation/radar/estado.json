@@ -600,6 +600,7 @@
   "InclusionAI|lingsante31airvl": "rd-ebd8e2f0f0",
   "InclusionAI|lingsante31flash": "rd-7dc6321960",
   "InclusionAI|llada22mini": "rd-bbd10aec81",
+  "InclusionAI|llada30live": "rd-b512910427",
   "InclusionAI|lladaimage": "rd-566d2c6ddd",
   "InclusionAI|lladaimageturbo": "rd-1f983caa6b",
   "InclusionAI|lladaui": "rd-d4ba75eace",
@@ -2584,6 +2585,7 @@
   "rd-b4a35df010": "2026-12-02T22:14:29.862Z",
   "rd-b4add8f40c": "2026-09-29T00:00:00.000Z",
   "rd-b4d086257d": "2026-12-02T22:14:29.862Z",
+  "rd-b512910427": "2026-12-29T09:22:39.692Z",
   "rd-b54fd77d52": "2026-10-07T00:00:00.000Z",
   "rd-b5531a09f8": "2026-12-02T22:14:29.862Z",
   "rd-b55480ef6c": "2026-12-02T22:14:29.862Z",
@@ -3424,6 +3426,12 @@
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "destaque",
    "hash": "a5e89da2de4d",
+   "destino": "inserido"
+  },
+  "rd-a9d4a55404": {
+   "em": "2026-12-29T09:22:39.692Z",
+   "nivel": "destaque",
+   "hash": "7fabd3df70f7",
    "destino": "inserido"
   },
   "rd-aae1cf31f3": {
@@ -4390,6 +4398,20 @@
    "fonte_oficial": "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo",
    "empresa_pais": "",
    "confianca": 0.8
+  },
+  "rd-a9d4a55404": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "musica",
+    "voz"
+   ],
+   "pesos_abertos": "sim",
+   "impacto": "O Stem Fission é um modelo de separação de fontes musicais que recebe uma música e a divide em vocais, baixo, bateria e outros instrumentos. O material afirma que, no lançamento, é state-of-the-art e que ouvintes humanos avaliam a qualidade de suas saídas tão bem quanto os stems de referência, em média.",
+   "fonte_oficial": "https://huggingface.co/facebook/stem-fission",
+   "empresa_pais": "",
+   "confianca": 0.92
   },
   "rd-aae1cf31f3": {
    "eh_lancamento_publico": true,
@@ -8380,6 +8402,10 @@
    "em": "2026-12-28T18:22:39.320Z",
    "resultado": []
   },
+  "51090253": {
+   "em": "2026-12-29T09:22:39.692Z",
+   "resultado": []
+  },
   "51090336": {
    "em": "2026-12-28T21:22:37.477Z",
    "resultado": []
@@ -8402,6 +8428,10 @@
   },
   "51097445": {
    "em": "2026-12-29T06:22:36.544Z",
+   "resultado": []
+  },
+  "51098769": {
+   "em": "2026-12-29T09:22:39.692Z",
    "resultado": []
   }
  },
