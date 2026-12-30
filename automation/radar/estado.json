@@ -1386,6 +1386,7 @@
   "Tencent|hyrealtime": "rd-cb7ae1b422",
   "Tencent|hysimulmt30ba3b": "rd-0408bc2339",
   "Tencent|hysimulmt30ba3binterleave": "rd-3fd23cdbf3",
+  "Tencent|joic1avatar": "rd-25699b0703",
   "Tencent|livoicesimul4b": "rd-bbbf0b014e",
   "Tencent|qwen3827bdspineb16": "rd-3361f6112c",
   "Tencent|qwen38bdspineb16": "rd-e80a7602ef",
@@ -1762,6 +1763,7 @@
   "rd-254448541f": "2026-12-23T09:22:35.727Z",
   "rd-2547b78d72": "2026-12-02T22:14:29.862Z",
   "rd-2556f1f351": "2026-09-02T00:00:00.000Z",
+  "rd-25699b0703": "2026-12-30T03:22:37.180Z",
   "rd-25855467b5": "2026-12-02T22:14:29.862Z",
   "rd-2592231c0b": "2026-12-02T22:14:29.862Z",
   "rd-25df55b9a9": "2026-12-02T22:14:29.862Z",
@@ -8474,6 +8476,10 @@
   },
   "51102198": {
    "em": "2026-12-29T15:22:37.456Z",
+   "resultado": []
+  },
+  "51102377": {
+   "em": "2026-12-30T03:22:37.180Z",
    "resultado": []
   },
   "51104011": {
