@@ -1253,6 +1253,7 @@
   "Relace|apply3": "rd-c872b8a709",
   "Relace|search": "rd-3a19a3ad9a",
   "Ricursive|ripple65b": "rd-8ed5087ab0",
+  "River AI|1": "rd-b3d200568a",
   "Runway|praxis1": "rd-3a6ce0fcd2",
   "SK Telecom|axk2": "rd-58f97a1d3d",
   "Sakana AI|ctmimagenet": "rd-45218c05c7",
@@ -2590,6 +2591,7 @@
   "rd-b312b962c1": "2026-12-02T22:14:29.862Z",
   "rd-b357f28519": "2026-11-20T00:00:00.000Z",
   "rd-b3879eb78c": "2026-12-09T15:22:33.652Z",
+  "rd-b3d200568a": "2026-12-31T22:49:44.985Z",
   "rd-b3f747496f": "2026-11-24T00:00:00.000Z",
   "rd-b44d7cd1b5": "2026-12-02T22:14:29.862Z",
   "rd-b453a358b5": "2026-12-02T22:14:29.862Z",
@@ -3479,6 +3481,12 @@
    "nivel": "ignorar",
    "hash": "7582e93aee23",
    "destino": "anotado"
+  },
+  "rd-b3d200568a": {
+   "em": "2026-12-31T22:49:44.985Z",
+   "nivel": "destaque",
+   "hash": "433b731035e6",
+   "destino": "inserido"
   },
   "rd-b4d086257d": {
    "em": "2026-12-02T22:40:44.148Z",
@@ -4487,6 +4495,20 @@
    "fonte_oficial": "https://microsoft.ai/news/introducing-mai-cyber-1-flash-inside-mdash/",
    "empresa_pais": "",
    "confianca": 0.6
+  },
+  "rd-b3d200568a": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "2026-12-31",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "texto",
+    "codigo"
+   ],
+   "pesos_abertos": "sim",
+   "impacto": "River-1-Base é um modelo fundacional open-weight de 2,66 trilhões de parâmetros totais que ativa 52,8 bilhões por token, com contexto nativo de 1 milhão de tokens. O material informa 50,4× de esparsidade, 1.536 especialistas por camada com 16 ativos por token e treinamento em 15,42 trilhões de tokens.",
+   "fonte_oficial": "https://river.ai/river-1-base",
+   "empresa_pais": "",
+   "confianca": 0.95
   },
   "rd-b4d086257d": {
    "eh_lancamento_publico": false,
@@ -8555,6 +8577,16 @@
   "51134890": {
    "em": "2026-12-31T21:22:34.437Z",
    "resultado": []
+  },
+  "51136885": {
+   "em": "2026-12-31T22:49:44.985Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "River AI",
+     "nome": "River-1-Base"
+    }
+   ]
   }
  },
  "empresas": {
@@ -8996,6 +9028,16 @@
     "ricursiveAI"
    ],
    "cadastrada_em": "2026-12-02"
+  },
+  "River AI": {
+   "nome": "River AI",
+   "cor": "#2e8b6f",
+   "logo": "",
+   "logo_fonte": "nenhuma (a régua usa a inicial)",
+   "pais": "Dinamarca",
+   "pais_fonte": "Wikidata Q139731662 (\"Danish web development and AI automation studio\")",
+   "apelidos": [],
+   "cadastrada_em": "2026-12-31"
   },
   "Salesforce": {
    "nome": "Salesforce",
