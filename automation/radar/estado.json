@@ -899,6 +899,7 @@
   "Microsoft|skala11": "rd-43e39ac41c",
   "Microsoft|skalabaselines": "rd-071f123da8",
   "Microsoft|squadgen": "rd-58743927b7",
+  "Microsoft|trellis3": "rd-944b8e8614",
   "Microsoft|unirgcxr": "rd-d198a048d5",
   "Microsoft|userlm20": "rd-f93938578d",
   "Microsoft|userrepgen4b": "rd-7ebd844b0a",
@@ -2418,6 +2419,7 @@
   "rd-934b16f130": "2026-12-02T22:14:29.862Z",
   "rd-93510a0b51": "2026-12-02T22:14:29.862Z",
   "rd-93c25de135": "2026-12-02T22:14:29.862Z",
+  "rd-944b8e8614": "2027-01-01T21:22:31.098Z",
   "rd-9453fa86fd": "2026-12-02T22:14:29.862Z",
   "rd-9462316eb7": "2026-12-02T22:14:29.862Z",
   "rd-94c18dcb3f": "2026-12-02T22:14:29.862Z",
@@ -3408,6 +3410,12 @@
    "hash": "53bae61564ab",
    "destino": "anotado"
   },
+  "rd-944b8e8614": {
+   "em": "2027-01-01T21:22:31.098Z",
+   "nivel": "destaque",
+   "hash": "58d1e7cf06a0",
+   "destino": "inserido"
+  },
   "rd-9ac1edeac8": {
    "em": "2026-12-02T22:40:44.148Z",
    "nivel": "destaque",
@@ -4383,6 +4391,19 @@
    "fonte_oficial": "https://poolside.ai/blog/introducing-laguna-s-2-1",
    "empresa_pais": "",
    "confianca": 0.7
+  },
+  "rd-944b8e8614": {
+   "eh_lancamento_publico": true,
+   "data_lancamento": "",
+   "tipo": "modelo",
+   "modalidades_saida": [
+    "3d"
+   ],
+   "pesos_abertos": "desconhecido",
+   "impacto": "TRELLIS.3 é um modelo unificado de flow-matching 3D, sem VAE, que opera diretamente sobre geometria explícita. Ele permite compor operações 3D em tempo de inferência, como gerar forma completa, editar região, refinar detalhes e criar partes separadas, usando um Transformer esparso de 3,88 bilhões de parâmetros.",
+   "fonte_oficial": "https://microsoft.github.io/TRELLIS.3/",
+   "empresa_pais": "",
+   "confianca": 0.8
   },
   "rd-9ac1edeac8": {
    "eh_lancamento_publico": true,
@@ -8615,6 +8636,16 @@
   "51147543": {
    "em": "2027-01-01T18:22:56.271Z",
    "resultado": []
+  },
+  "51148915": {
+   "em": "2027-01-01T21:22:31.098Z",
+   "resultado": [
+    {
+     "tipo": "modelo",
+     "empresa": "Microsoft",
+     "nome": "TRELLIS.3"
+    }
+   ]
   }
  },
  "empresas": {
