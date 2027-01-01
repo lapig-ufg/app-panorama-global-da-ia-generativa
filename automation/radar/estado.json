@@ -1037,6 +1037,7 @@
   "NVIDIA|alpamayo2edgerobotics": "rd-e774679888",
   "NVIDIA|ardysomarp30fpskimodorephorizon60": "rd-6c006a8f77",
   "NVIDIA|asenavln4b": "rd-a0113bbf6e",
+  "NVIDIA|aster": "rd-973a8fdbb7",
   "NVIDIA|bioreasonpro29brl": "rd-58a0874a22",
   "NVIDIA|cdfsim2realsmtsolderlight": "rd-1d29417e5d",
   "NVIDIA|codonfmencodon5b1": "rd-b3f747496f",
@@ -2438,6 +2439,7 @@
   "rd-96a3aa8bd2": "2026-12-02T22:14:29.862Z",
   "rd-96bc80571d": "2026-12-02T22:14:29.862Z",
   "rd-96f7d48bc1": "2026-12-04T21:22:36.986Z",
+  "rd-973a8fdbb7": "2027-01-01T00:22:52.763Z",
   "rd-97540fad79": "2026-12-02T22:14:29.862Z",
   "rd-976824be5a": "2026-12-02T22:14:29.862Z",
   "rd-9786847d55": "2026-12-02T22:14:29.862Z",
@@ -8587,6 +8589,10 @@
      "nome": "River-1-Base"
     }
    ]
+  },
+  "51137223": {
+   "em": "2027-01-01T00:22:52.763Z",
+   "resultado": []
   }
  },
  "empresas": {
